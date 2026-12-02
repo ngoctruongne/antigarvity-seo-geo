@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude SEO &amp; GEO — Command Studio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-panel: #1e293b;
+      --bg-card: #263348;
+      --bg-hover: #334155;
+      --border: #334155;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-dark: #0284c7;
+      --green: #34d399;
+      --amber: #fbbf24;
+      --red: #f87171;
+      --font-mono: 'Cascadia Code', 'Fira Code', Consolas, monospace;
+      --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      height: 100vh;
+      display: flex;
+      overflow: hidden;
+    }
+
+    /* LEFT SIDEBAR — Fixed Command Syntax Reference */
+    .sidebar {
+      width: 390px;
+      min-width: 340px;
+      max-width: 460px;
+      background: var(--bg-panel);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    .sidebar-header {
+      padding: 16px;
+      border-bottom: 1px solid var(--border);
+      background: #162032;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .brand h1 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.3px;
+    }
+    .badge-local {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.15);
+      color: var(--green);
+      border: 1px solid rgba(52, 211, 153, 0.3);
+    }
+    .input-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .input-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .input-row label {
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    input[type="text"], input[type="search"] {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 13px;
+      outline: none;
+    }
+    input[type="text"]:focus, input[type="search"]:focus {
+      border-color: var(--accent);
+    }
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 10px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .pill {
+      font-size: 11px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .pill:hover { color: var(--text); border-color: var(--accent); }
+    .pill.active {
+      background: var(--accent);
+      color: #0f172a;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .cmd-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 10px 12px 24px;
+    }
+    .cat-heading {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--amber);
+      margin: 14px 4px 6px;
+    }
+    .cat-heading:first-child { margin-top: 4px; }
+    .cmd-item {
+      padding: 9px 10px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      margin-bottom: 4px;
+      transition: all 0.12s;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .cmd-item:hover {
+      background: var(--bg-hover);
+      border-color: var(--border);
+    }
+    .cmd-item.selected {
+      background: rgba(56, 189, 248, 0.12);
+      border-color: var(--accent);
+    }
+    .cmd-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .cmd-syntax {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--accent);
+      font-weight: 600;
+      word-break: break-all;
+    }
+    .btn-mini-copy {
+      font-size: 11px;
+      padding: 2px 7px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-muted);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .btn-mini-copy:hover { color: var(--text); border-color: var(--accent); }
+    .cmd-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    /* RIGHT MAIN WORKSPACE */
+    .main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .topbar {
+      padding: 14px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #162032;
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+    }
+    .tab-btn {
+      padding: 7px 14px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: var(--accent-dark);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .server-status {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--amber);
+    }
+    .dot.online { background: var(--green); }
+    .workspace {
+      flex: 1;
+      overflow-y: auto;
+      padding: 24px;
+    }
+    .card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+    .card h2 {
+      font-size: 18px;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .card p.lead {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+    .code-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--green);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+      overflow-x: auto;
+    }
+    .btn {
+      padding: 8px 14px;
+      border-radius: 6px;
+      border: none;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-primary { background: var(--accent); color: #0f172a; }
+    .btn-primary:hover { background: #7dd3fc; }
+    .btn-run { background: var(--green); color: #0f172a; }
+    .btn-run:hover { background: #6ee7b7; }
+    .btn-run:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .btn-outline:hover { border-color: var(--accent); }
+    .label-sm {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      display: block;
+    }
+    pre.output {
+      background: #090e1a;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: #e2e8f0;
+      max-height: 420px;
+      overflow: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+      line-height: 1.45;
+    }
+    .audit-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .audit-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .audit-card a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .audit-card a:hover { text-decoration: underline; }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 24px;
+      background: var(--green);
+      color: #0f172a;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.2s;
+      pointer-events: none;
+      z-index: 999;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+
+  <!-- LEFT SIDEBAR: Fixed Command Reference -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="brand">
+        <h1>Claude SEO Studio</h1>
+        <span class="badge-local">100% Local</span>
+      </div>
+      <div class="input-group">
+        <div class="input-row">
+          <label for="targetInput">URL hoặc Từ khóa mặc định (tự điền vào lệnh)</label>
+          <input type="text" id="targetInput" value="https://mecivietnam.com/" placeholder="https://domain.com/ hoặc từ khóa..." />
+        </div>
+        <div class="input-row">
+          <input type="search" id="searchInput" placeholder="Tìm nhanh câu lệnh (vd: audit, schema, competitor, sitemap...)" />
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-pills" id="catPills"></div>
+    <div class="cmd-list" id="cmdList"></div>
+  </aside>
+
+  <!-- RIGHT MAIN PANEL -->
+  <main class="main">
+    <header class="topbar">
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="inspector">Cú Pháp &amp; Chạy Lệnh</button>
+        <button class="tab-btn" data-tab="audits">Báo Cáo Audit Đã Lưu</button>
+      </div>
+      <div class="server-status">
+        <span class="dot" id="serverDot"></span>
+        <span id="serverText">Chế độ File tĩnh (Chỉ Copy lệnh)</span>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <!-- TAB 1: Command Inspector & Runner -->
+      <section id="tab-inspector">
+        <div class="card" id="detailCard">
+          <h2 id="detailTitle">/seo audit &lt;url&gt;</h2>
+          <p class="lead" id="detailDesc"></p>
+
+          <span class="label-sm">1. Câu lệnh dùng trong Chat AI (Antigravity / Claude Code / Cursor)</span>
+          <div class="code-box">
+            <span id="slashReady">/seo audit https://mecivietnam.com/</span>
+            <button class="btn btn-primary" onclick="copyText('slashReady')">Copy Lệnh</button>
+          </div>
+
+          <div id="cliSection">
+            <span class="label-sm">2. Lệnh chạy trực tiếp Local qua Terminal (không gửi dữ liệu ra AI)</span>
+            <div class="code-box">
+              <span id="cliReady">python scripts/runtime.py run page_checks.py --url https://mecivietnam.com/ --json</span>
+              <div style="display:flex; gap:8px;">
+                <button class="btn btn-outline" onclick="copyText('cliReady')">Copy CLI</button>
+                <button class="btn btn-run" id="runBtn" onclick="runLocalScript()" disabled>Chạy Local</button>
+              </div>
+            </div>
+          </div>
+
+          <span class="label-sm">Ghi chú &amp; Tham số mở rộng</span>
+          <p id="detailNotes" style="font-size:13px; color:var(--text-muted); line-height:1.5; margin-bottom:14px;"></p>
+
+          <div id="outputWrap" class="hidden">
+            <span class="label-sm">Kết quả chạy trực tiếp trên máy</span>
+            <pre class="output" id="cmdOutput"></pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: Saved Audits Browser -->
+      <section id="tab-audits" class="hidden">
+        <div class="card">
+          <h2>Thư mục Audit &amp; Báo cáo trên máy</h2>
+          <p class="lead">
+            Khi chạy app bằng lệnh <code>python app/server.py</code>, anh có thể mở trực tiếp báo cáo HTML, Fix Kit và bảng so sánh đối thủ tại đây.
+          </p>
+          <div id="auditsContainer" class="audit-grid"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="toast" id="toast">Đã copy vào clipboard!</div>
+
+  <script>
+    const COMMANDS = [
+      // 1. Core SEO & Audit
+      {
+        id: 'audit', cat: 'Core SEO',
+        syntax: '/seo audit <url>',
+        template: '/seo audit {target}',
+        desc: 'Audit toàn bộ website (chạy song song các subagent: Technical, Content, Schema, Performance, Images, GEO, SXO, Cluster).',
+        cli: 'python scripts/runtime.py run crawl_site.py {target} --output audit-crawl.json --json',
+        script: 'crawl_site.py',
+        argsTemplate: ['{target}', '--max-pages', '30', '--json'],
+        notes: 'Xuất báo cáo FULL-AUDIT-REPORT.md, ACTION-PLAN.md, audit-data.json và bộ Fix Kit trong thư mục {domain}-audit/.'
+      },
+      {
+        id: 'page', cat: 'Core SEO',
+        syntax: '/seo page <url>',
+        template: '/seo page {target}',
+        desc: 'Phân tích chuyên sâu On-Page, Technical, Schema và nội dung của một URL cụ thể.',
+        cli: 'python scripts/runtime.py run page_checks.py --url {target} --json',
+        script: 'page_checks.py',
+        argsTemplate: ['--url', '{target}', '--json'],
+        notes: 'Kiểm tra 47 tiêu chí xác định: Title, Meta Description, H1-H6, Canonical, Alt ảnh, kích thước ảnh, DOM và JSON-LD.'
+      },
+      {
+        id: 'technical', cat: 'Core SEO',
+        syntax: '/seo technical <url>',
+        template: '/seo technical {target}',
+        desc: 'Kiểm tra Technical SEO (9 hạng mục: TLS/HTTPS, Security Headers, Redirect www, Robots, Indexability...).',
+        cli: 'python scripts/runtime.py run transport_check.py {target} --json',
+        script: 'transport_check.py',
+        argsTemplate: ['{target}', '--json'],
+        notes: 'Kiểm tra chứng chỉ SSL/TLS, HSTS, CSP, cookies, redirect HTTP->HTTPS và www vs non-www.'
+      },
+      {
+        id: 'schema', cat: 'Core SEO',
+        syntax: '/seo schema <url>',
+        template: '/seo schema {target}',
+        desc: 'Phát hiện, kiểm tra lỗi và tạo dữ liệu có cấu trúc Schema.org / JSON-LD.',
+        cli: 'python scripts/runtime.py run parse_html.py --url {target} --json',
+        script: 'parse_html.py',
+        argsTemplate: ['--url', '{target}', '--json'],
+        notes: 'Lưu ý: Google đã ngừng FAQ rich results từ 05/2026 và HowTo từ 09/2023. Nên dùng Organization, LocalBusiness, Product, BreadcrumbList.'
+      },
+      {
+        id: 'sitemap', cat: 'Core SEO',
+        syntax: '/seo sitemap <url>',
+        template: '/seo sitemap {target}',
+        desc: 'Kiểm tra và đánh giá XML Sitemap (hoặc dùng /seo sitemap generate để tạo mẫu mới).',
+        cli: 'python scripts/runtime.py run sitemap_discovery.py {target} --json',
+        script: 'sitemap_discovery.py',
+        argsTemplate: ['{target}', '--json'],
+        notes: 'Kiểm tra robots.txt và các đường dẫn phổ biến (/sitemap.xml, /sitemap_index.xml, /wp-sitemap.xml).'
+      },
+      {
+        id: 'images', cat: 'Core SEO',
+        syntax: '/seo images <url>',
+        template: '/seo images {target}',
+        desc: 'Kiểm tra SEO hình ảnh: thiếu Alt, thiếu Width/Height gây CLS, lazy-load ảnh đầu trang.',
+        cli: 'python scripts/runtime.py run page_checks.py --url {target} --json',
+        script: 'page_checks.py',
+        argsTemplate: ['--url', '{target}', '--json'],
+        notes: 'Có thể thêm /seo images optimize để tối ưu file ảnh.'
+      },
+      {
+        id: 'hreflang', cat: 'Core SEO',
+        syntax: '/seo hreflang <url>',
+        template: '/seo hreflang {target}',
+        desc: 'Kiểm tra SEO đa ngôn ngữ / quốc tế (hreflang, x-default, đối chiếu nội dung).',
+        cli: 'python scripts/runtime.py run parse_html.py --url {target} --json',
+        script: 'parse_html.py',
+        argsTemplate: ['--url', '{target}', '--json'],
+        notes: 'Kiểm tra thẻ link rel="alternate" hreflang="..." trên trang.'
+      },
+
+      // 2. Content & Strategy
+      {
+        id: 'content', cat: 'Nội dung & Chiến lược',
+        syntax: '/seo content <url>',
+        template: '/seo content {target}',
+        desc: 'Đánh giá chất lượng nội dung, mật độ thông tin, dấu hiệu AI và tiêu chuẩn E-E-A-T.',
+        cli: 'python scripts/runtime.py run content_quality.py {target} --json',
+        script: 'content_quality.py',
+        argsTemplate: ['{target}', '--json'],
+        notes: 'Chấm điểm filler_score, ai_pattern_score, information_density và repetition_score.'
+      },
+      {
+        id: 'content-brief', cat: 'Nội dung & Chiến lược',
+        syntax: '/seo content-brief <topic>',
+        template: '/seo content-brief {target}',
+        desc: 'Lập dàn ý bài viết chuẩn SEO (từ khóa chính/phụ, outline H2/H3, internal links).',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Thay ô nhập bên trái thành chủ đề bài viết (ví dụ: rèm nhựa pvc ngăn lạnh).'
+      },
+      {
+        id: 'cluster', cat: 'Nội dung & Chiến lược',
+        syntax: '/seo cluster <keyword>',
+        template: '/seo cluster {target}',
+        desc: 'Gom nhóm từ khóa ngữ nghĩa dựa trên SERP và thiết kế cấu trúc Pillar / Cluster.',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Dùng từ khóa hạt giống làm đầu vào.'
+      },
+      {
+        id: 'competitor-pages', cat: 'Nội dung & Chiến lược',
+        syntax: '/seo competitor-pages <competitor>',
+        template: '/seo competitor-pages {target}',
+        desc: 'Phân tích đối thủ và tạo khung trang so sánh ("X vs Y", "Giải pháp thay thế") kèm Schema.',
+        cli: 'python scripts/runtime.py run page_checks.py --url {target} --json',
+        script: 'page_checks.py',
+        argsTemplate: ['--url', '{target}', '--json'],
+        notes: 'Nhập domain đối thủ (vd: saigonnamphat.vn) vào ô trên cùng để tạo lệnh nhanh.'
+      },
+      {
+        id: 'sxo', cat: 'Nội dung & Chiến lược',
+        syntax: '/seo sxo <url>',
+        template: '/seo sxo {target}',
+        desc: 'Tối ưu trải nghiệm tìm kiếm (SXO): khớp loại trang, chân dung người dùng và chuyển đổi.',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Phân tích cấu trúc hero, CTA và thông điệp trên trang.'
+      },
+      {
+        id: 'plan', cat: 'Nội dung & Chiến lược',
+        syntax: '/seo plan <industry>',
+        template: '/seo plan {target}',
+        desc: 'Lập kế hoạch SEO chiến lược theo từng ngành hàng (ecommerce, saas, local, agency, publisher).',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Nhập tên ngành hàng vào ô trên cùng.'
+      },
+      {
+        id: 'programmatic', cat: 'Nội dung & Chiến lược',
+        syntax: '/seo programmatic <url|plan>',
+        template: '/seo programmatic {target}',
+        desc: 'Phân tích và thiết kế hệ thống trang Programmatic SEO quy mô lớn (chống thin/duplicate content).',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Áp dụng ngưỡng cảnh báo 30+ trang địa phương và chặn cứng ở 50+ trang nếu trùng lặp.'
+      },
+      {
+        id: 'flow', cat: 'Nội dung & Chiến lược',
+        syntax: '/seo flow [stage] <url|topic>',
+        template: '/seo flow {target}',
+        desc: 'Sử dụng bộ prompt theo framework FLOW (Find, Leverage, Optimize, Win, Local).',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Có thể chỉ định rõ stage: /seo flow find <url>.'
+      },
+
+      // 3. AI Search, Agentic, Local & Drift
+      {
+        id: 'geo', cat: 'AI, Local & Drift',
+        syntax: '/seo geo <url>',
+        template: '/seo geo {target}',
+        desc: 'Tối ưu hóa cho AI Overviews, ChatGPT, Perplexity (GEO, trích dẫn thực thể, llms.txt).',
+        cli: 'python scripts/runtime.py run agentic_check.py {target} --json',
+        script: 'agentic_check.py',
+        argsTemplate: ['{target}', '--json'],
+        notes: 'Kiểm tra quyền bot AI trong robots.txt, Content-Signal và mức độ xuất hiện thương hiệu.'
+      },
+      {
+        id: 'agentic', cat: 'AI, Local & Drift',
+        syntax: '/seo agentic <url>',
+        template: '/seo agentic {target}',
+        desc: 'Kiểm tra độ sẵn sàng cho AI Agent: WebMCP, accessibility tree, llms.txt, Markdown.',
+        cli: 'python scripts/runtime.py run agent_ux_check.py {target} --json',
+        script: 'agent_ux_check.py',
+        argsTemplate: ['{target}', '--json'],
+        notes: 'Phát hiện form thiếu nhãn (label) và các thành phần tương tác cho AI browser.'
+      },
+      {
+        id: 'local', cat: 'AI, Local & Drift',
+        syntax: '/seo local <url>',
+        template: '/seo local {target}',
+        desc: 'Kiểm tra Local SEO (Google Business Profile, NAP, citations, reviews, LocalBusiness Schema).',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Phù hợp cho doanh nghiệp có chi nhánh / khu vực phục vụ cụ thể.'
+      },
+      {
+        id: 'maps', cat: 'AI, Local & Drift',
+        syntax: '/seo maps [cmd] [args]',
+        template: '/seo maps {target}',
+        desc: 'Phân tích Google Maps (geo-grid, audit GBP, đối thủ xung quanh).',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Chạy Free Tier nếu chưa cấu hình DataForSEO MCP.'
+      },
+      {
+        id: 'ecommerce', cat: 'AI, Local & Drift',
+        syntax: '/seo ecommerce <url>',
+        template: '/seo ecommerce {target}',
+        desc: 'SEO cho trang thương mại điện tử (Product Schema, biến thể, danh mục, lọc sản phẩm).',
+        cli: 'python scripts/runtime.py run schema_ecommerce_validate.py {target} --json',
+        script: 'schema_ecommerce_validate.py',
+        argsTemplate: ['{target}', '--json'],
+        notes: 'Kiểm tra chuẩn Google Merchant Listings.'
+      },
+      {
+        id: 'drift-baseline', cat: 'AI, Local & Drift',
+        syntax: '/seo drift baseline <url>',
+        template: '/seo drift baseline {target}',
+        desc: 'Lưu mốc (baseline) trạng thái SEO hiện tại vào SQLite local để theo dõi thay đổi.',
+        cli: 'python scripts/runtime.py run drift_baseline.py {target}',
+        script: 'drift_baseline.py',
+        argsTemplate: ['{target}'],
+        notes: 'Chạy định kỳ trước và sau khi chỉnh sửa giao diện/code.'
+      },
+      {
+        id: 'drift-compare', cat: 'AI, Local & Drift',
+        syntax: '/seo drift compare <url>',
+        template: '/seo drift compare {target}',
+        desc: 'So sánh trạng thái hiện tại với mốc baseline đã lưu (17 quy tắc phát hiện tụt/lỗi SEO).',
+        cli: 'python scripts/runtime.py run drift_compare.py {target} --json',
+        script: 'drift_compare.py',
+        argsTemplate: ['{target}', '--json'],
+        notes: 'Phát hiện thay đổi Title, H1, Canonical, Robots, Schema ngoài ý muốn.'
+      },
+      {
+        id: 'drift-history', cat: 'AI, Local & Drift',
+        syntax: '/seo drift history <url>',
+        template: '/seo drift history {target}',
+        desc: 'Xem lịch sử biến động SEO theo thời gian của website.',
+        cli: 'python scripts/runtime.py run drift_history.py {target}',
+        script: 'drift_history.py',
+        argsTemplate: ['{target}'],
+        notes: 'Dữ liệu lưu hoàn toàn cục bộ trên máy.'
+      },
+
+      // 4. Google APIs & Backlinks
+      {
+        id: 'google-report', cat: 'Google & Backlinks',
+        syntax: '/seo google report',
+        template: '/seo google report',
+        desc: 'Xuất báo cáo tổng hợp định dạng Interactive HTML Workbench, XLSX hoặc PDF (nếu có GTK/Pango).',
+        cli: 'python scripts/runtime.py run google_report.py --help',
+        script: null, argsTemplate: [],
+        notes: 'Đọc dữ liệu từ {domain}-audit/audit-data.json.'
+      },
+      {
+        id: 'google-auth', cat: 'Google & Backlinks',
+        syntax: '/seo google <cmd> <url>',
+        template: '/seo google {target}',
+        desc: 'Kết nối Google SEO APIs (Search Console, PageSpeed Insights, CrUX, Indexing, GA4).',
+        cli: 'python scripts/runtime.py run google_auth.py --check',
+        script: 'google_auth.py',
+        argsTemplate: ['--check'],
+        notes: 'Chạy --check để xem trạng thái credentials trên máy.'
+      },
+      {
+        id: 'backlinks', cat: 'Google & Backlinks',
+        syntax: '/seo backlinks <url>',
+        template: '/seo backlinks {target}',
+        desc: 'Phân tích hồ sơ backlink (Common Crawl miễn phí, hoặc Moz/Bing nếu có API key).',
+        cli: 'python scripts/runtime.py run backlinks_auth.py --check',
+        script: 'backlinks_auth.py',
+        argsTemplate: ['--check'],
+        notes: 'Dùng /seo backlinks setup để xem hướng dẫn lấy key miễn phí Moz/Bing.'
+      },
+      {
+        id: 'backlinks-verify', cat: 'Google & Backlinks',
+        syntax: '/seo backlinks verify <url>',
+        template: '/seo backlinks verify {target}',
+        desc: 'Kiểm tra xem các backlink đã biết còn tồn tại (200/nofollow/noindex) hay không.',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Hữu ích khi kiểm tra link đặt báo chí hoặc đối tác.'
+      },
+
+      // 5. Extensions & System
+      {
+        id: 'setup', cat: 'Hệ thống & Extensions',
+        syntax: '/seo setup',
+        template: '/seo setup',
+        desc: 'Cài đặt hoặc làm mới môi trường Python cô lập và trình duyệt Chromium.',
+        cli: 'python scripts/runtime.py setup',
+        script: null, argsTemplate: [],
+        notes: 'Chỉ cần chạy 1 lần đầu khi mới clone repo về máy mới.'
+      },
+      {
+        id: 'doctor', cat: 'Hệ thống & Extensions',
+        syntax: '/seo doctor',
+        template: '/seo doctor',
+        desc: 'Kiểm tra tình trạng sẵn sàng của runtime và Chromium.',
+        cli: 'python scripts/runtime.py doctor --json',
+        script: null, argsTemplate: [],
+        notes: 'Kiểm tra nhanh không làm thay đổi hệ thống.'
+      },
+      {
+        id: 'dataforseo', cat: 'Hệ thống & Extensions',
+        syntax: '/seo dataforseo <cmd>',
+        template: '/seo dataforseo {target}',
+        desc: 'Lấy dữ liệu SERP, từ khóa, backlink trực tiếp qua DataForSEO MCP (Extension).',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Yêu cầu cài extension DataForSEO và tài khoản trả phí.'
+      },
+      {
+        id: 'firecrawl', cat: 'Hệ thống & Extensions',
+        syntax: '/seo firecrawl <cmd> <url>',
+        template: '/seo firecrawl map {target}',
+        desc: 'Crawl toàn bộ site và lập bản đồ URL qua Firecrawl MCP (Extension).',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Yêu cầu cài extension Firecrawl.'
+      },
+      {
+        id: 'ahrefs', cat: 'Hệ thống & Extensions',
+        syntax: '/seo ahrefs <cmd> <url>',
+        template: '/seo ahrefs {target}',
+        desc: 'Lấy dữ liệu backlinks, organic keywords qua Ahrefs MCP (Extension).',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Yêu cầu gói Ahrefs hỗ trợ MCP.'
+      },
+      {
+        id: 'bing', cat: 'Hệ thống & Extensions',
+        syntax: '/seo bing <cmd> <url>',
+        template: '/seo bing {target}',
+        desc: 'Lấy dữ liệu Bing Webmaster Tools và gửi URL lập chỉ mục nhanh qua IndexNow.',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Yêu cầu Bing API key / IndexNow key.'
+      },
+      {
+        id: 'unlighthouse', cat: 'Hệ thống & Extensions',
+        syntax: '/seo unlighthouse <url>',
+        template: '/seo unlighthouse {target}',
+        desc: 'Chạy quét Lighthouse đa trang trên máy cục bộ.',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Yêu cầu cài Node.js và extension Unlighthouse.'
+      },
+      {
+        id: 'shopify', cat: 'Hệ thống & Extensions',
+        syntax: '/seo shopify <crawl|check> <url>',
+        template: '/seo shopify check {target}',
+        desc: 'Crawl có chữ ký xác thực cho cửa hàng Shopify anh quản trị.',
+        cli: '', script: null, argsTemplate: [],
+        notes: 'Chỉ dùng cho store Shopify có cấu hình .shopify-env.'
+      }
+    ];
+
+    const categories = ['Tất cả', ...new Set(COMMANDS.map(c => c.cat))];
+    let activeCat = 'Tất cả';
+    let selectedCmd = COMMANDS[0];
+    let serverOnline = false;
+
+    const targetInput = document.getElementById('targetInput');
+    const searchInput = document.getElementById('searchInput');
+    const catPills = document.getElementById('catPills');
+    const cmdList = document.getElementById('cmdList');
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 1800);
+    }
+
+    function fillTarget(str) {
+      const val = targetInput.value.trim() || 'https://example.com/';
+      return str.replaceAll('{target}', val);
+    }
+
+    function copyRaw(text) {
+      navigator.clipboard.writeText(text).then(() => {
+        showToast('Đã copy: ' + text);
+      });
+    }
+
+    function copyText(elId) {
+      const text = document.getElementById(elId).textContent;
+      copyRaw(text);
+    }
+
+    function renderPills() {
+      catPills.innerHTML = '';
+      categories.forEach(cat => {
+        const btn = document.createElement('button');
+        btn.className = 'pill' + (cat === activeCat ? ' active' : '');
+        btn.textContent = cat;
+        btn.onclick = () => { activeCat = cat; renderPills(); renderList(); };
+        catPills.appendChild(btn);
+      });
+    }
+
+    function renderList() {
+      const q = searchInput.value.trim().toLowerCase();
+      cmdList.innerHTML = '';
+      const filtered = COMMANDS.filter(c => {
+        const matchCat = activeCat === 'Tất cả' || c.cat === activeCat;
+        const matchQ = !q || c.syntax.toLowerCase().includes(q) || c.desc.toLowerCase().includes(q) || c.cat.toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+
+      const grouped = {};
+      filtered.forEach(c => {
+        if (!grouped[c.cat]) grouped[c.cat] = [];
+        grouped[c.cat].push(c);
+      });
+
+      Object.entries(grouped).forEach(([cat, items]) => {
+        const h = document.createElement('div');
+        h.className = 'cat-heading';
+        h.textContent = cat;
+        cmdList.appendChild(h);
+
+        items.forEach(c => {
+          const el = document.createElement('div');
+          el.className = 'cmd-item' + (selectedCmd && selectedCmd.id === c.id ? ' selected' : '');
+          el.onclick = () => selectCommand(c);
+
+          const top = document.createElement('div');
+          top.className = 'cmd-top';
+
+          const syn = document.createElement('span');
+          syn.className = 'cmd-syntax';
+          syn.textContent = c.syntax;
+
+          const copyBtn = document.createElement('button');
+          copyBtn.className = 'btn-mini-copy';
+          copyBtn.textContent = 'Copy';
+          copyBtn.onclick = (e) => {
+            e.stopPropagation();
+            copyRaw(fillTarget(c.template));
+          };
+
+          top.appendChild(syn);
+          top.appendChild(copyBtn);
+
+          const desc = document.createElement('div');
+          desc.className = 'cmd-desc';
+          desc.textContent = c.desc;
+
+          el.appendChild(top);
+          el.appendChild(desc);
+          cmdList.appendChild(el);
+        });
+      });
+    }
+
+    function selectCommand(c) {
+      selectedCmd = c;
+      renderList();
+      updateDetail();
+    }
+
+    function updateDetail() {
+      if (!selectedCmd) return;
+      document.getElementById('detailTitle').textContent = selectedCmd.syntax;
+      document.getElementById('detailDesc').textContent = selectedCmd.desc;
+      document.getElementById('slashReady').textContent = fillTarget(selectedCmd.template);
+      document.getElementById('detailNotes').textContent = selectedCmd.notes;
+
+      const cliSec = document.getElementById('cliSection');
+      if (selectedCmd.cli) {
+        cliSec.classList.remove('hidden');
+        document.getElementById('cliReady').textContent = fillTarget(selectedCmd.cli);
+        document.getElementById('runBtn').disabled = !(serverOnline && selectedCmd.script);
+      } else {
+        cliSec.classList.add('hidden');
+      }
+    }
+
+    async function checkServer() {
+      try {
+        const res = await fetch('/api/status');
+        if (res.ok) {
+          const data = await res.json();
+          serverOnline = true;
+          document.getElementById('serverDot').classList.add('online');
+          document.getElementById('serverText').textContent = 'Local Server Đang Chạy (127.0.0.1)';
+          updateDetail();
+          renderAudits(data.audits || []);
+        }
+      } catch (e) {
+        serverOnline = false;
+      }
+    }
+
+    function renderAudits(audits) {
+      const box = document.getElementById('auditsContainer');
+      if (!audits.length) {
+        box.innerHTML = '<p style="color:var(--text-muted);font-size:13px;">Chưa có thư mục *-audit nào trong workspace.</p>';
+        return;
+      }
+      box.innerHTML = '';
+      audits.forEach(a => {
+        const card = document.createElement('div');
+        card.className = 'audit-card';
+        const title = document.createElement('strong');
+        title.textContent = a.dir;
+        card.appendChild(title);
+        a.files.forEach(f => {
+          const link = document.createElement('a');
+          link.href = '/' + a.dir + '/' + f;
+          link.target = '_blank';
+          link.textContent = f;
+          card.appendChild(link);
+        });
+        box.appendChild(card);
+      });
+    }
+
+    async function runLocalScript() {
+      if (!serverOnline || !selectedCmd.script) return;
+      const outWrap = document.getElementById('outputWrap');
+      const outEl = document.getElementById('cmdOutput');
+      const runBtn = document.getElementById('runBtn');
+      outWrap.classList.remove('hidden');
+      outEl.textContent = 'Đang chạy ' + selectedCmd.script + ' trên máy cục bộ...';
+      runBtn.disabled = true;
+
+      try {
+        const args = selectedCmd.argsTemplate.map(a => fillTarget(a));
+        const res = await fetch('/api/run', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ script: selectedCmd.script, args })
+        });
+        const data = await res.json();
+        outEl.textContent = data.stdout || data.stderr || JSON.stringify(data, null, 2);
+      } catch (err) {
+        outEl.textContent = 'Lỗi khi gọi server: ' + err.message;
+      } finally {
+        runBtn.disabled = false;
+      }
+    }
+
+    // Tab switching
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const tab = btn.dataset.tab;
+        document.getElementById('tab-inspector').classList.toggle('hidden', tab !== 'inspector');
+        document.getElementById('tab-audits').classList.toggle('hidden', tab !== 'audits');
+      };
+    });
+
+    targetInput.addEventListener('input', updateDetail);
+    searchInput.addEventListener('input', renderList);
+
+    renderPills();
+    renderList();
+    updateDetail();
+    checkServer();
+  </script>
+</body>
+</html>
