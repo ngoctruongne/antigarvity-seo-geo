@@ -1,0 +1,28 @@
+# =====================================================================
+# PHẦN 1: /llms.txt (Tạo trang/route tĩnh tại https://mecivietnam.com/llms.txt)
+# =====================================================================
+# MECI Việt Nam
+
+> Đơn vị chuyên sản xuất, cung cấp và thi công giải pháp tối ưu cho nhà máy, kho lạnh và xưởng sản xuất công nghiệp (hơn 15 năm kinh nghiệm) tại khu vực miền Nam Việt Nam (TP.HCM, Bình Dương, Đồng Nai, Tây Ninh, Long An).
+
+## Sản phẩm chủ lực
+- [Rèm nhựa PVC ngăn lạnh](https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh): Màn nhựa PVC dẻo ngăn thất thoát hơi lạnh, tiết kiệm điện năng cho kho xưởng và kho lạnh.
+- [Rèm nhựa PVC ngăn côn trùng](https://mecivietnam.com/products/rem-nhua-pvc-ngan-con-trung): Rèm PVC màu vàng trong chuyên dụng xua đuổi côn trùng cho nhà máy thực phẩm, dược phẩm.
+- [Cửa cuốn nhanh PVC tiêu chuẩn](https://mecivietnam.com/products/cua-cuon-nhanh-tieu-chuan-meci): Cửa cuốn tốc độ cao giúp kiểm soát vi khí hậu và tối ưu lưu thông xe nâng.
+- [Cửa cuốn nhanh tự phục hồi](https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi): Cửa cuốn công nghiệp tự trả bạt về ray khi va chạm.
+- [Quạt cắt gió công nghiệp](https://mecivietnam.com/products/quat-cat-gio): Tạo màn chắn không khí ngăn bụi, hơi lạnh và côn trùng tại cửa ra vào.
+- [Đèn diệt côn trùng công nghiệp](https://mecivietnam.com/collections/den-diet-con-trung): Thiết bị kiểm soát côn trùng đạt chuẩn HACCP, ISO, GMP.
+- [Sàn nâng thủy lực (Dock Leveler)](https://mecivietnam.com/products/san-nang-thuy-luc): Thiết bị bốc xếp hàng hóa kết nối sàn kho và xe container.
+
+## Giải pháp & Thông tin doanh nghiệp
+- [Giải pháp nhà xưởng](https://mecivietnam.com/pages/giai-phap-nha-xuong): Giải pháp kiểm soát côn trùng, bụi bẩn, thất thoát nhiệt theo tiêu chuẩn ISO / GMP / HACCP.
+- [Dự án tiêu biểu](https://mecivietnam.com/blogs/du-an-tieu-bieu): Hồ sơ năng lực và các dự án đã triển khai tại nhà máy thực phẩm, dược phẩm, điện tử, logistics.
+- [Tư vấn kỹ thuật](https://mecivietnam.com/blogs/tu-van): Kiến thức kỹ thuật, hướng dẫn chọn vật tư và báo giá tham khảo.
+- [Liên hệ](https://mecivietnam.com/pages/lien-he): Hotline 0979 33 70 70 / 0975 998 317.
+
+# =====================================================================
+# PHẦN 2: Lưu ý sửa robots.txt (trên Haravan / Cloudflare)
+# =====================================================================
+# 1. Khắc phục gấp lỗi HTTP 404 tại https://mecivietnam.com/sitemap.xml (hiện robots.txt khai báo 3 lần dòng Sitemap: https://mecivietnam.com/sitemap.xml nhưng URL trả về 404).
+# 2. Xóa các dòng khai báo Sitemap bị lặp lại 3 lần trong robots.txt.
+# 3. Nếu muốn áp dụng Content-Signal nhất quán theo RFC 9309, lặp lại chỉ thị Content-Signal trong từng nhóm named AI bot hoặc rà soát lại cấu hình Cloudflare Managed Content.

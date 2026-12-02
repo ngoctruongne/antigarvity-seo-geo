@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["Organization", "LocalBusiness"],
+  "@id": "https://mecivietnam.com/#organization",
+  "name": "MECI Việt Nam",
+  "alternateName": "MECI Sài Gòn",
+  "url": "https://mecivietnam.com/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/shop_logo_image.png?v=1842"
+  },
+  "image": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/share_fb_home.png?v=1842",
+  "description": "Đơn vị chuyên cung cấp giải pháp tối ưu cho nhà máy và xưởng sản xuất với hơn 15 năm kinh nghiệm: rèm nhựa PVC, cửa cuốn nhanh, quạt cắt gió, đèn diệt côn trùng và thiết bị loading dock.",
+  "telephone": "+84-979-337-070",
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+84-979-337-070",
+      "contactType": "sales",
+      "areaServed": "VN",
+      "availableLanguage": ["Vietnamese"]
+    },
+    {
+      "@type": "ContactPoint",
+      "telephone": "+84-975-998-317",
+      "contactType": "customer service",
+      "areaServed": "VN",
+      "availableLanguage": ["Vietnamese"]
+    }
+  ],
+  "areaServed": [
+    { "@type": "AdministrativeArea", "name": "Hồ Chí Minh" },
+    { "@type": "AdministrativeArea", "name": "Bình Dương" },
+    { "@type": "AdministrativeArea", "name": "Đồng Nai" },
+    { "@type": "AdministrativeArea", "name": "Tây Ninh" },
+    { "@type": "AdministrativeArea", "name": "Long An" }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/mecisaigon",
+    "https://www.youtube.com/@MECISaiGon",
+    "https://www.linkedin.com/in/osin-nha-xuong/",
+    "https://zalo.me/2927075459581756097"
+  ]
+}

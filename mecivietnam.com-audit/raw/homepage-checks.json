@@ -1,0 +1,142 @@
+﻿{
+  "url": "https://mecivietnam.com/",
+  "source": "file",
+  "status_code": null,
+  "headers_available": false,
+  "facts": {
+    "title": "MECI Vi\u1ec7t Nam \u2013 MECI Vi\u1ec7t Nam",
+    "title_length": 29,
+    "title_count": 1,
+    "meta_description": "MECI Vi\u1ec7t Nam l\u00e0 \u0111\u01a1n v\u1ecb chuy\u00ean cung c\u1ea5p c\u00e1c gi\u1ea3i ph\u00e1p t\u1ed1i \u01b0u cho nh\u00e0 m\u00e1y v\u00e0 x\u01b0\u1edfng s\u1ea3n xu\u1ea5t. H\u01a1n 15 n\u0103m kinh nghi\u1ec7m, MECI mang \u0111\u1ebfn c\u00e1c s\u1ea3n ph\u1ea9m nh\u01b0 r\u00e8m nh\u1ef1a PVC, c\u1eeda cu\u1ed1n nhanh, qu\u1ea1t c\u1eaft gi\u00f3, \u0111\u00e8n di...",
+    "meta_description_length": 320,
+    "h1": [],
+    "h1_count": 0,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://mecivietnam.com/",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index,follow,noodp",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 1,
+    "lang": "vi",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": null,
+    "has_viewport": true,
+    "images": {
+      "total": 56,
+      "missing_alt": 0,
+      "empty_alt": 3,
+      "missing_dimensions": 35,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 88,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 24,
+      "query_params": []
+    },
+    "html_bytes": 185678,
+    "dom": {
+      "nodes": 768,
+      "max_depth": 15,
+      "max_children": 68,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:type": "website",
+      "og:title": "MECI Vi\u1ec7t Nam",
+      "og:image": "http://cdn.hstatic.net/themes/200001017411/1001401203/14/share_fb_home.png?v=1842",
+      "og:image:secure_url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/share_fb_home.png?v=1842",
+      "og:description": "MECI Vi\u1ec7t Nam l\u00e0 \u0111\u01a1n v\u1ecb chuy\u00ean cung c\u1ea5p c\u00e1c gi\u1ea3i ph\u00e1p t\u1ed1i \u01b0u cho nh\u00e0 m\u00e1y v\u00e0 x\u01b0\u1edfng s\u1ea3n xu\u1ea5t. H\u01a1n 15 n\u0103m kinh nghi\u1ec7m, MECI mang \u0111\u1ebfn c\u00e1c s\u1ea3n ph\u1ea9m nh\u01b0 r\u00e8m nh\u1ef1a PVC, c\u1eeda cu\u1ed1n nhanh, qu\u1ea1t c\u1eaft gi\u00f3, \u0111\u00e8n di...",
+      "og:url": "https://mecivietnam.com/",
+      "og:site_name": "MECI Vi\u1ec7t Nam"
+    },
+    "jsonld_blocks": 0,
+    "jsonld_invalid": 0,
+    "word_count": 480,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": 0.64
+  },
+  "findings": [
+    {
+      "id": "title-too-short",
+      "severity": "Medium",
+      "message": "The title is shorter than 30 characters. A very short title rarely describes the page well enough to earn a click. This is a heuristic, not a search engine rule.",
+      "evidence": "29 characters: MECI Vi\u1ec7t Nam \u2013 MECI Vi\u1ec7t Nam"
+    },
+    {
+      "id": "meta-description-too-long",
+      "severity": "Medium",
+      "message": "The meta description is longer than 160 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "320 characters: MECI Vi\u1ec7t Nam l\u00e0 \u0111\u01a1n v\u1ecb chuy\u00ean cung c\u1ea5p c\u00e1c gi\u1ea3i ph\u00e1p t\u1ed1i \u01b0u cho nh\u00e0 m\u00e1y v\u00e0 x\u01b0\u1edfng s\u1ea3n xu\u1ea5t. H\u01a1n 15 n\u0103m kinh nghi\u1ec7m, MECI mang \u0111\u1ebfn c\u00e1c s\u1ea3n ph\u1ea9m nh\u01b0 r\u00e8m nh\u1ef1a PVC, c\u1eeda cu\u1ed1n nhanh, qu\u1ea1t..."
+    },
+    {
+      "id": "missing-h1",
+      "severity": "Medium",
+      "message": "No H1 heading was found on the page.",
+      "evidence": "no H1 element with text"
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "35 of 56 images: https://file.hstatic.net/200001017411/file/group_38.png, //cdn.hstatic.net/themes/200001017411/1001401203/14/home_..., //cdn.hstatic.net/themes/200001017411/1001401203/14/home_...,...",
+      "count": 35
+    },
+    {
+      "id": "deprecated-html-tags",
+      "severity": "Low",
+      "message": "The page uses HTML tags that are obsolete, such as <center> or <font>.",
+      "evidence": "<font>",
+      "count": 1
+    },
+    {
+      "id": "wide-dom-node",
+      "severity": "Low",
+      "message": "One element has more than 60 direct children, which is slow to lay out (Lighthouse guidance).",
+      "evidence": "<head> has 68 direct children"
+    }
+  ],
+  "not_checked": [
+    {
+      "id": "noindex-header",
+      "reason": "no response headers were supplied"
+    },
+    {
+      "id": "charset-mismatch",
+      "reason": "no response headers were supplied"
+    }
+  ],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 4,
+    "Low": 2,
+    "total": 6,
+    "checks_run": 45
+  }
+}

@@ -1,0 +1,885 @@
+{
+  "meta": {
+    "domain": "mecivietnam.com",
+    "url": "https://mecivietnam.com/",
+    "audit_date": "2026-12-02",
+    "pages_crawled": 100,
+    "html_pages": 100,
+    "sitemap_urls": 4,
+    "data_sources": [
+      "render_page",
+      "crawl_site",
+      "transport_check",
+      "page_checks",
+      "parse_html",
+      "sitemap_discovery",
+      "agentic_check",
+      "agent_ux_check",
+      "preload_check",
+      "content_quality",
+      "keyword_discover",
+      "capture_screenshot",
+      "WebSearch"
+    ],
+    "unavailable": [
+      "GSC",
+      "GA4",
+      "CrUX",
+      "PSI",
+      "DataForSEO",
+      "Moz",
+      "Bing Webmaster",
+      "Common Crawl Graph (timed out)"
+    ]
+  },
+  "summary": {
+    "health_score": 62,
+    "business_type": "E-commerce & B2B Industrial Solutions (Haravan)",
+    "top_findings": [
+      "FIXED (2026-12-02): /sitemap.xml is now HTTP 200 (sitemapindex with 4 child sitemaps: products, blogs, pages, collections)",
+      "Newly deployed JSON-LD (v=1868) still has Liquid errors: {\"error\": \"json not allowed for this object\"} in address/sku, plus Product marked OutOfStock at 0 VND",
+      "Homepage missing <h1> tag, duplicated brand title (29 chars), and 47 <h1> tags on /pages/giai-phap-nha-xuong",
+      "www.mecivietnam.com and mecivietnam.com both resolve HTTP 200 without canonical redirect",
+      "1,256 of 3,666 images (34.3%) missing alt attributes across 100 crawled pages; mobile floating buttons overlap product card"
+    ],
+    "quick_wins": [
+      "Restore /sitemap.xml (HTTP 200) and remove duplicate Sitemap lines in robots.txt",
+      "Deploy Organization/LocalBusiness JSON-LD on homepage and Product/BreadcrumbList JSON-LD on product.liquid",
+      "Add real HTML <h1> + CTA to homepage hero and fix 47 <h1> tags on /pages/giai-phap-nha-xuong",
+      "Fix 301 redirect from www.mecivietnam.com to https://mecivietnam.com/",
+      "Replace duplicate 'MECI Việt Nam' meta descriptions on 14 blog/collection/about pages"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 78,
+      "weight": 22,
+      "what_works": [
+        "XML Sitemap (/sitemap.xml) restored to HTTP 200 (valid sitemapindex linking products, blogs, pages, collections)",
+        "HTTPS enforced via single-hop 301 redirect from HTTP",
+        "Valid TLSv1.3 certificate (Google Trust Services WE1, 78 days remaining)",
+        "100 of 100 crawled internal URLs returned HTTP 200 with 0 redirect chains",
+        "Unknown URLs return proper HTTP 404 (no soft-404 catch-all)"
+      ],
+      "findings": [
+        {
+          "title": "www and non-www hosts are not consolidated",
+          "severity": "Medium",
+          "description": "Both https://mecivietnam.com/ and https://www.mecivietnam.com/ resolve to HTTP 200 without redirecting to a single canonical host.",
+          "recommendation": "Configure a 301 redirect at Cloudflare/DNS from www.mecivietnam.com/* to https://mecivietnam.com/$1.",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "curl -I https://www.mecivietnam.com/ returns 301 Location: https://mecivietnam.com/."
+        },
+        {
+          "title": "Weak security headers and cookie attributes",
+          "severity": "Low",
+          "description": "HSTS max-age=604800 (<1 year, missing includeSubDomains), CSP lacks script-src/object-src/base-uri, Referrer-Policy and Permissions-Policy missing, and cookies (_landing_page, _orig_referer, shop_ref) lack Secure/HttpOnly/SameSite.",
+          "recommendation": "Harden HSTS (max-age=31536000; includeSubDomains) and add Referrer-Policy: strict-origin-when-cross-origin in Cloudflare Response Header Transform Rules.",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "Re-run transport_check.py and confirm HSTS and Referrer-Policy pass."
+        },
+        {
+          "title": "Crawl truncated at 100-page default cap",
+          "severity": "Info",
+          "description": "crawl_site.py stopped at 100 pages (29 products, 14 collections, 53 blogs, 3 pages, homepage) with 0 errors; total site URL count is unconfirmed because /sitemap.xml returned 404.",
+          "recommendation": "Re-run crawl_site.py with --max-pages 500 after restoring /sitemap.xml.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Confirm crawl_complete: true and sitemap_urls > 0."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 70,
+      "weight": 23,
+      "what_works": [
+        "Homepage information_density is 0.999 with 0 AI-pattern/filler flags",
+        "Product pages have comprehensive technical specifications (3,104–4,779 words on key PVC and dock products)",
+        "Real B2B project case studies published under /blogs/du-an-tieu-bieu (Rohto, DKSH, CJ Food, Nutrifood, Olam)"
+      ],
+      "findings": [
+        {
+          "title": "Service navigation links point externally to mecifactory.com",
+          "severity": "High",
+          "description": "Service links in navigation/footer point to https://mecifactory.com/dich-vu-* while the on-site /blogs/blog-new/dich-vu page is thin (<300 words), leaking internal link equity and confusing brand authority.",
+          "recommendation": "Host core service landing pages directly on mecivietnam.com (repair, maintenance, factory renovation) or clearly unify domain architecture.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "All primary service nav links resolve to 200 URLs on mecivietnam.com with >600 words."
+        },
+        {
+          "title": "14 pages share identical generic meta description 'MECI Việt Nam'",
+          "severity": "High",
+          "description": "All 11 blog category pages (/blogs/tu-van, /blogs/du-an-tieu-bieu, etc.), /collections/san-pham-ngan-con-trung, and /pages/trang-ve-chung-toi have meta_description set to 'MECI Việt Nam'.",
+          "recommendation": "Write unique 120–155 character meta descriptions for each category and about page (templates provided in fixes/04-titles-and-descriptions.csv).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-run crawl_site.py and confirm duplicate_descriptions is empty."
+        },
+        {
+          "title": "Unverified contact email typo on contact/footer",
+          "severity": "Medium",
+          "description": "mailto:kinhdoanh@mecfactory.com is linked on the site, which appears to be missing the letter 'i' compared to mecifactory.com.",
+          "recommendation": "Verify with IT/Sales whether mecfactory.com is intentional or a typo for mecifactory.com and update the Haravan footer/contact template.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Inspect rendered HTML mailto link after confirmation."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 52,
+      "weight": 20,
+      "what_works": [
+        "Clean, readable Vietnamese URL slugs across products, collections, and blogs",
+        "Self-referencing canonical tags and lang='vi' present on checked templates"
+      ],
+      "findings": [
+        {
+          "title": "16 pages missing <h1> tag including Homepage",
+          "severity": "High",
+          "description": "Homepage (/), /pages/trang-ve-chung-toi, /blogs/du-an-tieu-bieu, and 13 article/project pages have h1_count: 0 because hero banners use images instead of HTML H1.",
+          "recommendation": "Add a single semantic <h1> tag to homepage hero, about page, and blog/project templates.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "page_checks.py reports h1_count == 1 on homepage and sampled templates."
+        },
+        {
+          "title": "/pages/giai-phap-nha-xuong has 47 <h1> tags; 7 other pages have 2–4 <h1>s",
+          "severity": "High",
+          "description": "Template loop on /pages/giai-phap-nha-xuong outputs 47 <h1> elements; 7 product/collection/job pages output 2–4 <h1> elements.",
+          "recommendation": "Change repeated section/card <h1> tags to <h2> or <h3>, keeping exactly one <h1> per page.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "crawl_site.py reports multi-h1 count == 0."
+        },
+        {
+          "title": "Homepage title duplicated and 58/100 meta descriptions exceed 160 chars",
+          "severity": "Medium",
+          "description": "Homepage title is 'MECI Việt Nam – MECI Việt Nam' (29 chars). 16 pages have <30 char titles, 17 have >60 char titles, and 58 pages have 320-char auto-truncated meta descriptions.",
+          "recommendation": "Update homepage title to 'MECI Việt Nam – Rèm Nhựa PVC & Cửa Cuốn Nhanh Công Nghiệp' and trim product/blog meta descriptions to 140–155 chars.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "page_checks.py passes title_length (30–60) and meta_description_length (120–160)."
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 45,
+      "weight": 10,
+      "what_works": [
+        "OpenGraph metadata (og:type, og:title, og:image, og:url) is present on homepage and product pages",
+        "Theme v=1858 added Organization/LocalBusiness on homepage and BreadcrumbList + Product JSON-LD on product pages"
+      ],
+      "findings": [
+        {
+          "title": "JSON-LD contains Haravan Liquid serialization errors and false OutOfStock status",
+          "severity": "Critical",
+          "description": "In theme v=1858, streetAddress, addressLocality, and sku output {\"error\": \"json not allowed for this object\"}. Product offers also output price: \"0\" and availability: \"https://schema.org/OutOfStock\", plus telephone uses 0398321003 without sameAs links.",
+          "recommendation": "Replace | json on shop/variant objects with string interpolation or valid string properties, remove OutOfStock/0 VND Offer on quote-based B2B products, and add sameAs links from fixes/01-organization-schema.jsonld.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Google Rich Results Test validates Organization, LocalBusiness, Product, and BreadcrumbList with 0 errors and no 'json not allowed' objects."
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 60,
+      "weight": 10,
+      "what_works": [
+        "Critical CSS inlined in <head> with font-display: swap",
+        "LCP hero images preloaded with fetchpriority='high' for mobile and desktop"
+      ],
+      "findings": [
+        {
+          "title": "unload listener blocks bfcache; no Speculation Rules",
+          "severity": "Medium",
+          "description": "preload_check.py scored 50/100: an unload event listener disqualifies pages from back-forward cache (bfcache), and 35/56 homepage images lack width/height attributes (CLS risk).",
+          "recommendation": "Replace unload listeners with pagehide, add explicit width/height attributes to product/icon images, and add Speculation Rules for top navigation links.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "preload_check.py reports unload_listener: false and page_checks.py missing_dimensions decreases."
+        },
+        {
+          "title": "PSI & CrUX field data unavailable (no GOOGLE_API_KEY)",
+          "severity": "Info",
+          "description": "Live Core Web Vitals (LCP, INP, CLS) could not be measured via PSI/CrUX because no Google API key is configured.",
+          "recommendation": "Configure GOOGLE_API_KEY and re-run pagespeed_check.py and crux_history.py.",
+          "effort": "Low",
+          "surface": "Off-Site Accounts",
+          "verify_check": "pagespeed_check.py returns live LCP, INP, and CLS metrics."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 55,
+      "weight": 10,
+      "what_works": [
+        "Primary content is server-rendered (562 words without JS)",
+        "AI search/user bots (OAI-SearchBot, ChatGPT-User, Claude-User, Perplexity-User) are allowed at root",
+        "Accessibility tree present with 662 nodes and 0 unnamed interactive elements (agent_ux_check: 80/100)"
+      ],
+      "findings": [
+        {
+          "title": "Brand & category AI grounding favors meci.vn and mecifactory.com over mecivietnam.com",
+          "severity": "High",
+          "description": "In 5 WebSearch proxy queries, mecivietnam.com was cited on brand query ('MECI Việt Nam') but omitted on category queries ('rèm nhựa PVC công nghiệp cửa cuốn nhanh MECI', 'quạt cắt gió', 'sàn nâng thủy lực') where meci.vn and mecifactory.com were cited instead.",
+          "recommendation": "Deploy Organization JSON-LD with verified sameAs links, unify entity naming/hotlines across mecivietnam.com and off-site profiles, and publish /llms.txt.",
+          "effort": "Medium",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Re-run the 5 WebSearch grounding queries in 30 days and track mecivietnam.com citation rate."
+        },
+        {
+          "title": "Missing /llms.txt, unannotated WebMCP forms, and 7 unlabeled form inputs",
+          "severity": "Medium",
+          "description": "/llms.txt returns HTTP 404; 4 forms (including /search and /account/contact) lack WebMCP annotations and 7 inputs lack accessible labels.",
+          "recommendation": "Publish /llms.txt (draft in fixes/03-robots-or-llms.txt) and add aria-label/label elements to search and contact inputs.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "agentic_check.py reports llms.txt 200 and agent_ux_check.py reports 0 unlabeled inputs."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 48,
+      "weight": 5,
+      "what_works": [
+        "Homepage images have 0 missing alt attributes (3 decorative images use empty alt)"
+      ],
+      "findings": [
+        {
+          "title": "1,256 of 3,666 images (34.3%) missing alt text site-wide",
+          "severity": "High",
+          "description": "Product and blog pages have widespread missing/empty alt attributes (e.g., 62/97 on rem-nhua-pvc-ngan-lanh, 60/93 on rem-nhua-pvc-ngan-con-trung, 44/85 on vach-ngan-nhua-pvc).",
+          "recommendation": "Add descriptive Vietnamese alt text to product gallery and technical diagram images in Haravan product descriptions and theme templates.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "crawl_site.py images_missing_alt drops below 5% on product pages."
+        }
+      ]
+    }
+  ],
+  "keyword_opportunities": {
+    "data_source": "WebSearch (zero-paid-tool fallback)",
+    "note": "Monthly search volume, difficulty score, and exact rank are unmeasured without GSC, DataForSEO, or Ahrefs.",
+    "items": [
+      {
+        "keyword": "rèm nhựa pvc ngăn lạnh",
+        "cluster": "Rèm nhựa PVC",
+        "intent": "Commercial",
+        "est_difficulty": "Medium (SERP-inferred)",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["AI Overview", "Images", "Local Pack"],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh"
+      },
+      {
+        "keyword": "rèm nhựa pvc ngăn côn trùng",
+        "cluster": "Rèm nhựa PVC",
+        "intent": "Commercial",
+        "est_difficulty": "Medium (SERP-inferred)",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["AI Overview", "Images"],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-con-trung"
+      },
+      {
+        "keyword": "cửa cuốn nhanh pvc công nghiệp",
+        "cluster": "Cửa cuốn nhanh",
+        "intent": "Commercial",
+        "est_difficulty": "Medium (SERP-inferred)",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["AI Overview", "Images"],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://mecivietnam.com/products/cua-cuon-nhanh-tieu-chuan-meci"
+      },
+      {
+        "keyword": "cửa cuốn nhanh tự phục hồi",
+        "cluster": "Cửa cuốn nhanh",
+        "intent": "Commercial",
+        "est_difficulty": "Low (SERP-inferred)",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["AI Overview"],
+        "recommended_action": "Fix multi-H1 and add Product schema",
+        "target_url": "https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi"
+      },
+      {
+        "keyword": "báo giá rèm nhựa pvc",
+        "cluster": "Rèm nhựa PVC",
+        "intent": "Transactional",
+        "est_difficulty": "Medium (SERP-inferred)",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["AI Overview", "Tables"],
+        "recommended_action": "Create dedicated pricing guide page",
+        "target_url": "https://mecivietnam.com/blogs/tu-van/bao-gia-rem-nhua-pvc"
+      },
+      {
+        "keyword": "quạt cắt gió công nghiệp nhà xưởng",
+        "cluster": "Kiểm soát môi trường",
+        "intent": "Commercial",
+        "est_difficulty": "Medium (SERP-inferred)",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["AI Overview", "Local Pack"],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://mecivietnam.com/products/quat-cat-gio"
+      },
+      {
+        "keyword": "đèn diệt côn trùng công nghiệp haccp",
+        "cluster": "Kiểm soát môi trường",
+        "intent": "Commercial",
+        "est_difficulty": "Low (SERP-inferred)",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["AI Overview"],
+        "recommended_action": "Optimize collection description & schema",
+        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung"
+      },
+      {
+        "keyword": "sàn nâng thủy lực dock leveler",
+        "cluster": "Loading Dock",
+        "intent": "Commercial",
+        "est_difficulty": "Medium (SERP-inferred)",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["AI Overview", "Images"],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://mecivietnam.com/products/san-nang-thuy-luc"
+      },
+      {
+        "keyword": "vách ngăn nhựa pvc nhà xưởng",
+        "cluster": "Rèm nhựa PVC",
+        "intent": "Commercial",
+        "est_difficulty": "Low (SERP-inferred)",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["Images"],
+        "recommended_action": "Fix 44 missing image alts",
+        "target_url": "https://mecivietnam.com/products/vach-ngan-nhua-pvc"
+      },
+      {
+        "keyword": "rèm nhựa pvc nam châm từ",
+        "cluster": "Rèm nhựa PVC",
+        "intent": "Commercial",
+        "est_difficulty": "Low (SERP-inferred)",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["AI Overview"],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://mecivietnam.com/blogs/tu-van/rem-nhua-tu-tinh-cong-dung-va-ung-dung"
+      },
+      {
+        "keyword": "cửa cuốn nhanh kho lạnh",
+        "cluster": "Cửa cuốn nhanh",
+        "intent": "Commercial",
+        "est_difficulty": "Low (SERP-inferred)",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["AI Overview"],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://mecivietnam.com/products/cua-cuon-nhanh-kho-lanh"
+      },
+      {
+        "keyword": "bộ trùm túi khí dock shelter",
+        "cluster": "Loading Dock",
+        "intent": "Commercial",
+        "est_difficulty": "Low (SERP-inferred)",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["Images"],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://mecivietnam.com/products/bo-trum-tui-khi"
+      },
+      {
+        "keyword": "thi công rèm nhựa pvc bình dương đồng nai",
+        "cluster": "Local B2B",
+        "intent": "Transactional",
+        "est_difficulty": "Low (SERP-inferred)",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["Local Pack"],
+        "recommended_action": "Create dedicated regional landing pages",
+        "target_url": "https://mecivietnam.com/pages/lien-he"
+      },
+      {
+        "keyword": "giải pháp ngăn côn trùng nhà máy thực phẩm iso 22000",
+        "cluster": "Giải pháp ngành",
+        "intent": "Informational",
+        "est_difficulty": "Low (SERP-inferred)",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["AI Overview"],
+        "recommended_action": "Optimize existing URL",
+        "target_url": "https://mecivietnam.com/blogs/tu-van/iso-22000-va-kiem-soat-con-trung-trong-nha-may-thuc-pham"
+      },
+      {
+        "keyword": "sửa chữa bảo trì cửa cuốn nhanh nhà xưởng",
+        "cluster": "Dịch vụ bảo trì",
+        "intent": "Transactional",
+        "est_difficulty": "Low (SERP-inferred)",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": ["Local Pack"],
+        "recommended_action": "Host service page on mecivietnam.com instead of external link",
+        "target_url": "https://mecivietnam.com/blogs/blog-new/dich-vu"
+      }
+    ]
+  },
+  "paa_and_questions": {
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+    "items": [
+      {
+        "question": "Rèm nhựa PVC ngăn lạnh giá bao nhiêu 1m hoặc 1 cuộn?",
+        "source_type": "inferred_question",
+        "intent": "Commercial",
+        "funnel_stage": "BOFU",
+        "answered_on_site": false,
+        "target_url": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh",
+        "serp_format": "Comparison table"
+      },
+      {
+        "question": "Nên chọn rèm nhựa PVC độ dày 1.5mm, 2.0mm hay 3.0mm?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "MOFU",
+        "answered_on_site": true,
+        "target_url": "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-la-gi-cong-dung-phan-loai-va-cach-chon-cho-nha-xuong",
+        "serp_format": "Direct answer block"
+      },
+      {
+        "question": "Cửa cuốn nhanh tự phục hồi hoạt động như thế nào khi xe nâng va quẹt?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "MOFU",
+        "answered_on_site": true,
+        "target_url": "https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi",
+        "serp_format": "How-to steps"
+      },
+      {
+        "question": "Nhà xưởng diện tích lớn cần lắp bao nhiêu đèn diệt côn trùng?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "MOFU",
+        "answered_on_site": true,
+        "target_url": "https://mecivietnam.com/blogs/tu-van/nha-xuong-dien-tich-lon-can-bao-nhieu-den-diet-con-trung",
+        "serp_format": "Direct answer block"
+      },
+      {
+        "question": "Quạt cắt gió và rèm nhựa PVC loại nào tiết kiệm điện hơn cho kho lạnh?",
+        "source_type": "inferred_question",
+        "intent": "Commercial",
+        "funnel_stage": "MOFU",
+        "answered_on_site": false,
+        "target_url": "https://mecivietnam.com/collections/san-pham-ngan-lanh",
+        "serp_format": "Comparison table"
+      },
+      {
+        "question": "Thông số hố dock tiêu chuẩn khi lắp đặt sàn nâng thủy lực là bao nhiêu?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "MOFU",
+        "answered_on_site": true,
+        "target_url": "https://mecivietnam.com/products/san-nang-thuy-luc",
+        "serp_format": "Direct answer block"
+      }
+    ]
+  },
+  "competitor_comparison": {
+    "selection_method": "Top organic SERP overlap on core category queries (WebSearch) + live homepage crawl of saigonnamphat.vn",
+    "competitors": ["saigonnamphat.vn", "cuacuonnhanhdta.com", "giahungpro.vn"],
+    "dimensions": [
+      {
+        "dimension": "XML Sitemap & Canonical",
+        "your_site": "404 /sitemap.xml; www không redirect 301",
+        "competitors": {
+          "saigonnamphat.vn": "Live HTTP 200, canonical chuẩn (WordPress)",
+          "cuacuonnhanhdta.com": "Sitemap & canonical hoạt động",
+          "giahungpro.vn": "Sitemap & canonical hoạt động"
+        }
+      },
+      {
+        "dimension": "Homepage On-Page & Schema",
+        "your_site": "0 H1; Title 29 ký tự; 1 JSON-LD (có lỗi Liquid)",
+        "competitors": {
+          "saigonnamphat.vn": "1 H1 ('Trang Chủ'); Title 28 ký tự; 1 JSON-LD (0 lỗi); 1.011 từ",
+          "cuacuonnhanhdta.com": "Tối ưu từ khóa cửa cuốn nhanh",
+          "giahungpro.vn": "Tối ưu từ khóa rèm nhựa PVC"
+        }
+      },
+      {
+        "dimension": "Thương hiệu & Hệ sinh thái sản phẩm",
+        "your_site": "15+ năm; Rèm PVC đa dạng (từ tính, hệ lùa, ESD) + Cửa cuốn + Dock",
+        "competitors": {
+          "saigonnamphat.vn": "Thành lập 2013; Naviflex (Cửa) + Navidock (Cầu dẫn xe nâng, Bàn nâng)",
+          "cuacuonnhanhdta.com": "Chuyên cửa cuốn nhanh & rèm nhựa PVC",
+          "giahungpro.vn": "Chuyên sỉ & lẻ cuộn/rèm nhựa PVC"
+        }
+      },
+      {
+        "dimension": "Độ sâu thông số & Case Study",
+        "your_site": "3.100–4.779 từ/SP + Case study (Rohto, DKSH, CJ Food, Nutrifood)",
+        "competitors": {
+          "saigonnamphat.vn": "Danh mục dự án & sản phẩm đầy đủ",
+          "cuacuonnhanhdta.com": "Mô tả kỹ thuật tiêu chuẩn",
+          "giahungpro.vn": "Tập trung bảng quy cách & giá"
+        }
+      },
+      {
+        "dimension": "Minh bạch bảng giá tham khảo",
+        "your_site": "Hiển thị 0đ / Chỉ báo giá dự án",
+        "competitors": {
+          "saigonnamphat.vn": "Báo giá theo khảo sát thực tế",
+          "cuacuonnhanhdta.com": "Có khoảng giá tham khảo theo mét/bộ",
+          "giahungpro.vn": "Công khai bảng giá cắt lẻ & nguyên cuộn"
+        }
+      },
+      {
+        "dimension": "Độ phủ chi nhánh & AI Search Grounding",
+        "your_site": "Phía Nam (HCM, BD, ĐN, TN, LA); AI đang trích dẫn meci.vn",
+        "competitors": {
+          "saigonnamphat.vn": "HCM, Hà Nội, Đà Nẵng; được trích dẫn mạnh mảng Dock & Quạt",
+          "cuacuonnhanhdta.com": "Được trích dẫn trong nhóm bảng giá cửa cuốn",
+          "giahungpro.vn": "Được trích dẫn mạnh mảng rèm PVC giá tốt"
+        }
+      }
+    ]
+  },
+  "content_gaps": [
+    {
+      "topic": "Bảng giá tham khảo rèm nhựa PVC theo mét và cuộn (2026)",
+      "gap_type": "Missing pricing transparency",
+      "funnel_stage": "BOFU",
+      "competitor_coverage": "cuacuonnhanhdta.com, giahungpro.vn (công khai khoảng giá)",
+      "why_it_matters": "Đối thủ đang chiếm lưu lượng tìm kiếm 'báo giá rèm nhựa pvc' nhờ công khai khoảng giá tham khảo.",
+      "recommended_format": "Pricing guide + comparison table",
+      "priority": "High",
+      "effort": "Low"
+    },
+    {
+      "topic": "Trang so sánh đối thủ (MECI vs Sài Gòn Nam Phát / Naviflex / Navidock)",
+      "gap_type": "Missing comparison page",
+      "funnel_stage": "BOFU",
+      "competitor_coverage": "0/3 đối thủ có trang so sánh trực tiếp",
+      "why_it_matters": "Khách hàng B2B thường so sánh MECI và Sài Gòn Nam Phát trước khi gọi khảo sát; saigonnamphat.vn đang yếu Title/H1 trang chủ.",
+      "recommended_format": "Comparison page (COMPARISON-PAGE.md)",
+      "priority": "High",
+      "effort": "Low"
+    },
+    {
+      "topic": "Trang dịch vụ sửa chữa, bảo trì cửa cuốn nhanh & nhà xưởng ngay trên mecivietnam.com",
+      "gap_type": "External domain leakage",
+      "funnel_stage": "BOFU",
+      "competitor_coverage": "saigonnamphat.vn (4 trang dịch vụ nội bộ)",
+      "why_it_matters": "Menu dịch vụ hiện trỏ ra mecifactory.com trong khi trang nội bộ /blogs/blog-new/dich-vu < 300 từ.",
+      "recommended_format": "Dedicated Service landing pages",
+      "priority": "High",
+      "effort": "Medium"
+    },
+    {
+      "topic": "Trang khu vực (TP.HCM, Bình Dương, Đồng Nai, Long An, Tây Ninh)",
+      "gap_type": "Missing local landing pages",
+      "funnel_stage": "BOFU",
+      "competitor_coverage": "saigonnamphat.vn (có trang chi nhánh HCM, HN, ĐN)",
+      "why_it_matters": "Thu hút truy vấn lắp đặt tại các khu công nghiệp trọng điểm phía Nam.",
+      "recommended_format": "Regional service pages with LocalBusiness schema",
+      "priority": "Medium",
+      "effort": "Medium"
+    }
+  ],
+  "ai_readiness": {
+    "summary": "Server-rendered HTML and AI search crawlers are allowed, but /llms.txt is 404, schema is absent, and AI grounding cites sister domains (meci.vn, mecifactory.com) instead of mecivietnam.com.",
+    "score": 55,
+    "citability_score": 48,
+    "agentic_fraction": "5/9 (agentic_check P0+P1)",
+    "llms_txt": "Missing",
+    "crawlers": {
+      "OAI-SearchBot": "Allowed",
+      "ChatGPT-User": "Allowed",
+      "Claude-User": "Allowed",
+      "Perplexity-User": "Allowed",
+      "GPTBot": "Disallowed",
+      "ClaudeBot": "Disallowed",
+      "Google-Extended": "Disallowed"
+    }
+  },
+  "assistant_visibility": {
+    "tested_date": "2026-12-01",
+    "recheck_date": "2026-12-31",
+    "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+    "disclaimer": "Point-in-time directional snapshot via WebSearch; LLM answers vary by model, session, and location.",
+    "queries": [
+      {
+        "query": "\"MECI Việt Nam\" OR site:mecivietnam.com",
+        "query_type": "Brand",
+        "appeared": true,
+        "domain_cited": true,
+        "sources_cited": ["mecivietnam.com", "meci.vn", "zalo.me", "youtube.com"],
+        "factual_errors": "Split brand identity between mecivietnam.com (MECI Sài Gòn) and meci.vn."
+      },
+      {
+        "query": "rèm nhựa PVC công nghiệp cửa cuốn nhanh MECI",
+        "query_type": "Brand",
+        "appeared": true,
+        "domain_cited": false,
+        "sources_cited": ["meci.vn", "remnhuapvc.com.vn", "mecifactory.com"],
+        "factual_errors": "mecivietnam.com not cited; only Hanoi/HQ hotlines (0902.227.007) and meci.vn surfaced."
+      },
+      {
+        "query": "rèm nhựa PVC công nghiệp cửa cuốn nhanh giá tốt Việt Nam",
+        "query_type": "Category",
+        "appeared": true,
+        "domain_cited": false,
+        "sources_cited": ["mecifactory.com", "remnhuapvc.com.vn", "cuacuonnhanhdta.com", "giahungpro.vn"],
+        "factual_errors": "MECI mentioned as brand, but mecifactory.com cited instead of mecivietnam.com."
+      },
+      {
+        "query": "quạt cắt gió công nghiệp đèn diệt côn trùng nhà xưởng Việt Nam",
+        "query_type": "Category",
+        "appeared": true,
+        "domain_cited": false,
+        "sources_cited": ["saigonnamphat.vn", "airtechthelong.com.vn", "mecifactory.com"],
+        "factual_errors": "mecivietnam.com not cited."
+      },
+      {
+        "query": "sàn nâng thủy lực dock leveler nhà kho công nghiệp Việt Nam",
+        "query_type": "Category",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": ["leveler.vn", "thinhthanhphat.com.vn", "austdoor.com"],
+        "factual_errors": "MECI absent from AI/search grounding for Dock Leveler."
+      }
+    ]
+  },
+  "offsite_entity": {
+    "canonical_name": "MECI Việt Nam",
+    "alternate_names": ["MECI Sài Gòn", "Công ty Cổ phần Công nghiệp M.E.C.I"],
+    "profiles": [
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/mecisaigon",
+        "links_to_site": true,
+        "name_match": "Split",
+        "facts_status": "Aligned",
+        "notes": "Uses MECI Sài Gòn branding; align sameAs in Organization JSON-LD."
+      },
+      {
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/@MECISaiGon",
+        "links_to_site": true,
+        "name_match": "Split",
+        "facts_status": "Aligned",
+        "notes": "Link in Organization sameAs."
+      },
+      {
+        "platform": "LinkedIn",
+        "url": "https://www.linkedin.com/in/osin-nha-xuong/",
+        "links_to_site": true,
+        "name_match": "Split",
+        "facts_status": "Aligned",
+        "notes": "Personal/brand handle 'osin-nha-xuong'."
+      },
+      {
+        "platform": "Zalo",
+        "url": "https://zalo.me/2927075459581756097",
+        "links_to_site": true,
+        "name_match": "Exact",
+        "facts_status": "Aligned",
+        "notes": "Linked from floating widget and footer."
+      }
+    ],
+    "fact_contradictions": [
+      "Contact mailto uses kinhdoanh@mecfactory.com (possible typo for mecifactory.com).",
+      "Multiple sister domains (mecivietnam.com, meci.vn, mecifactory.com) dilute brand & AI search entity authority."
+    ]
+  },
+  "fix_kit": {
+    "fixes_dir": "fixes/",
+    "unconfirmed_facts": [
+      "TO CONFIRM: Exact street addresses for the 5 regional service areas (Hồ Chí Minh, Bình Dương, Đồng Nai, Tây Ninh, Long An) matching the 3 Google Maps footer links.",
+      "TO CONFIRM: Whether kinhdoanh@mecfactory.com is intentional or a typo for kinhdoanh@mecifactory.com.",
+      "TO CONFIRM: Canonical domain strategy between mecivietnam.com, meci.vn, and mecifactory.com.",
+      "TO CONFIRM: B2B quote-based pricing vs fixed price (og:price:amount is currently '0' VND)."
+    ],
+    "files": [
+      {
+        "filename": "01-organization-schema.jsonld",
+        "type": "jsonld",
+        "title": "Organization & LocalBusiness JSON-LD",
+        "target": "Homepage theme.liquid <head>",
+        "impact": "Critical",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "02-product-schema-template.jsonld",
+        "type": "jsonld",
+        "title": "Haravan Product & BreadcrumbList Liquid JSON-LD",
+        "target": "product.liquid <head>",
+        "impact": "High",
+        "effort": "Low",
+        "ready_to_paste": true
+      },
+      {
+        "filename": "03-robots-or-llms.txt",
+        "type": "txt",
+        "title": "/llms.txt draft & robots.txt fix guide",
+        "target": "https://mecivietnam.com/llms.txt & robots.txt",
+        "impact": "High",
+        "effort": "Low",
+        "ready_to_paste": true
+      },
+      {
+        "filename": "04-titles-and-descriptions.csv",
+        "type": "csv",
+        "title": "Rewritten Titles & Meta Descriptions",
+        "target": "Haravan SEO settings for Homepage, Collections, Blogs, Products",
+        "impact": "High",
+        "effort": "Low",
+        "ready_to_paste": true
+      },
+      {
+        "filename": "05-copy-and-offsite.md",
+        "type": "md",
+        "title": "Hero H1 Copy, Mobile UI Fix & Entity Disambiguation",
+        "target": "Homepage template, /pages/giai-phap-nha-xuong, and off-site profiles",
+        "impact": "High",
+        "effort": "Medium",
+        "ready_to_paste": false
+      }
+    ]
+  },
+  "supplementary": {
+    "backlinks": {
+      "tier": "Tier 0 (no Moz/Bing credentials; Common Crawl timed out)",
+      "note": "Backlink metrics unmeasured; configure Moz or Bing Webmaster API for DA/PA and referring domains."
+    },
+    "sxo": {
+      "above_the_fold": "Hero uses static image banner without HTML H1, value proposition text, or CTA button.",
+      "mobile_ux": "Floating Zalo and Phone buttons at bottom-left overlap the first product card on 390x844 mobile viewport."
+    },
+    "visual_mobile": {
+      "desktop_screenshot": "screenshots/desktop.png/mecivietnam_com_desktop.png",
+      "mobile_screenshot": "screenshots/mobile.png/mecivietnam_com_mobile.png"
+    }
+  },
+  "limitations": [
+    "No Google API credentials configured (GSC, GA4, CrUX, PSI unavailable).",
+    "No paid SEO tool credentials configured (DataForSEO, Ahrefs, Moz, Bing Webmaster unavailable).",
+    "Site crawl stopped at default 100-page limit (truncated: true) and /sitemap.xml returned HTTP 404.",
+    "Common Crawl Web Graph query timed out."
+  ],
+  "recheck": {
+    "target_date": "2026-12-31",
+    "checks": [
+      "Verify /sitemap.xml returns HTTP 200 and valid XML",
+      "Verify www.mecivietnam.com 301 redirects to https://mecivietnam.com/",
+      "Validate Organization, LocalBusiness, Product, and BreadcrumbList JSON-LD in Google Rich Results Test",
+      "Re-run the 5 WebSearch grounding queries to measure mecivietnam.com citation growth"
+    ]
+  },
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Critical Fixes",
+        "timeframe": "Week 1",
+        "items": [
+          "Restore /sitemap.xml (HTTP 200) and remove duplicate Sitemap lines in robots.txt",
+          "Enforce 301 redirect from www.mecivietnam.com to https://mecivietnam.com/",
+          "Deploy Organization + Product + BreadcrumbList JSON-LD",
+          "Add real HTML <h1> + CTA to homepage hero and fix 47 <h1> tags on /pages/giai-phap-nha-xuong"
+        ]
+      },
+      {
+        "name": "Phase 2: High-Impact Improvements",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          "Replace 14 duplicate 'MECI Việt Nam' meta descriptions and shorten 58 truncated 320-char descriptions",
+          "Fix mobile floating Zalo/Phone button overlap on product cards",
+          "Audit and add alt text to 1,256 missing-alt images on top product pages",
+          "Publish /llms.txt and fix 7 unlabeled form inputs"
+        ]
+      },
+      {
+        "name": "Phase 3: Content & Authority",
+        "timeframe": "Month 2",
+        "items": [
+          "Publish B2B reference pricing guide for PVC strip curtains",
+          "Host service pages directly on mecivietnam.com instead of linking externally to mecifactory.com",
+          "Unify brand entity signals across mecivietnam.com, Facebook, YouTube, LinkedIn, and Google Business Profile"
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring & Iteration",
+        "timeframe": "Ongoing",
+        "items": [
+          "Connect Google Search Console & GA4 to claude-seo",
+          "Capture SEO drift baseline and re-check in 30 days (2026-12-31)"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/",
+    "fixes_dir": "fixes/"
+  }
+}

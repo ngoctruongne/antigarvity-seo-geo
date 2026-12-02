@@ -1,0 +1,27 @@
+﻿# MECI Việt Nam – MECI Việt Nam
+
+> MECI Việt Nam là đơn vị chuyên cung cấp các giải pháp tối ưu cho nhà máy và xưởng sản xuất. Hơn 15 năm kinh nghiệm, MECI mang đến các sản phẩm như rèm nhựa PVC, cửa cuốn nhanh, quạt cắt gió, đèn diệt côn trùng... giúp doanh nghiệp duy trì môi trường sản xuất sạch, tiết kiệm năng lượng và đạt tiêu chuẩn vệ sinh khắt khe
+
+## Pages
+
+- [VỀ MECI](https://mecivietnam.com/pages/trang-ve-chung-toi)
+- [Dự Án](https://mecivietnam.com/blogs/du-an-tieu-bieu)
+- [Tư Vấn](https://mecivietnam.com/blogs/tu-van)
+- [Truyền thông](https://mecivietnam.com/blogs/truyen-thong)
+- [Sự kiện](https://mecivietnam.com/blogs/su-kien)
+- [Tuyển dụng](https://mecivietnam.com/blogs/tuyen-dung)
+- [Tin tức](https://mecivietnam.com/blogs/tin-tuc)
+- [SẢN PHẨM](https://mecivietnam.com/collections/all)
+- [Hệ nhựa PVC](https://mecivietnam.com/collections/he-nhua-pvc)
+- [Hệ cửa công nghiệp](https://mecivietnam.com/collections/cua-cong-nghiep-meci-viet-nam)
+- [Thiết bị xuất nhập hàng](https://mecivietnam.com/collections/thiet-bi-loading-dock)
+- [Cửa Trượt Trần](https://mecivietnam.com/products/cua-truot-tran-panel)
+- [Quạt cắt gió](https://mecivietnam.com/products/quat-cat-gio)
+- [Đèn diệt côn trùng](https://mecivietnam.com/collections/den-diet-con-trung)
+- [DỊCH VỤ](https://mecivietnam.com/blogs/blog-new/dich-vu)
+- [GIẢI PHÁP](https://mecivietnam.com/pages/giai-phap-nha-xuong)
+- [LIÊN HỆ](https://mecivietnam.com/pages/lien-he)
+
+## Optional
+
+- TODO: secondary links agents may skip

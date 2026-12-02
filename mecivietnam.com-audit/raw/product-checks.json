@@ -1,0 +1,132 @@
+﻿{
+  "url": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "R\u00e8m nh\u1ef1a PVC ng\u0103n l\u1ea1nh \u2013 MECI Vi\u1ec7t Nam",
+    "title_length": 38,
+    "title_count": 1,
+    "meta_description": "M\u00e0n nh\u1ef1a PVC ng\u0103n l\u1ea1nh l\u00e0 gi\u1ea3i ph\u00e1p ng\u0103n th\u1ea5t tho\u00e1t h\u01a1i l\u1ea1nh, gi\u1ea3m \u0111i\u1ec7n n\u0103ng ti\u00eau th\u1ee5 v\u00e0 ti\u1ebft ki\u1ec7m chi ph\u00ed v\u1eadn h\u00e0nh trong nh\u00e0 m\u00e1y. R\u00e8m nh\u1ef1a PVC ng\u0103n l\u1ea1nh v\u1edbi \u0111a d\u1ea1ng ch\u1ee7ng lo\u1ea1i, ph\u00f9 h\u1ee3p trong kh\u00f4ng...",
+    "meta_description_length": 320,
+    "h1": [
+      "R\u00e8m Nh\u1ef1a PVC Ng\u0103n L\u1ea1nh"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index,follow,noodp",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 1,
+    "lang": "vi",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 97,
+      "missing_alt": 4,
+      "empty_alt": 58,
+      "missing_dimensions": 14,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 69,
+      "without_text": 1,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 55,
+      "query_params": []
+    },
+    "html_bytes": 206325,
+    "dom": {
+      "nodes": 932,
+      "max_depth": 17,
+      "max_children": 67,
+      "widest_element": "div"
+    },
+    "open_graph": {
+      "og:type": "product",
+      "og:title": "R\u00e8m Nh\u1ef1a PVC Ng\u0103n L\u1ea1nh",
+      "og:image": "http://cdn.hstatic.net/products/200001017411/rem-nhua-pvc-ngan-lanh_c43212f1c9fc49da8bf609385859de8f_grande.jpg",
+      "og:image:secure_url": "https://cdn.hstatic.net/products/200001017411/rem-nhua-pvc-ngan-lanh_c43212f1c9fc49da8bf609385859de8f_grande.jpg",
+      "og:price:amount": "0",
+      "og:price:currency": "VND",
+      "og:description": "M\u00e0n nh\u1ef1a PVC ng\u0103n l\u1ea1nh l\u00e0 gi\u1ea3i ph\u00e1p ng\u0103n th\u1ea5t tho\u00e1t h\u01a1i l\u1ea1nh, gi\u1ea3m \u0111i\u1ec7n n\u0103ng ti\u00eau th\u1ee5 v\u00e0 ti\u1ebft ki\u1ec7m chi ph\u00ed v\u1eadn h\u00e0nh trong nh\u00e0 m\u00e1y. R\u00e8m nh\u1ef1a PVC ng\u0103n l\u1ea1nh v\u1edbi \u0111a d\u1ea1ng ch\u1ee7ng lo\u1ea1i, ph\u00f9 h\u1ee3p trong kh\u00f4ng...",
+      "og:url": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh",
+      "og:site_name": "MECI Vi\u1ec7t Nam"
+    },
+    "jsonld_blocks": 0,
+    "jsonld_invalid": 0,
+    "word_count": 3459,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": 0.93
+  },
+  "findings": [
+    {
+      "id": "meta-description-too-long",
+      "severity": "Medium",
+      "message": "The meta description is longer than 160 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "320 characters: M\u00e0n nh\u1ef1a PVC ng\u0103n l\u1ea1nh l\u00e0 gi\u1ea3i ph\u00e1p ng\u0103n th\u1ea5t tho\u00e1t h\u01a1i l\u1ea1nh, gi\u1ea3m \u0111i\u1ec7n n\u0103ng ti\u00eau th\u1ee5 v\u00e0 ti\u1ebft ki\u1ec7m chi ph\u00ed v\u1eadn h\u00e0nh trong nh\u00e0 m\u00e1y. R\u00e8m nh\u1ef1a PVC ng\u0103n l\u1ea1nh v\u1edbi \u0111a d\u1ea1ng ch\u1ee7ng lo\u1ea1i, ph\u00f9..."
+    },
+    {
+      "id": "images-missing-alt",
+      "severity": "Medium",
+      "message": "Some images have no alt attribute. Screen readers and image search rely on alt text. An empty alt is correct for decorative images.",
+      "evidence": "4 of 97 images: //cdn.hstatic.net/files/200001017411/file/clock_grande.png, //cdn.hstatic.net/files/200001017411/file/fast-delivery_g..., //cdn.hstatic.net/files/200001017411/file/tools_grande.png,...",
+      "count": 4
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "14 of 97 images: https://file.hstatic.net/200001017411/file/group_38.png, //cdn.hstatic.net/files/200001017411/file/supervisor_gran..., //cdn.hstatic.net/themes/200001017411/1001401203/14/pro_p...,...",
+      "count": 14
+    },
+    {
+      "id": "links-without-text",
+      "severity": "Medium",
+      "message": "Some links have no accessible text: no link text, no label and no image alt text.",
+      "evidence": "1 link(s): https://mecivietnam.com/blogs/du-an-tieu-bieu",
+      "count": 1
+    },
+    {
+      "id": "wide-dom-node",
+      "severity": "Low",
+      "message": "One element has more than 60 direct children, which is slow to lay out (Lighthouse guidance).",
+      "evidence": "<div> has 67 direct children"
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 4,
+    "Low": 1,
+    "total": 5,
+    "checks_run": 47
+  }
+}

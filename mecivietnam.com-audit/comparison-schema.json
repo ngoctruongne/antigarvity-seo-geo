@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Trang chủ",
+          "item": "https://mecivietnam.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tư vấn",
+          "item": "https://mecivietnam.com/blogs/tu-van"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MECI Việt Nam vs Sài Gòn Nam Phát",
+          "item": "https://mecivietnam.com/blogs/tu-van/so-sanh-meci-viet-nam-va-sai-gon-nam-phat"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "So sánh giải pháp cửa công nghiệp & thiết bị nhà xưởng: MECI Việt Nam vs Sài Gòn Nam Phát",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "numberOfItems": 2,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "MECI Việt Nam",
+          "url": "https://mecivietnam.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Công ty Cổ phần Sài Gòn Nam Phát (Naviflex / Navidock)",
+          "url": "https://saigonnamphat.vn/"
+        }
+      ]
+    }
+  ]
+}
