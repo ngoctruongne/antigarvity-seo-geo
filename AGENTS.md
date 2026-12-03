@@ -52,6 +52,10 @@ Where claude-seo skills mention Claude Code tools (`Read`, `Write`, `Edit`,
 These mappings are automatic in most harnesses; we list them for transparency
 in case a recipe needs a specific call.
 
+## Ngôn Ngữ Đầu Ra (Bắt Buộc Tiếng Việt)
+
+- Luôn viết toàn bộ file kết quả (`FULL-AUDIT-REPORT.md`, `ACTION-PLAN.md`, `COMPARISON-PAGE.md`, `fixes/*.md`, và các trường mô tả trong `audit-data.json`) bằng **tiếng Việt tự nhiên**, giữ nguyên các khóa JSON, URL, tên Schema và enum kỹ thuật để `validate_audit_data.py` luôn `PASS`.
+
 ## Overview
 
 Claude SEO is a Tier 4 SEO analysis skill with 29 sub-skills (22 core + 1 orchestrator +

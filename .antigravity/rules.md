@@ -1,5 +1,10 @@
 # Claude SEO: Universal SEO Analysis Skill
 
+## Ngôn Ngữ Đầu Ra (Bắt Buộc Tiếng Việt)
+
+- **Luôn tự động xuất toàn bộ nội dung báo cáo sang tiếng Việt:** Mọi file kết quả tạo ra (`FULL-AUDIT-REPORT.md`, `ACTION-PLAN.md`, `COMPARISON-PAGE.md`, `fixes/*.md`, và toàn bộ trường mô tả trong `audit-data.json` như `top_findings`, `quick_wins`, `what_works`, `findings` (`title`, `description`, `recommendation`, `verify_check`), `limitations`, `action_plan`, `recheck`, `offsite_entity`, `assistant_visibility`) phải viết bằng **tiếng Việt tự nhiên**.
+- Giữ nguyên các khóa JSON, URL, tên thẻ HTML/Schema (`Organization`, `Product`), và giá trị enum kỹ thuật (`Critical|High|Medium|Low|Info`, `Low|Medium|High`, `Codebase/CMS|Off-Site Accounts|Hosting/DNS`, `TOFU|MOFU|BOFU`, `WebSearch`) để `validate_audit_data.py` luôn `PASS`.
+
 ## Project Overview
 
 This repository contains **Claude SEO**, a Tier 4 Claude Code skill for comprehensive
