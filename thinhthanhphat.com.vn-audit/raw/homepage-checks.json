@@ -1,0 +1,132 @@
+﻿{
+  "url": "https://thinhthanhphat.com.vn/",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "C\u01a1 kh\u00ed th\u1ecbnh th\u00e0nh ph\u00e1t",
+    "title_length": 23,
+    "title_count": 1,
+    "meta_description": "C\u1ea7u xe n\u00e2ng, Cau xe nang, S\u00e0n n\u00e2ng c\u01a1 kh\u00ed, San nang co khi, S\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c, San nang thuy luc, B\u00e0n n\u00e2ng c\u01a1 kh\u00ed, Ban nang co khi, B\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c, Ban nang thuy luc, B\u00e0n ch\u00e2n ch\u1ed1ng, Ban chan ch...",
+    "meta_description_length": 233,
+    "h1": [
+      "C\u01a1 kh\u00ed th\u1ecbnh th\u00e0nh ph\u00e1t"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 1,
+    "template_heading_level_skips": 0,
+    "canonical": "https://thinhthanhphat.com.vn/",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index,follow,noodp",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "vi",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 142,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 142,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 308,
+      "without_text": 2,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 30,
+      "query_params": []
+    },
+    "html_bytes": 108593,
+    "dom": {
+      "nodes": 1714,
+      "max_depth": 18,
+      "max_children": 55,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:site_name": "C\u01a0 KH\u00cd TH\u1ecaNH TH\u00c0NH PH\u00c1T",
+      "og:url": "https://thinhthanhphat.com.vn/",
+      "og:type": "article",
+      "og:title": "C\u01a1 kh\u00ed th\u1ecbnh th\u00e0nh ph\u00e1t",
+      "og:description": "C\u1ea7u xe n\u00e2ng, Cau xe nang, S\u00e0n n\u00e2ng c\u01a1 kh\u00ed, San nang co khi, S\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c, San nang thuy luc, B\u00e0n n\u00e2ng c\u01a1 kh\u00ed, Ban nang co khi, B\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c, Ban nang thuy luc, B\u00e0n ch\u00e2n ch\u1ed1ng, Ban chan ch...",
+      "og:image": "https://thinhthanhphat.com.vn/upload/hinhanh/052.jpg",
+      "og:image:width": "760",
+      "og:image:height": "560",
+      "og:locale": "vi_VN"
+    },
+    "jsonld_blocks": 0,
+    "jsonld_invalid": 0,
+    "word_count": 1536,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": 0.55
+  },
+  "findings": [
+    {
+      "id": "title-too-short",
+      "severity": "Medium",
+      "message": "The title is shorter than 30 characters. A very short title rarely describes the page well enough to earn a click. This is a heuristic, not a search engine rule.",
+      "evidence": "23 characters: C\u01a1 kh\u00ed th\u1ecbnh th\u00e0nh ph\u00e1t"
+    },
+    {
+      "id": "meta-description-too-long",
+      "severity": "Medium",
+      "message": "The meta description is longer than 160 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "233 characters: C\u1ea7u xe n\u00e2ng, Cau xe nang, S\u00e0n n\u00e2ng c\u01a1 kh\u00ed, San nang co khi, S\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c, San nang thuy luc, B\u00e0n n\u00e2ng c\u01a1 kh\u00ed, Ban nang co khi, B\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c, Ban nang thuy luc, B\u00e0n ch\u00e2n ch..."
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "142 of 142 images: images/vi.png, images/en.png, upload/hinhanh/052.jpg, upload/hinhanh/026.png, upload/hinhanh/052.jpg (+137 more)",
+      "count": 142
+    },
+    {
+      "id": "links-without-text",
+      "severity": "Medium",
+      "message": "Some links have no accessible text: no link text, no label and no image alt text.",
+      "evidence": "2 link(s): #, tel:0917951917",
+      "count": 2
+    },
+    {
+      "id": "heading-level-skip",
+      "severity": "Low",
+      "message": "Heading levels skip inside the main content, for example from H2 to H4. Google Search does not mind heading order, but screen reader users move through a page by heading level.",
+      "evidence": "1 skipped heading level(s) in the main content",
+      "count": 1
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 4,
+    "Low": 1,
+    "total": 5,
+    "checks_run": 47
+  }
+}

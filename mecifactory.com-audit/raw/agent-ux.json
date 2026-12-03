@@ -1,0 +1,30 @@
+﻿{
+  "url": "https://mecifactory.com/",
+  "status_code": 200,
+  "render_error": null,
+  "html_findings": {
+    "real_buttons": 3,
+    "real_anchors": 218,
+    "div_onclick_widgets": 0,
+    "semantic_landmarks": 47,
+    "inputs_without_aria": 4,
+    "inputs_without_label": 1
+  },
+  "a11y_findings": {
+    "tree_present": true,
+    "total_nodes": 1601,
+    "interactive_nodes": 65,
+    "role_button": 4,
+    "role_link": 59,
+    "role_generic": 485,
+    "unnamed_interactive": 1
+  },
+  "score": 93,
+  "score_status": "complete",
+  "partial": false,
+  "partial_reasons": [],
+  "issues": [
+    "1 input(s) without an accessible label (-4)",
+    "1 interactive node(s) without accessible name (-3)"
+  ]
+}

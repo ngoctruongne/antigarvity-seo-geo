@@ -1,0 +1,129 @@
+﻿{
+  "url": "https://saigonnamphat.vn/",
+  "host": "saigonnamphat.vn",
+  "tls": {
+    "host": "saigonnamphat.vn",
+    "port": 443,
+    "connected_ip": "45.252.248.52",
+    "verified": true,
+    "verify_error": null,
+    "verify_code": null,
+    "certificate_read": true,
+    "subject": {
+      "common_name": "saigonnamphat.vn",
+      "organization": null
+    },
+    "issuer": {
+      "common_name": "YR2",
+      "organization": "Let's Encrypt"
+    },
+    "not_before": "2026-10-17T23:40:20Z",
+    "not_after": "2027-01-15T23:40:19Z",
+    "days_until_expiry": 44,
+    "expired": false,
+    "not_yet_valid": false,
+    "san": [
+      "saigonnamphat.vn",
+      "www.saigonnamphat.vn"
+    ],
+    "san_count": 2,
+    "covers_host": true,
+    "sibling_host": "www.saigonnamphat.vn",
+    "covers_sibling": true,
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "cipher_bits": 256
+  },
+  "headers": {
+    "url": "https://saigonnamphat.vn/",
+    "status": 200,
+    "https": true,
+    "hsts": {
+      "present": true,
+      "value": "max-age=31536000; includeSubDomains; preload",
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": true,
+      "meets_preload_requirements": true,
+      "preload_gaps": [],
+      "preload_scope_note": "Covers the header directives, the certificate and the same-host HTTP redirect when those sections ran. Not checked: that every subdomain serves HTTPS, and that this host is the registrable domain the preload list requires.",
+      "issues": []
+    },
+    "csp": {
+      "present": true,
+      "report_only": false,
+      "policies": 1,
+      "issues": [
+        "No script-src or default-src, so script uses without a specific override are unrestricted.",
+        "No object-src restriction.",
+        "No base-uri restriction."
+      ]
+    },
+    "x_content_type_options": {
+      "present": true,
+      "value": "nosniff",
+      "ok": true
+    },
+    "framing": {
+      "x_frame_options": "SAMEORIGIN",
+      "frame_ancestors": false,
+      "ok": true
+    },
+    "referrer_policy": {
+      "present": true,
+      "value": "no-referrer-when-downgrade",
+      "ok": true
+    },
+    "permissions_policy": {
+      "present": true,
+      "feature_policy_present": false
+    },
+    "cookies": []
+  },
+  "redirects": {
+    "http_to_https": {
+      "checked_url": "http://saigonnamphat.vn/",
+      "redirects_to_https": true,
+      "one_hop": true,
+      "first_hop_status": 301,
+      "first_hop_target": "https://saigonnamphat.vn/",
+      "first_hop_same_host": true,
+      "permanent": true,
+      "hops": 1,
+      "final_url": "https://saigonnamphat.vn/",
+      "error": null
+    },
+    "www": {
+      "host": "saigonnamphat.vn",
+      "sibling_host": "www.saigonnamphat.vn",
+      "host_final_url": "https://saigonnamphat.vn/",
+      "sibling_final_url": "https://saigonnamphat.vn/",
+      "sibling_resolves": true,
+      "sibling_tls_error": false,
+      "same_final_url": true,
+      "error": null
+    }
+  },
+  "findings": [
+    {
+      "id": "csp-weak",
+      "severity": "Low",
+      "message": "The Content-Security-Policy has obvious gaps.",
+      "evidence": {
+        "issues": [
+          "No script-src or default-src, so script uses without a specific override are unrestricted.",
+          "No object-src restriction.",
+          "No base-uri restriction."
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 1,
+    "Info": 0,
+    "total": 1
+  }
+}

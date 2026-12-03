@@ -1,0 +1,33 @@
+User-agent: *
+
+# CHẶN THƯ MỤC HỆ THỐNG & NHẠY CẢM
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Disallow: /wp-content/plugins/
+Disallow: /wp-content/uploads/wc-logs/
+Disallow: /wp-content/uploads/woocommerce_transient_files/
+Disallow: /wp-content/uploads/woocommerce_uploads/
+Disallow: /readme.html
+Disallow: /refer/
+
+# CHẶN CÁC TRANG LẶP NỘI DUNG & RÁC
+Disallow: /tag/
+Disallow: /author/
+Disallow: /feed/
+Disallow: /comments/feed/
+Disallow: /?s=
+Disallow: /*?s=
+
+# TỐI ƯU THAM SỐ URL
+Disallow: /*?orderby=
+Disallow: /*?filter=
+Disallow: /*?min_price=
+Disallow: /*?max_price=
+Disallow: /*?rating_filter=
+Disallow: /*?add-to-cart=
+Disallow: /*?product-page=
+Disallow: /*?p=
+Disallow: /*&p=
+
+# KHAI BÁO SITEMAP
+Sitemap: https://mecifactory.com/sitemap_index.xml

@@ -1,0 +1,61 @@
+﻿{
+  "target": "https://mecifactory.com",
+  "robots_url": "https://mecifactory.com/robots.txt",
+  "declared": [
+    {
+      "url": "https://mecifactory.com/sitemap_index.xml",
+      "query_redacted": false
+    }
+  ],
+  "found": [
+    {
+      "url": "https://mecifactory.com/sitemap_index.xml",
+      "query_redacted": false,
+      "source": "robots.txt",
+      "status_code": 200,
+      "kind": "sitemapindex",
+      "valid": true,
+      "error": null
+    }
+  ],
+  "checked": [
+    {
+      "url": "https://mecifactory.com/sitemap_index.xml",
+      "query_redacted": false,
+      "source": "robots.txt",
+      "status_code": 200,
+      "kind": "sitemapindex",
+      "valid": true,
+      "error": null
+    },
+    {
+      "url": "https://mecifactory.com/sitemap_index.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 200,
+      "kind": "sitemapindex",
+      "valid": true,
+      "error": null
+    },
+    {
+      "url": "https://mecifactory.com/sitemap-index.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 200,
+      "kind": null,
+      "valid": false,
+      "error": "DOCTYPE is not allowed in sitemap XML"
+    },
+    {
+      "url": "https://mecifactory.com/wp-sitemap.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 200,
+      "kind": null,
+      "valid": false,
+      "error": "DOCTYPE is not allowed in sitemap XML"
+    }
+  ],
+  "warnings": [],
+  "error": null
+}

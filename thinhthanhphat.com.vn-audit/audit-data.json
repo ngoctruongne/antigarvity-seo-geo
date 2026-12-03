@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "domain": "thinhthanhphat.com.vn",
+    "url": "https://thinhthanhphat.com.vn/",
+    "audit_date": "2026-12-02",
+    "pages_crawled": 50,
+    "html_pages": 50,
+    "sitemap_urls": 674,
+    "data_sources": [
+      "crawl_site",
+      "transport_check",
+      "page_checks",
+      "sitemap_discovery",
+      "agentic_check",
+      "agent_ux_check",
+      "preload_check",
+      "content_quality"
+    ],
+    "unavailable": [
+      "GSC",
+      "GA4",
+      "CrUX",
+      "PSI",
+      "DataForSEO",
+      "Moz",
+      "Bing Webmaster"
+    ]
+  },
+  "summary": {
+    "health_score": 64,
+    "business_type": "B2B Industrial & Mechanical Equipment (Dock Leveler, Yard Ramp, Lift Table)",
+    "top_findings": [
+      "Performance & bfcache blocked: preload_check scored 25/100 (Cache-Control: no-store, no LCP preload, 142/142 homepage images missing width/height)",
+      "29 of 50 crawled pages (58%) have multiple <h1> tags; homepage <title> is 23 chars and meta description is 233 chars keyword-stuffed",
+      "Homepage has 0 JSON-LD blocks (though 44/50 inner pages have schema)",
+      "Missing all security headers (HSTS, CSP, X-Content-Type-Options, X-Frame-Options) and Sitemap not declared in robots.txt",
+      "Low homepage information_density (0.385) with 308 links and 8 unnamed interactive nodes"
+    ],
+    "quick_wins": [
+      "Remove Cache-Control: no-store on public pages to enable bfcache and add fetchpriority='high' on hero image",
+      "Rewrite homepage <title> (30-60 chars) and meta description (<=155 chars, remove unaccented keyword stuffing)",
+      "Add Organization/LocalBusiness JSON-LD to homepage",
+      "Add Sitemap: https://thinhthanhphat.com.vn/sitemap.xml to robots.txt",
+      "Add explicit width/height attributes to homepage images to prevent CLS"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 72,
+      "weight": 22,
+      "what_works": [
+        "/sitemap.xml live at HTTP 200 with 674 URLs",
+        "HTTPS enforced via single-hop 301; www consolidated to https://thinhthanhphat.com.vn/",
+        "50 of 50 crawled pages returned HTTP 200"
+      ],
+      "findings": [
+        {
+          "title": "Missing HSTS, CSP, X-Content-Type-Options, X-Frame-Options, and Sitemap in robots.txt",
+          "severity": "Medium",
+          "description": "robots.txt does not declare Sitemap: https://thinhthanhphat.com.vn/sitemap.xml. HTTPS responses omit HSTS, CSP, nosniff, framing, Referrer-Policy, and PHPSESSID lacks Secure/HttpOnly/SameSite.",
+          "recommendation": "Declare Sitemap in robots.txt and add standard security headers + Secure/HttpOnly cookie flags.",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "transport_check.py reports HSTS and nosniff present; sitemap_discovery shows declared sitemap."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 68,
+      "weight": 23,
+      "what_works": [
+        "0 of 50 crawled pages are thin (<300 words); homepage has 1,536 words",
+        "0 AI-pattern or filler flags"
+      ],
+      "findings": [
+        {
+          "title": "Low homepage information density (0.385) and keyword-stuffed meta description",
+          "severity": "Medium",
+          "description": "content_quality.py flagged 'repetitive' (repetition_score: 46, information_density: 0.385) and homepage meta description repeats accented/unaccented keyword lists ('Cầu xe nâng, Cau xe nang...').",
+          "recommendation": "Replace keyword-stuffed meta description with natural Vietnamese copy and reduce repetitive boilerplate.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "page_checks.py meta_description_length <= 160 and natural copy."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 58,
+      "weight": 20,
+      "what_works": [
+        "0 of 50 crawled pages are missing an <h1> tag",
+        "Self-referencing canonical tags and lang='vi' present"
+      ],
+      "findings": [
+        {
+          "title": "29 of 50 pages (58%) have multiple <h1> tags; homepage title is 23 chars",
+          "severity": "High",
+          "description": "Over half of crawled pages output >1 <h1> tag. Homepage title is 'Cơ khí thịnh thành phát' (23 chars) with 308 links and 233-char meta description.",
+          "recommendation": "Restrict each template to 1 <h1>, expand homepage <title> to 45-58 chars with core products, and trim meta description.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "crawl_site.py multi-h1 == 0 and page_checks.py passes title_length."
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 68,
+      "weight": 10,
+      "what_works": [
+        "44 of 50 crawled inner pages include JSON-LD structured data"
+      ],
+      "findings": [
+        {
+          "title": "Homepage has 0 JSON-LD structured data blocks",
+          "severity": "Medium",
+          "description": "While 44/50 inner pages have schema, the homepage lacks Organization and LocalBusiness JSON-LD.",
+          "recommendation": "Add Organization & LocalBusiness JSON-LD to the homepage template.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "page_checks.py reports jsonld_blocks >= 1 on homepage."
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 40,
+      "weight": 10,
+      "what_works": [
+        "No unload event listener blocking bfcache"
+      ],
+      "findings": [
+        {
+          "title": "Cache-Control: no-store blocks bfcache; no LCP preload; 142/142 images lack dimensions",
+          "severity": "High",
+          "description": "preload_check scored 25/100 due to Cache-Control: no-store, missing fetchpriority='high' on LCP image, and 100% of homepage images (142/142) missing width/height.",
+          "recommendation": "Remove Cache-Control: no-store on public pages, add width/height to images, and preload LCP hero image.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "preload_check.py score >= 75 and images_missing_dimensions < 10%."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 62,
+      "weight": 10,
+      "what_works": [
+        "Server-rendered HTML (1,536 words) with no AI crawler blocks in robots.txt"
+      ],
+      "findings": [
+        {
+          "title": "Missing /llms.txt, 8 unnamed interactive nodes, and 1 unlabeled input",
+          "severity": "Medium",
+          "description": "agent_ux_check scored 76/100 (8 unnamed links/buttons, 1 unlabeled input, 0 <button> elements); /llms.txt returns 404.",
+          "recommendation": "Add aria-label to icon links/inputs and publish /llms.txt.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "agent_ux_check.py score >= 95 and /llms.txt returns 200."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 70,
+      "weight": 5,
+      "what_works": [
+        "Strong alt coverage: 0/142 missing alt on homepage and only 32/2,630 (1.2%) missing alt across 50 pages"
+      ],
+      "findings": [
+        {
+          "title": "142 of 142 homepage images missing width and height attributes",
+          "severity": "Medium",
+          "description": "Every image on the homepage omits width and height attributes, increasing CLS risk.",
+          "recommendation": "Add explicit width and height attributes in HTML templates.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "page_checks.py images_missing_dimensions drops below 10."
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Crawl capped at 50 pages of 674 sitemap URLs (truncated: true).",
+    "No Google API or paid SEO tool credentials configured (GSC, GA4, CrUX, PSI, DataForSEO unavailable)."
+  ],
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Quick Wins",
+        "timeframe": "Week 1",
+        "items": [
+          "Remove Cache-Control: no-store on public pages and add Sitemap to robots.txt",
+          "Rewrite homepage <title> (30-60 chars) and meta description (<=155 chars, remove keyword stuffing)",
+          "Add Organization/LocalBusiness JSON-LD to homepage",
+          "Add HSTS and security headers"
+        ]
+      },
+      {
+        "name": "Phase 2: Template & UX Fixes",
+        "timeframe": "Weeks 2-4",
+        "items": [
+          "Fix multiple <h1> tags on 29 inner pages",
+          "Add width/height attributes to homepage images",
+          "Fix 8 unnamed interactive nodes and publish /llms.txt"
+        ]
+      }
+    ]
+  }
+}
+

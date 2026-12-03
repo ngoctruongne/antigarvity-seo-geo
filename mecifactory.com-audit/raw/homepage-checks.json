@@ -1,0 +1,136 @@
+﻿{
+  "url": "https://mecifactory.com/",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "Ch\u00fang T\u00f4i L\u00e0 \"\u00d4 Sin\" Nh\u00e0 X\u01b0\u1edfng - MECI S\u00e0i G\u00f2n",
+    "title_length": 45,
+    "title_count": 1,
+    "meta_description": "MECI S\u00e0i G\u00f2n - Cung c\u1ea5p gi\u1ea3i ph\u00e1p & s\u1ea3n ph\u1ea9m ph\u1ee5 tr\u1ee3 nh\u00e0 x\u01b0\u1edfng, chuy\u00ean s\u1ea3n xu\u1ea5t v\u00e0 l\u1eafp \u0111\u1eb7t: R\u00e8m nh\u1ef1a PVC, C\u1eeda cu\u1ed1n nhanh PVC, Qu\u1ea1t c\u1eaft gi\u00f3, \u0110\u00e8n, V\u00e1ch,..",
+    "meta_description_length": 152,
+    "h1": [
+      "Ch\u00fang T\u00f4i L\u00e0 \"\u00d4 Sin\" Nh\u00e0 X\u01b0\u1edfng"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 1,
+    "template_heading_level_skips": 0,
+    "canonical": "https://mecifactory.com/",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "vi",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 45,
+      "missing_alt": 0,
+      "empty_alt": 3,
+      "missing_dimensions": 4,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 193,
+      "without_text": 4,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 24,
+      "query_params": []
+    },
+    "html_bytes": 407308,
+    "dom": {
+      "nodes": 1807,
+      "max_depth": 35,
+      "max_children": 126,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:locale": "vi_VN",
+      "og:type": "website",
+      "og:title": "Ch\u00fang T\u00f4i L\u00e0 \"\u00d4 Sin\" Nh\u00e0 X\u01b0\u1edfng - MECI S\u00e0i G\u00f2n",
+      "og:description": "MECI S\u00e0i G\u00f2n - Cung c\u1ea5p gi\u1ea3i ph\u00e1p & s\u1ea3n ph\u1ea9m ph\u1ee5 tr\u1ee3 nh\u00e0 x\u01b0\u1edfng, chuy\u00ean s\u1ea3n xu\u1ea5t v\u00e0 l\u1eafp \u0111\u1eb7t: R\u00e8m nh\u1ef1a PVC, C\u1eeda cu\u1ed1n nhanh PVC, Qu\u1ea1t c\u1eaft gi\u00f3, \u0110\u00e8n, V\u00e1ch,..",
+      "og:url": "https://mecifactory.com/",
+      "og:site_name": "MECI \"\u00d4-sin\" Nh\u00e0 X\u01b0\u1edfng",
+      "og:updated_time": "2026-04-14T15:47:37+07:00",
+      "og:image": "https://mecifactory.com/wp-content/uploads/2022/11/cropped-LOGO-MECI.png",
+      "og:image:secure_url": "https://mecifactory.com/wp-content/uploads/2022/11/cropped-LOGO-MECI.png",
+      "og:image:width": "512",
+      "og:image:height": "512",
+      "og:image:alt": "cropped-LOGO-MECI.png",
+      "og:image:type": "image/png"
+    },
+    "jsonld_blocks": 2,
+    "jsonld_invalid": 0,
+    "word_count": 627,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": 0.75
+  },
+  "findings": [
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "4 of 45 images: https://mecifactory.com/wp-content/uploads/elementor/thum..., https://mecifactory.com/wp-content/uploads/2026/03/CUA-TU..., https://mecifactory.com/wp-content/plugins/button-contact...",
+      "count": 4
+    },
+    {
+      "id": "links-without-text",
+      "severity": "Medium",
+      "message": "Some links have no accessible text: no link text, no label and no image alt text.",
+      "evidence": "4 link(s): #, https://mecifactory.com/san-pham/cuon-nhua-pvc/, (empty href), (empty href)",
+      "count": 4
+    },
+    {
+      "id": "heading-level-skip",
+      "severity": "Low",
+      "message": "Heading levels skip inside the main content, for example from H2 to H4. Google Search does not mind heading order, but screen reader users move through a page by heading level.",
+      "evidence": "1 skipped heading level(s) in the main content",
+      "count": 1
+    },
+    {
+      "id": "deep-dom",
+      "severity": "Low",
+      "message": "The DOM is nested more than 32 levels deep, which slows rendering (Lighthouse guidance).",
+      "evidence": "35 levels deep"
+    },
+    {
+      "id": "wide-dom-node",
+      "severity": "Low",
+      "message": "One element has more than 60 direct children, which is slow to lay out (Lighthouse guidance).",
+      "evidence": "<head> has 126 direct children"
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 2,
+    "Low": 3,
+    "total": 5,
+    "checks_run": 47
+  }
+}

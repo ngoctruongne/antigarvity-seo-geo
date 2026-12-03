@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "domain": "mecifactory.com",
+    "url": "https://mecifactory.com/",
+    "audit_date": "2026-12-03",
+    "pages_crawled": 50,
+    "html_pages": 23,
+    "sitemap_urls": 649,
+    "data_sources": [
+      "crawl_site",
+      "transport_check",
+      "page_checks",
+      "parse_html",
+      "sitemap_discovery",
+      "agentic_check",
+      "agent_ux_check",
+      "preload_check",
+      "content_quality"
+    ],
+    "unavailable": [
+      "GSC",
+      "GA4",
+      "CrUX",
+      "PSI",
+      "DataForSEO",
+      "Moz",
+      "Bing Webmaster"
+    ]
+  },
+  "summary": {
+    "health_score": 79,
+    "business_type": "B2B Industrial Solutions & Factory Services (WordPress / Elementor / WooCommerce)",
+    "top_findings": [
+      "Soft-404 catch-all: non-existent URLs return HTTP 200 instead of HTTP 404 (agentic_check P1 fail)",
+      "26 of 50 crawled internal URLs are 301 redirects (missing trailing slash) + 1 internal 404 (/cdn-cgi/l/email-protection)",
+      "Missing HSTS and CSP security headers",
+      "Heavy Elementor DOM on homepage: 35 levels deep (>32), <head> has 126 children (>60), 407 KB HTML",
+      "Strongest AI Readiness in cohort: /llms.txt & /llms-full.txt live (HTTP 200), 93/100 agent_ux_check, 0 duplicate titles/descriptions"
+    ],
+    "quick_wins": [
+      "Fix WordPress 404 handler so unknown URLs return HTTP 404 instead of HTTP 200 (Soft-404)",
+      "Add trailing slashes to internal menu/page links to eliminate 26 internal 301 redirects",
+      "Enable HSTS header in Cloudflare Response Header Transform Rules",
+      "Add Speculation Rules prefetch and aria-label on 4 textless links",
+      "Fix 3 pages with multiple <h1> tags"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 68,
+      "weight": 22,
+      "what_works": [
+        "/sitemap_index.xml live at HTTP 200 (649 URLs) and declared in robots.txt",
+        "HTTPS + TLSv1.3 enforced via single-hop 301; www consolidated",
+        "X-Content-Type-Options, X-Frame-Options, and Referrer-Policy present"
+      ],
+      "findings": [
+        {
+          "title": "Soft-404 catch-all returns HTTP 200 for unknown URLs",
+          "severity": "Critical",
+          "description": "Probing a non-existent URL (/claude-seo-404-probe-4d117e41) returned HTTP 200 text/html instead of HTTP 404, risking index bloat and wasted crawl budget.",
+          "recommendation": "Disable catch-all redirect/fallback returning 200 on 404 routes so missing pages return HTTP 404.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "agentic_check.py not_found.catch_all_200 == false."
+        },
+        {
+          "title": "26 internal 301 redirect URLs (missing trailing slash) and missing HSTS",
+          "severity": "Medium",
+          "description": "26 internal links omit trailing slashes and trigger 301 redirects; /cdn-cgi/l/email-protection returned 404; HSTS header is missing.",
+          "recommendation": "Update internal links to include trailing slashes and enable HSTS in Cloudflare.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "crawl_site.py non-200 == [] and transport_check.py hsts.present == true."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 86,
+      "weight": 23,
+      "what_works": [
+        "0 duplicate titles and 0 duplicate meta descriptions across crawled pages",
+        "Only 1 thin page (<300 words); homepage information_density is 1.0 with 0 AI-pattern flags"
+      ],
+      "findings": [
+        {
+          "title": "1 thin page under 300 words and template repetition flag",
+          "severity": "Low",
+          "description": "1 crawled page has <300 words and content_quality.py flagged repetition_score: 35.",
+          "recommendation": "Expand the single thin page or noindex if utility-only.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "crawl_site.py thin_pages_under_300w == []."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 82,
+      "weight": 20,
+      "what_works": [
+        "Homepage Title (45 chars) and Meta Description (152 chars) are within ideal display thresholds",
+        "Homepage has 1 clear <h1> ('Chúng Tôi Là \"Ô Sin\" Nhà Xưởng') and 0 missing H1s on live 200 pages"
+      ],
+      "findings": [
+        {
+          "title": "3 pages have multiple <h1> tags; 4 homepage links lack accessible text",
+          "severity": "Medium",
+          "description": "3 crawled pages output >1 <h1> tag; homepage has 4 links without text (#, empty hrefs) and 1 heading level skip.",
+          "recommendation": "Keep 1 <h1> per page and fix empty/textless anchor links.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "crawl_site.py multi-h1 == 0 and page_checks.py links-without-text == 0."
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 90,
+      "weight": 10,
+      "what_works": [
+        "23 of 23 HTTP-200 crawled pages include valid JSON-LD structured data",
+        "Homepage includes Store, Corporation, VideoObject, and SiteNavigationElement schemas with 0 errors"
+      ],
+      "findings": []
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 68,
+      "weight": 10,
+      "what_works": [
+        "preload_check scored 75/100: LCP candidate preloaded (fetchpriority='high'), bfcache clean"
+      ],
+      "findings": [
+        {
+          "title": "Heavy Elementor DOM (35 levels deep, 126 <head> children, 407 KB HTML)",
+          "severity": "Medium",
+          "description": "Elementor markup creates 35-level DOM nesting (>32), 126 <head> children (>60), and lacks Speculation Rules.",
+          "recommendation": "Defer/combine Elementor CSS/JS assets, simplify nested containers, and add Speculation Rules.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "page_checks.py dom.max_depth <= 32 and preload_check.py score >= 90."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 80,
+      "weight": 10,
+      "what_works": [
+        "/llms.txt (5,573 bytes) and /llms-full.txt both return HTTP 200 (Lighthouse pass)",
+        "agent_ux_check scored 93/100 with 47 semantic landmarks; all AI crawlers allowed in robots.txt"
+      ],
+      "findings": [
+        {
+          "title": "Soft-404 affects /.well-known probes; 1 unlabeled input & 1 unnamed interactive node",
+          "severity": "Medium",
+          "description": "Catch-all 200 causes /.well-known endpoints to return HTML 200 (soft-404); 1 input lacks a label.",
+          "recommendation": "Fix catch-all 404 handler and add aria-label to the unlabeled input.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "agentic_check.py P1 fails == 0 and agent_ux_check.py == 100."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 80,
+      "weight": 5,
+      "what_works": [
+        "Homepage has 0/45 missing alt attributes and only 4/45 missing dimensions"
+      ],
+      "findings": [
+        {
+          "title": "67 of 630 images (10.6%) missing alt text across crawled pages",
+          "severity": "Low",
+          "description": "10.6% of images on inner pages lack alt text; 4 homepage images lack width/height.",
+          "recommendation": "Add alt text to remaining inner images and dimensions to the 4 homepage images.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "crawl_site.py images_missing_alt < 5%."
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Crawl capped at 50 pages of 649 sitemap URLs (26 of 50 were 301 trailing-slash redirects).",
+    "No Google API or paid SEO tool credentials configured (GSC, GA4, CrUX, PSI, DataForSEO unavailable)."
+  ],
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Critical & Quick Wins",
+        "timeframe": "Week 1",
+        "items": [
+          "Fix Soft-404 catch-all so non-existent URLs return HTTP 404",
+          "Update 26 internal links to include trailing slashes (eliminate 301 hops)",
+          "Enable HSTS in Cloudflare and fix 4 textless links on homepage"
+        ]
+      },
+      {
+        "name": "Phase 2: DOM & UX Polish",
+        "timeframe": "Weeks 2-4",
+        "items": [
+          "Reduce Elementor DOM nesting (<32 levels) and <head> children (<60)",
+          "Fix 3 pages with multiple <h1> tags and add alt text to 67 inner images"
+        ]
+      }
+    ]
+  }
+}

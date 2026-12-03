@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "domain": "saigonnamphat.vn",
+    "url": "https://saigonnamphat.vn/",
+    "audit_date": "2026-12-02",
+    "pages_crawled": 50,
+    "html_pages": 50,
+    "sitemap_urls": 783,
+    "data_sources": [
+      "crawl_site",
+      "transport_check",
+      "page_checks",
+      "parse_html",
+      "sitemap_discovery",
+      "agentic_check",
+      "agent_ux_check",
+      "preload_check",
+      "content_quality",
+      "WebSearch"
+    ],
+    "unavailable": [
+      "GSC",
+      "GA4",
+      "CrUX",
+      "PSI",
+      "DataForSEO",
+      "Moz",
+      "Bing Webmaster"
+    ]
+  },
+  "summary": {
+    "health_score": 74,
+    "business_type": "E-commerce & B2B Warehouse Logistics Equipment (WordPress / WooCommerce)",
+    "top_findings": [
+      "saigonnamphat.com is unreachable (TLS ConnectionResetError 10054); live official domain is saigonnamphat.vn",
+      "Homepage <title> ('Trang Chủ | Sài Gòn Nam Phát', 28 chars) and <h1> ('Trang Chủ') lack product keywords",
+      "15 of 50 crawled pages (30%) are thin content under 300 words",
+      "766 of 1,326 images (57.8%) across 50 crawled pages are missing alt text",
+      "11 of 50 pages have multiple <h1> tags; /llms.txt returns HTTP 404"
+    ],
+    "quick_wins": [
+      "Rewrite homepage <title> and <h1> to target core keywords (Cửa cuốn nhanh Naviflex, Dock Leveler Navidock)",
+      "Trim homepage meta description from 261 to <= 155 characters",
+      "Fix 3 unnamed interactive links (logo + Facebook + YouTube icon links) to reach 100/100 agent UX",
+      "Add descriptive alt text to product/project gallery images",
+      "Publish /llms.txt for AI search & agent discovery"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 92,
+      "weight": 22,
+      "what_works": [
+        "XML Sitemap (/sitemap_index.xml) live at HTTP 200 with 783 URLs",
+        "HTTPS enforced via single-hop 301; www.saigonnamphat.vn consolidated to https://saigonnamphat.vn/",
+        "HSTS preload-ready (max-age=31536000; includeSubDomains; preload), Referrer-Policy and Permissions-Policy present",
+        "All 50 crawled pages returned HTTP 200; clean 404 on unknown URLs"
+      ],
+      "findings": [
+        {
+          "title": "Content-Security-Policy (CSP) lacks script-src, object-src, and base-uri",
+          "severity": "Low",
+          "description": "CSP header is present but does not restrict script-src/default-src, object-src, or base-uri.",
+          "recommendation": "Tighten CSP directives in web server / Cloudflare configuration.",
+          "effort": "Medium",
+          "surface": "Hosting/DNS",
+          "verify_check": "transport_check.py reports 0 CSP gaps."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 64,
+      "weight": 23,
+      "what_works": [
+        "Homepage has 1,011 words, information_density 1.0, and 0 AI-pattern flags",
+        "Clear brand differentiation with Naviflex and Navidock product lines"
+      ],
+      "findings": [
+        {
+          "title": "15 of 50 crawled pages (30%) have thin content under 300 words",
+          "severity": "High",
+          "description": "crawl_site.py flagged 15 thin pages (<300 words) out of 50 crawled pages, plus 1 duplicate title and 1 duplicate description group.",
+          "recommendation": "Expand thin product/category/project pages with technical specifications, use cases, and installation standards, or noindex low-value utility pages.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "crawl_site.py thin_pages_under_300w drops below 5%."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 65,
+      "weight": 20,
+      "what_works": [
+        "0 of 50 crawled pages are missing an <h1> tag",
+        "Self-referencing canonical tags and lang='vi' present"
+      ],
+      "findings": [
+        {
+          "title": "Homepage <title> and <h1> are generic ('Trang Chủ') without product keywords",
+          "severity": "High",
+          "description": "Homepage title is 'Trang Chủ | Sài Gòn Nam Phát' (28 chars) and <h1> is literally 'Trang Chủ', wasting primary homepage ranking signals.",
+          "recommendation": "Update homepage <title> to include Cửa Công Nghiệp, Cửa Cuốn Nhanh, Dock Leveler, and change <h1> to a descriptive value proposition.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "page_checks.py reports title_length 30-60 and keyword-rich <h1>."
+        },
+        {
+          "title": "11 of 50 pages have multiple <h1> tags; homepage meta description is 261 chars",
+          "severity": "Medium",
+          "description": "11 pages output >1 <h1> tag, homepage has 2 heading level skips, and homepage meta description is 261 chars (may truncate in SERP).",
+          "recommendation": "Keep exactly one <h1> per page and trim homepage meta description to 140-155 chars.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "crawl_site.py reports multi-h1 == 0."
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 88,
+      "weight": 10,
+      "what_works": [
+        "50 of 50 crawled pages include valid JSON-LD structured data",
+        "Homepage outputs Place, Organization, WebSite, ImageObject, and WebPage schemas with 0 invalid blocks"
+      ],
+      "findings": [
+        {
+          "title": "Verify Product & LocalBusiness schema coverage on individual equipment pages",
+          "severity": "Low",
+          "description": "Homepage schemas are valid, though product-specific Offer/Brand properties should be audited per WooCommerce template.",
+          "recommendation": "Ensure Product schema is present on Naviflex and Navidock product pages.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Rich Results Test validates Product schema on key product URLs."
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 82,
+      "weight": 10,
+      "what_works": [
+        "preload_check scored 100/100: Speculation Rules inline prefetch enabled, bfcache clean (no unload listener), LCP candidate preloaded with fetchpriority='high'",
+        "Only 2 of 118 homepage images lack width/height dimensions"
+      ],
+      "findings": [
+        {
+          "title": "<head> has 90 direct children; PSI/CrUX field data unmeasured",
+          "severity": "Low",
+          "description": "DOM <head> has 90 direct children (Lighthouse guidance <= 60) and live CrUX/PSI metrics require a GOOGLE_API_KEY.",
+          "recommendation": "Consolidate WordPress plugin CSS/JS assets in <head> and configure GOOGLE_API_KEY for field CWV tracking.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "page_checks.py wide-dom-node resolved and pagespeed_check.py returns live CWV."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 74,
+      "weight": 10,
+      "what_works": [
+        "agent_ux_check scored 91/100 with 11 semantic landmarks and 0 unlabeled form inputs",
+        "Server-rendered HTML with AI search crawlers allowed in robots.txt"
+      ],
+      "findings": [
+        {
+          "title": "Missing /llms.txt and 3 unnamed interactive links",
+          "severity": "Medium",
+          "description": "/llms.txt returns HTTP 404; 3 links (homepage logo, Facebook, YouTube icons) have no accessible text.",
+          "recommendation": "Publish /llms.txt and add aria-label to the 3 icon/logo links.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "agent_ux_check.py reaches 100/100 and /llms.txt returns 200."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 42,
+      "weight": 5,
+      "what_works": [
+        "Homepage has 0 missing alt attributes across 118 images"
+      ],
+      "findings": [
+        {
+          "title": "766 of 1,326 images (57.8%) missing alt text across 50 crawled pages",
+          "severity": "High",
+          "description": "While homepage images have alt text, 57.8% of images across inner product/project pages lack alt attributes.",
+          "recommendation": "Add descriptive Vietnamese alt text to inner product and project gallery images in WordPress Media Library.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "crawl_site.py images_missing_alt drops below 10%."
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "saigonnamphat.com failed TLS handshake (WinError 10054); audit was performed on the live official domain saigonnamphat.vn.",
+    "Crawl capped at 50 pages of 783 sitemap URLs (truncated: true).",
+    "No Google API or paid SEO tool credentials configured (GSC, GA4, CrUX, PSI, DataForSEO unavailable)."
+  ],
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Critical & High-Impact Fixes",
+        "timeframe": "Week 1",
+        "items": [
+          "Investigate saigonnamphat.com TLS/DNS and 301 redirect it to https://saigonnamphat.vn/",
+          "Update homepage <title> and <h1> from generic 'Trang Chủ' to keyword-rich headline",
+          "Trim homepage meta description from 261 to <= 155 characters",
+          "Add aria-label to 3 unnamed icon/logo links"
+        ]
+      },
+      {
+        "name": "Phase 2: Content & Image Optimization",
+        "timeframe": "Weeks 2-4",
+        "items": [
+          "Expand or consolidate 15 thin pages (<300 words)",
+          "Fix multiple <h1> tags on 11 inner pages",
+          "Add alt text to 766 missing-alt images on inner pages",
+          "Publish /llms.txt"
+        ]
+      }
+    ]
+  }
+}

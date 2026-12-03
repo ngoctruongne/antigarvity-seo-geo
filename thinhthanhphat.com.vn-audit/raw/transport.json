@@ -1,0 +1,205 @@
+﻿{
+  "url": "https://thinhthanhphat.com.vn/",
+  "host": "thinhthanhphat.com.vn",
+  "tls": {
+    "host": "thinhthanhphat.com.vn",
+    "port": 443,
+    "connected_ip": "45.251.115.44",
+    "verified": true,
+    "verify_error": null,
+    "verify_code": null,
+    "certificate_read": true,
+    "subject": {
+      "common_name": "ftp.thinhthanhphat.com.vn",
+      "organization": null
+    },
+    "issuer": {
+      "common_name": "YE2",
+      "organization": "Let's Encrypt"
+    },
+    "not_before": "2026-10-22T16:12:42Z",
+    "not_after": "2027-01-20T16:12:41Z",
+    "days_until_expiry": 49,
+    "expired": false,
+    "not_yet_valid": false,
+    "san": [
+      "ftp.thinhthanhphat.com.vn",
+      "mail.thinhthanhphat.com.vn",
+      "pop.thinhthanhphat.com.vn",
+      "smtp.thinhthanhphat.com.vn",
+      "thinhthanhphat.com.vn",
+      "www.thinhthanhphat.com.vn"
+    ],
+    "san_count": 6,
+    "covers_host": true,
+    "sibling_host": "www.thinhthanhphat.com.vn",
+    "covers_sibling": true,
+    "protocol": "TLSv1.2",
+    "cipher": "ECDHE-ECDSA-AES128-GCM-SHA256",
+    "cipher_bits": 128
+  },
+  "headers": {
+    "url": "https://thinhthanhphat.com.vn/",
+    "status": 200,
+    "https": true,
+    "hsts": {
+      "present": false,
+      "value": null,
+      "max_age": null,
+      "include_subdomains": false,
+      "preload": false,
+      "meets_preload_requirements": false,
+      "preload_gaps": [
+        "No Strict-Transport-Security header."
+      ],
+      "preload_scope_note": "Covers the header directives, the certificate and the same-host HTTP redirect when those sections ran. Not checked: that every subdomain serves HTTPS, and that this host is the registrable domain the preload list requires.",
+      "issues": [
+        "Strict-Transport-Security was not sent."
+      ]
+    },
+    "csp": {
+      "present": false,
+      "report_only": false,
+      "policies": 0,
+      "issues": [
+        "Content-Security-Policy was not sent."
+      ]
+    },
+    "x_content_type_options": {
+      "present": false,
+      "value": null,
+      "ok": false
+    },
+    "framing": {
+      "x_frame_options": null,
+      "frame_ancestors": false,
+      "ok": false
+    },
+    "referrer_policy": {
+      "present": false,
+      "value": null,
+      "ok": false
+    },
+    "permissions_policy": {
+      "present": false,
+      "feature_policy_present": false
+    },
+    "cookies": [
+      {
+        "name": "PHPSESSID",
+        "secure": false,
+        "http_only": false,
+        "same_site": null,
+        "issues": [
+          "Missing Secure on an HTTPS site.",
+          "Missing HttpOnly; fine only if scripts must read this cookie.",
+          "No SameSite attribute; browsers default to Lax."
+        ]
+      }
+    ]
+  },
+  "redirects": {
+    "http_to_https": {
+      "checked_url": "http://thinhthanhphat.com.vn/",
+      "redirects_to_https": true,
+      "one_hop": true,
+      "first_hop_status": 301,
+      "first_hop_target": "https://thinhthanhphat.com.vn/",
+      "first_hop_same_host": true,
+      "permanent": true,
+      "hops": 1,
+      "final_url": "https://thinhthanhphat.com.vn/",
+      "error": null
+    },
+    "www": {
+      "host": "thinhthanhphat.com.vn",
+      "sibling_host": "www.thinhthanhphat.com.vn",
+      "host_final_url": "https://thinhthanhphat.com.vn/",
+      "sibling_final_url": "https://thinhthanhphat.com.vn/",
+      "sibling_resolves": true,
+      "sibling_tls_error": false,
+      "same_final_url": true,
+      "error": null
+    }
+  },
+  "findings": [
+    {
+      "id": "hsts-missing",
+      "severity": "Medium",
+      "message": "The HTTPS response does not send a Strict-Transport-Security header.",
+      "evidence": {}
+    },
+    {
+      "id": "csp-missing",
+      "severity": "Low",
+      "message": "No Content-Security-Policy header is sent.",
+      "evidence": {}
+    },
+    {
+      "id": "nosniff-missing",
+      "severity": "Low",
+      "message": "X-Content-Type-Options is not set to nosniff.",
+      "evidence": {
+        "value": null
+      }
+    },
+    {
+      "id": "clickjacking-protection-missing",
+      "severity": "Low",
+      "message": "The effective response headers do not restrict framing to specific origins.",
+      "evidence": {
+        "x_frame_options": null
+      }
+    },
+    {
+      "id": "cookie-missing-secure",
+      "severity": "Low",
+      "message": "One or more cookies are set without the Secure flag.",
+      "evidence": {
+        "cookies": [
+          "PHPSESSID"
+        ]
+      }
+    },
+    {
+      "id": "referrer-policy-missing",
+      "severity": "Info",
+      "message": "No Referrer-Policy header is sent, so the browser default applies.",
+      "evidence": {}
+    },
+    {
+      "id": "permissions-policy-missing",
+      "severity": "Info",
+      "message": "No Permissions-Policy header is sent.",
+      "evidence": {}
+    },
+    {
+      "id": "cookie-missing-httponly",
+      "severity": "Info",
+      "message": "One or more cookies are readable by scripts because HttpOnly is not set.",
+      "evidence": {
+        "cookies": [
+          "PHPSESSID"
+        ]
+      }
+    },
+    {
+      "id": "cookie-missing-samesite",
+      "severity": "Info",
+      "message": "One or more cookies set no SameSite attribute.",
+      "evidence": {
+        "cookies": [
+          "PHPSESSID"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 1,
+    "Low": 4,
+    "Info": 4,
+    "total": 9
+  }
+}
