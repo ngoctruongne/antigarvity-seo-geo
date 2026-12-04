@@ -1,0 +1,2731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-J61vvaF7rmIbT92heCvhnUmlftOH7FNTBReZsOwc7D0='; img-src data:;">
+<title>mecivietnam.com - SEO Audit Report</title>
+<style>
+  :root {
+    --bg-canvas: #f4f2ec;
+    --bg-surface: #ffffff;
+    --bg-subtle: #faf9f7;
+    --bg-header-row: #f7f6f3;
+    --bg-stripe: #fdfcfa;
+    --text-main: #1e293b;
+    --text-strong: #0f172a;
+    --text-body: #334155;
+    --text-muted: #6b7280;
+    --border-warm: #d6d3cc;
+    --border-light: #e5e7eb;
+    --brand-navy: #1e3a5f;
+    --brand-gold: #b8860b;
+    --brand-green: #2d6a4f;
+    --brand-amber: #d4740e;
+    --brand-red: #c53030;
+    --bg-highlight: #fef3c7;
+    --bg-critical: #fef2f2;
+    --bg-success: #f0fdf4;
+    --bg-high: #fdf8ef;
+    --bg-medium: #f0f4f8;
+    --code-bg: #1e293b;
+    --code-fg: #e2e8f0;
+  }
+
+  @page {
+    size: A4;
+    margin: 22mm 18mm 25mm 18mm;
+    @bottom-center {
+      content: "Page " counter(page) " of " counter(pages);
+      font-size: 9pt;
+      color: #6b7280;
+      font-family: 'DejaVu Serif', 'Times New Roman', Georgia, serif;
+    }
+    @bottom-left {
+      content: "Confidential";
+      font-size: 7.5pt;
+      color: #6b7280;
+      font-family: 'DejaVu Serif', 'Times New Roman', Georgia, serif;
+    }
+    @bottom-right {
+      content: "mecivietnam.com SEO Audit Report";
+      font-size: 8pt;
+      color: #6b7280;
+      font-family: 'DejaVu Serif', 'Times New Roman', Georgia, serif;
+    }
+  }
+
+  @page cover {
+    margin: 0;
+    @bottom-left { content: none; }
+    @bottom-center { content: none; }
+    @bottom-right { content: none; }
+  }
+
+  @page :first {
+    margin: 0;
+    @bottom-left { content: none; }
+    @bottom-center { content: none; }
+    @bottom-right { content: none; }
+  }
+
+  @page toc {
+    @bottom-center {
+      content: counter(page);
+      font-size: 9pt;
+      color: #6b7280;
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Times New Roman', 'DejaVu Serif', Georgia, serif;
+    font-size: 10pt;
+    line-height: 1.55;
+    color: var(--text-main);
+    background: var(--bg-surface);
+  }
+
+  /* --- Title Page (Clean Editorial Executive Cover) --- */
+  .title-page {
+    background: #ffffff;
+    color: #1a1a2e;
+    text-align: left;
+    position: relative;
+    padding: 0;
+    border-top: 5mm solid #1e3a5f;
+  }
+
+  .cover-gold-rule {
+    height: 1.2mm;
+    background: #b8860b;
+    width: 100%;
+  }
+
+  .cover-inner {
+    padding: 13mm 18mm 10mm 18mm;
+  }
+
+  .cover-meta-row {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin-bottom: 5mm;
+  }
+
+  .cover-meta-left {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: left;
+  }
+
+  .cover-meta-right {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: right;
+    font-size: 8.5pt;
+    color: #6b7280;
+  }
+
+  .title-page .badge {
+    display: inline-block;
+    background: #faf9f7;
+    border: 1px solid #d6d3cc;
+    border-radius: 14px;
+    padding: 3px 12px;
+    font-size: 8pt;
+    font-weight: bold;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #1e3a5f;
+  }
+
+  .title-page h1 {
+    font-size: 26pt;
+    font-weight: bold;
+    margin-bottom: 2.5mm;
+    letter-spacing: -0.4px;
+    line-height: 1.15;
+    color: #1a1a2e;
+    overflow-wrap: anywhere;
+  }
+
+  .title-page .subtitle {
+    font-size: 12pt;
+    color: #4a5568;
+    margin-bottom: 3mm;
+    font-weight: 400;
+  }
+
+  .title-page .prepared-by {
+    font-size: 9.5pt;
+    color: #4a5568;
+    margin-bottom: 3.5mm;
+  }
+
+  .cover-url-row {
+    margin-bottom: 4mm;
+  }
+
+  .title-page .url {
+    display: inline-block;
+    font-size: 9.5pt;
+    color: #1e3a5f;
+    padding: 1.5mm 4mm;
+    border: 1px solid #d6d3cc;
+    border-radius: 5px;
+    background: #faf9f7;
+    overflow-wrap: anywhere;
+    margin-right: 2.5mm;
+    vertical-align: middle;
+  }
+
+  .cover-type-tag {
+    display: inline-block;
+    font-size: 8pt;
+    font-weight: bold;
+    color: #4a5568;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    padding: 1.2mm 3mm;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+  }
+
+  .cover-hero {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin: 4mm 0;
+    padding: 4mm 0;
+    border-top: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .cover-hero-left {
+    display: table-cell;
+    width: 38%;
+    vertical-align: middle;
+    text-align: center;
+    padding-right: 3mm;
+  }
+
+  .cover-hero-right {
+    display: table-cell;
+    width: 62%;
+    vertical-align: middle;
+    padding-left: 3mm;
+  }
+
+  .cover-ring-label {
+    font-size: 8.5pt;
+    color: #4a5568;
+    margin-top: 1.5mm;
+    font-weight: bold;
+  }
+
+  .cover-status-pill {
+    display: inline-block;
+    margin-top: 1.5mm;
+    padding: 1mm 3.5mm;
+    border-radius: 12px;
+    font-size: 8pt;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+  }
+
+  .cover-fallback-panel {
+    background: #faf9f7;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 3.5mm 4.5mm;
+    text-align: left;
+  }
+
+  .cover-fallback-title {
+    font-size: 8pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #1e3a5f;
+    margin-bottom: 2.5mm;
+  }
+
+  .cover-mini-row {
+    margin-bottom: 2mm;
+    font-size: 8.5pt;
+    color: #334155;
+  }
+
+  .cover-mini-track {
+    background: #e2e8f0;
+    border-radius: 3px;
+    height: 6px;
+    width: 100%;
+    margin-top: 1mm;
+    overflow: hidden;
+  }
+
+  .cover-mini-fill {
+    height: 6px;
+    border-radius: 3px;
+  }
+
+  .cover-kpi-strip {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin: 4mm 0;
+  }
+
+  .cover-kpi-cell {
+    display: table-cell;
+    vertical-align: top;
+    padding: 0 1.5mm;
+  }
+
+  .cover-kpi-cell:first-child {
+    padding-left: 0;
+  }
+
+  .cover-kpi-cell:last-child {
+    padding-right: 0;
+  }
+
+  .cover-kpi-card {
+    background: #faf9f7;
+    border: 1px solid #e2e8f0;
+    border-top: 2.5px solid #1e3a5f;
+    border-radius: 5px;
+    padding: 2.5mm 2mm;
+    text-align: center;
+  }
+
+  .cover-kpi-val {
+    font-family: 'DejaVu Sans Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 13pt;
+    font-weight: bold;
+    color: #1a1a2e;
+    line-height: 1.2;
+  }
+
+  .cover-kpi-lbl {
+    font-size: 7pt;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-top: 1mm;
+  }
+
+  .cover-takeaway {
+    background: #faf9f7;
+    border: 1px solid #e2e8f0;
+    border-left: 3.5px solid #1e3a5f;
+    border-radius: 4px;
+    padding: 3.5mm 5mm;
+    margin-top: 4mm;
+    text-align: left;
+  }
+
+  .cover-takeaway-title {
+    font-size: 8pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #1e3a5f;
+    margin-bottom: 1.5mm;
+  }
+
+  .cover-verdict {
+    font-size: 9pt;
+    line-height: 1.42;
+    color: #334155;
+    margin-bottom: 2mm;
+  }
+
+  .cover-priority-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .cover-priority-list li {
+    font-size: 8.5pt;
+    line-height: 1.38;
+    color: #1e293b;
+    margin-bottom: 1.2mm;
+  }
+
+  .cover-priority-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    margin-right: 5px;
+    vertical-align: middle;
+  }
+
+  .cover-priority-sev {
+    display: inline-block;
+    font-size: 7pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 0.5px 5px;
+    border-radius: 3px;
+    color: #ffffff;
+    margin-right: 5px;
+    vertical-align: middle;
+  }
+
+  .cover-footer {
+    display: table;
+    width: 100%;
+    margin-top: 5mm;
+    padding-top: 3mm;
+    border-top: 1px solid #d6d3cc;
+    font-size: 8pt;
+    color: #6b7280;
+  }
+
+  .cover-footer-left {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: left;
+  }
+
+  .cover-footer-right {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: right;
+  }
+
+  /* --- Table of Contents --- */
+  .toc-page {
+    page: toc;
+    page-break-before: always;
+  }
+
+  .toc-page h2 {
+    font-size: 18pt;
+    color: var(--brand-navy);
+    margin-bottom: 8mm;
+    padding-bottom: 3mm;
+    border-bottom: 2px solid var(--brand-navy);
+    page-break-after: avoid;
+  }
+
+  .toc-list {
+    list-style: none;
+    padding: 0;
+  }
+
+  .toc-list li {
+    padding: 1.3mm 0;
+    border-bottom: 1px solid var(--border-light);
+    overflow: hidden;
+  }
+
+  .toc-list li.toc-section {
+    font-weight: bold;
+    font-size: 10.5pt;
+    padding-top: 2.8mm;
+    color: var(--text-strong);
+  }
+
+  .toc-list li.toc-sub {
+    padding-left: 8mm;
+    font-size: 9.5pt;
+    color: var(--text-body);
+  }
+
+  .toc-list a.toc-link {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .toc-list a.toc-link:hover {
+    text-decoration: underline;
+  }
+
+  .toc-score {
+    display: inline-block;
+    float: right;
+    padding: 1px 8px;
+    border-radius: 10px;
+    font-size: 9pt;
+    font-weight: bold;
+    color: white;
+    margin-left: 3mm;
+  }
+
+  .score-good { background: #2d6a4f; }
+  .score-warn { background: #d4740e; }
+  .score-bad { background: #c53030; }
+
+  /* --- Section Styles --- */
+  div.section {
+    page-break-before: always;
+  }
+
+  div.section.section-trailing {
+    page-break-before: auto;
+  }
+
+  .section-header {
+    background: var(--bg-subtle);
+    border-left: 4px solid var(--brand-navy);
+    padding: 4mm 5.5mm;
+    margin-bottom: 4.5mm;
+    page-break-after: avoid;
+  }
+
+  .section-header-row {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+  }
+
+  .section-header-title {
+    display: table-cell;
+    vertical-align: middle;
+  }
+
+  .section-header h2 {
+    font-size: 16pt;
+    color: var(--text-strong);
+    margin-bottom: 0;
+  }
+
+  .section-header .section-score {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: right;
+    width: 30mm;
+    font-size: 12pt;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+
+  h3 {
+    font-size: 12pt;
+    color: var(--brand-navy);
+    margin-top: 6mm;
+    margin-bottom: 3mm;
+    padding-bottom: 1.5mm;
+    border-bottom: 1px solid var(--border-warm);
+    page-break-after: avoid;
+  }
+
+  h4 {
+    font-size: 10.5pt;
+    color: var(--text-body);
+    margin-top: 4mm;
+    margin-bottom: 2mm;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 3mm;
+    color: var(--text-body);
+    orphans: 2;
+    widows: 2;
+  }
+
+  .highlight {
+    background: var(--bg-highlight);
+    border-left: 3px solid var(--brand-amber);
+    padding: 2.5mm 4mm;
+    margin: 3mm 0;
+    font-size: 9.5pt;
+    color: var(--text-main);
+  }
+
+  .critical-box {
+    background: var(--bg-critical);
+    border-left: 3px solid var(--brand-red);
+    padding: 2.5mm 4mm;
+    margin: 3mm 0;
+    font-size: 9.5pt;
+    color: var(--text-main);
+  }
+
+  .success-box {
+    background: var(--bg-success);
+    border-left: 3px solid var(--brand-green);
+    padding: 2.5mm 4mm;
+    margin: 3mm 0;
+    font-size: 9.5pt;
+    color: var(--text-main);
+  }
+
+  .highlight ul,
+  .highlight ol,
+  .critical-box ul,
+  .critical-box ol,
+  .success-box ul,
+  .success-box ol {
+    margin-bottom: 0;
+  }
+
+  .highlight li:last-child,
+  .critical-box li:last-child,
+  .success-box li:last-child {
+    margin-bottom: 0;
+  }
+
+  /* --- Tables --- */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 4mm 0 6mm 0;
+    font-size: 9pt;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  td,
+  th {
+    orphans: 3;
+    widows: 3;
+  }
+
+  thead th {
+    background: var(--bg-header-row);
+    color: var(--text-strong);
+    font-weight: bold;
+    padding: 3mm 3.5mm;
+    text-align: left;
+    border-bottom: 2px solid var(--border-warm);
+    font-size: 8.5pt;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  tbody td {
+    padding: 2.5mm 3mm;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+    overflow-wrap: break-word;
+  }
+
+  tbody tr:nth-child(even) {
+    background: var(--bg-stripe);
+  }
+
+  table.compact-table {
+    margin: 2.5mm 0 4mm 0;
+    font-size: 8.75pt;
+  }
+
+  table.compact-table thead th {
+    padding: 2.2mm 3mm;
+  }
+
+  table.compact-table tbody td {
+    padding: 1.8mm 3mm;
+  }
+
+  #sec-1 h3 {
+    margin-top: 4mm;
+    margin-bottom: 2.2mm;
+  }
+
+  #sec-1 .svg-chart-wrap {
+    padding: 2mm 3mm;
+    margin: 2mm 0;
+  }
+
+  .wb-validation-banner {
+    max-width: 960px;
+    margin: 12px auto 0 auto;
+    padding: 10px 16px;
+    border-radius: 6px;
+    background: var(--bg-highlight);
+    border: 1px solid var(--brand-amber);
+    border-left: 4px solid var(--brand-amber);
+    color: var(--text-main);
+    font-size: 13px;
+  }
+
+  .num {
+    font-family: 'DejaVu Sans Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .status-pass {
+    color: var(--brand-green);
+    font-weight: bold;
+  }
+
+  .status-fail {
+    color: var(--brand-red);
+    font-weight: bold;
+  }
+
+  .status-warn {
+    color: var(--brand-amber);
+    font-weight: bold;
+  }
+
+  .status-partial {
+    color: #4a5568;
+    font-weight: bold;
+  }
+
+  /* --- Charts --- */
+  .chart-container {
+    text-align: center;
+    margin: 4mm 0;
+  }
+
+  .chart-container img,
+  .chart-container svg {
+    max-width: 100%;
+    max-height: 120mm;
+    height: auto;
+  }
+
+  .svg-chart-wrap {
+    background: #ffffff;
+    color: #1e293b;
+    border: 1px solid var(--border-warm);
+    border-radius: 6px;
+    padding: 2.5mm 3.5mm;
+    margin: 3mm 0;
+  }
+
+  .svg-chart-wrap .quadrant-legend {
+    color: #334155;
+  }
+
+  .svg-chart-wrap .chart-caption {
+    color: #4b5563;
+  }
+
+  .svg-chart-wrap .quadrant-tag {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+    color: #475569;
+  }
+
+  .chart-caption {
+    font-size: 8.5pt;
+    color: var(--text-muted);
+    font-style: italic;
+    margin-top: 2mm;
+    text-align: center;
+  }
+
+  .chart-half {
+    display: inline-block;
+    width: 48%;
+    vertical-align: top;
+    text-align: center;
+    margin: 2mm 0;
+  }
+
+  .chart-half img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* --- Multi-column layouts --- */
+  .two-col {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin: 3mm 0;
+  }
+
+  .two-col .col {
+    display: table-cell;
+    vertical-align: top;
+    padding: 0 2mm;
+  }
+
+  .four-col {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin: 3mm 0;
+  }
+
+  .four-col .col {
+    display: table-cell;
+    vertical-align: top;
+    padding: 0 1.5mm;
+  }
+
+  /* --- Metric Cards --- */
+  .metric-card {
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-warm);
+    border-radius: 6px;
+    padding: 2.5mm 3mm;
+    text-align: center;
+    margin: 2mm 0;
+  }
+
+  .metric-card .value {
+    font-size: 14pt;
+    font-weight: bold;
+    line-height: 1.2;
+  }
+
+  .metric-card .label {
+    font-size: 7.5pt;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 1mm;
+  }
+
+  /* --- Action Plan & Findings --- */
+  .action-item {
+    background: var(--bg-subtle);
+    border-radius: 4px;
+    padding: 3mm 4mm;
+    margin: 3mm 0;
+    border-left: 3px solid #cbd5e1;
+  }
+
+  .action-item.critical {
+    border-left-color: #c53030;
+    background: var(--bg-critical);
+  }
+
+  .action-item.high {
+    border-left-color: #d4740e;
+    background: var(--bg-high);
+  }
+
+  .action-item.medium {
+    border-left-color: var(--brand-navy);
+    background: var(--bg-medium);
+  }
+
+  .action-item.low {
+    border-left-color: #2d6a4f;
+    background: var(--bg-subtle);
+  }
+
+  .action-item h4 {
+    margin-top: 0;
+    margin-bottom: 1.5mm;
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .action-item .effort,
+  .roadmap-phase .effort {
+    font-size: 8.5pt;
+    color: var(--text-muted);
+    float: right;
+  }
+
+  .priority-tag {
+    display: inline-block;
+    padding: 0.5mm 3mm;
+    border-radius: 3px;
+    font-size: 8pt;
+    font-weight: bold;
+    color: white;
+    margin-right: 2mm;
+    vertical-align: middle;
+  }
+
+  .priority-critical { background: #c53030; }
+  .priority-high { background: #d4740e; }
+  .priority-medium { background: var(--brand-navy); color: #ffffff; }
+  .priority-low { background: #2d6a4f; }
+
+  /* --- Fix Kit & Code Blocks --- */
+  .fix-card {
+    border: 1px solid var(--border-warm);
+    border-radius: 6px;
+    background: var(--bg-subtle);
+    padding: 3mm 4mm;
+    margin: 4mm 0;
+  }
+
+  .fix-card-header {
+    display: table;
+    width: 100%;
+    margin-bottom: 2mm;
+  }
+
+  .fix-card-title {
+    display: table-cell;
+    vertical-align: middle;
+    font-weight: bold;
+    color: var(--text-strong);
+  }
+
+  .fix-card-actions {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .fix-meta {
+    font-size: 8.5pt;
+    color: var(--text-muted);
+    margin-bottom: 2mm;
+  }
+
+  .code-block {
+    background: var(--code-bg);
+    color: var(--code-fg);
+    padding: 3mm 4mm;
+    border-radius: 4px;
+    font-family: 'DejaVu Sans Mono', ui-monospace, monospace;
+    font-size: 8pt;
+    line-height: 1.6;
+    margin: 3mm 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  /* --- Divider --- */
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border-warm);
+    margin: 5mm 0;
+  }
+
+  /* --- Roadmap --- */
+  .roadmap-phase {
+    background: var(--bg-subtle);
+    border-radius: 6px;
+    padding: 4mm 5mm;
+    margin: 4mm 0;
+    border: 1px solid var(--border-warm);
+  }
+
+  .roadmap-phase h4 {
+    margin-top: 0;
+    border-bottom: none;
+    color: var(--brand-navy);
+  }
+
+  .roadmap-phase ul {
+    margin: 2mm 0 0 5mm;
+    padding: 0;
+  }
+
+  .roadmap-phase li {
+    margin-bottom: 1.5mm;
+    font-size: 9.5pt;
+    color: var(--text-body);
+  }
+
+  /* --- Lists --- */
+  ul {
+    margin-left: 5mm;
+    margin-bottom: 3mm;
+    orphans: 2;
+    widows: 2;
+  }
+
+  ol {
+    margin-left: 6mm;
+    margin-bottom: 3mm;
+    orphans: 2;
+    widows: 2;
+  }
+
+  li {
+    margin-bottom: 1.5mm;
+  }
+
+  /* --- Quadrant Legend & Visual Proof Gallery --- */
+  .quadrant-legend {
+    list-style: none;
+    margin: 3mm 0 1mm 0;
+    padding: 0;
+    font-size: 8.5pt;
+    color: var(--text-body);
+  }
+
+  .quadrant-legend li {
+    margin-bottom: 1.2mm;
+    line-height: 1.4;
+  }
+
+  .quadrant-num {
+    display: inline-block;
+    min-width: 16px;
+    padding: 0 4px;
+    border-radius: 999px;
+    background: var(--brand-navy);
+    color: #ffffff;
+    font-size: 7.5pt;
+    font-weight: bold;
+    text-align: center;
+    margin-right: 4px;
+  }
+
+  .quadrant-tag {
+    display: inline-block;
+    padding: 0.5px 5px;
+    border-radius: 3px;
+    font-size: 7.5pt;
+    font-weight: bold;
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-warm);
+    color: var(--text-muted);
+    margin-left: 4px;
+  }
+
+  .screenshot-row {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin: 3mm 0;
+  }
+
+  .screenshot-cell {
+    display: table-cell;
+    width: 50%;
+    vertical-align: top;
+    padding: 0 2mm;
+  }
+
+  .screenshot-card {
+    border: 1px solid var(--border-warm);
+    border-radius: 6px;
+    background: var(--bg-subtle);
+    padding: 3mm;
+  }
+
+  .screenshot-card-head {
+    margin-bottom: 2mm;
+    font-size: 8.5pt;
+    color: var(--text-strong);
+    font-weight: bold;
+  }
+
+  .viewport-badge {
+    display: inline-block;
+    padding: 0.5mm 2.5mm;
+    border-radius: 3px;
+    font-size: 7.5pt;
+    font-weight: bold;
+    color: #ffffff;
+    margin-right: 2mm;
+    text-transform: uppercase;
+  }
+
+  .viewport-desktop { background: var(--brand-navy); color: #ffffff; }
+  .viewport-mobile { background: #2d6a4f; }
+  .viewport-tablet { background: #b8860b; }
+
+  .screenshot-img,
+  .screenshot-card img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 76mm;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+    border: 1px solid var(--border-light);
+    border-radius: 4px;
+    background: #ffffff;
+  }
+
+  .screenshot-caption {
+    font-size: 8.5pt;
+    color: var(--text-muted);
+    margin-top: 2mm;
+    font-style: italic;
+  }
+
+  /* --- Data freshness --- */
+  .data-freshness {
+    font-size: 8pt;
+    color: var(--text-muted);
+    font-style: italic;
+    margin-top: 4mm;
+    padding-top: 2mm;
+    border-top: 1px solid var(--border-warm);
+  }
+
+  /* --- Print Layout (WeasyPrint A4) --- */
+  @media print {
+    :root,
+    :root[data-theme="dark"],
+    [data-theme="dark"] {
+      --bg-canvas: #ffffff;
+      --bg-surface: #ffffff;
+      --bg-subtle: #faf9f7;
+      --bg-header-row: #f7f6f3;
+      --bg-stripe: #fdfcfa;
+      --text-main: #1e293b;
+      --text-strong: #0f172a;
+      --text-body: #334155;
+      --text-muted: #6b7280;
+      --border-warm: #d6d3cc;
+      --border-light: #e5e7eb;
+      --brand-navy: #1e3a5f;
+      --brand-gold: #b8860b;
+      --brand-green: #2d6a4f;
+      --brand-amber: #d4740e;
+      --brand-red: #c53030;
+      --bg-highlight: #fef3c7;
+      --bg-critical: #fef2f2;
+      --bg-success: #f0fdf4;
+      --bg-high: #fdf8ef;
+      --bg-medium: #f0f4f8;
+      --code-bg: #1e293b;
+      --code-fg: #e2e8f0;
+    }
+
+    .no-print,
+    .workbench-toolbar,
+    .wb-toolbar,
+    .remediation-check,
+    .copy-code-btn {
+      display: none !important;
+    }
+
+    .action-item.wb-hidden,
+    .finding-item.wb-hidden,
+    .category-block.wb-hidden,
+    .wb-hidden {
+      display: block !important;
+    }
+
+    .wb-empty-state,
+    .wb-empty-state.wb-hidden {
+      display: none !important;
+    }
+
+    .finding-item.is-resolved,
+    .action-check-item.is-resolved {
+      opacity: 1 !important;
+    }
+
+    body {
+      background: #ffffff;
+      color: #1e293b;
+    }
+
+    .report-shell {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .title-page {
+      page: cover;
+      width: 210mm;
+      min-height: 0;
+      height: auto;
+      padding: 0;
+    }
+
+    .toc-list a.toc-link::after {
+      content: "  " target-counter(attr(href), page);
+      float: right;
+      color: #6b7280;
+      font-weight: normal;
+      font-size: 9pt;
+      margin-left: 3mm;
+    }
+  }
+
+  /* --- Interactive Screen Workbench --- */
+  @media screen {
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg-canvas: #0f172a;
+        --bg-surface: #1e293b;
+        --bg-subtle: #162032;
+        --bg-header-row: #243247;
+        --bg-stripe: #1a2638;
+        --text-main: #e2e8f0;
+        --text-strong: #f8fafc;
+        --text-body: #cbd5e1;
+        --text-muted: #94a3b8;
+        --border-warm: #334155;
+        --border-light: #2d3b50;
+        --brand-navy: #60a5fa;
+        --brand-gold: #eab308;
+        --brand-green: #4ade80;
+        --brand-amber: #fbbf24;
+        --brand-red: #f87171;
+        --bg-highlight: #3a2d13;
+        --bg-critical: #3b1a1f;
+        --bg-success: #143225;
+        --bg-high: #382817;
+        --bg-medium: #1a2c44;
+        --code-bg: #0b1120;
+        --code-fg: #e2e8f0;
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg-canvas: #0f172a;
+      --bg-surface: #1e293b;
+      --bg-subtle: #162032;
+      --bg-header-row: #243247;
+      --bg-stripe: #1a2638;
+      --text-main: #e2e8f0;
+      --text-strong: #f8fafc;
+      --text-body: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border-warm: #334155;
+      --border-light: #2d3b50;
+      --brand-navy: #60a5fa;
+      --brand-gold: #eab308;
+      --brand-green: #4ade80;
+      --brand-amber: #fbbf24;
+      --brand-red: #f87171;
+      --bg-highlight: #3a2d13;
+      --bg-critical: #3b1a1f;
+      --bg-success: #143225;
+      --bg-high: #382817;
+      --bg-medium: #1a2c44;
+      --code-bg: #0b1120;
+      --code-fg: #e2e8f0;
+    }
+
+    body {
+      background: var(--bg-canvas);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Georgia, serif;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--brand-navy);
+    }
+
+    .wb-empty-state {
+      padding: 12px 16px;
+      border: 1px dashed var(--border-warm);
+      border-radius: 6px;
+      color: var(--text-muted);
+      background: var(--bg-subtle);
+      text-align: center;
+      margin: 12px 0;
+    }
+
+    .report-shell {
+      max-width: 960px;
+      margin: 0 auto 48px auto;
+      padding: 0 20px;
+    }
+
+    .title-page,
+    .toc-page,
+    div.section {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-warm);
+      border-radius: 10px;
+      padding: 28px 32px;
+      margin: 20px 0;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    }
+
+    .title-page {
+      background: #ffffff;
+      color: #1a1a2e;
+      padding: 0;
+      border-top: 6px solid #1e3a5f;
+      overflow: hidden;
+    }
+
+    .cover-inner {
+      padding: 28px 32px 24px 32px;
+    }
+
+    .workbench-toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-warm);
+      padding: 10px 16px;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+    }
+
+    .workbench-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .wb-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .wb-pill,
+    .wb-btn,
+    .copy-code-btn {
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border-warm);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    .wb-pill.active {
+      background: #1e3a5f;
+      color: #ffffff;
+      border-color: #1e3a5f;
+    }
+
+    .wb-btn:hover,
+    .wb-pill:hover,
+    .copy-code-btn:hover {
+      border-color: var(--brand-navy);
+    }
+
+    .wb-select,
+    .wb-search {
+      font-family: inherit;
+      font-size: 13px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border-warm);
+      background: var(--bg-surface);
+      color: var(--text-main);
+    }
+
+    .wb-progress {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--brand-navy);
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-warm);
+    }
+
+    .wb-status {
+      font-size: 12px;
+      color: var(--brand-green);
+      min-height: 16px;
+    }
+
+    .remediation-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 6px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .finding-item.is-resolved,
+    .action-check-item.is-resolved {
+      opacity: 0.62;
+    }
+
+    .finding-item.is-resolved h4,
+    .action-check-item.is-resolved .action-text {
+      text-decoration: line-through;
+    }
+
+    .wb-hidden {
+      display: none !important;
+    }
+
+    .screenshot-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .screenshot-cell {
+      display: block;
+      width: auto;
+      padding: 0;
+    }
+
+    .screenshot-cell-empty {
+      display: none;
+    }
+
+    @media (max-width: 680px) {
+      .screenshot-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+
+</style>
+</head>
+<body>
+<header class="workbench-toolbar no-print" role="region" aria-label="Report Workbench Controls" data-domain="mecivietnam-com" data-storage-key="claude-seo:mecivietnam-com:2026-12-03:f21286fd48">
+  <div class="workbench-inner">
+    <div class="wb-group" role="group" aria-label="Filter findings by severity" data-wb-findings-only>
+      <button type="button" class="wb-pill active" data-filter-severity="all">All <span class="pill-count" data-count-for="all">0</span></button>
+      <button type="button" class="wb-pill" data-filter-severity="critical">Critical <span class="pill-count" data-count-for="critical">0</span></button>
+      <button type="button" class="wb-pill" data-filter-severity="high">High <span class="pill-count" data-count-for="high">0</span></button>
+      <button type="button" class="wb-pill" data-filter-severity="medium">Medium <span class="pill-count" data-count-for="medium">0</span></button>
+      <button type="button" class="wb-pill" data-filter-severity="low">Low <span class="pill-count" data-count-for="low">0</span></button>
+    </div>
+    <div class="wb-group" data-wb-findings-only>
+      <select class="wb-select" data-filter-category aria-label="Filter by category"><option value="all">All Categories</option><option value="technical-seo">Technical SEO</option><option value="content-quality">Content Quality</option><option value="on-page-seo">On-Page SEO</option><option value="schema-structured-data">Schema / Structured Data</option><option value="performance-cwv">Performance (CWV)</option><option value="ai-search-readiness">AI Search Readiness</option><option value="images">Images</option></select>
+      <input type="search" class="wb-search" data-filter-search placeholder="Search findings..." aria-label="Search findings">
+    </div>
+    <div class="wb-group">
+      <span class="wb-progress" data-wb-progress data-wb-checks-only aria-live="polite">0 of 0 fixes checked</span>
+      <button type="button" class="wb-btn" data-action="copy-remaining" data-wb-checks-only>Copy Remaining as Markdown</button>
+      <button type="button" class="wb-btn" data-action="toggle-theme">Dark / Light</button>
+      <button type="button" class="wb-btn" data-action="print-pdf">Print / Save PDF</button>
+      <span class="wb-status" data-wb-status role="status" aria-live="polite"></span>
+    </div>
+  </div>
+</header>
+<main class="report-shell">
+
+<!-- ======================================================= TITLE PAGE === -->
+<div class="title-page">
+  <div class="cover-gold-rule"></div>
+  <div class="cover-inner">
+    <div class="cover-meta-row">
+      <div class="cover-meta-left"><span class="badge">Full SEO &amp; AI Search Audit</span></div>
+      <div class="cover-meta-right">Audited December 03, 2026 | Recheck: December 31, 2026</div>
+    </div>
+    <h1>mecivietnam.com</h1>
+    <div class="subtitle">Comprehensive SEO Audit &amp; Remediation Plan</div>
+    <div class="prepared-by">Prepared by Claude SEO</div>
+    <div class="cover-url-row"><div class="url">https://mecivietnam.com/</div> <span class="cover-type-tag">Thương mại điện tử &amp; Giải pháp công nghiệp B2B (Haravan)</span></div>
+    <div class="cover-hero">
+      <div class="cover-hero-left">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" style="width: 42mm; height: 42mm; display: block; margin: 0 auto;" role="img" aria-label="SEO Health Score: 76/100">
+    <circle cx="90" cy="90" r="72" fill="none" stroke="#e2e8f0" stroke-width="14" />
+    <circle cx="90" cy="90" r="72" fill="none" stroke="#d4740e" stroke-width="14" stroke-linecap="round" stroke-dasharray="452.39" stroke-dashoffset="108.57" transform="rotate(-90 90 90)" />
+    <text x="90" y="95" font-size="36" font-weight="bold" text-anchor="middle" fill="#1a1a2e">76</text>
+    <text x="90" y="117" font-size="13" text-anchor="middle" fill="#6b7280">/100</text>
+  </svg>
+  <div class="cover-ring-label">SEO Health Score</div>
+  <div class="cover-status-pill" style="background: #fdf8ef; color: #d4740e; border: 1px solid #d4740e;">Needs Optimization</div>
+      </div>
+      <div class="cover-hero-right">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 225" style="width: 100%; max-width: 112mm; max-height: 58mm; height: auto; display: block; margin: 0 auto;" role="img" aria-label="Category Score Radar Chart">
+    <polygon points="210.0,96.0 222.5,102.0 225.6,115.6 216.9,126.4 203.1,126.4 194.4,115.6 197.5,102.0" fill="none" stroke="#e2e8f0" stroke-width="1" />
+    <text x="216.9" y="100.1" font-size="7" text-anchor="middle" fill="#94a3b8">25</text>
+    <polygon points="210.0,80.0 235.0,92.0 241.2,119.1 223.9,140.8 196.1,140.8 178.8,119.1 185.0,92.0" fill="none" stroke="#e2e8f0" stroke-width="1" />
+    <text x="223.9" y="85.7" font-size="7" text-anchor="middle" fill="#94a3b8">50</text>
+    <polygon points="210.0,64.0 247.5,82.1 256.8,122.7 230.8,155.2 189.2,155.2 163.2,122.7 172.5,82.1" fill="none" stroke="#e2e8f0" stroke-width="1" />
+    <text x="230.8" y="71.3" font-size="7" text-anchor="middle" fill="#94a3b8">75</text>
+    <polygon points="210.0,48.0 260.0,72.1 272.4,126.2 237.8,169.7 182.2,169.7 147.6,126.2 160.0,72.1" fill="none" stroke="#cbd5e1" stroke-width="1" />
+    <text x="237.8" y="56.8" font-size="7" text-anchor="middle" fill="#94a3b8">100</text>
+    <line x1="210.0" y1="112.0" x2="210.0" y2="48.0" stroke="#e2e8f0" stroke-width="1" />
+    <line x1="210.0" y1="112.0" x2="260.0" y2="72.1" stroke="#e2e8f0" stroke-width="1" />
+    <line x1="210.0" y1="112.0" x2="272.4" y2="126.2" stroke="#e2e8f0" stroke-width="1" />
+    <line x1="210.0" y1="112.0" x2="237.8" y2="169.7" stroke="#e2e8f0" stroke-width="1" />
+    <line x1="210.0" y1="112.0" x2="182.2" y2="169.7" stroke="#e2e8f0" stroke-width="1" />
+    <line x1="210.0" y1="112.0" x2="147.6" y2="126.2" stroke="#e2e8f0" stroke-width="1" />
+    <line x1="210.0" y1="112.0" x2="160.0" y2="72.1" stroke="#e2e8f0" stroke-width="1" />
+    <polygon points="210.0,55.7 247.0,82.5 258.7,123.1 235.5,165.0 193.3,146.6 170.1,121.1 186.0,92.8" fill="#1e3a5f" fill-opacity="0.18" stroke="#1e3a5f" stroke-width="2.2" />
+    <circle cx="210.0" cy="55.7" r="4" fill="#2d6a4f" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="247.0" cy="82.5" r="4" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="258.7" cy="123.1" r="4" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="235.5" cy="165.0" r="4" fill="#2d6a4f" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="193.3" cy="146.6" r="4" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="170.1" cy="121.1" r="4" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="186.0" cy="92.8" r="4" fill="#c53030" stroke="#ffffff" stroke-width="1.5" />
+    <text x="210.0" y="28.0" font-size="9.5" text-anchor="middle" fill="#1e293b">Technical <tspan font-weight="bold" fill="#2d6a4f">(88)</tspan></text>
+    <text x="274.5" y="65.1" font-size="9.5" text-anchor="start" fill="#1e293b">Content <tspan font-weight="bold" fill="#d4740e">(74)</tspan></text>
+    <text x="290.0" y="132.8" font-size="9.5" text-anchor="start" fill="#1e293b">On-Page <tspan font-weight="bold" fill="#d4740e">(78)</tspan></text>
+    <text x="246.7" y="187.1" font-size="9.5" text-anchor="start" fill="#1e293b">Schema <tspan font-weight="bold" fill="#2d6a4f">(92)</tspan></text>
+    <text x="173.3" y="187.1" font-size="9.5" text-anchor="end" fill="#1e293b">CWV <tspan font-weight="bold" fill="#d4740e">(60)</tspan></text>
+    <text x="130.0" y="132.8" font-size="9.5" text-anchor="end" fill="#1e293b">AI Search <tspan font-weight="bold" fill="#d4740e">(64)</tspan></text>
+    <text x="145.5" y="65.1" font-size="9.5" text-anchor="end" fill="#1e293b">Images <tspan font-weight="bold" fill="#c53030">(48)</tspan></text>
+  </svg>
+      </div>
+    </div>
+  <div class="cover-kpi-strip">
+    <div class="cover-kpi-cell"><div class="cover-kpi-card"><div class="cover-kpi-val" style="color: #1e3a5f;">100</div><div class="cover-kpi-lbl">Pages Crawled</div></div></div>
+    <div class="cover-kpi-cell"><div class="cover-kpi-card"><div class="cover-kpi-val" style="color: #d4740e;">0C / 5H</div><div class="cover-kpi-lbl">High / Critical</div></div></div>
+    <div class="cover-kpi-cell"><div class="cover-kpi-card"><div class="cover-kpi-val" style="color: #1e3a5f;">15</div><div class="cover-kpi-lbl">Keyword Targets</div></div></div>
+    <div class="cover-kpi-cell"><div class="cover-kpi-card"><div class="cover-kpi-val" style="color: #2d6a4f;">5</div><div class="cover-kpi-lbl">Fix Kit Files</div></div></div>
+  </div>
+  <div class="cover-takeaway">
+    <div class="cover-takeaway-title">Executive Takeaway</div>
+    <ul class="cover-priority-list">
+      <li><span class="cover-priority-dot" style="background: #1e3a5f;"></span>ĐÃ SỬA (v=1886): Title trang chủ chuẩn 46 ký tự (&#x27;MECI Việt Nam - Chúng tôi là &quot;Ô Sin&quot;...</li>
+      <li><span class="cover-priority-dot" style="background: #1e3a5f;"></span>&lt;h1&gt; trang chủ vẫn đang là &#x27;SẢN PHẨM&#x27; (chung chung, thiếu từ khóa sản phẩm chính)</li>
+      <li><span class="cover-priority-dot" style="background: #1e3a5f;"></span>1.256 / 3.666 ảnh (34,3%) toàn site thiếu thẻ alt; 35/56 ảnh trang chủ thiếu thuộc...</li>
+    </ul>
+  </div>
+    <div class="cover-footer">
+      <div class="cover-footer-left">Prepared by Claude SEO | mecivietnam.com | December 03, 2026 | Full Audit</div>
+      <div class="cover-footer-right"></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ======================================================= TABLE OF CONTENTS === -->
+<div class="toc-page">
+  <h2>Table of Contents</h2>
+  <ul class="toc-list">
+    <li class="toc-section"><a class="toc-link" href="#sec-1">1. Executive Summary</a></li>
+    <li class="toc-sub"><span>Key Metrics, Critical Issues &amp; Quick Wins</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-2">2. Audit Categories</a></li>
+    <li class="toc-sub"><span>What Works</span></li>
+    <li class="toc-sub"><span>Findings by Severity</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-3">3. Keyword Opportunities</a></li>
+    <li class="toc-sub"><span>Clustered Keyword Priorities</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-4">4. People Also Ask &amp; Question Queries</a></li>
+    <li class="toc-sub"><span>Question Coverage Matrix</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-5">5. Competitive Snapshot &amp; Content Gaps</a></li>
+    <li class="toc-sub"><span>Competitor Comparison Snapshot</span></li>
+    <li class="toc-sub"><span>Content Gap Matrix</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-6">6. AI Search, Visibility &amp; Entity Integrity</a></li>
+    <li class="toc-sub"><span>AI Search &amp; Agentic Readiness</span></li>
+    <li class="toc-sub"><span>Search &amp; Entity Grounding Check (WebSearch Proxy)</span></li>
+    <li class="toc-sub"><span>Off-Site Entity &amp; Fact Consistency</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-7">7. Supplementary Findings</a></li>
+    <li class="toc-sub"><span>Backlinks &amp; Authority</span></li>
+    <li class="toc-sub"><span>Search Experience Optimization (SXO)</span></li>
+    <li class="toc-sub"><span>Visual Mobile</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-8">8. Ready-to-Paste Fix Kit</a></li>
+    <li class="toc-sub"><span>Implementation Snippets</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-9">9. Action Plan</a></li>
+    <li class="toc-sub"><span>Phased Roadmap</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-10">10. 30-Day Recheck Schedule</a></li>
+    <li class="toc-sub"><span>Verification Milestones</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-11">11. Scope, Sources &amp; Data Limitations</a></li>
+  </ul>
+</div>
+
+
+<!-- ======================================================= 1. EXECUTIVE SUMMARY === -->
+<div class="section" id="sec-1">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>1. Executive Summary</h2></div>
+    </div>
+  </div>
+
+  <p>This report presents a comprehensive SEO audit of <strong>mecivietnam.com</strong> for a <strong>Thương mại điện tử &amp; Giải pháp công nghiệp B2B (Haravan)</strong> site, generated on December 03, 2026. Findings combine technical, content, schema, performance, visual, and search-readiness evidence as available.</p>
+
+  <div class="two-col">
+    <div class="col">
+      <div class="metric-card">
+        <div class="value" style="color: #d4740e;">76/100</div>
+        <div class="label">SEO Health Score</div>
+      </div>
+
+    </div>
+  </div>
+
+  <h3>1.1 Category Score Breakdown</h3>
+<div class="svg-chart-wrap">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 218" width="100%" role="img" aria-label="Category Score Breakdown">
+    <text x="12" y="13" font-size="11" font-weight="bold" fill="#1e3a5f">Category</text>
+    <text x="220" y="13" font-size="11" font-weight="bold" fill="#1e3a5f">Score (0-100)</text>
+    <text x="602" y="13" font-size="11" font-weight="bold" fill="#1e3a5f">Result</text>
+    <line x1="516.0" y1="18" x2="516.0" y2="200" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3" />
+    <text x="516.0" y="214" font-size="9" text-anchor="middle" fill="#6b7280">Target (80)</text>
+    <text x="12" y="32" font-size="10.5" fill="#1e293b">Technical SEO (22%)</text>
+    <rect x="220" y="22" width="370" height="13" rx="3.5" fill="#e2e8f0" />
+    <rect x="220" y="22" width="325.6" height="13" rx="3.5" fill="#2d6a4f" />
+    <text x="602" y="32" font-size="10.5" font-weight="bold" fill="#2d6a4f">88/100</text>
+    <text x="12" y="58" font-size="10.5" fill="#1e293b">Content Quality (23%)</text>
+    <rect x="220" y="48" width="370" height="13" rx="3.5" fill="#e2e8f0" />
+    <rect x="220" y="48" width="273.8" height="13" rx="3.5" fill="#d4740e" />
+    <text x="602" y="58" font-size="10.5" font-weight="bold" fill="#d4740e">74/100</text>
+    <text x="12" y="84" font-size="10.5" fill="#1e293b">On-Page SEO (20%)</text>
+    <rect x="220" y="74" width="370" height="13" rx="3.5" fill="#e2e8f0" />
+    <rect x="220" y="74" width="288.6" height="13" rx="3.5" fill="#d4740e" />
+    <text x="602" y="84" font-size="10.5" font-weight="bold" fill="#d4740e">78/100</text>
+    <text x="12" y="110" font-size="10.5" fill="#1e293b">Schema / Structured Data (10%)</text>
+    <rect x="220" y="100" width="370" height="13" rx="3.5" fill="#e2e8f0" />
+    <rect x="220" y="100" width="340.4" height="13" rx="3.5" fill="#2d6a4f" />
+    <text x="602" y="110" font-size="10.5" font-weight="bold" fill="#2d6a4f">92/100</text>
+    <text x="12" y="136" font-size="10.5" fill="#1e293b">Performance (CWV) (10%)</text>
+    <rect x="220" y="126" width="370" height="13" rx="3.5" fill="#e2e8f0" />
+    <rect x="220" y="126" width="222.0" height="13" rx="3.5" fill="#d4740e" />
+    <text x="602" y="136" font-size="10.5" font-weight="bold" fill="#d4740e">60/100</text>
+    <text x="12" y="162" font-size="10.5" fill="#1e293b">AI Search Readiness (10%)</text>
+    <rect x="220" y="152" width="370" height="13" rx="3.5" fill="#e2e8f0" />
+    <rect x="220" y="152" width="236.8" height="13" rx="3.5" fill="#d4740e" />
+    <text x="602" y="162" font-size="10.5" font-weight="bold" fill="#d4740e">64/100</text>
+    <text x="12" y="188" font-size="10.5" fill="#1e293b">Images (5%)</text>
+    <rect x="220" y="178" width="370" height="13" rx="3.5" fill="#e2e8f0" />
+    <rect x="220" y="178" width="177.6" height="13" rx="3.5" fill="#c53030" />
+    <text x="602" y="188" font-size="10.5" font-weight="bold" fill="#c53030">48/100</text>
+  </svg>
+  <div class="chart-caption">Category Score Breakdown (inline vector chart; dashed line marks the 80/100 target).</div>
+</div>
+  <table class="compact-table">
+    <thead>
+      <tr><th>Category</th><th class="num">Score</th><th class="num">Weight</th><th class="num">Weighted Pts</th><th>Status</th><th class="num">Findings</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Technical SEO</td><td class="num status-pass">88/100</td><td class="num">22%</td><td class="num">19.4</td><td class="status-pass">Good</td><td class="num">2</td></tr>
+      <tr><td>Content Quality</td><td class="num status-warn">74/100</td><td class="num">23%</td><td class="num">17.0</td><td class="status-warn">Needs Work</td><td class="num">3</td></tr>
+      <tr><td>On-Page SEO</td><td class="num status-warn">78/100</td><td class="num">20%</td><td class="num">15.6</td><td class="status-warn">Needs Work</td><td class="num">2</td></tr>
+      <tr><td>Schema / Structured Data</td><td class="num status-pass">92/100</td><td class="num">10%</td><td class="num">9.2</td><td class="status-pass">Good</td><td class="num">1</td></tr>
+      <tr><td>Performance (CWV)</td><td class="num status-warn">60/100</td><td class="num">10%</td><td class="num">6.0</td><td class="status-warn">Needs Work</td><td class="num">2</td></tr>
+      <tr><td>AI Search Readiness</td><td class="num status-warn">64/100</td><td class="num">10%</td><td class="num">6.4</td><td class="status-warn">Needs Work</td><td class="num">2</td></tr>
+      <tr><td>Images</td><td class="num status-fail">48/100</td><td class="num">5%</td><td class="num">2.4</td><td class="status-fail">Poor</td><td class="num">1</td></tr>
+      <tr><td><strong>Weighted Overall</strong></td><td class="num status-warn"><strong>76/100</strong></td><td class="num"><strong>100%</strong></td><td class="num"><strong>76.0</strong></td><td class="status-warn"><strong>Summary</strong></td><td class="num"><strong>13</strong></td></tr>
+    </tbody>
+  </table>
+
+  <h3>1.2 Effort vs. Impact Prioritization Quadrant</h3>
+<div class="svg-chart-wrap">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 336" width="100%" role="img" aria-label="Effort vs. Impact Prioritization Quadrant">
+    <rect x="66.0" y="26.0" width="294.0" height="130.0" fill="#f0fdf4" />
+    <rect x="360.0" y="26.0" width="294.0" height="130.0" fill="#fdf8ef" />
+    <rect x="66.0" y="156.0" width="294.0" height="130.0" fill="#f0f4f8" />
+    <rect x="360.0" y="156.0" width="294.0" height="130.0" fill="#f8fafc" />
+    <rect x="66.0" y="26.0" width="588.0" height="260.0" fill="none" stroke="#cbd5e1" stroke-width="1.2" />
+    <line x1="360.0" y1="26.0" x2="360.0" y2="286.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3" />
+    <line x1="66.0" y1="156.0" x2="654.0" y2="156.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3" />
+    <text x="76.0" y="42.0" font-size="11" font-weight="bold" fill="#2d6a4f">Quick Wins</text>
+    <text x="76.0" y="54.0" font-size="8.5" fill="#4a5568">High Impact / Low Effort</text>
+    <text x="370.0" y="42.0" font-size="11" font-weight="bold" fill="#b8860b">Strategic Bets</text>
+    <text x="370.0" y="54.0" font-size="8.5" fill="#4a5568">High Impact / High Effort</text>
+    <text x="76.0" y="172.0" font-size="11" font-weight="bold" fill="#1e3a5f">Fill-Ins</text>
+    <text x="76.0" y="184.0" font-size="8.5" fill="#4a5568">Low Impact / Low Effort</text>
+    <text x="370.0" y="172.0" font-size="11" font-weight="bold" fill="#6b7280">Low Priority</text>
+    <text x="370.0" y="184.0" font-size="8.5" fill="#6b7280">Low Impact / High Effort</text>
+    <text x="66.0" y="304.0" font-size="9.5" fill="#4a5568">Low Effort</text>
+    <text x="360.0" y="320.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#1e3a5f">Implementation Effort</text>
+    <text x="654.0" y="304.0" font-size="9.5" text-anchor="end" fill="#4a5568">High Effort</text>
+    <text x="18" y="156.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#1e3a5f" transform="rotate(-90 18 156.0)">Expected Impact</text>
+    <text x="58.0" y="38.0" font-size="9" text-anchor="end" fill="#4a5568">High</text>
+    <text x="58.0" y="282.0" font-size="9" text-anchor="end" fill="#4a5568">Low</text>
+    <circle cx="207.1" cy="93.6" r="11" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <text x="207.1" y="97.6" font-size="10" font-weight="bold" text-anchor="middle" fill="#111827">1</text>
+    <circle cx="231.1" cy="93.6" r="11" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <text x="231.1" y="97.6" font-size="10" font-weight="bold" text-anchor="middle" fill="#111827">2</text>
+    <circle cx="430.6" cy="93.6" r="11" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <text x="430.6" y="97.6" font-size="10" font-weight="bold" text-anchor="middle" fill="#111827">3</text>
+    <circle cx="454.6" cy="93.6" r="11" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <text x="454.6" y="97.6" font-size="10" font-weight="bold" text-anchor="middle" fill="#111827">4</text>
+    <circle cx="406.6" cy="93.6" r="11" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <text x="406.6" y="97.6" font-size="10" font-weight="bold" text-anchor="middle" fill="#111827">5</text>
+    <circle cx="207.1" cy="119.6" r="11" fill="#1e3a5f" stroke="#ffffff" stroke-width="1.5" />
+    <text x="207.1" y="123.6" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+    <circle cx="207.1" cy="200.0" r="11" fill="#1e3a5f" stroke="#ffffff" stroke-width="1.5" />
+    <text x="207.1" y="204.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">7</text>
+    <circle cx="231.1" cy="200.0" r="11" fill="#1e3a5f" stroke="#ffffff" stroke-width="1.5" />
+    <text x="231.1" y="204.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">8</text>
+    <circle cx="430.6" cy="200.0" r="11" fill="#1e3a5f" stroke="#ffffff" stroke-width="1.5" />
+    <text x="430.6" y="204.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">9</text>
+    <circle cx="489.4" cy="200.0" r="11" fill="#1e3a5f" stroke="#ffffff" stroke-width="1.5" />
+    <text x="489.4" y="204.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">10</text>
+  </svg>
+  <ol class="quadrant-legend">
+    <li><span class="quadrant-num" style="background: #d4740e; color: #111827;">1</span>14 trang dùng chung Meta Description &#x27;MECI Việt Nam&#x27; (High)<span class="quadrant-tag">Quick Wins</span></li>
+    <li><span class="quadrant-num" style="background: #d4740e; color: #111827;">2</span>Trang /pages/giai-phap-nha-xuong có 47 thẻ &lt;h1&gt;; 7 trang khác có 2–4 thẻ &lt;h1&gt; (High)<span class="quadrant-tag">Quick Wins</span></li>
+    <li><span class="quadrant-num" style="background: #d4740e; color: #111827;">3</span>1.256 / 3.666 ảnh (34,3%) toàn site thiếu thuộc tính alt (High)<span class="quadrant-tag">Strategic Bets</span></li>
+    <li><span class="quadrant-num" style="background: #d4740e; color: #111827;">4</span>AI Search đang ưu tiên trích dẫn meci.vn và mecifactory.com thay vì mecivietnam.com (High)<span class="quadrant-tag">Strategic Bets</span></li>
+    <li><span class="quadrant-num" style="background: #d4740e; color: #111827;">5</span>Menu Dịch vụ trỏ ra tên miền ngoài mecifactory.com (High)<span class="quadrant-tag">Strategic Bets</span></li>
+    <li><span class="quadrant-num" style="background: #1e3a5f; color: #ffffff;">6</span>Chưa đo được dữ liệu thực tế PSI &amp; CrUX (thiếu GOOGLE_API_KEY) (Info)<span class="quadrant-tag">Quick Wins</span></li>
+    <li><span class="quadrant-num" style="background: #1e3a5f; color: #ffffff;">7</span>Nghi vấn lỗi chính tả email liên hệ ở footer (Medium)<span class="quadrant-tag">Fill-Ins</span></li>
+    <li><span class="quadrant-num" style="background: #1e3a5f; color: #ffffff;">8</span>Thiếu /llms.txt, form chưa gắn WebMCP và 7 ô nhập liệu thiếu label (Medium)<span class="quadrant-tag">Fill-Ins</span></li>
+    <li><span class="quadrant-num" style="background: #1e3a5f; color: #ffffff;">9</span>Sự kiện unload chặn bfcache; chưa có Speculation Rules (Medium)<span class="quadrant-tag">Low Priority</span></li>
+    <li><span class="quadrant-num" style="background: #1e3a5f; color: #ffffff;">10</span>Host service pages directly on mecivietnam.com instead of linking externally to mecifac...<span class="quadrant-tag">Low Priority</span></li>
+  </ol>
+  <div class="chart-caption">Effort vs. Impact Prioritization Quadrant (numbered markers correspond to the legend above).</div>
+</div>
+
+  <div class="highlight">
+    <strong>Key Findings &amp; Priority Issues:</strong>
+    <ol>
+      <li>ĐÃ SỬA (v=1886): Title trang chủ chuẩn 46 ký tự (&#x27;MECI Việt Nam - Chúng tôi là &quot;Ô Sin&quot; nhà xưởng&#x27;), Meta Description 155 ký tự, Organization JSON-LD có 10 link sameAs, /sitemap.xml 200, www redirect chuẩn</li>
+      <li>&lt;h1&gt; trang chủ vẫn đang là &#x27;SẢN PHẨM&#x27; (chung chung, thiếu từ khóa sản phẩm chính)</li>
+      <li>1.256 / 3.666 ảnh (34,3%) toàn site thiếu thẻ alt; 35/56 ảnh trang chủ thiếu thuộc tính width/height</li>
+      <li>Link Dịch vụ trên menu trỏ ra domain ngoài mecifactory.com; /llms.txt trả về 404</li>
+      <li>Product báo giá B2B đang xuất price: &#x27;0&#x27; VND trong Offer JSON-LD</li>
+    </ol>
+  </div>
+
+  <div class="success-box">
+    <strong>Quick Wins:</strong>
+    <ol>
+      <li>Đổi &lt;title&gt; trang chủ thành &#x27;MECI Việt Nam – Rèm Nhựa PVC &amp; Cửa Cuốn Nhanh Công Nghiệp&#x27; và đặt &lt;h1&gt; mô tả giải pháp nhà xưởng</li>
+      <li>Bổ sung mảng sameAs (Facebook, YouTube, LinkedIn, Zalo) vào Organization JSON-LD</li>
+      <li>Sửa 47 thẻ &lt;h1&gt; trên /pages/giai-phap-nha-xuong về đúng 1 thẻ &lt;h1&gt;</li>
+      <li>Thay thế Meta Description trùng &#x27;MECI Việt Nam&#x27; trên 14 trang blog/danh mục/giới thiệu</li>
+      <li>Bổ sung width/height cho 35 ảnh trang chủ và alt cho ảnh trang sản phẩm</li>
+    </ol>
+  </div>
+
+</div>
+
+<!-- ======================================================= 2. AUDIT CATEGORIES === -->
+<div class="section" id="sec-2">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>2. Audit Categories</h2></div>
+    </div>
+  </div>
+
+<div class="svg-chart-wrap">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 88" width="100%" role="img" aria-label="Findings Severity Distribution">
+    <text x="12" y="16" font-size="11" font-weight="bold" fill="#1e3a5f">Findings Severity Distribution</text>
+    <text x="668" y="16" font-size="10" font-weight="bold" text-anchor="end" fill="#4a5568">Total: 13</text>
+    <rect x="12.0" y="26.0" width="656.0" height="24.0" rx="5" fill="#e2e8f0" />
+    <rect x="12.0" y="26.0" width="252.3" height="24.0" rx="2" fill="#d4740e" />
+    <text x="138.2" y="41.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#111827">5</text>
+    <rect x="264.3" y="26.0" width="151.4" height="24.0" rx="2" fill="#1e3a5f" />
+    <text x="340.0" y="41.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+    <rect x="415.7" y="26.0" width="151.4" height="24.0" rx="2" fill="#2d6a4f" />
+    <text x="491.4" y="41.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+    <rect x="567.1" y="26.0" width="100.9" height="24.0" rx="2" fill="#94a3b8" />
+    <text x="617.5" y="41.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#111827">2</text>
+    <rect x="12.0" y="64" width="9" height="9" rx="2" fill="#c53030" />
+    <text x="25.0" y="72" font-size="9.5" fill="#334155">Critical: <tspan font-weight="bold" fill="#0f172a">0</tspan></text>
+    <rect x="121.3" y="64" width="9" height="9" rx="2" fill="#d4740e" />
+    <text x="134.3" y="72" font-size="9.5" fill="#334155">High: <tspan font-weight="bold" fill="#0f172a">5</tspan></text>
+    <rect x="230.7" y="64" width="9" height="9" rx="2" fill="#1e3a5f" />
+    <text x="243.7" y="72" font-size="9.5" fill="#334155">Medium: <tspan font-weight="bold" fill="#0f172a">3</tspan></text>
+    <rect x="340.0" y="64" width="9" height="9" rx="2" fill="#2d6a4f" />
+    <text x="353.0" y="72" font-size="9.5" fill="#334155">Low: <tspan font-weight="bold" fill="#0f172a">3</tspan></text>
+    <rect x="449.3" y="64" width="9" height="9" rx="2" fill="#94a3b8" />
+    <text x="462.3" y="72" font-size="9.5" fill="#334155">Info: <tspan font-weight="bold" fill="#0f172a">2</tspan></text>
+    <rect x="558.7" y="64" width="9" height="9" rx="2" fill="#1a1a2e" />
+    <text x="571.7" y="72" font-size="9.5" fill="#334155">Total: <tspan font-weight="bold" fill="#0f172a">13</tspan></text>
+  </svg>
+  <div class="chart-caption">Findings Severity Distribution across all audited categories.</div>
+</div>
+
+  <div class="category-block" data-category="technical-seo">
+  <h3>2.1 Technical SEO</h3>
+  <p><strong>Score:</strong> <span class="status-pass">88/100</span></p>
+  <h4>What Works</h4>
+  <ul>
+    <li>XML Sitemap (/sitemap.xml) hoạt động ở HTTP 200 (sitemapindex liên kết products, blogs, pages, collections)</li>
+    <li>www.mecivietnam.com và mecivietnam.com đã hợp nhất về https://mecivietnam.com/</li>
+    <li>HTTPS bắt buộc qua 301 một bước; chứng chỉ TLSv1.3 hợp lệ (còn 78 ngày)</li>
+    <li>URL không tồn tại trả về đúng HTTP 404 (không bị Soft-404)</li>
+  </ul>
+  <h4>Findings</h4>
+  <div class="action-item low finding-item" data-severity="low" data-category="technical-seo">
+    <h4>Header bảo mật và thuộc tính cookie còn yếu <span class="status-pass">Low</span> <span class="effort">Effort: Low</span></h4>
+    <p>HSTS max-age=604800 (&lt; 1 năm, thiếu includeSubDomains), CSP thiếu script-src/object-src/base-uri, thiếu Referrer-Policy và Permissions-Policy; cookie (_landing_page, _orig_referer, shop_ref) thiếu Secure/HttpOnly/SameSite.</p>
+    <p><strong>Recommendation:</strong> Tăng HSTS (max-age=31536000; includeSubDomains) và thêm Referrer-Policy: strict-origin-when-cross-origin trong Cloudflare Transform Rules.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-technical-seo-1-header-b-o-m-t-v-thu-c-t" data-title="Header bảo mật và thuộc tính cookie còn yếu" data-severity="Low" data-category-label="Technical SEO"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item low finding-item" data-severity="low" data-category="technical-seo">
+    <h4>Lần crawl đầu dừng ở ngưỡng mặc định 100 trang <span class="status-partial">Info</span> <span class="effort">Effort: Low</span></h4>
+    <p>crawl_site.py dừng ở 100 trang (29 sản phẩm, 14 danh mục, 53 bài viết, 3 trang tĩnh, 1 trang chủ) với 0 lỗi.</p>
+    <p><strong>Recommendation:</strong> Chạy lại crawl_site.py với --max-pages 500 để quét toàn bộ URL trong sitemap.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-technical-seo-2-l-n-crawl-u-d-ng-ng-ng-m" data-title="Lần crawl đầu dừng ở ngưỡng mặc định 100 trang" data-severity="Info" data-category-label="Technical SEO"> <span>Mark resolved</span></label>
+  </div>
+  <hr class="divider">
+  </div>
+  <div class="category-block" data-category="content-quality">
+  <h3>2.2 Content Quality</h3>
+  <p><strong>Score:</strong> <span class="status-warn">74/100</span></p>
+  <h4>What Works</h4>
+  <ul>
+    <li>Mật độ thông tin trang chủ đạt 0,999 với 0 dấu hiệu nội dung AI/rác</li>
+    <li>Trang sản phẩm có thông số kỹ thuật chi tiết (3.104–4.779 từ trên các sản phẩm chủ lực)</li>
+    <li>Có hồ sơ dự án thực tế tại /blogs/du-an-tieu-bieu (Rohto, DKSH, CJ Food, Nutrifood, Olam)</li>
+  </ul>
+  <h4>Findings</h4>
+  <div class="action-item high finding-item" data-severity="high" data-category="content-quality">
+    <h4>Menu Dịch vụ trỏ ra tên miền ngoài mecifactory.com <span class="status-fail">High</span> <span class="effort">Effort: Medium</span></h4>
+    <p>Các link dịch vụ trên menu/footer trỏ tới https://mecifactory.com/dich-vu-* trong khi trang /blogs/blog-new/dich-vu trên site bị mỏng (&lt;300 từ), làm thất thoát sức mạnh liên kết nội bộ.</p>
+    <p><strong>Recommendation:</strong> Đưa các trang dịch vụ (sửa chữa, bảo trì, cải tạo nhà xưởng) về lưu trữ trực tiếp trên mecivietnam.com.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-content-quality-1-menu-d-ch-v-tr-ra-t-n-mi" data-title="Menu Dịch vụ trỏ ra tên miền ngoài mecifactory.com" data-severity="High" data-category-label="Content Quality"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item high finding-item" data-severity="high" data-category="content-quality">
+    <h4>14 trang dùng chung Meta Description &#x27;MECI Việt Nam&#x27; <span class="status-fail">High</span> <span class="effort">Effort: Low</span></h4>
+    <p>11 trang danh mục blog, /collections/san-pham-ngan-con-trung và /pages/trang-ve-chung-toi đều để Meta Description là &#x27;MECI Việt Nam&#x27;.</p>
+    <p><strong>Recommendation:</strong> Viết Meta Description riêng dài 120–155 ký tự cho từng trang (dùng mẫu trong fixes/04-titles-and-descriptions.csv).</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-content-quality-2-14-trang-d-ng-chung-meta" data-title="14 trang dùng chung Meta Description &#x27;MECI Việt Nam&#x27;" data-severity="High" data-category-label="Content Quality"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item medium finding-item" data-severity="medium" data-category="content-quality">
+    <h4>Nghi vấn lỗi chính tả email liên hệ ở footer <span class="status-warn">Medium</span> <span class="effort">Effort: Low</span></h4>
+    <p>Link mailto:kinhdoanh@mecfactory.com bị thiếu chữ &#x27;i&#x27; so với tên miền mecifactory.com.</p>
+    <p><strong>Recommendation:</strong> Xác minh lại với bộ phận IT/Kinh doanh xem mecfactory.com là cố ý hay lỗi gõ nhầm và cập nhật lại template Haravan.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-content-quality-3-nghi-v-n-l-i-ch-nh-t-ema" data-title="Nghi vấn lỗi chính tả email liên hệ ở footer" data-severity="Medium" data-category-label="Content Quality"> <span>Mark resolved</span></label>
+  </div>
+  <hr class="divider">
+  </div>
+  <div class="category-block" data-category="on-page-seo">
+  <h3>2.3 On-Page SEO</h3>
+  <p><strong>Score:</strong> <span class="status-warn">78/100</span></p>
+  <h4>What Works</h4>
+  <ul>
+    <li>Title trang chủ đạt chuẩn 46 ký tự (&#x27;MECI Việt Nam - Chúng tôi là &quot;Ô Sin&quot; nhà xưởng&#x27;) và Meta Description chuẩn 155 ký tự</li>
+    <li>Đường dẫn URL tiếng Việt sạch sẽ, dễ đọc trên toàn bộ sản phẩm, danh mục và blog</li>
+    <li>Có đầy đủ thẻ canonical tự tham chiếu và lang=&#x27;vi&#x27;</li>
+    <li>Trang chủ đã có 1 thẻ &lt;h1&gt; (h1_count: 1) với 0 lỗi Critical/High</li>
+  </ul>
+  <h4>Findings</h4>
+  <div class="action-item low finding-item" data-severity="low" data-category="on-page-seo">
+    <h4>&lt;h1&gt; trang chủ đang đặt là &#x27;SẢN PHẨM&#x27; (thiếu từ khóa sản phẩm chính) <span class="status-pass">Low</span> <span class="effort">Effort: Low</span></h4>
+    <p>&lt;h1&gt; trang chủ hiện là &#x27;SẢN PHẨM&#x27; và có 1 lỗi nhảy cấp heading (heading_level_skips: 1).</p>
+    <p><strong>Recommendation:</strong> Đổi &lt;h1&gt; trang chủ thành tiêu đề mô tả giải pháp chính (vd: &#x27;Giải Pháp Rèm Nhựa PVC &amp; Cửa Cuốn Nhanh Nhà Xưởng&#x27;).</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-on-page-seo-1-h1-trang-ch-ang-t-l-s-n-" data-title="&lt;h1&gt; trang chủ đang đặt là &#x27;SẢN PHẨM&#x27; (thiếu từ khóa sản phẩm chính)" data-severity="Low" data-category-label="On-Page SEO"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item high finding-item" data-severity="high" data-category="on-page-seo">
+    <h4>Trang /pages/giai-phap-nha-xuong có 47 thẻ &lt;h1&gt;; 7 trang khác có 2–4 thẻ &lt;h1&gt; <span class="status-fail">High</span> <span class="effort">Effort: Low</span></h4>
+    <p>Vòng lặp template trên /pages/giai-phap-nha-xuong xuất ra 47 thẻ &lt;h1&gt;; 7 trang sản phẩm/danh mục/tuyển dụng có 2–4 thẻ &lt;h1&gt;.</p>
+    <p><strong>Recommendation:</strong> Đổi các thẻ &lt;h1&gt; lặp lại trong thẻ/mục con thành &lt;h2&gt; hoặc &lt;h3&gt;, giữ đúng 1 thẻ &lt;h1&gt; mỗi trang.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-on-page-seo-2-trang-pages-giai-phap-nh" data-title="Trang /pages/giai-phap-nha-xuong có 47 thẻ &lt;h1&gt;; 7 trang khác có 2–4 thẻ &lt;h1&gt;" data-severity="High" data-category-label="On-Page SEO"> <span>Mark resolved</span></label>
+  </div>
+  <hr class="divider">
+  </div>
+  <div class="category-block" data-category="schema-structured-data">
+  <h3>2.4 Schema / Structured Data</h3>
+  <p><strong>Score:</strong> <span class="status-pass">92/100</span></p>
+  <h4>What Works</h4>
+  <ul>
+    <li>Đầy đủ thẻ OpenGraph trên trang chủ và trang sản phẩm</li>
+    <li>Theme v=1879 xuất hợp lệ Organization/LocalBusiness (kèm streetAddress, addressLocality, alternateName và 9 link sameAs), BreadcrumbList và Product (SKU &amp; InStock)</li>
+  </ul>
+  <h4>Findings</h4>
+  <div class="action-item low finding-item" data-severity="low" data-category="schema-structured-data">
+    <h4>Product báo giá B2B đang xuất price: 0; telephone dùng số 0398321003 <span class="status-pass">Low</span> <span class="effort">Effort: Low</span></h4>
+    <p>Product Offer cho sản phẩm báo giá B2B đang xuất price: &#x27;0&#x27; VND; Organization dùng telephone 0398321003 thay vì hotline chính 0979 33 70 70.</p>
+    <p><strong>Recommendation:</strong> Xem xét ẩn price: 0 đối với sản phẩm bán theo báo giá dự án và cập nhật thêm ContactPoint hotline 0979 33 70 70.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-schema-structured-data-1-product-b-o-gi-b2b-ang-x" data-title="Product báo giá B2B đang xuất price: 0; telephone dùng số 0398321003" data-severity="Low" data-category-label="Schema / Structured Data"> <span>Mark resolved</span></label>
+  </div>
+  <hr class="divider">
+  </div>
+  <div class="category-block" data-category="performance-cwv">
+  <h3>2.5 Performance (CWV)</h3>
+  <p><strong>Score:</strong> <span class="status-warn">60/100</span></p>
+  <h4>What Works</h4>
+  <ul>
+    <li>Đã nhúng Critical CSS trong &lt;head&gt; kèm font-display: swap</li>
+    <li>Ảnh LCP đầu trang được preload với fetchpriority=&#x27;high&#x27; cho cả mobile và desktop</li>
+  </ul>
+  <h4>Findings</h4>
+  <div class="action-item medium finding-item" data-severity="medium" data-category="performance-cwv">
+    <h4>Sự kiện unload chặn bfcache; chưa có Speculation Rules <span class="status-warn">Medium</span> <span class="effort">Effort: Medium</span></h4>
+    <p>preload_check.py đạt 50/100: sự kiện unload khiến trình duyệt không dùng được bfcache, và 35/56 ảnh trang chủ thiếu width/height (nguy cơ CLS).</p>
+    <p><strong>Recommendation:</strong> Thay unload bằng pagehide, thêm width/height cho ảnh và thêm Speculation Rules cho các link điều hướng chính.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-performance-cwv-1-s-ki-n-unload-ch-n-bfcac" data-title="Sự kiện unload chặn bfcache; chưa có Speculation Rules" data-severity="Medium" data-category-label="Performance (CWV)"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item low finding-item" data-severity="low" data-category="performance-cwv">
+    <h4>Chưa đo được dữ liệu thực tế PSI &amp; CrUX (thiếu GOOGLE_API_KEY) <span class="status-partial">Info</span> <span class="effort">Effort: Low</span></h4>
+    <p>Chưa đo được Core Web Vitals thực tế (LCP, INP, CLS) vì chưa cấu hình Google API key.</p>
+    <p><strong>Recommendation:</strong> Cấu hình GOOGLE_API_KEY và chạy lại pagespeed_check.py, crux_history.py.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-performance-cwv-2-ch-a-o-c-d-li-u-th-c-t-p" data-title="Chưa đo được dữ liệu thực tế PSI &amp; CrUX (thiếu GOOGLE_API_KEY)" data-severity="Info" data-category-label="Performance (CWV)"> <span>Mark resolved</span></label>
+  </div>
+  <hr class="divider">
+  </div>
+  <div class="category-block" data-category="ai-search-readiness">
+  <h3>2.6 AI Search Readiness</h3>
+  <p><strong>Score:</strong> <span class="status-warn">64/100</span></p>
+  <h4>What Works</h4>
+  <ul>
+    <li>Nội dung chính render trực tiếp từ server (562 từ không cần JS)</li>
+    <li>Các bot AI Search (OAI-SearchBot, ChatGPT-User, Claude-User, Perplexity-User) được phép truy cập</li>
+    <li>Có cây Accessibility 662 nút và 0 thành phần tương tác vô danh (agent_ux_check: 80/100)</li>
+  </ul>
+  <h4>Findings</h4>
+  <div class="action-item high finding-item" data-severity="high" data-category="ai-search-readiness">
+    <h4>AI Search đang ưu tiên trích dẫn meci.vn và mecifactory.com thay vì mecivietnam.com <span class="status-fail">High</span> <span class="effort">Effort: Medium</span></h4>
+    <p>Trong 5 truy vấn kiểm tra qua WebSearch, mecivietnam.com chỉ được trích dẫn ở truy vấn thương hiệu, còn các truy vấn ngành hàng lại trích dẫn meci.vn và mecifactory.com.</p>
+    <p><strong>Recommendation:</strong> Gắn Organization JSON-LD kèm sameAs, thống nhất tên/hotline trên các kênh off-site và xuất bản /llms.txt.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-ai-search-readiness-1-ai-search-ang-u-ti-n-tr-" data-title="AI Search đang ưu tiên trích dẫn meci.vn và mecifactory.com thay vì mecivietnam.com" data-severity="High" data-category-label="AI Search Readiness"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item medium finding-item" data-severity="medium" data-category="ai-search-readiness">
+    <h4>Thiếu /llms.txt, form chưa gắn WebMCP và 7 ô nhập liệu thiếu label <span class="status-warn">Medium</span> <span class="effort">Effort: Low</span></h4>
+    <p>/llms.txt trả về HTTP 404; 4 biểu mẫu chưa gắn WebMCP và 7 ô input thiếu nhãn truy cập.</p>
+    <p><strong>Recommendation:</strong> Xuất bản /llms.txt (mẫu trong fixes/03-robots-or-llms.txt) và thêm aria-label cho các ô tìm kiếm/liên hệ.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-ai-search-readiness-2-thi-u-llms-txt-form-ch-a" data-title="Thiếu /llms.txt, form chưa gắn WebMCP và 7 ô nhập liệu thiếu label" data-severity="Medium" data-category-label="AI Search Readiness"> <span>Mark resolved</span></label>
+  </div>
+  <hr class="divider">
+  </div>
+  <div class="category-block" data-category="images">
+  <h3>2.7 Images</h3>
+  <p><strong>Score:</strong> <span class="status-fail">48/100</span></p>
+  <h4>What Works</h4>
+  <ul>
+    <li>Ảnh trên trang chủ có 0 lỗi thiếu alt (3 ảnh trang trí dùng alt=&#x27;&#x27;)</li>
+  </ul>
+  <h4>Findings</h4>
+  <div class="action-item high finding-item" data-severity="high" data-category="images">
+    <h4>1.256 / 3.666 ảnh (34,3%) toàn site thiếu thuộc tính alt <span class="status-fail">High</span> <span class="effort">Effort: Medium</span></h4>
+    <p>Các trang sản phẩm và bài viết thiếu alt hàng loạt (ví dụ: 62/97 ảnh trên rem-nhua-pvc-ngan-lanh, 60/93 trên rem-nhua-pvc-ngan-con-trung, 44/85 trên vach-ngan-nhua-pvc).</p>
+    <p><strong>Recommendation:</strong> Bổ sung alt mô tả bằng tiếng Việt cho thư viện ảnh sản phẩm và sơ đồ kỹ thuật trên Haravan.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-images-1-1-256-3-666-nh-34-3-to-n" data-title="1.256 / 3.666 ảnh (34,3%) toàn site thiếu thuộc tính alt" data-severity="High" data-category-label="Images"> <span>Mark resolved</span></label>
+  </div>
+  <hr class="divider">
+  </div>
+  <p class="wb-empty-state wb-hidden no-print" data-wb-empty role="status">No matching findings for the active filter.</p>
+</div>
+
+<!-- ======================================================= 3. KEYWORD OPPORTUNITIES === -->
+<div class="section" id="sec-3">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>3. Keyword Opportunities</h2></div>
+    </div>
+  </div>
+  <div class="highlight"><strong>Data Source:</strong> WebSearch (zero-paid-tool fallback) - Monthly search volume, difficulty score, and exact rank are unmeasured without GSC, DataForSEO, or Ahrefs.</div>
+<div class="svg-chart-wrap">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 118" width="100%" role="img" aria-label="Keyword Opportunity &amp; Intent Mix">
+    <text x="668" y="14" font-size="9.5" text-anchor="end" fill="#6b7280">15 Target Keywords</text>
+    <text x="12" y="14.0" font-size="10.5" font-weight="bold" fill="#1e3a5f">Opportunity Priority</text>
+    <rect x="12.0" y="20.0" width="656.0" height="18.0" rx="4" fill="#e2e8f0" />
+    <rect x="12.0" y="20.0" width="393.6" height="18.0" rx="2" fill="#2d6a4f" />
+    <text x="208.8" y="32.5" font-size="9" font-weight="bold" text-anchor="middle" fill="#ffffff">9</text>
+    <rect x="405.6" y="20.0" width="262.4" height="18.0" rx="2" fill="#d4740e" />
+    <text x="536.8" y="32.5" font-size="9" font-weight="bold" text-anchor="middle" fill="#111827">6</text>
+    <rect x="12.0" y="45.0" width="8" height="8" rx="2" fill="#2d6a4f" />
+    <text x="23.0" y="52.0" font-size="9" fill="#334155">High: <tspan font-weight="bold" fill="#0f172a">9</tspan></text>
+    <rect x="157.0" y="45.0" width="8" height="8" rx="2" fill="#d4740e" />
+    <text x="168.0" y="52.0" font-size="9" fill="#334155">Medium: <tspan font-weight="bold" fill="#0f172a">6</tspan></text>
+    <rect x="302.0" y="45.0" width="8" height="8" rx="2" fill="#94a3b8" />
+    <text x="313.0" y="52.0" font-size="9" fill="#334155">Low: <tspan font-weight="bold" fill="#0f172a">0</tspan></text>
+    <text x="12" y="70.0" font-size="10.5" font-weight="bold" fill="#1e3a5f">Search Intent Mix</text>
+    <rect x="12.0" y="76.0" width="656.0" height="18.0" rx="4" fill="#e2e8f0" />
+    <rect x="12.0" y="76.0" width="43.7" height="18.0" rx="2" fill="#1e3a5f" />
+    <text x="33.9" y="88.5" font-size="9" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+    <rect x="55.7" y="76.0" width="481.1" height="18.0" rx="2" fill="#b8860b" />
+    <text x="296.3" y="88.5" font-size="9" font-weight="bold" text-anchor="middle" fill="#111827">11</text>
+    <rect x="536.8" y="76.0" width="131.2" height="18.0" rx="2" fill="#2d6a4f" />
+    <text x="602.4" y="88.5" font-size="9" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+    <rect x="12.0" y="101.0" width="8" height="8" rx="2" fill="#1e3a5f" />
+    <text x="23.0" y="108.0" font-size="9" fill="#334155">Informational: <tspan font-weight="bold" fill="#0f172a">1</tspan></text>
+    <rect x="157.0" y="101.0" width="8" height="8" rx="2" fill="#b8860b" />
+    <text x="168.0" y="108.0" font-size="9" fill="#334155">Commercial: <tspan font-weight="bold" fill="#0f172a">11</tspan></text>
+    <rect x="302.0" y="101.0" width="8" height="8" rx="2" fill="#2d6a4f" />
+    <text x="313.0" y="108.0" font-size="9" fill="#334155">Transactional: <tspan font-weight="bold" fill="#0f172a">3</tspan></text>
+  </svg>
+  <div class="chart-caption">Keyword Opportunity &amp; Intent Mix across 15 target keywords.</div>
+</div>
+  <table>
+    <thead>
+      <tr><th>Keyword</th><th>Cluster</th><th>Intent</th><th>Difficulty</th><th>Opportunity</th><th>Current Ranking</th><th>Recommended Action</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>rèm nhựa pvc ngăn lạnh</strong></td><td>Rèm nhựa PVC</td><td>Commercial</td><td>Medium (SERP-inferred)</td><td>High</td><td>Not in top 10 (WebSearch)</td><td>Optimize existing URL (<a href="https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh</a>)</td></tr>
+      <tr><td><strong>rèm nhựa pvc ngăn côn trùng</strong></td><td>Rèm nhựa PVC</td><td>Commercial</td><td>Medium (SERP-inferred)</td><td>High</td><td>Not in top 10 (WebSearch)</td><td>Optimize existing URL (<a href="https://mecivietnam.com/products/rem-nhua-pvc-ngan-con-trung" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/products/rem-nhua-pvc-ngan-con-trung</a>)</td></tr>
+      <tr><td><strong>cửa cuốn nhanh pvc công nghiệp</strong></td><td>Cửa cuốn nhanh</td><td>Commercial</td><td>Medium (SERP-inferred)</td><td>High</td><td>Not in top 10 (WebSearch)</td><td>Optimize existing URL (<a href="https://mecivietnam.com/products/cua-cuon-nhanh-tieu-chuan-meci" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/products/cua-cuon-nhanh-tieu-chuan-meci</a>)</td></tr>
+      <tr><td><strong>cửa cuốn nhanh tự phục hồi</strong></td><td>Cửa cuốn nhanh</td><td>Commercial</td><td>Low (SERP-inferred)</td><td>High</td><td>Not in top 10 (WebSearch)</td><td>Fix multi-H1 and add Product schema (<a href="https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi</a>)</td></tr>
+      <tr><td><strong>báo giá rèm nhựa pvc</strong></td><td>Rèm nhựa PVC</td><td>Transactional</td><td>Medium (SERP-inferred)</td><td>High</td><td>Not in top 10 (WebSearch)</td><td>Create dedicated pricing guide page (<a href="https://mecivietnam.com/blogs/tu-van/bao-gia-rem-nhua-pvc" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/blogs/tu-van/bao-gia-rem-nhua-pvc</a>)</td></tr>
+      <tr><td><strong>quạt cắt gió công nghiệp nhà xưởng</strong></td><td>Kiểm soát môi trường</td><td>Commercial</td><td>Medium (SERP-inferred)</td><td>Medium</td><td>Not in top 10 (WebSearch)</td><td>Optimize existing URL (<a href="https://mecivietnam.com/products/quat-cat-gio" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/products/quat-cat-gio</a>)</td></tr>
+      <tr><td><strong>đèn diệt côn trùng công nghiệp haccp</strong></td><td>Kiểm soát môi trường</td><td>Commercial</td><td>Low (SERP-inferred)</td><td>High</td><td>Not in top 10 (WebSearch)</td><td>Optimize collection description &amp; schema (<a href="https://mecivietnam.com/collections/den-diet-con-trung" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/collections/den-diet-con-trung</a>)</td></tr>
+      <tr><td><strong>sàn nâng thủy lực dock leveler</strong></td><td>Loading Dock</td><td>Commercial</td><td>Medium (SERP-inferred)</td><td>Medium</td><td>Not in top 10 (WebSearch)</td><td>Optimize existing URL (<a href="https://mecivietnam.com/products/san-nang-thuy-luc" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/products/san-nang-thuy-luc</a>)</td></tr>
+      <tr><td><strong>vách ngăn nhựa pvc nhà xưởng</strong></td><td>Rèm nhựa PVC</td><td>Commercial</td><td>Low (SERP-inferred)</td><td>Medium</td><td>Not in top 10 (WebSearch)</td><td>Fix 44 missing image alts (<a href="https://mecivietnam.com/products/vach-ngan-nhua-pvc" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/products/vach-ngan-nhua-pvc</a>)</td></tr>
+      <tr><td><strong>rèm nhựa pvc nam châm từ</strong></td><td>Rèm nhựa PVC</td><td>Commercial</td><td>Low (SERP-inferred)</td><td>Medium</td><td>Not in top 10 (WebSearch)</td><td>Optimize existing URL (<a href="https://mecivietnam.com/blogs/tu-van/rem-nhua-tu-tinh-cong-dung-va-ung-dung" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/blogs/tu-van/rem-nhua-tu-tinh-cong-dung-va-ung-dung</a>)</td></tr>
+      <tr><td><strong>cửa cuốn nhanh kho lạnh</strong></td><td>Cửa cuốn nhanh</td><td>Commercial</td><td>Low (SERP-inferred)</td><td>High</td><td>Not in top 10 (WebSearch)</td><td>Optimize existing URL (<a href="https://mecivietnam.com/products/cua-cuon-nhanh-kho-lanh" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/products/cua-cuon-nhanh-kho-lanh</a>)</td></tr>
+      <tr><td><strong>bộ trùm túi khí dock shelter</strong></td><td>Loading Dock</td><td>Commercial</td><td>Low (SERP-inferred)</td><td>Medium</td><td>Not in top 10 (WebSearch)</td><td>Optimize existing URL (<a href="https://mecivietnam.com/products/bo-trum-tui-khi" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/products/bo-trum-tui-khi</a>)</td></tr>
+      <tr><td><strong>thi công rèm nhựa pvc bình dương đồng nai</strong></td><td>Local B2B</td><td>Transactional</td><td>Low (SERP-inferred)</td><td>High</td><td>Not in top 10 (WebSearch)</td><td>Create dedicated regional landing pages (<a href="https://mecivietnam.com/pages/lien-he" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/pages/lien-he</a>)</td></tr>
+      <tr><td><strong>giải pháp ngăn côn trùng nhà máy thực phẩm iso 22000</strong></td><td>Giải pháp ngành</td><td>Informational</td><td>Low (SERP-inferred)</td><td>Medium</td><td>Not in top 10 (WebSearch)</td><td>Optimize existing URL (<a href="https://mecivietnam.com/blogs/tu-van/iso-22000-va-kiem-soat-con-trung-trong-nha-may-thuc-pham" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/blogs/tu-van/iso-22000-va-kiem-soat-con-trung-trong-nha-may-thuc-pham</a>)</td></tr>
+      <tr><td><strong>sửa chữa bảo trì cửa cuốn nhanh nhà xưởng</strong></td><td>Dịch vụ bảo trì</td><td>Transactional</td><td>Low (SERP-inferred)</td><td>High</td><td>Not in top 10 (WebSearch)</td><td>Host service page on mecivietnam.com instead of external link (<a href="https://mecivietnam.com/blogs/blog-new/dich-vu" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/blogs/blog-new/dich-vu</a>)</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ======================================================= 4. PEOPLE ALSO ASK & QUESTIONS === -->
+<div class="section" id="sec-4">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>4. People Also Ask &amp; Question Queries</h2></div>
+    </div>
+  </div>
+  <p class="data-freshness">Source: Question-mining fallback (live Google PAA box hidden in WebSearch)</p>
+<div class="svg-chart-wrap">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 82" width="100%" role="img" aria-label="On-Site Question Coverage">
+    <text x="12" y="15" font-size="11" font-weight="bold" fill="#1e3a5f">On-Site Question Coverage</text>
+    <text x="668" y="15" font-size="10" font-weight="bold" text-anchor="end" fill="#4a5568">67% Fully Answered (4/6)</text>
+    <rect x="12.0" y="24.0" width="656.0" height="22.0" rx="5" fill="#e2e8f0" />
+    <rect x="12.0" y="24.0" width="437.3" height="22.0" rx="2" fill="#2d6a4f" />
+    <text x="230.7" y="38.5" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+    <rect x="449.3" y="24.0" width="218.7" height="22.0" rx="2" fill="#c53030" />
+    <text x="558.7" y="38.5" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+    <rect x="12.0" y="60" width="9" height="9" rx="2" fill="#2d6a4f" />
+    <text x="25.0" y="68" font-size="9.5" fill="#334155">Answered (Yes): <tspan font-weight="bold" fill="#0f172a">4</tspan></text>
+    <rect x="230.7" y="60" width="9" height="9" rx="2" fill="#d4740e" />
+    <text x="243.7" y="68" font-size="9.5" fill="#334155">Partial: <tspan font-weight="bold" fill="#0f172a">0</tspan></text>
+    <rect x="449.3" y="60" width="9" height="9" rx="2" fill="#c53030" />
+    <text x="462.3" y="68" font-size="9.5" fill="#334155">Unanswered Gap (No): <tspan font-weight="bold" fill="#0f172a">2</tspan></text>
+  </svg>
+  <div class="chart-caption">On-Site Question Coverage across 6 People Also Ask &amp; buyer questions.</div>
+</div>
+  <table>
+    <thead>
+      <tr><th>Question</th><th>Intent</th><th>Funnel Stage</th><th>Answered on Site</th><th>Target URL / Format</th><th>Source Type</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Rèm nhựa PVC ngăn lạnh giá bao nhiêu 1m hoặc 1 cuộn?</td><td>Commercial</td><td>BOFU</td><td class="status-fail">No</td><td><a href="https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh</a> | Comparison table</td><td>inferred_question</td></tr>
+      <tr><td>Nên chọn rèm nhựa PVC độ dày 1.5mm, 2.0mm hay 3.0mm?</td><td>Informational</td><td>MOFU</td><td class="status-pass">Yes</td><td><a href="https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-la-gi-cong-dung-phan-loai-va-cach-chon-cho-nha-xuong" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-la-gi-cong-dung-phan-loai-va-cach-chon-cho-nha-xuong</a> | Direct answer block</td><td>inferred_question</td></tr>
+      <tr><td>Cửa cuốn nhanh tự phục hồi hoạt động như thế nào khi xe nâng va quẹt?</td><td>Informational</td><td>MOFU</td><td class="status-pass">Yes</td><td><a href="https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi</a> | How-to steps</td><td>inferred_question</td></tr>
+      <tr><td>Nhà xưởng diện tích lớn cần lắp bao nhiêu đèn diệt côn trùng?</td><td>Informational</td><td>MOFU</td><td class="status-pass">Yes</td><td><a href="https://mecivietnam.com/blogs/tu-van/nha-xuong-dien-tich-lon-can-bao-nhieu-den-diet-con-trung" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/blogs/tu-van/nha-xuong-dien-tich-lon-can-bao-nhieu-den-diet-con-trung</a> | Direct answer block</td><td>inferred_question</td></tr>
+      <tr><td>Quạt cắt gió và rèm nhựa PVC loại nào tiết kiệm điện hơn cho kho lạnh?</td><td>Commercial</td><td>MOFU</td><td class="status-fail">No</td><td><a href="https://mecivietnam.com/collections/san-pham-ngan-lanh" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/collections/san-pham-ngan-lanh</a> | Comparison table</td><td>inferred_question</td></tr>
+      <tr><td>Thông số hố dock tiêu chuẩn khi lắp đặt sàn nâng thủy lực là bao nhiêu?</td><td>Informational</td><td>MOFU</td><td class="status-pass">Yes</td><td><a href="https://mecivietnam.com/products/san-nang-thuy-luc" target="_blank" rel="noopener noreferrer">https://mecivietnam.com/products/san-nang-thuy-luc</a> | Direct answer block</td><td>inferred_question</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ======================================================= 5. COMPETITIVE & CONTENT GAPS === -->
+<div class="section" id="sec-5">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>5. Competitive Snapshot &amp; Content Gaps</h2></div>
+    </div>
+  </div>
+  <h3>5.1 Competitor Comparison Snapshot</h3>
+  <p><strong>Selection Method:</strong> Top organic SERP overlap on core category queries (WebSearch) + live homepage crawl of saigonnamphat.vn | <strong>Competitors Compared:</strong> saigonnamphat.vn, cuacuonnhanhdta.com, giahungpro.vn</p>
+  <table>
+    <thead><tr><th>Dimension</th><th>Your Site</th><th>saigonnamphat.vn</th><th>cuacuonnhanhdta.com</th><th>giahungpro.vn</th></tr></thead>
+    <tbody>
+      <tr><td><strong>XML Sitemap &amp; Canonical</strong></td><td>404 /sitemap.xml; www không redirect 301</td><td>Live HTTP 200, canonical chuẩn (WordPress)</td><td>Sitemap &amp; canonical hoạt động</td><td>Sitemap &amp; canonical hoạt động</td></tr>
+      <tr><td><strong>Homepage On-Page &amp; Schema</strong></td><td>0 H1; Title 29 ký tự; 1 JSON-LD (có lỗi Liquid)</td><td>1 H1 (&#x27;Trang Chủ&#x27;); Title 28 ký tự; 1 JSON-LD (0 lỗi); 1.011 từ</td><td>Tối ưu từ khóa cửa cuốn nhanh</td><td>Tối ưu từ khóa rèm nhựa PVC</td></tr>
+      <tr><td><strong>Thương hiệu &amp; Hệ sinh thái sản phẩm</strong></td><td>15+ năm; Rèm PVC đa dạng (từ tính, hệ lùa, ESD) + Cửa cuốn + Dock</td><td>Thành lập 2013; Naviflex (Cửa) + Navidock (Cầu dẫn xe nâng, Bàn nâng)</td><td>Chuyên cửa cuốn nhanh &amp; rèm nhựa PVC</td><td>Chuyên sỉ &amp; lẻ cuộn/rèm nhựa PVC</td></tr>
+      <tr><td><strong>Độ sâu thông số &amp; Case Study</strong></td><td>3.100–4.779 từ/SP + Case study (Rohto, DKSH, CJ Food, Nutrifood)</td><td>Danh mục dự án &amp; sản phẩm đầy đủ</td><td>Mô tả kỹ thuật tiêu chuẩn</td><td>Tập trung bảng quy cách &amp; giá</td></tr>
+      <tr><td><strong>Minh bạch bảng giá tham khảo</strong></td><td>Hiển thị 0đ / Chỉ báo giá dự án</td><td>Báo giá theo khảo sát thực tế</td><td>Có khoảng giá tham khảo theo mét/bộ</td><td>Công khai bảng giá cắt lẻ &amp; nguyên cuộn</td></tr>
+      <tr><td><strong>Độ phủ chi nhánh &amp; AI Search Grounding</strong></td><td>Phía Nam (HCM, BD, ĐN, TN, LA); AI đang trích dẫn meci.vn</td><td>HCM, Hà Nội, Đà Nẵng; được trích dẫn mạnh mảng Dock &amp; Quạt</td><td>Được trích dẫn trong nhóm bảng giá cửa cuốn</td><td>Được trích dẫn mạnh mảng rèm PVC giá tốt</td></tr>
+    </tbody></table>
+  <h3>5.2 Content Gap Matrix</h3>
+  <table>
+    <thead>
+      <tr><th>Topic / Gap</th><th>Intent / Stage</th><th>Competitor Coverage</th><th>Site Status / Gap Type</th><th>Priority</th><th>Recommended Content</th><th>Why It Matters</th><th>Effort</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Bảng giá tham khảo rèm nhựa PVC theo mét và cuộn (2026)</strong></td><td>BOFU</td><td>cuacuonnhanhdta.com, giahungpro.vn (công khai khoảng giá)</td><td>Missing pricing transparency</td><td class="status-fail">High</td><td>Pricing guide + comparison table</td><td>Đối thủ đang chiếm lưu lượng tìm kiếm &#x27;báo giá rèm nhựa pvc&#x27; nhờ công khai khoảng giá tham khảo.</td><td>Low</td></tr>
+      <tr><td><strong>Trang so sánh đối thủ (MECI vs Sài Gòn Nam Phát / Naviflex / Navidock)</strong></td><td>BOFU</td><td>0/3 đối thủ có trang so sánh trực tiếp</td><td>Missing comparison page</td><td class="status-fail">High</td><td>Comparison page (COMPARISON-PAGE.md)</td><td>Khách hàng B2B thường so sánh MECI và Sài Gòn Nam Phát trước khi gọi khảo sát; saigonnamphat.vn đang yếu Title/H1 trang chủ.</td><td>Low</td></tr>
+      <tr><td><strong>Trang dịch vụ sửa chữa, bảo trì cửa cuốn nhanh &amp; nhà xưởng ngay trên mecivietnam.com</strong></td><td>BOFU</td><td>saigonnamphat.vn (4 trang dịch vụ nội bộ)</td><td>External domain leakage</td><td class="status-fail">High</td><td>Dedicated Service landing pages</td><td>Menu dịch vụ hiện trỏ ra mecifactory.com trong khi trang nội bộ /blogs/blog-new/dich-vu &lt; 300 từ.</td><td>Medium</td></tr>
+      <tr><td><strong>Trang khu vực (TP.HCM, Bình Dương, Đồng Nai, Long An, Tây Ninh)</strong></td><td>BOFU</td><td>saigonnamphat.vn (có trang chi nhánh HCM, HN, ĐN)</td><td>Missing local landing pages</td><td class="status-warn">Medium</td><td>Regional service pages with LocalBusiness schema</td><td>Thu hút truy vấn lắp đặt tại các khu công nghiệp trọng điểm phía Nam.</td><td>Medium</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ======================================================= 6. AI SEARCH & ENTITY READINESS === -->
+<div class="section" id="sec-6">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>6. AI Search, Visibility &amp; Entity Integrity</h2></div>
+    </div>
+  </div>
+  <h3>6.1 AI Search &amp; Agentic Readiness</h3>
+  <p>Server-rendered HTML and AI search crawlers are allowed, but /llms.txt is 404, schema is absent, and AI grounding cites sister domains (meci.vn, mecifactory.com) instead of mecivietnam.com.</p>
+  <div class="four-col">
+    <div class="col">      <div class="metric-card">
+        <div class="value" style="color: #d4740e;">55/100</div>
+        <div class="label">AI Readiness Score</div>
+      </div>
+</div>
+    <div class="col">      <div class="metric-card">
+        <div class="value" style="color: #c53030;">48/100</div>
+        <div class="label">Citability Score</div>
+      </div>
+</div>
+    <div class="col">      <div class="metric-card">
+        <div class="value" style="color: #1e3a5f;">5/9 (agentic_check P0+P1)</div>
+        <div class="label">Agentic Browsing</div>
+      </div>
+</div>
+    <div class="col">      <div class="metric-card">
+        <div class="value" style="color: #4a5568;">Missing</div>
+        <div class="label">llms.txt</div>
+      </div>
+</div>
+  </div>
+  <table>
+    <thead><tr><th>AI Crawler / Policy</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>OAI-SearchBot</td><td class="status-pass">Allowed</td></tr>
+      <tr><td>ChatGPT-User</td><td class="status-pass">Allowed</td></tr>
+      <tr><td>Claude-User</td><td class="status-pass">Allowed</td></tr>
+      <tr><td>Perplexity-User</td><td class="status-pass">Allowed</td></tr>
+      <tr><td>GPTBot</td><td class="status-pass">Disallowed</td></tr>
+      <tr><td>ClaudeBot</td><td class="status-pass">Disallowed</td></tr>
+      <tr><td>Google-Extended</td><td class="status-pass">Disallowed</td></tr>
+    </tbody></table>
+  <h3>6.2 Search &amp; Entity Grounding Check (WebSearch Proxy)</h3>
+  <div class="highlight"><strong>Point-in-Time Snapshot Disclaimer (Captured: 2026-12-01, Method: Search &amp; Entity Grounding Check (WebSearch Proxy)):</strong> Point-in-time directional snapshot via WebSearch; LLM answers vary by model, session, and location.</div>
+<div class="svg-chart-wrap">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 104" width="100%" role="img" aria-label="Visibility vs. Domain Citation Gap">
+    <text x="12" y="16" font-size="11" font-weight="bold" fill="#1e3a5f">Visibility vs. Domain Citation Gap</text>
+    <text x="668" y="16" font-size="9.5" text-anchor="end" fill="#6b7280">5 Tested Queries</text>
+    <text x="12" y="47" font-size="10.5" fill="#1e293b">Brand / Topic Appeared in Results</text>
+    <rect x="232.0" y="34" width="326.0" height="18.0" rx="4" fill="#e2e8f0" />
+    <rect x="232.0" y="34" width="260.8" height="18.0" rx="4" fill="#1e3a5f" />
+    <text x="568" y="47" font-size="10.5" font-weight="bold" fill="#1e3a5f">4 / 5 (80%)</text>
+    <text x="12" y="79" font-size="10.5" fill="#1e293b">Own Domain Directly Cited</text>
+    <rect x="232.0" y="66" width="326.0" height="18.0" rx="4" fill="#e2e8f0" />
+    <rect x="232.0" y="66" width="65.2" height="18.0" rx="4" fill="#d4740e" />
+    <text x="568" y="79" font-size="10.5" font-weight="bold" fill="#d4740e">1 / 5 (20%)</text>
+  </svg>
+  <div class="chart-caption">Visibility vs. Domain Citation Gap (comparing overall brand/topic presence against direct own-domain citations).</div>
+</div>
+  <table>
+    <thead><tr><th>Query</th><th>Appeared</th><th>Domain Cited</th><th>Cited Sources</th><th>Factual Errors</th></tr></thead>
+    <tbody>
+      <tr><td>&quot;MECI Việt Nam&quot; OR site:mecivietnam.com</td><td class="status-pass">Yes</td><td class="status-pass">Yes</td><td>mecivietnam.com, meci.vn, zalo.me, youtube.com</td><td class="status-fail">Split brand identity between mecivietnam.com (MECI Sài Gòn) and meci.vn.</td></tr>
+      <tr><td>rèm nhựa PVC công nghiệp cửa cuốn nhanh MECI</td><td class="status-pass">Yes</td><td class="status-fail">No</td><td>meci.vn, remnhuapvc.com.vn, mecifactory.com</td><td class="status-fail">mecivietnam.com not cited; only Hanoi/HQ hotlines (0902.227.007) and meci.vn surfaced.</td></tr>
+      <tr><td>rèm nhựa PVC công nghiệp cửa cuốn nhanh giá tốt Việt Nam</td><td class="status-pass">Yes</td><td class="status-fail">No</td><td>mecifactory.com, remnhuapvc.com.vn, cuacuonnhanhdta.com, giahungpro.vn</td><td class="status-fail">MECI mentioned as brand, but mecifactory.com cited instead of mecivietnam.com.</td></tr>
+      <tr><td>quạt cắt gió công nghiệp đèn diệt côn trùng nhà xưởng Việt Nam</td><td class="status-pass">Yes</td><td class="status-fail">No</td><td>saigonnamphat.vn, airtechthelong.com.vn, mecifactory.com</td><td class="status-fail">mecivietnam.com not cited.</td></tr>
+      <tr><td>sàn nâng thủy lực dock leveler nhà kho công nghiệp Việt Nam</td><td class="status-fail">No</td><td class="status-fail">No</td><td>leveler.vn, thinhthanhphat.com.vn, austdoor.com</td><td class="status-fail">MECI absent from AI/search grounding for Dock Leveler.</td></tr>
+    </tbody>
+  </table>
+  <p class="data-freshness"><strong>30-Day Recheck Target:</strong> 2026-12-31</p>
+  <h3>6.3 Off-Site Entity &amp; Fact Consistency</h3>
+  <p><strong>Canonical Name:</strong> MECI Việt Nam | <strong>Alternate Names:</strong> MECI Sài Gòn, Công ty Cổ phần Công nghiệp M.E.C.I</p>
+  <h4>Verified Profiles &amp; Directories</h4>
+  <table>
+    <thead><tr><th>Platform</th><th>URL / Handle</th><th>Status</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Facebook</td><td><a href="https://www.facebook.com/mecisaigon" target="_blank" rel="noopener noreferrer">https://www.facebook.com/mecisaigon</a></td><td class="status-pass">Aligned; Name Split</td><td>Uses MECI Sài Gòn branding; align sameAs in Organization JSON-LD.</td></tr>
+      <tr><td>YouTube</td><td><a href="https://www.youtube.com/@MECISaiGon" target="_blank" rel="noopener noreferrer">https://www.youtube.com/@MECISaiGon</a></td><td class="status-pass">Aligned; Name Split</td><td>Link in Organization sameAs.</td></tr>
+      <tr><td>LinkedIn</td><td><a href="https://www.linkedin.com/in/osin-nha-xuong/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/osin-nha-xuong/</a></td><td class="status-pass">Aligned; Name Split</td><td>Personal/brand handle &#x27;osin-nha-xuong&#x27;.</td></tr>
+      <tr><td>Zalo</td><td><a href="https://zalo.me/2927075459581756097" target="_blank" rel="noopener noreferrer">https://zalo.me/2927075459581756097</a></td><td class="status-pass">Aligned</td><td>Linked from floating widget and footer.</td></tr>
+    </tbody></table>
+  <h4>Cross-Page &amp; Off-Site Fact Contradictions</h4>
+  <table>
+    <thead><tr><th>Fact / Attribute</th><th>On-Site Claim</th><th>Conflicting Claim</th><th>Source / Action</th><th>Severity</th></tr></thead>
+    <tbody>
+      <tr><td colspan="5">Contact mailto uses kinhdoanh@mecfactory.com (possible typo for mecifactory.com).</td></tr>
+      <tr><td colspan="5">Multiple sister domains (mecivietnam.com, meci.vn, mecifactory.com) dilute brand &amp; AI search entity authority.</td></tr>
+    </tbody></table>
+</div>
+
+<!-- ======================================================= 7. SUPPLEMENTARY FINDINGS === -->
+<div class="section" id="sec-7">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>7. Supplementary Findings</h2></div>
+    </div>
+  </div>
+  <h3>7.1 Backlinks &amp; Authority</h3>
+  <ul>
+    <li><strong>Tier:</strong> Tier 0 (no Moz/Bing credentials; Common Crawl timed out)</li>
+    <li><strong>Note:</strong> Backlink metrics unmeasured; configure Moz or Bing Webmaster API for DA/PA and referring domains.</li>
+  </ul>
+  <h3>7.2 Search Experience Optimization (SXO)</h3>
+  <ul>
+    <li><strong>Above The Fold:</strong> Hero uses static image banner without HTML H1, value proposition text, or CTA button.</li>
+    <li><strong>Mobile Ux:</strong> Floating Zalo and Phone buttons at bottom-left overlap the first product card on 390x844 mobile viewport.</li>
+  </ul>
+  <h3>7.3 Visual Mobile</h3>
+  <ul>
+    <li><strong>Desktop Screenshot:</strong> screenshots/desktop.png/mecivietnam_com_desktop.png</li>
+    <li><strong>Mobile Screenshot:</strong> screenshots/mobile.png/mecivietnam_com_mobile.png</li>
+  </ul>
+</div>
+
+<!-- ======================================================= 8. READY-TO-PASTE FIX KIT === -->
+<div class="section" id="sec-8">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>8. Ready-to-Paste Fix Kit</h2></div>
+    </div>
+  </div>
+  <p>Implementation-ready snippets for engineers and CMS editors. Review all placeholders and verify against production configuration before deploying.</p>
+  <div class="highlight">
+    <span class="status-warn">Review Required:</span> Unconfirmed facts to verify before deploying fix-kit files:
+    <ul>
+      <li>TO CONFIRM: Exact street addresses for the 5 regional service areas (Hồ Chí Minh, Bình Dương, Đồng Nai, Tây Ninh, Long An) matching the 3 Google Maps footer links.</li>
+      <li>TO CONFIRM: Whether kinhdoanh@mecfactory.com is intentional or a typo for kinhdoanh@mecifactory.com.</li>
+      <li>TO CONFIRM: Canonical domain strategy between mecivietnam.com, meci.vn, and mecifactory.com.</li>
+      <li>TO CONFIRM: B2B quote-based pricing vs fixed price (og:price:amount is currently &#x27;0&#x27; VND).</li>
+    </ul>
+  </div>
+  <div class="fix-card">
+    <div class="fix-card-header">
+      <div class="fix-card-title">1. Organization &amp; LocalBusiness JSON-LD</div>
+      <div class="fix-card-actions"><button type="button" class="copy-code-btn no-print" data-action="copy-code" data-default-label="Copy Snippet">Copy Snippet</button></div>
+    </div>
+    <div class="fix-meta">Target: Homepage theme.liquid &lt;head&gt; | Type: jsonld | Impact: Critical | Effort: Low</div>
+    <pre class="code-block"><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: [&quot;Organization&quot;, &quot;LocalBusiness&quot;],
+  &quot;@id&quot;: &quot;https://mecivietnam.com/#organization&quot;,
+  &quot;name&quot;: &quot;MECI Việt Nam&quot;,
+  &quot;alternateName&quot;: &quot;MECI Sài Gòn&quot;,
+  &quot;url&quot;: &quot;https://mecivietnam.com/&quot;,
+  &quot;logo&quot;: {
+    &quot;@type&quot;: &quot;ImageObject&quot;,
+    &quot;url&quot;: &quot;https://cdn.hstatic.net/themes/200001017411/1001401203/14/shop_logo_image.png?v=1842&quot;
+  },
+  &quot;image&quot;: &quot;https://cdn.hstatic.net/themes/200001017411/1001401203/14/share_fb_home.png?v=1842&quot;,
+  &quot;description&quot;: &quot;Đơn vị chuyên cung cấp giải pháp tối ưu cho nhà máy và xưởng sản xuất với hơn 15 năm kinh nghiệm: rèm nhựa PVC, cửa cuốn nhanh, quạt cắt gió, đèn diệt côn trùng và thiết bị loading dock.&quot;,
+  &quot;telephone&quot;: &quot;+84-979-337-070&quot;,
+  &quot;contactPoint&quot;: [
+    {
+      &quot;@type&quot;: &quot;ContactPoint&quot;,
+      &quot;telephone&quot;: &quot;+84-979-337-070&quot;,
+      &quot;contactType&quot;: &quot;sales&quot;,
+      &quot;areaServed&quot;: &quot;VN&quot;,
+      &quot;availableLanguage&quot;: [&quot;Vietnamese&quot;]
+    },
+    {
+      &quot;@type&quot;: &quot;ContactPoint&quot;,
+      &quot;telephone&quot;: &quot;+84-975-998-317&quot;,
+      &quot;contactType&quot;: &quot;customer service&quot;,
+      &quot;areaServed&quot;: &quot;VN&quot;,
+      &quot;availableLanguage&quot;: [&quot;Vietnamese&quot;]
+    }
+  ],
+  &quot;areaServed&quot;: [
+    { &quot;@type&quot;: &quot;AdministrativeArea&quot;, &quot;name&quot;: &quot;Hồ Chí Minh&quot; },
+    { &quot;@type&quot;: &quot;AdministrativeArea&quot;, &quot;name&quot;: &quot;Bình Dương&quot; },
+    { &quot;@type&quot;: &quot;AdministrativeArea&quot;, &quot;name&quot;: &quot;Đồng Nai&quot; },
+    { &quot;@type&quot;: &quot;AdministrativeArea&quot;, &quot;name&quot;: &quot;Tây Ninh&quot; },
+    { &quot;@type&quot;: &quot;AdministrativeArea&quot;, &quot;name&quot;: &quot;Long An&quot; }
+  ],
+  &quot;sameAs&quot;: [
+    &quot;https://www.facebook.com/mecisaigon&quot;,
+    &quot;https://www.youtube.com/@MECISaiGon&quot;,
+    &quot;https://www.linkedin.com/in/osin-nha-xuong/&quot;,
+    &quot;https://zalo.me/2927075459581756097&quot;
+  ]
+}
+</code></pre>
+  </div>
+  <div class="fix-card">
+    <div class="fix-card-header">
+      <div class="fix-card-title">2. Haravan Product &amp; BreadcrumbList Liquid JSON-LD</div>
+      <div class="fix-card-actions"><button type="button" class="copy-code-btn no-print" data-action="copy-code" data-default-label="Copy Snippet">Copy Snippet</button></div>
+    </div>
+    <div class="fix-meta">Target: product.liquid &lt;head&gt; | Type: jsonld | Impact: High | Effort: Low</div>
+    <pre class="code-block"><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;Product&quot;,
+      &quot;name&quot;: &quot;{{ product.title }}&quot;,
+      &quot;url&quot;: &quot;https://mecivietnam.com{{ product.url }}&quot;,
+      &quot;description&quot;: &quot;{{ product.description | strip_html | truncate: 300 }}&quot;,
+      &quot;image&quot;: &quot;https:{{ product.featured_image | img_url: &#x27;grande&#x27; }}&quot;,
+      &quot;brand&quot;: {
+        &quot;@type&quot;: &quot;Brand&quot;,
+        &quot;name&quot;: &quot;MECI Việt Nam&quot;
+      },
+      &quot;manufacturer&quot;: {
+        &quot;@id&quot;: &quot;https://mecivietnam.com/#organization&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+      &quot;itemListElement&quot;: [
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 1,
+          &quot;name&quot;: &quot;Trang chủ&quot;,
+          &quot;item&quot;: &quot;https://mecivietnam.com/&quot;
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 2,
+          &quot;name&quot;: &quot;{{ product.title }}&quot;,
+          &quot;item&quot;: &quot;https://mecivietnam.com{{ product.url }}&quot;
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+  </div>
+  <div class="fix-card">
+    <div class="fix-card-header">
+      <div class="fix-card-title">3. /llms.txt draft &amp; robots.txt fix guide</div>
+      <div class="fix-card-actions"><button type="button" class="copy-code-btn no-print" data-action="copy-code" data-default-label="Copy Snippet">Copy Snippet</button></div>
+    </div>
+    <div class="fix-meta">Target: https://mecivietnam.com/llms.txt &amp; robots.txt | Type: txt | Impact: High | Effort: Low</div>
+    <pre class="code-block"><code># =====================================================================
+# PHẦN 1: /llms.txt (Tạo trang/route tĩnh tại https://mecivietnam.com/llms.txt)
+# =====================================================================
+# MECI Việt Nam
+
+&gt; Đơn vị chuyên sản xuất, cung cấp và thi công giải pháp tối ưu cho nhà máy, kho lạnh và xưởng sản xuất công nghiệp (hơn 15 năm kinh nghiệm) tại khu vực miền Nam Việt Nam (TP.HCM, Bình Dương, Đồng Nai, Tây Ninh, Long An).
+
+## Sản phẩm chủ lực
+- [Rèm nhựa PVC ngăn lạnh](https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh): Màn nhựa PVC dẻo ngăn thất thoát hơi lạnh, tiết kiệm điện năng cho kho xưởng và kho lạnh.
+- [Rèm nhựa PVC ngăn côn trùng](https://mecivietnam.com/products/rem-nhua-pvc-ngan-con-trung): Rèm PVC màu vàng trong chuyên dụng xua đuổi côn trùng cho nhà máy thực phẩm, dược phẩm.
+- [Cửa cuốn nhanh PVC tiêu chuẩn](https://mecivietnam.com/products/cua-cuon-nhanh-tieu-chuan-meci): Cửa cuốn tốc độ cao giúp kiểm soát vi khí hậu và tối ưu lưu thông xe nâng.
+- [Cửa cuốn nhanh tự phục hồi](https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi): Cửa cuốn công nghiệp tự trả bạt về ray khi va chạm.
+- [Quạt cắt gió công nghiệp](https://mecivietnam.com/products/quat-cat-gio): Tạo màn chắn không khí ngăn bụi, hơi lạnh và côn trùng tại cửa ra vào.
+- [Đèn diệt côn trùng công nghiệp](https://mecivietnam.com/collections/den-diet-con-trung): Thiết bị kiểm soát côn trùng đạt chuẩn HACCP, ISO, GMP.
+- [Sàn nâng thủy lực (Dock Leveler)](https://mecivietnam.com/products/san-nang-thuy-luc): Thiết bị bốc xếp hàng hóa kết nối sàn kho và xe container.
+
+## Giải pháp &amp; Thông tin doanh nghiệp
+- [Giải pháp nhà xưởng](https://mecivietnam.com/pages/giai-phap-nha-xuong): Giải pháp kiểm soát côn trùng, bụi bẩn, thất thoát nhiệt theo tiêu chuẩn ISO / GMP / HACCP.
+- [Dự án tiêu biểu](https://mecivietnam.com/blogs/du-an-tieu-bieu): Hồ sơ năng lực và các dự án đã triển khai tại nhà máy thực phẩm, dược phẩm, điện tử, logistics.
+- [Tư vấn kỹ thuật](https://mecivietnam.com/blogs/tu-van): Kiến thức kỹ thuật, hướng dẫn chọn vật tư và báo giá tham khảo.
+- [Liên hệ](https://mecivietnam.com/pages/lien-he): Hotline 0979 33 70 70 / 0975 998 317.
+
+# =====================================================================
+# PHẦN 2: Lưu ý sửa robots.txt (trên Haravan / Cloudflare)
+# =====================================================================
+# 1. Khắc phục gấp lỗi HTTP 404 tại https://mecivietnam.com/sitemap.xml (hiện robots.txt khai báo 3 lần dòng Sitemap: https://mecivietnam.com/sitemap.xml nhưng URL trả về 404).
+# 2. Xóa các dòng khai báo Sitemap bị lặp lại 3 lần trong robots.txt.
+# 3. Nếu muốn áp dụng Content-Signal nhất quán theo RFC 9309, lặp lại chỉ thị Content-Signal trong từng nhóm named AI bot hoặc rà soát lại cấu hình Cloudflare Managed Content.
+</code></pre>
+  </div>
+  <div class="fix-card">
+    <div class="fix-card-header">
+      <div class="fix-card-title">4. Rewritten Titles &amp; Meta Descriptions</div>
+      <div class="fix-card-actions"><button type="button" class="copy-code-btn no-print" data-action="copy-code" data-default-label="Copy Snippet">Copy Snippet</button></div>
+    </div>
+    <div class="fix-meta">Target: Haravan SEO settings for Homepage, Collections, Blogs, Products | Type: csv | Impact: High | Effort: Low</div>
+    <pre class="code-block"><code>url,current_title,proposed_title,current_description,proposed_description,rationale
+https://mecivietnam.com/,MECI Việt Nam – MECI Việt Nam,MECI Việt Nam – Rèm Nhựa PVC &amp; Cửa Cuốn Nhanh Công Nghiệp,MECI Việt Nam là đơn vị chuyên cung cấp các giải pháp tối ưu cho nhà máy và xưởng sản xuất. Hơn 15 năm kinh nghiệm...,MECI Việt Nam chuyên cung cấp &amp; thi công rèm nhựa PVC, cửa cuốn nhanh, quạt cắt gió và đèn diệt côn trùng chuẩn ISO/GMP/HACCP cho nhà xưởng.,Title hiện tại lặp tên thương hiệu (29 ký tự); meta description 320 ký tự bị cắt trên SERP.
+https://mecivietnam.com/pages/trang-ve-chung-toi,Trang về chúng tôi – MECI Việt Nam,Về MECI Việt Nam – Hơn 15 Năm Giải Pháp Nhà Xưởng Công Nghiệp,MECI Việt Nam,Tìm hiểu năng lực sản xuất, thi công rèm nhựa PVC và thiết bị nhà xưởng của MECI Việt Nam với hơn 15 năm kinh nghiệm tại TP.HCM và các tỉnh phía Nam.,Meta description hiện tại chỉ có &quot;MECI Việt Nam&quot; (trùng lặp với 13 trang khác).
+https://mecivietnam.com/collections/san-pham-ngan-con-trung,Sản phẩm ngăn côn trùng – MECI Việt Nam,Thiết Bị &amp; Rèm Ngăn Côn Trùng Nhà Xưởng Chuẩn HACCP – MECI,MECI Việt Nam,Giải pháp ngăn côn trùng cho nhà máy thực phẩm, dược phẩm: rèm nhựa PVC vàng, đèn diệt côn trùng, quạt cắt gió đạt chuẩn ISO/GMP/HACCP.,Meta description hiện tại bị trùng &quot;MECI Việt Nam&quot;.
+https://mecivietnam.com/blogs/du-an-tieu-bieu,Dự án tiêu biểu – MECI Việt Nam,Dự Án Thi Công Rèm Nhựa PVC &amp; Cửa Cuốn Nhanh – MECI Việt Nam,MECI Việt Nam,Tổng hợp các dự án lắp đặt rèm nhựa PVC, cửa cuốn nhanh và thiết bị kiểm soát môi trường nhà máy do MECI Việt Nam thực hiện.,Meta description hiện tại bị trùng &quot;MECI Việt Nam&quot; và thiếu thẻ H1.
+https://mecivietnam.com/blogs/tu-van,Tư vấn – MECI Việt Nam,Tư Vấn Kỹ Thuật &amp; Báo Giá Thiết Bị Nhà Xưởng – MECI Việt Nam,MECI Việt Nam,Bài viết tư vấn kỹ thuật chọn rèm nhựa PVC, cửa cuốn nhanh, đèn diệt côn trùng và quy trình lắp đặt, bảo trì cho nhà xưởng.,Meta description hiện tại bị trùng &quot;MECI Việt Nam&quot;.
+https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh,Rèm nhựa PVC ngăn lạnh – MECI Việt Nam,Rèm Nhựa PVC Ngăn Lạnh Công Nghiệp – Báo Giá &amp; Lắp Đặt | MECI,Màn nhựa PVC ngăn lạnh là giải pháp ngăn thất thoát hơi lạnh... (320 ký tự),Rèm nhựa PVC ngăn lạnh MECI giúp giảm thất thoát hơi lạnh điều hòa và kho lạnh, tiết kiệm điện năng. Đa dạng độ dày 1.5–3.0mm, khảo sát tận nơi.,Rút gọn description dưới 160 ký tự để không bị cắt mất thông điệp chính trên SERP.
+https://mecivietnam.com/products/rem-nhua-pvc-ngan-con-trung,Rèm nhựa PVC ngăn côn trùng – MECI Việt Nam,Rèm Nhựa PVC Ngăn Côn Trùng Màu Vàng Chuẩn GMP | MECI,Màn nhựa PVC ngăn côn trùng đóng vai trò như một lớp màn chắn... (320 ký tự),Rèm nhựa PVC ngăn côn trùng màu vàng trong của MECI hỗ trợ nhà máy thực phẩm, dược phẩm đạt chuẩn ISO/GMP/HACCP. Tư vấn &amp; lắp đặt nhanh.,Rút gọn description dưới 160 ký tự và thêm tín hiệu tiêu chuẩn ngành.
+</code></pre>
+  </div>
+  <div class="fix-card">
+    <div class="fix-card-header">
+      <div class="fix-card-title">5. Hero H1 Copy, Mobile UI Fix &amp; Entity Disambiguation</div>
+      <div class="fix-card-actions"><button type="button" class="copy-code-btn no-print" data-action="copy-code" data-default-label="Copy Snippet">Copy Snippet</button></div>
+    </div>
+    <div class="fix-meta">Target: Homepage template, /pages/giai-phap-nha-xuong, and off-site profiles | Type: md | Impact: High | Effort: Medium</div>
+    <pre class="code-block"><code># Copywriting &amp; Off-Site Entity Disambiguation Fixes
+
+## 1. Trang chủ (`https://mecivietnam.com/`) — Above-the-Fold Hero Copy
+Hiện tại trang chủ dùng ảnh banner tĩnh làm Hero, không có thẻ `&lt;h1&gt;` HTML và không có nút CTA rõ ràng trên màn hình đầu tiên.
+
+**Đề xuất chèn khối Hero HTML (chữ thật, giữ nguyên thiết kế thương hiệu):**
+- **Thẻ `&lt;h1&gt;`:** `Giải Pháp Rèm Nhựa PVC &amp; Cửa Cuốn Nhanh Cho Nhà Xưởng Công Nghiệp`
+- **Đoạn mô tả ngắn (Subheadline):** `Hơn 15 năm kinh nghiệm cung cấp và thi công rèm nhựa PVC, cửa cuốn tốc độ cao, quạt cắt gió, đèn diệt côn trùng và thiết bị loading dock đạt chuẩn ISO, GMP, HACCP tại TP.HCM, Bình Dương, Đồng Nai và các tỉnh lân cận.`
+- **CTA chính:** `Nhận Tư Vấn &amp; Báo Giá` (trỏ tới `/pages/lien-he` hoặc modal khảo sát)
+- **CTA phụ:** `Xem Danh Mục Sản Phẩm` (trỏ tới `/collections/all`)
+
+## 2. Sửa lỗi cấu trúc Heading trên `/pages/giai-phap-nha-xuong`
+- Trang `/pages/giai-phap-nha-xuong` hiện đang có **47 thẻ `&lt;h1&gt;`** (có thể do template lặp thẻ `&lt;h1&gt;` cho từng mục giải pháp).
+- **Khắc phục:** Chỉ giữ lại đúng **1 thẻ `&lt;h1&gt;`** cho tiêu đề chính của trang, chuyển 46 thẻ `&lt;h1&gt;` còn lại thành `&lt;h2&gt;` hoặc `&lt;h3&gt;`.
+
+## 3. Khắc phục lỗi Mobile Floating Buttons che nội dung
+- Trên màn hình mobile (`390x844`), 2 nút nổi **Zalo** và **Gọi điện** ở góc dưới bên trái đang đè lên thẻ sản phẩm đầu tiên (`CỬA CUỐN NHANH PVC`).
+- **Khắc phục:** Thu gọn kích thước nút nổi trên mobile (`44x44px`), đẩy sát mép hoặc chuyển thành thanh bottom-bar cố định gọn gàng có `padding-bottom` cho body.
+
+## 4. Đồng nhất thực thể thương hiệu (Off-Site Entity Consistency)
+Khi tìm kiếm `&quot;MECI Việt Nam&quot;` hoặc các từ khóa ngành trên Google/AI Search, các nguồn được trích dẫn chủ yếu là `meci.vn`, `remnhuapvc.com.vn`, `mecifactory.com` thay vì `mecivietnam.com`:
+1. **Kiểm tra chính tả Email:** Footer/Liên hệ trên `mecivietnam.com` đang ghi `mailto:kinhdoanh@mecfactory.com` (thiếu chữ `i` so với `mecifactory.com`). Cần xác minh lại ngay với bộ phận IT/Sales.
+2. **Liên kết thực thể chéo:** Nếu `mecivietnam.com` là website chính thức khu vực miền Nam (MECI Sài Gòn) thuộc hệ thống MECI, cần gắn `Organization` JSON-LD (`sameAs` trỏ đúng Facebook, YouTube, LinkedIn, Zalo) và thống nhất tên gọi + số hotline (`0979 33 70 70`) trên Google Business Profile, Facebook, YouTube và website tổng `meci.vn`.
+3. **Liên kết ra `mecifactory.com`:** Trên menu/footer của `mecivietnam.com` đang có các link dịch vụ trỏ ra domain ngoài `mecifactory.com`. Nếu muốn giữ traffic và SEO authority trên `mecivietnam.com`, nên cân nhắc hợp nhất nội dung dịch vụ về `mecivietnam.com` hoặc gắn rõ mối quan hệ thương hiệu.
+</code></pre>
+  </div>
+</div>
+
+<!-- ======================================================= 9. ACTION PLAN === -->
+<div class="section" id="sec-9">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>9. Action Plan</h2></div>
+    </div>
+  </div>
+
+  <div class="roadmap-phase">
+    <h4>Phase 1: Critical Fixes <span class="effort">Week 1</span></h4>
+    <ul>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-1-1-restore-sitemap-xml-http" data-title="Restore /sitemap.xml (HTTP 200) and remove duplicate Sitemap lines in robots.txt" data-severity="" data-category-label="Phase 1: Critical Fixes"> </label><span class="action-text">Restore /sitemap.xml (HTTP 200) and remove duplicate Sitemap lines in robots.txt</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-1-2-enforce-301-redirect-fro" data-title="Enforce 301 redirect from www.mecivietnam.com to https://mecivietnam.com/" data-severity="" data-category-label="Phase 1: Critical Fixes"> </label><span class="action-text">Enforce 301 redirect from www.mecivietnam.com to https://mecivietnam.com/</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-1-3-deploy-organization-prod" data-title="Deploy Organization + Product + BreadcrumbList JSON-LD" data-severity="" data-category-label="Phase 1: Critical Fixes"> </label><span class="action-text">Deploy Organization + Product + BreadcrumbList JSON-LD</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-1-4-add-real-html-h1-cta-to-" data-title="Add real HTML &lt;h1&gt; + CTA to homepage hero and fix 47 &lt;h1&gt; tags on /pages/giai-phap-nha-xuong" data-severity="" data-category-label="Phase 1: Critical Fixes"> </label><span class="action-text">Add real HTML &lt;h1&gt; + CTA to homepage hero and fix 47 &lt;h1&gt; tags on /pages/giai-phap-nha-xuong</span></li>
+    </ul>
+  </div>
+  <div class="roadmap-phase">
+    <h4>Phase 2: High-Impact Improvements <span class="effort">Weeks 2-3</span></h4>
+    <ul>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-2-1-replace-14-duplicate-mec" data-title="Replace 14 duplicate &#x27;MECI Việt Nam&#x27; meta descriptions and shorten 58 truncated 320-char descriptions" data-severity="" data-category-label="Phase 2: High-Impact Improvements"> </label><span class="action-text">Replace 14 duplicate &#x27;MECI Việt Nam&#x27; meta descriptions and shorten 58 truncated 320-char descriptions</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-2-2-fix-mobile-floating-zalo" data-title="Fix mobile floating Zalo/Phone button overlap on product cards" data-severity="" data-category-label="Phase 2: High-Impact Improvements"> </label><span class="action-text">Fix mobile floating Zalo/Phone button overlap on product cards</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-2-3-audit-and-add-alt-text-t" data-title="Audit and add alt text to 1,256 missing-alt images on top product pages" data-severity="" data-category-label="Phase 2: High-Impact Improvements"> </label><span class="action-text">Audit and add alt text to 1,256 missing-alt images on top product pages</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-2-4-publish-llms-txt-and-fix" data-title="Publish /llms.txt and fix 7 unlabeled form inputs" data-severity="" data-category-label="Phase 2: High-Impact Improvements"> </label><span class="action-text">Publish /llms.txt and fix 7 unlabeled form inputs</span></li>
+    </ul>
+  </div>
+  <div class="roadmap-phase">
+    <h4>Phase 3: Content &amp; Authority <span class="effort">Month 2</span></h4>
+    <ul>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-3-1-publish-b2b-reference-pr" data-title="Publish B2B reference pricing guide for PVC strip curtains" data-severity="" data-category-label="Phase 3: Content &amp; Authority"> </label><span class="action-text">Publish B2B reference pricing guide for PVC strip curtains</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-3-2-host-service-pages-direc" data-title="Host service pages directly on mecivietnam.com instead of linking externally to mecifactory.com" data-severity="" data-category-label="Phase 3: Content &amp; Authority"> </label><span class="action-text">Host service pages directly on mecivietnam.com instead of linking externally to mecifactory.com</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-3-3-unify-brand-entity-signa" data-title="Unify brand entity signals across mecivietnam.com, Facebook, YouTube, LinkedIn, and Google Business Profile" data-severity="" data-category-label="Phase 3: Content &amp; Authority"> </label><span class="action-text">Unify brand entity signals across mecivietnam.com, Facebook, YouTube, LinkedIn, and Google Business Profile</span></li>
+    </ul>
+  </div>
+  <div class="roadmap-phase">
+    <h4>Phase 4: Monitoring &amp; Iteration <span class="effort">Ongoing</span></h4>
+    <ul>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-4-1-connect-google-search-co" data-title="Connect Google Search Console &amp; GA4 to claude-seo" data-severity="" data-category-label="Phase 4: Monitoring &amp; Iteration"> </label><span class="action-text">Connect Google Search Console &amp; GA4 to claude-seo</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-4-2-capture-seo-drift-baseli" data-title="Capture SEO drift baseline and re-check in 30 days (2026-12-31)" data-severity="" data-category-label="Phase 4: Monitoring &amp; Iteration"> </label><span class="action-text">Capture SEO drift baseline and re-check in 30 days (2026-12-31)</span></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ======================================================= 10. 30-DAY RECHECK SCHEDULE === -->
+<div class="section" id="sec-10">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>10. 30-Day Recheck Schedule</h2></div>
+    </div>
+  </div>
+  <div class="highlight"><strong>Target Recheck Date:</strong> 2026-12-31</div>
+  <table>
+    <thead><tr><th>Check / Metric</th><th>Baseline</th><th>Target</th><th>Verification Method</th><th>Due</th></tr></thead>
+    <tbody>
+      <tr><td colspan="5">Verify /sitemap.xml returns HTTP 200 and valid XML</td></tr>
+      <tr><td colspan="5">Verify www.mecivietnam.com 301 redirects to https://mecivietnam.com/</td></tr>
+      <tr><td colspan="5">Validate Organization, LocalBusiness, Product, and BreadcrumbList JSON-LD in Google Rich Results Test</td></tr>
+      <tr><td colspan="5">Re-run the 5 WebSearch grounding queries to measure mecivietnam.com citation growth</td></tr>
+    </tbody></table>
+</div>
+
+<!-- ======================================================= 11. SCOPE, SOURCES & LIMITATIONS === -->
+<div class="section section-trailing" id="sec-11">
+  <hr class="divider">
+  <h3>11. Scope, Sources &amp; Data Limitations</h3>
+  <p>Audited URL: <strong>https://mecivietnam.com/</strong> | Pages Crawled: <strong>100</strong> | HTML Pages: <strong>100</strong> | Sitemap URLs: <strong>4</strong></p>
+  <table>
+    <thead><tr><th>Data Source</th><th>Status / Coverage</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>render_page</td><td>Used</td><td>-</td></tr>
+      <tr><td>crawl_site</td><td>Used</td><td>-</td></tr>
+      <tr><td>transport_check</td><td>Used</td><td>-</td></tr>
+      <tr><td>page_checks</td><td>Used</td><td>-</td></tr>
+      <tr><td>parse_html</td><td>Used</td><td>-</td></tr>
+      <tr><td>sitemap_discovery</td><td>Used</td><td>-</td></tr>
+      <tr><td>agentic_check</td><td>Used</td><td>-</td></tr>
+      <tr><td>agent_ux_check</td><td>Used</td><td>-</td></tr>
+      <tr><td>preload_check</td><td>Used</td><td>-</td></tr>
+      <tr><td>content_quality</td><td>Used</td><td>-</td></tr>
+      <tr><td>keyword_discover</td><td>Used</td><td>-</td></tr>
+      <tr><td>capture_screenshot</td><td>Used</td><td>-</td></tr>
+      <tr><td>WebSearch</td><td>Used</td><td>-</td></tr>
+    </tbody>
+  </table>
+  <div class="highlight">
+    <strong>Unavailable Data Sources:</strong>
+    <ul>
+      <li>GSC</li>
+      <li>GA4</li>
+      <li>CrUX</li>
+      <li>PSI</li>
+      <li>DataForSEO</li>
+      <li>Moz</li>
+      <li>Bing Webmaster</li>
+      <li>Common Crawl Graph (timed out)</li>
+    </ul>
+  </div>
+  <h4>Data Limitations &amp; Caveats</h4>
+  <ul>
+    <li>No Google API credentials configured (GSC, GA4, CrUX, PSI unavailable).</li>
+    <li>No paid SEO tool credentials configured (DataForSEO, Ahrefs, Moz, Bing Webmaster unavailable).</li>
+    <li>Site crawl stopped at default 100-page limit (truncated: true) and /sitemap.xml returned HTTP 404.</li>
+    <li>Common Crawl Web Graph query timed out.</li>
+  </ul>
+  <p style="color: #6b7280; font-size: 9pt; margin-top: 5mm;">Report generated by Claude SEO for mecivietnam.com, December 03, 2026.</p>
+</div>
+</main>
+<script>
+(function() {
+  "use strict";
+  var toolbar = document.querySelector(".workbench-toolbar");
+  if (!toolbar) return;
+
+  var domainKey = toolbar.getAttribute("data-storage-key") || ("claude-seo:" + (toolbar.getAttribute("data-domain") || "report") + ":default:00000000");
+  var themeKey = domainKey + ":theme";
+  var state = { severity: "all", category: "all", query: "", checked: {} };
+
+  function loadChecked() {
+    try {
+      var raw = window.localStorage.getItem(domainKey);
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+          var clean = {};
+          Object.keys(parsed).forEach(function(k) {
+            if (Object.prototype.hasOwnProperty.call(parsed, k)) {
+              clean[k] = Boolean(parsed[k]);
+            }
+          });
+          state.checked = clean;
+        }
+      }
+    } catch (e) {}
+  }
+
+  function saveChecked() {
+    try {
+      window.localStorage.setItem(domainKey, JSON.stringify(state.checked));
+    } catch (e) {}
+  }
+
+  function isChecked(id) {
+    return Boolean(id) && Object.prototype.hasOwnProperty.call(state.checked, id) && Boolean(state.checked[id]);
+  }
+
+  function sanitizeMarkdownText(text) {
+    return String(text || "").replace(/```/g, "\\`\\`\\`").replace(/[\r\n\u2028\u2029]+/g, " ").trim();
+  }
+
+  function announce(msg) {
+    var el = toolbar.querySelector("[data-wb-status]");
+    if (el) el.textContent = msg;
+  }
+
+  function copyText(text, sourceEl, okMessage, onCopied) {
+    function done() {
+      announce(okMessage || "Copied to clipboard.");
+      if (typeof onCopied === "function") onCopied();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function() {
+        fallbackCopy(text, sourceEl, done);
+      });
+    } else {
+      fallbackCopy(text, sourceEl, done);
+    }
+  }
+
+  function fallbackCopy(text, sourceEl, onSuccess) {
+    try {
+      var sel = window.getSelection();
+      if (sourceEl && sel) {
+        var range = document.createRange();
+        range.selectNodeContents(sourceEl);
+        sel.removeAllRanges();
+        sel.addRange(range);
+        if (document.execCommand && document.execCommand("copy")) {
+          sel.removeAllRanges();
+          onSuccess();
+          return;
+        }
+        sel.removeAllRanges();
+      }
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      var copied = Boolean(document.execCommand && document.execCommand("copy"));
+      document.body.removeChild(ta);
+      if (copied) {
+        onSuccess();
+      } else {
+        announce("Copy unavailable in this browser.");
+      }
+    } catch (e) {
+      announce("Copy unavailable in this browser.");
+    }
+  }
+
+  var findings = Array.prototype.slice.call(document.querySelectorAll(".finding-item"));
+  var checkboxes = Array.prototype.slice.call(document.querySelectorAll(".fix-checkbox"));
+  var categoryBlocks = Array.prototype.slice.call(document.querySelectorAll(".category-block"));
+
+  if (findings.length === 0) {
+    Array.prototype.slice.call(toolbar.querySelectorAll("[data-wb-findings-only]")).forEach(function(el) {
+      el.classList.add("wb-hidden");
+    });
+  }
+  if (checkboxes.length === 0) {
+    Array.prototype.slice.call(toolbar.querySelectorAll("[data-wb-checks-only]")).forEach(function(el) {
+      el.classList.add("wb-hidden");
+    });
+  }
+
+  function updateCounts() {
+    var counts = { all: findings.length, critical: 0, high: 0, medium: 0, low: 0 };
+    findings.forEach(function(item) {
+      var sev = (item.getAttribute("data-severity") || "").toLowerCase();
+      if (Object.prototype.hasOwnProperty.call(counts, sev)) counts[sev] += 1;
+    });
+    Object.keys(counts).forEach(function(key) {
+      var badge = toolbar.querySelector('[data-count-for="' + key + '"]');
+      if (badge) badge.textContent = String(counts[key]);
+    });
+  }
+
+  function updateProgress() {
+    var doneCount = 0;
+    checkboxes.forEach(function(cb) {
+      var id = cb.getAttribute("data-check-id") || "";
+      var isDone = isChecked(id);
+      cb.checked = isDone;
+      if (isDone) doneCount += 1;
+      var host = cb.closest(".finding-item, .action-check-item");
+      if (host) host.classList.toggle("is-resolved", isDone);
+    });
+    var progress = toolbar.querySelector("[data-wb-progress]");
+    if (progress) {
+      progress.textContent = String(doneCount) + " of " + String(checkboxes.length) + " fixes checked";
+    }
+  }
+
+  function applyFilters() {
+    var q = state.query.trim().toLowerCase();
+    var visibleCount = 0;
+    findings.forEach(function(item) {
+      var sev = (item.getAttribute("data-severity") || "").toLowerCase();
+      var cat = (item.getAttribute("data-category") || "").toLowerCase();
+      var text = (item.textContent || "").toLowerCase();
+      var okSev = state.severity === "all" || sev === state.severity;
+      var okCat = state.category === "all" || cat === state.category;
+      var okQuery = !q || text.indexOf(q) !== -1;
+      var matched = okSev && okCat && okQuery;
+      item.classList.toggle("wb-hidden", !matched);
+      if (matched) visibleCount += 1;
+    });
+
+    var isFiltering = state.severity !== "all" || state.category !== "all" || q.length > 0;
+    categoryBlocks.forEach(function(block) {
+      if (!isFiltering) {
+        block.classList.remove("wb-hidden");
+        return;
+      }
+      var catSlug = (block.getAttribute("data-category") || "").toLowerCase();
+      var blockItems = Array.prototype.slice.call(block.querySelectorAll(".finding-item"));
+      var hasVisible = blockItems.some(function(el) {
+        return !el.classList.contains("wb-hidden");
+      });
+      var matchesCatOnly = state.category !== "all" && catSlug === state.category && blockItems.length === 0 && state.severity === "all" && !q;
+      block.classList.toggle("wb-hidden", !(hasVisible || matchesCatOnly));
+    });
+
+    var emptyEl = document.querySelector("[data-wb-empty]");
+    if (emptyEl) {
+      emptyEl.classList.toggle("wb-hidden", !(isFiltering && findings.length > 0 && visibleCount === 0));
+    }
+  }
+
+  document.addEventListener("click", function(event) {
+    var target = event.target;
+    if (!target || !target.closest) return;
+
+    var pill = target.closest("[data-filter-severity]");
+    if (pill) {
+      state.severity = pill.getAttribute("data-filter-severity") || "all";
+      toolbar.querySelectorAll("[data-filter-severity]").forEach(function(btn) {
+        btn.classList.toggle("active", btn === pill);
+      });
+      applyFilters();
+      return;
+    }
+
+    var actionBtn = target.closest("[data-action]");
+    if (!actionBtn) return;
+    var action = actionBtn.getAttribute("data-action");
+
+    if (action === "copy-code") {
+      var card = actionBtn.closest(".fix-card");
+      var codeEl = card ? card.querySelector("pre.code-block code, pre.code-block") : null;
+      if (codeEl) {
+        var defaultLabel = actionBtn.getAttribute("data-default-label") || "Copy Snippet";
+        copyText(codeEl.textContent || "", codeEl, "Code snippet copied.", function() {
+          if (actionBtn._copyTimer) {
+            window.clearTimeout(actionBtn._copyTimer);
+          }
+          actionBtn.textContent = "Copied";
+          actionBtn._copyTimer = window.setTimeout(function() {
+            actionBtn.textContent = defaultLabel;
+            actionBtn._copyTimer = null;
+          }, 1600);
+        });
+      }
+      return;
+    }
+
+    if (action === "copy-remaining") {
+      var lines = ["# Remaining SEO Fixes", ""];
+      checkboxes.forEach(function(cb) {
+        var id = cb.getAttribute("data-check-id") || "";
+        if (isChecked(id)) return;
+        var title = sanitizeMarkdownText(cb.getAttribute("data-title") || "Action item");
+        var sev = sanitizeMarkdownText(cb.getAttribute("data-severity") || "");
+        var cat = sanitizeMarkdownText(cb.getAttribute("data-category-label") || "");
+        var prefix = sev ? "[" + sev.toUpperCase() + "] " : "";
+        var suffix = cat ? " (" + cat + ")" : "";
+        lines.push("- [ ] " + prefix + title + suffix);
+      });
+      if (lines.length === 2) lines.push("All tracked items are checked off.");
+      copyText(lines.join("\n"), null, "Remaining items copied as Markdown.");
+      return;
+    }
+
+    if (action === "toggle-theme") {
+      var root = document.documentElement;
+      var current = root.getAttribute("data-theme");
+      var isDark = current === "dark" || (!current && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      var next = isDark ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { window.localStorage.setItem(themeKey, next); } catch (e) {}
+      announce("Switched to " + next + " theme.");
+      return;
+    }
+
+    if (action === "print-pdf") {
+      window.print();
+    }
+  });
+
+  document.addEventListener("change", function(event) {
+    var target = event.target;
+    if (!target) return;
+    if (target.matches && target.matches("[data-filter-category]")) {
+      state.category = target.value || "all";
+      applyFilters();
+      return;
+    }
+    if (target.classList && target.classList.contains("fix-checkbox")) {
+      var id = target.getAttribute("data-check-id") || "";
+      if (id) {
+        state.checked[id] = Boolean(target.checked);
+        saveChecked();
+        updateProgress();
+      }
+    }
+  });
+
+  document.addEventListener("input", function(event) {
+    var target = event.target;
+    if (target && target.matches && target.matches("[data-filter-search]")) {
+      state.query = target.value || "";
+      applyFilters();
+    }
+  });
+
+  try {
+    var savedTheme = window.localStorage.getItem(themeKey);
+    if (savedTheme === "dark" || savedTheme === "light") {
+      document.documentElement.setAttribute("data-theme", savedTheme);
+    }
+  } catch (e) {}
+
+  loadChecked();
+  updateCounts();
+  updateProgress();
+  applyFilters();
+})();
+</script>
+</body>
+</html>

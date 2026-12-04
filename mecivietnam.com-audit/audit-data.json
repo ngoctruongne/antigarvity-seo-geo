@@ -33,11 +33,11 @@
     ]
   },
   "summary": {
-    "health_score": 74,
+    "health_score": 76,
     "business_type": "Thương mại điện tử & Giải pháp công nghiệp B2B (Haravan)",
     "top_findings": [
-      "ĐÃ SỬA (v=1879): Organization JSON-LD đã có đầy đủ mảng sameAs (9 kênh), alternateName, /sitemap.xml 200, www redirect chuẩn, Meta Description 155 ký tự",
-      "<title> trang chủ chỉ có 13 ký tự ('MECI Việt Nam') và <h1> đang là 'SẢN PHẨM' (thiếu từ khóa chính)",
+      "ĐÃ SỬA (v=1886): Title trang chủ chuẩn 46 ký tự ('MECI Việt Nam - Chúng tôi là \"Ô Sin\" nhà xưởng'), Meta Description 155 ký tự, Organization JSON-LD có 10 link sameAs, /sitemap.xml 200, www redirect chuẩn",
+      "<h1> trang chủ vẫn đang là 'SẢN PHẨM' (chung chung, thiếu từ khóa sản phẩm chính)",
       "1.256 / 3.666 ảnh (34,3%) toàn site thiếu thẻ alt; 35/56 ảnh trang chủ thiếu thuộc tính width/height",
       "Link Dịch vụ trên menu trỏ ra domain ngoài mecifactory.com; /llms.txt trả về 404",
       "Product báo giá B2B đang xuất price: '0' VND trong Offer JSON-LD"
@@ -123,23 +123,23 @@
     },
     {
       "name": "On-Page SEO",
-      "score": 68,
+      "score": 78,
       "weight": 20,
       "what_works": [
+        "Title trang chủ đạt chuẩn 46 ký tự ('MECI Việt Nam - Chúng tôi là \"Ô Sin\" nhà xưởng') và Meta Description chuẩn 155 ký tự",
         "Đường dẫn URL tiếng Việt sạch sẽ, dễ đọc trên toàn bộ sản phẩm, danh mục và blog",
         "Có đầy đủ thẻ canonical tự tham chiếu và lang='vi'",
-        "Meta Description trang chủ và sản phẩm đã được rút gọn chuẩn 155 ký tự",
-        "Trang chủ đã có 1 thẻ <h1> (h1_count: 1)"
+        "Trang chủ đã có 1 thẻ <h1> (h1_count: 1) với 0 lỗi Critical/High"
       ],
       "findings": [
         {
-          "title": "<title> trang chủ chỉ có 13 ký tự ('MECI Việt Nam') và <h1> đang là 'SẢN PHẨM'",
-          "severity": "Medium",
-          "description": "<title> trang chủ quá ngắn ('MECI Việt Nam', 13 ký tự) và thẻ <h1> đang đặt là 'SẢN PHẨM', bỏ lỡ các từ khóa chính ('Rèm Nhựa PVC & Cửa Cuốn Nhanh Công Nghiệp').",
-          "recommendation": "Cập nhật <title> thành 'MECI Việt Nam – Rèm Nhựa PVC & Cửa Cuốn Nhanh Công Nghiệp' và đặt <h1> mô tả rõ giải pháp cho nhà xưởng.",
+          "title": "<h1> trang chủ đang đặt là 'SẢN PHẨM' (thiếu từ khóa sản phẩm chính)",
+          "severity": "Low",
+          "description": "<h1> trang chủ hiện là 'SẢN PHẨM' và có 1 lỗi nhảy cấp heading (heading_level_skips: 1).",
+          "recommendation": "Đổi <h1> trang chủ thành tiêu đề mô tả giải pháp chính (vd: 'Giải Pháp Rèm Nhựa PVC & Cửa Cuốn Nhanh Nhà Xưởng').",
           "effort": "Low",
           "surface": "Codebase/CMS",
-          "verify_check": "page_checks.py đạt title_length (30–60) và <h1> chứa từ khóa chính."
+          "verify_check": "page_checks.py xác nhận <h1> chứa từ khóa chính và heading_level_skips == 0."
         },
         {
           "title": "Trang /pages/giai-phap-nha-xuong có 47 thẻ <h1>; 7 trang khác có 2–4 thẻ <h1>",
