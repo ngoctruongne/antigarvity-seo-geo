@@ -1,44 +1,86 @@
 {
   "@context": "https://schema.org",
-  "@type": ["Organization", "LocalBusiness"],
-  "@id": "https://mecivietnam.com/#organization",
-  "name": "MECI Việt Nam",
-  "alternateName": "MECI Sài Gòn",
-  "url": "https://mecivietnam.com/",
-  "logo": {
-    "@type": "ImageObject",
-    "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/shop_logo_image.png?v=1842"
-  },
-  "image": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/share_fb_home.png?v=1842",
-  "description": "Đơn vị chuyên cung cấp giải pháp tối ưu cho nhà máy và xưởng sản xuất với hơn 15 năm kinh nghiệm: rèm nhựa PVC, cửa cuốn nhanh, quạt cắt gió, đèn diệt côn trùng và thiết bị loading dock.",
-  "telephone": "+84-979-337-070",
-  "contactPoint": [
+  "@graph": [
     {
-      "@type": "ContactPoint",
-      "telephone": "+84-979-337-070",
-      "contactType": "sales",
-      "areaServed": "VN",
-      "availableLanguage": ["Vietnamese"]
+      "@type": "WebSite",
+      "@id": "https://mecivietnam.com/#website",
+      "url": "https://mecivietnam.com/",
+      "name": "MECI Việt Nam - MECI Sài Gòn",
+      "alternateName": [
+        "MECI Sài Gòn",
+        "CTCP Công Nghiệp MECI Sài Gòn"
+      ],
+      "inLanguage": "vi-VN",
+      "publisher": {
+        "@id": "https://mecivietnam.com/#organization"
+      }
     },
     {
-      "@type": "ContactPoint",
-      "telephone": "+84-975-998-317",
-      "contactType": "customer service",
-      "areaServed": "VN",
-      "availableLanguage": ["Vietnamese"]
+      "@type": ["Organization", "LocalBusiness"],
+      "@id": "https://mecivietnam.com/#organization",
+      "name": "MECI Việt Nam",
+      "legalName": "Công ty Cổ phần Công nghiệp MECI Sài Gòn",
+      "alternateName": [
+        "MECI Sài Gòn",
+        "MECI Sai Gon Industrial JSC"
+      ],
+      "taxID": "0312569553",
+      "url": "https://mecivietnam.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/shop_logo_image.png?v=1886"
+      },
+      "image": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/share_fb_home.png?v=1886",
+      "description": "Công ty Cổ phần Công nghiệp MECI Sài Gòn (MECI Việt Nam - MST: 0312569553) chuyên trực tiếp sản xuất, cung cấp và thi công rèm nhựa PVC, cửa cuốn nhanh, quạt cắt gió, đèn diệt côn trùng và thiết bị kho vận công nghiệp tại TP.HCM, Bình Dương, Đồng Nai, Tây Ninh, Long An.",
+      "telephone": "+84-979-337-070",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1764/52 Đường Đỗ Mười (1767/42 Quốc lộ 1A cũ), Khu phố 1, Phường Tân Thới Hiệp, Quận 12",
+        "addressLocality": "Thành phố Hồ Chí Minh",
+        "addressRegion": "Hồ Chí Minh",
+        "addressCountry": "VN"
+      },
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "Thành phố Hồ Chí Minh" },
+        { "@type": "AdministrativeArea", "name": "Bình Dương" },
+        { "@type": "AdministrativeArea", "name": "Đồng Nai" },
+        { "@type": "AdministrativeArea", "name": "Long An" },
+        { "@type": "AdministrativeArea", "name": "Tây Ninh" },
+        { "@type": "AdministrativeArea", "name": "Bà Rịa - Vũng Tàu" }
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+84-979-337-070",
+          "contactType": "sales",
+          "areaServed": "VN",
+          "availableLanguage": ["Vietnamese"]
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+84-398-321-003",
+          "contactType": "customer service",
+          "areaServed": "VN",
+          "availableLanguage": ["Vietnamese"]
+        }
+      ],
+      "subOrganization": [
+        {
+          "@type": "Organization",
+          "name": "MECI Factory - Trung tâm Dịch vụ Kỹ thuật Nhà xưởng Miền Nam",
+          "url": "https://mecifactory.com/"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/mecisaigon",
+        "https://www.youtube.com/@MECISaiGon",
+        "https://www.youtube.com/@mecivietnam",
+        "https://www.linkedin.com/company/mecivietnam/",
+        "https://zalo.me/2927075459581756097",
+        "https://maps.app.goo.gl/dz7j3PfXhGZFo9pj9",
+        "https://maps.app.goo.gl/SU5GS6hZzWgSag3s5",
+        "https://maps.app.goo.gl/TXysi9fWEzk61Dip7"
+      ]
     }
-  ],
-  "areaServed": [
-    { "@type": "AdministrativeArea", "name": "Hồ Chí Minh" },
-    { "@type": "AdministrativeArea", "name": "Bình Dương" },
-    { "@type": "AdministrativeArea", "name": "Đồng Nai" },
-    { "@type": "AdministrativeArea", "name": "Tây Ninh" },
-    { "@type": "AdministrativeArea", "name": "Long An" }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/mecisaigon",
-    "https://www.youtube.com/@MECISaiGon",
-    "https://www.linkedin.com/in/osin-nha-xuong/",
-    "https://zalo.me/2927075459581756097"
   ]
 }

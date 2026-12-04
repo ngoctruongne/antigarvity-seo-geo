@@ -1,0 +1,230 @@
+﻿{
+  "url": "https://mecivietnam.com/",
+  "host": "mecivietnam.com",
+  "tls": {
+    "host": "mecivietnam.com",
+    "port": 443,
+    "connected_ip": "104.21.65.55",
+    "verified": true,
+    "verify_error": null,
+    "verify_code": null,
+    "certificate_read": true,
+    "subject": {
+      "common_name": "mecivietnam.com",
+      "organization": null
+    },
+    "issuer": {
+      "common_name": "WE1",
+      "organization": "Google Trust Services"
+    },
+    "not_before": "2026-11-20T14:23:36Z",
+    "not_after": "2027-02-18T15:21:11Z",
+    "days_until_expiry": 76,
+    "expired": false,
+    "not_yet_valid": false,
+    "san": [
+      "mecivietnam.com",
+      "*.mecivietnam.com"
+    ],
+    "san_count": 2,
+    "covers_host": true,
+    "sibling_host": "www.mecivietnam.com",
+    "covers_sibling": true,
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "cipher_bits": 256
+  },
+  "headers": {
+    "url": "https://mecivietnam.com/",
+    "status": 200,
+    "https": true,
+    "hsts": {
+      "present": true,
+      "value": "max-age=604800",
+      "max_age": 604800,
+      "include_subdomains": false,
+      "preload": false,
+      "meets_preload_requirements": false,
+      "preload_gaps": [
+        "max-age is below 31536000 seconds (one year).",
+        "includeSubDomains is missing.",
+        "The preload directive is missing."
+      ],
+      "preload_scope_note": "Covers the header directives, the certificate and the same-host HTTP redirect when those sections ran. Not checked: that every subdomain serves HTTPS, and that this host is the registrable domain the preload list requires.",
+      "issues": [
+        "max-age is below one year.",
+        "includeSubDomains is not set."
+      ]
+    },
+    "csp": {
+      "present": true,
+      "report_only": false,
+      "policies": 1,
+      "issues": [
+        "No script-src or default-src, so script uses without a specific override are unrestricted.",
+        "No object-src restriction.",
+        "No base-uri restriction."
+      ]
+    },
+    "x_content_type_options": {
+      "present": true,
+      "value": "nosniff",
+      "ok": true
+    },
+    "framing": {
+      "x_frame_options": null,
+      "frame_ancestors": true,
+      "ok": true
+    },
+    "referrer_policy": {
+      "present": false,
+      "value": null,
+      "ok": false
+    },
+    "permissions_policy": {
+      "present": false,
+      "feature_policy_present": false
+    },
+    "cookies": [
+      {
+        "name": "_landing_page",
+        "secure": false,
+        "http_only": false,
+        "same_site": null,
+        "issues": [
+          "Missing Secure on an HTTPS site.",
+          "Missing HttpOnly; fine only if scripts must read this cookie.",
+          "No SameSite attribute; browsers default to Lax."
+        ]
+      },
+      {
+        "name": "_orig_referer",
+        "secure": false,
+        "http_only": false,
+        "same_site": null,
+        "issues": [
+          "Missing Secure on an HTTPS site.",
+          "Missing HttpOnly; fine only if scripts must read this cookie.",
+          "No SameSite attribute; browsers default to Lax."
+        ]
+      },
+      {
+        "name": "shop_ref",
+        "secure": false,
+        "http_only": false,
+        "same_site": null,
+        "issues": [
+          "Missing Secure on an HTTPS site.",
+          "Missing HttpOnly; fine only if scripts must read this cookie.",
+          "No SameSite attribute; browsers default to Lax."
+        ]
+      }
+    ]
+  },
+  "redirects": {
+    "http_to_https": {
+      "checked_url": "http://mecivietnam.com/",
+      "redirects_to_https": true,
+      "one_hop": true,
+      "first_hop_status": 301,
+      "first_hop_target": "https://mecivietnam.com/",
+      "first_hop_same_host": true,
+      "permanent": true,
+      "hops": 1,
+      "final_url": "https://mecivietnam.com/",
+      "error": null
+    },
+    "www": {
+      "host": "mecivietnam.com",
+      "sibling_host": "www.mecivietnam.com",
+      "host_final_url": "https://mecivietnam.com/",
+      "sibling_final_url": "https://mecivietnam.com/",
+      "sibling_resolves": true,
+      "sibling_tls_error": false,
+      "same_final_url": true,
+      "error": null
+    }
+  },
+  "findings": [
+    {
+      "id": "hsts-weak",
+      "severity": "Low",
+      "message": "The Strict-Transport-Security header is weak.",
+      "evidence": {
+        "value": "max-age=604800",
+        "issues": [
+          "max-age is below one year.",
+          "includeSubDomains is not set."
+        ]
+      }
+    },
+    {
+      "id": "csp-weak",
+      "severity": "Low",
+      "message": "The Content-Security-Policy has obvious gaps.",
+      "evidence": {
+        "issues": [
+          "No script-src or default-src, so script uses without a specific override are unrestricted.",
+          "No object-src restriction.",
+          "No base-uri restriction."
+        ]
+      }
+    },
+    {
+      "id": "cookie-missing-secure",
+      "severity": "Low",
+      "message": "One or more cookies are set without the Secure flag.",
+      "evidence": {
+        "cookies": [
+          "_landing_page",
+          "_orig_referer",
+          "shop_ref"
+        ]
+      }
+    },
+    {
+      "id": "referrer-policy-missing",
+      "severity": "Info",
+      "message": "No Referrer-Policy header is sent, so the browser default applies.",
+      "evidence": {}
+    },
+    {
+      "id": "permissions-policy-missing",
+      "severity": "Info",
+      "message": "No Permissions-Policy header is sent.",
+      "evidence": {}
+    },
+    {
+      "id": "cookie-missing-httponly",
+      "severity": "Info",
+      "message": "One or more cookies are readable by scripts because HttpOnly is not set.",
+      "evidence": {
+        "cookies": [
+          "_landing_page",
+          "_orig_referer",
+          "shop_ref"
+        ]
+      }
+    },
+    {
+      "id": "cookie-missing-samesite",
+      "severity": "Info",
+      "message": "One or more cookies set no SameSite attribute.",
+      "evidence": {
+        "cookies": [
+          "_landing_page",
+          "_orig_referer",
+          "shop_ref"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 3,
+    "Info": 4,
+    "total": 7
+  }
+}
