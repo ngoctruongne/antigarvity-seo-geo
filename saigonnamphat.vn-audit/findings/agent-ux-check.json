@@ -1,0 +1,29 @@
+{
+  "url": "https://saigonnamphat.vn/",
+  "status_code": 200,
+  "render_error": null,
+  "html_findings": {
+    "real_buttons": 2,
+    "real_anchors": 107,
+    "div_onclick_widgets": 0,
+    "semantic_landmarks": 11,
+    "inputs_without_aria": 0,
+    "inputs_without_label": 0
+  },
+  "a11y_findings": {
+    "tree_present": true,
+    "total_nodes": 1116,
+    "interactive_nodes": 84,
+    "role_button": 3,
+    "role_link": 81,
+    "role_generic": 195,
+    "unnamed_interactive": 3
+  },
+  "score": 91,
+  "score_status": "complete",
+  "partial": false,
+  "partial_reasons": [],
+  "issues": [
+    "3 interactive node(s) without accessible name (-9)"
+  ]
+}

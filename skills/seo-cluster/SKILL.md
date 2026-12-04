@@ -78,9 +78,9 @@ Expand the seed keyword into 30-50 variants using WebSearch:
 
 1. **Related searches**: Search the seed, extract "related searches" and "people also search for"
 2. **People Also Ask (PAA)**: Extract all PAA questions from SERP results
-3. **Long-tail modifiers**: Append common modifiers: "best", "how to", "vs", "for beginners", "tools", "examples", "guide", "template", "mistakes", "checklist"
-4. **Question mining**: Generate who/what/when/where/why/how variants
-5. **Intent modifiers**: Add commercial modifiers: "pricing", "review", "alternative", "comparison", "free", "top"
+3. **Long-tail modifiers**: Append common modifiers: "best", "how to", "vs", "for beginners", "tools", "examples", "guide", "template", "mistakes", "checklist" (Vietnamese: "loại nào tốt", "cách chọn", "hướng dẫn", "tiêu chuẩn", "kích thước", "cấu tạo", "ứng dụng")
+4. **Question mining**: Generate who/what/when/where/why/how variants (Vietnamese: "... là gì", "... giá bao nhiêu", "tại sao ...", "nên chọn ... hay ...", "ở đâu uy tín")
+5. **Intent modifiers**: Add commercial/transactional modifiers: "pricing", "review", "alternative", "comparison", "free", "top" (Vietnamese: "báo giá", "bảng giá", "review", "đánh giá", "so sánh", "lắp đặt", "thi công", "nhà cung cấp")
 
 **Deduplication:** Normalize variants (lowercase, strip articles), remove exact duplicates.
 Target: 30-50 unique keyword variants. If under 30, run a second expansion pass
@@ -118,12 +118,12 @@ If `"status": "blocked"`, fall back to WebSearch.
 
 Classify each keyword into one of four intent categories:
 
-| Intent | Signals | Include in Clusters? |
+| Intent | Signals (EN / VI) | Include in Clusters? |
 |--------|---------|---------------------|
-| Informational | how, what, why, guide, tutorial, learn | Yes |
-| Commercial | best, top, review, comparison, vs, alternative | Yes |
-| Transactional | buy, price, discount, coupon, order, sign up | Yes |
-| Navigational | brand names, specific product names, login | No (exclude) |
+| Informational | how, what, why, guide, tutorial, learn / là gì, nguyên lý, cấu tạo, tiêu chuẩn, kích thước, cách chọn, hướng dẫn | Yes |
+| Commercial | best, top, review, comparison, vs, alternative / loại nào tốt, hãng nào tốt, review, đánh giá, so sánh, top, uy tín | Yes |
+| Transactional | buy, price, discount, coupon, order, sign up / báo giá, bảng giá, giá bao nhiêu, mua ở đâu, lắp đặt, thi công, cung cấp | Yes |
+| Navigational | brand names, specific product names, login / tên công ty, đăng nhập, tuyển dụng | No (exclude) |
 
 Remove navigational keywords from clustering. Flag borderline cases for
 manual review. Keywords can have mixed intent (e.g., "best CRM software" is

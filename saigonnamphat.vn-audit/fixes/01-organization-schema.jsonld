@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://saigonnamphat.vn/#organization",
+      "name": "Công ty Cổ phần Sài Gòn Nam Phát",
+      "alternateName": ["Sài Gòn Nam Phát", "SGNP", "Sai Gon Nam Phat JSC"],
+      "url": "https://saigonnamphat.vn/",
+      "foundingDate": "2013",
+      "taxID": "0312177066",
+      "description": "Công ty Cổ phần Sài Gòn Nam Phát (SGNP) thành lập năm 2013, chuyên nghiên cứu, thiết kế, sản xuất và lắp đặt cửa công nghiệp (Naviflex), thiết bị nâng hạ và hệ thống bốc dỡ hàng hóa (Navidock), quạt chắn gió (Nafuji) và đèn diệt côn trùng (Navilight) cho nhà xưởng và kho vận.",
+      "email": "Sales@saigonnamphat.vn",
+      "telephone": "+84-28-7306-2776",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://saigonnamphat.vn/#logo",
+        "url": "https://saigonnamphat.vn/wp-content/uploads/2023/03/ALL-Logo-2023_SGNP.png",
+        "contentUrl": "https://saigonnamphat.vn/wp-content/uploads/2023/03/ALL-Logo-2023_SGNP.png",
+        "caption": "Sài Gòn Nam Phát",
+        "inLanguage": "vi",
+        "width": 1601,
+        "height": 901
+      },
+      "sameAs": [
+        "https://www.facebook.com/saigonnamphat.vn",
+        "https://www.youtube.com/@SaiGonNamPhat",
+        "https://zalo.me/0938828242"
+      ],
+      "brand": [
+        { "@type": "Brand", "name": "Naviflex" },
+        { "@type": "Brand", "name": "Navidock" },
+        { "@type": "Brand", "name": "Navilight" },
+        { "@type": "Brand", "name": "Nafuji" }
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+84-938-828-242",
+          "contactType": "sales",
+          "areaServed": "VN",
+          "availableLanguage": ["Vietnamese"]
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+84-28-7306-2776",
+          "contactType": "customer service",
+          "areaServed": "VN",
+          "availableLanguage": ["Vietnamese"]
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Số 21 Quách Đình Bảo, Phường Phú Thạnh, Quận Tân Phú",
+        "addressLocality": "TP. Hồ Chí Minh",
+        "addressRegion": "Hồ Chí Minh",
+        "postalCode": "700000",
+        "addressCountry": "VN"
+      },
+      "location": [
+        { "@id": "https://saigonnamphat.vn/#hq" },
+        { "@id": "https://saigonnamphat.vn/#factory" },
+        { "@id": "https://saigonnamphat.vn/#branch-hanoi" },
+        { "@id": "https://saigonnamphat.vn/#branch-danang" }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://saigonnamphat.vn/#hq",
+      "name": "Trụ sở chính Sài Gòn Nam Phát",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Số 21 Quách Đình Bảo, Phường Phú Thạnh, Quận Tân Phú",
+        "addressLocality": "TP. Hồ Chí Minh",
+        "addressRegion": "Hồ Chí Minh",
+        "postalCode": "700000",
+        "addressCountry": "VN"
+      },
+      "hasMap": "https://www.google.com/maps/place/S%C3%A0i+G%C3%B2n+Nam+Ph%C3%A1t/@10.779915,106.628603,15z/data=!4m6!3m5!1s0x31752d23d78a92b5:0x2dfac33211d80344!8m2!3d10.7799152!4d106.6286034!16s%2Fg%2F11h4g95jg3?hl=vi"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://saigonnamphat.vn/#factory",
+      "name": "Nhà máy sản xuất Sài Gòn Nam Phát (KCN Tân Tạo)",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Lô số 27A, Đường Tân Tạo, KCN Tân Tạo, Phường Tân Tạo A, Quận Bình Tân",
+        "addressLocality": "TP. Hồ Chí Minh",
+        "addressRegion": "Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    {
+      "@type": "Place",
+      "@id": "https://saigonnamphat.vn/#branch-hanoi",
+      "name": "Chi nhánh Hà Nội - Sài Gòn Nam Phát",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Số 15 liền kề 11A, Khu đô thị Mỗ Lao",
+        "addressLocality": "Hà Nội",
+        "addressRegion": "Hà Nội",
+        "addressCountry": "VN"
+      }
+    },
+    {
+      "@type": "Place",
+      "@id": "https://saigonnamphat.vn/#branch-danang",
+      "name": "Chi nhánh Đà Nẵng - Sài Gòn Nam Phát",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "79 Lê Lợi, Quận Hải Châu",
+        "addressLocality": "Đà Nẵng",
+        "addressRegion": "Đà Nẵng",
+        "addressCountry": "VN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://saigonnamphat.vn/#website",
+      "url": "https://saigonnamphat.vn/",
+      "name": "Sài Gòn Nam Phát",
+      "alternateName": "SGNP",
+      "publisher": { "@id": "https://saigonnamphat.vn/#organization" },
+      "inLanguage": "vi",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://saigonnamphat.vn/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}

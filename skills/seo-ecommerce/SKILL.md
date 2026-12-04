@@ -94,6 +94,16 @@ Fetch and parse any product page for on-page SEO quality.
 | Internal linking | 10% | Breadcrumbs, related products, categories |
 | Technical | 10% | Page speed, mobile rendering, canonical |
 
+### B2B Quote-Based Catalogs & Regional CMS Platforms (Haravan, Sapo, WooCommerce)
+
+Many industrial, manufacturing, and wholesale storefronts run on **Haravan**, **Sapo**, or **WordPress + WooCommerce / Elementor / Rank Math** and sell custom-engineered equipment ("Liên hệ báo giá" / quote-based pricing) rather than fixed-price retail carts:
+
+- **Honest B2B `Product` Schema**: Never invent hardcoded placeholder prices (e.g., `price: "76000000"` with `priceValidUntil: "2042"`) or fake `aggregateRating` / `kk star rating` (`CreativeWorkSeries`) blocks. When a verified reference price band is published on the page, use `AggregateOffer` (`lowPrice`, `highPrice`, `priceCurrency: "VND"`); when pricing is strictly quote-only, omit unverified price numbers and record SKU/pricing policy under `TO CONFIRM` in `fixes/README.md`.
+- **CMS & Page-Builder Hygiene**:
+  - **Haravan / Sapo**: Check `/sitemap.xml` HTTP status (broken theme overrides or plan migrations can return 404 despite `robots.txt` declarations), check `www` -> apex 301 redirects, and scan landing pages built with drag-and-drop sections for massive `<h1>` inflation (e.g., 20-50 `<h1>` tags on a single solution page) or truncated/duplicate default `meta_description` strings.
+  - **WooCommerce + Rank Math / Elementor**: Check that `noindex` utility pages (`/gio-hang/`, `/thanh-toan/`, `/tai-khoan/`), default taxonomy stubs (`/chua-phan-loai/` / `uncategorized`), single-author archives (`/author/...`), and Elementor query parameters (`?e-filter-...`, `?e-page-...`) are excluded from XML sitemaps and crawl paths.
+  - **Mobile Sticky Chat/Call Overlays**: Inspect mobile screenshots (`390x844`) for floating Zalo / Hotline / Messenger widgets overlapping product cards, prices, or primary CTA buttons.
+
 ---
 
 ## 2. Google Shopping Intelligence (DataForSEO Merchant API)

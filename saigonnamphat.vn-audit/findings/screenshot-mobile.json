@@ -1,0 +1,18 @@
+{
+  "captures": [
+    {
+      "url": "https://saigonnamphat.vn/",
+      "output": "D:\\Ng\u1ecdc masterpeice\\claude geo seo\\saigonnamphat.vn-audit\\screenshots\\saigonnamphat_vn_mobile.png",
+      "viewport": "mobile",
+      "success": true,
+      "sandbox": true,
+      "error": null,
+      "full_page": false,
+      "scroll_through": null,
+      "scroll_timed_out": false,
+      "settle": null,
+      "hide_overlays": false,
+      "overlays_hidden": null
+    }
+  ]
+}

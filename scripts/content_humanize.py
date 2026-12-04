@@ -94,6 +94,19 @@ _REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
     (r"\blast\s+but\s+not\s+least,?\s*", "finally,", "last-but-not-least"),
     (r"\blet'?s\s+dive\s+(in|into)\b", "starting with", "let-us-dive"),
     (r"\blet'?s\s+take\s+a\s+(closer|deeper)\s+look\b", "look at", "let-us-take-look"),
+    # Conservative 1:1 Vietnamese AI-filler cleanup
+    (r"(?<!\w)trong\s+bối\s+cảnh\s+hiện\s+nay,?\s*", "hiện nay, ", "vi-trong-boi-canh-hien-nay"),
+    (r"(?<!\w)không\s+thể\s+phủ\s+nhận\s+rằng\s*", "", "vi-khong-the-phu-nhan"),
+    (r"(?<!\w)như\s+chúng\s+ta\s+đã\s+biết,?\s*", "", "vi-nhu-chung-ta-da-biet"),
+    (r"(?<!\w)đầu\s+tiên\s+và\s+quan\s+trọng\s+nhất,?\s*", "trước hết, ", "vi-dau-tien-quan-trong-nhat"),
+    (
+        r"(?<!\w)cuối\s+cùng\s+nhưng\s+không\s+kém\s+phần\s+quan\s+trọng,?\s*",
+        "cuối cùng, ",
+        "vi-cuoi-cung-khong-kem-phan",
+    ),
+    (r"(?<!\w)đóng\s+vai\s+trò\s+vô\s+cùng\s+quan\s+trọng(?!\w)", "quan trọng", "vi-dong-vai-tro-quan-trong"),
+    (r"(?<!\w)mang\s+tính\s+đột\s+phá(?!\w)", "nổi bật", "vi-mang-tinh-dot-pha"),
+    (r"(?<!\w)nâng\s+tầm\s+trải\s+nghiệm(?!\w)", "cải thiện trải nghiệm", "vi-nang-tam-trai-nghiem"),
 )
 
 

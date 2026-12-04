@@ -111,6 +111,17 @@ _FILLER_PHRASES: tuple[str, ...] = (
     "let's dive into",
     "let's take a closer look",
     "let's take a deeper look",
+    # Vietnamese filler / padding phrases
+    "trong bối cảnh hiện nay",
+    "trong thời đại công nghệ số",
+    "không thể phủ nhận rằng",
+    "như chúng ta đã biết",
+    "một điều không thể bàn cãi",
+    "đầu tiên và quan trọng nhất",
+    "cuối cùng nhưng không kém phần quan trọng",
+    "hãy cùng tìm hiểu chi tiết",
+    "hãy cùng khám phá ngay",
+    "bài viết dưới đây sẽ giúp bạn",
 )
 
 
@@ -165,6 +176,17 @@ _AI_PATTERNS: tuple[str, ...] = (
     "to summarize,",
     "to put it simply,",
     "in a nutshell,",
+    # Vietnamese LLM-typical cliches
+    "đóng vai trò then chốt",
+    "đóng vai trò vô cùng quan trọng",
+    "mang tính đột phá",
+    "mở ra kỷ nguyên mới",
+    "khai phá tiềm năng",
+    "nâng tầm trải nghiệm",
+    "giải pháp toàn diện và tối ưu",
+    "sự kết hợp hoàn hảo giữa",
+    "tóm lại, việc",
+    "nhìn chung, có thể thấy",
 )
 
 

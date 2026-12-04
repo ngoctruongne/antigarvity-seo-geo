@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "data": {
+    "latest_release": "cc-main-2026-sep-oct-nov",
+    "known_releases": [
+      "cc-main-2026-jul-aug-sep",
+      "cc-main-2026-apr-may-jun",
+      "cc-main-2026-jan-feb-mar",
+      "cc-main-2025-oct-nov-dec",
+      "cc-main-2025-jul-aug-sep",
+      "cc-main-2025-apr-may-jun",
+      "cc-main-2025-jan-feb-mar",
+      "cc-main-2024-oct-nov-dec"
+    ],
+    "cache_dir": "C:\\Users\\Admin/.cache/claude-seo/commoncrawl",
+    "cached_files": 0,
+    "cached_domains": []
+  },
+  "error": null,
+  "metadata": {
+    "source": "commoncrawl",
+    "timestamp": "2026-12-02T15:24:12Z"
+  }
+}

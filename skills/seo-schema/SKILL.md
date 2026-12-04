@@ -39,6 +39,8 @@ metadata:
   - Placeholder text
   - Relative URLs (should be absolute)
   - Invalid date formats
+  - **Unescaped control characters in JSON-LD**: raw literal newlines/tabs inside custom PHP/CMS string templates (such as `articleBody` or `description`) cause `JSONDecodeError: Invalid control character` and invalidate the entire `<script type="application/ld+json">` `@graph`; recommend `json_encode` / `wp_json_encode` instead of manual string interpolation
+  - **Schema type & rating spam on commercial pages**: flag synthetic star-rating plugins emitting `CreativeWorkSeries` (e.g., `"kk star rating"`), `BlogPosting` with `typicalAgeRange` attached to product pages, `QAPage` misused for single-author marketing FAQs, and hardcoded unverified `Offer.price` / far-future `priceValidUntil` values
 - Flag deprecated types (see below)
 
 ## Schema Type Status (checked October 2026)

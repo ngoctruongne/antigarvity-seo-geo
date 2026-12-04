@@ -62,6 +62,7 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/seo/references/eeat-framework.md` for full cr
 - Customer testimonials, reviews
 - Date stamps, transparent corrections
 - Secure site (HTTPS)
+- **Cross-page fact & positioning consistency**: compare homepage copy, `/about` (`/gioi-thieu`), `/contact` (`/lien-he`), footer, and JSON-LD `Organization`/`LocalBusiness` for contradictions in business identity (e.g., calling a manufacturer with a physical factory a "trading company" / `"công ty thương mại"`), phone/hotline mismatches, email typos, or conflicting branch addresses across pages.
 
 ## Content Metrics
 
@@ -82,8 +83,9 @@ Compare against page type minimums:
 
 > **Note:** Flesch Reading Ease is a useful proxy for content accessibility but is NOT a direct Google ranking factor. John Mueller has confirmed Google does not use basic readability scores for ranking. Yoast deprioritized Flesch scores in v19.3. Use readability analysis as a content quality indicator, not as an SEO metric to optimize directly.
 - Grade level: match target audience
-- Sentence length: average 15-20 words
+- Sentence length: average 15-20 words (for Vietnamese, aim for <=25-30 words/tokens per sentence; **never** apply English syllable-based Flesch Reading Ease to Vietnamese, because Vietnamese is monosyllabic-orthographic and Flesch formulas produce meaningless scores)
 - Paragraph length: 2-4 sentences
+- Technical & B2B specificity (especially Vietnamese industrial/commercial pages): reward concrete specs, tolerances, standards, and units (`mm`, `m/s`, `tấn`, `°C`, `ISO`, `GMP`, `HACCP`, `TCVN`, `CE`) over generic marketing superlatives (`content_quality.py` detects both English and Vietnamese filler/AI-cliché phrases)
 
 ### Keyword Optimization
 - Primary keyword in title, H1, first 100 words

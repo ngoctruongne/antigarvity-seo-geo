@@ -28,7 +28,7 @@ myth-busting list (`llms.txt`, chunking, AI-rephrasing, mention-farming,
 all rejected by Google as ineffective), and the Who/How/Why test for
 content quality. Read `references/live-visibility-and-entity.md` for honest
 GEO positioning, the 5-6 query Search & Entity Grounding Check (WebSearch Proxy) / Live Assistant Visibility Snapshot protocol,
-30-day recheck schedule, and Off-Site Entity Consistency checklist.
+30-day recheck schedule, and Off-Site Entity Consistency checklist. When the brand operates multiple domains, regional branch sites, or product sub-brands, also load `references/multi-domain-entity-sov.md` for the Multi-Domain Entity Split & Share-of-Voice (SOV) workflow.
 
 Audits should frame GEO findings as **SEO fundamentals applied to AI-search
 surfaces**, not as a separate optimization discipline. When community
@@ -353,7 +353,8 @@ Generate `GEO-ANALYSIS.md` with:
    `Googlebot`, `PerplexityBot`, `Claude-SearchBot`, `Applebot`) are distinct
    findings and must never be merged into one line.
 5. **llms.txt Status** (present, missing, recommendations)
-6. **Off-Site Entity Consistency & Brand Mentions** (per `references/live-visibility-and-entity.md`): inspect `sameAs` targets and top brand-search profiles (GitHub, LinkedIn, YouTube, X, GBP, directories, podcasts, Wikipedia/Wikidata) for name-order splits, mismatched facts/counts, and profiles linking away from the canonical domain
+6. **Off-Site Entity Consistency & Brand Mentions** (per `references/live-visibility-and-entity.md`): inspect `sameAs` targets and top brand-search profiles (GitHub, LinkedIn, YouTube, X, GBP, Zalo OA, industry associations, directories, Wikipedia/Wikidata) for name-order splits, mismatched hotlines/emails/counts, and profiles linking away from the canonical domain
+   - **Multi-Domain Entity Split & SOV (when sister domains or sub-brands exist)**: follow `references/multi-domain-entity-sov.md` to audit cross-domain navigation link leakage, sister-site SERP/AI citation cannibalization, dead sibling TLDs (`.com` vs `.vn`), and disambiguated `@graph` schema (`parentOrganization` / `subOrganization` / `brand` / `areaServed`). Note that `{domain}-audit/GEO-ANALYSIS.md` and any standalone executive SOV HTML (`{domain}-audit/*.html`) are automatically indexed by `app/server.py` in Claude SEO Command Studio.
 7. **Passage-Level Citability** (self-contained answer blocks identified; ~130-170 words is a heuristic, not a Google rule)
 8. **Server-Side Rendering Check** (JavaScript dependency analysis)
 9. **Top 5 Highest-Impact Changes**

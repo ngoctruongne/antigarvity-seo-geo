@@ -334,3 +334,61 @@ def test_offline_mode1_does_not_require_requests_package(tmp_path):
     assert payload["data_source"] == "unmeasured_discovery"
     assert payload["autocomplete_status"] == "disabled"
     assert len(payload["keywords"]) > 0
+
+
+def test_vietnamese_discovery_preserves_compounds_questions_and_strips_brand_ngrams() -> None:
+    vi_crawl = {
+        "pages": [
+            {
+                "url": "https://example.vn/san-pham/cua-cuon-nhanh",
+                "final_url": "https://example.vn/san-pham/cua-cuon-nhanh",
+                "status": 200,
+                "title": "Cửa cuốn nhanh PVC kho lạnh | Sài Gòn Nam Phát",
+                "h1": ["Cửa cuốn nhanh PVC"],
+                "meta_description": "Sài Gòn Nam Phát sản xuất cửa cuốn nhanh cho nhà xưởng và kho lạnh.",
+            },
+            {
+                "url": "https://example.vn/san-pham/cua-cuon-nhanh-hsd01",
+                "final_url": "https://example.vn/san-pham/cua-cuon-nhanh-hsd01",
+                "status": 200,
+                "title": "Cửa cuốn nhanh tiêu chuẩn HSD01 | Sài Gòn Nam Phát",
+                "h1": ["Cửa cuốn nhanh HSD01"],
+                "meta_description": "Lắp đặt cửa cuốn nhanh tốc độ cao tại Sài Gòn Nam Phát.",
+            },
+            {
+                "url": "https://example.vn/san-pham/san-nang-thuy-luc",
+                "final_url": "https://example.vn/san-pham/san-nang-thuy-luc",
+                "status": 200,
+                "title": "Sàn nâng thủy lực Dock Leveler | Sài Gòn Nam Phát",
+                "h1": ["Sàn nâng thủy lực giá bao nhiêu"],
+                "meta_description": "Sài Gòn Nam Phát cung cấp sàn nâng thủy lực chịu tải 6 tấn đến 12 tấn.",
+            },
+            {
+                "url": "https://example.vn/san-pham/den-diet-con-trung",
+                "final_url": "https://example.vn/san-pham/den-diet-con-trung",
+                "status": 200,
+                "title": "Đèn diệt côn trùng công nghiệp | Sài Gòn Nam Phát",
+                "h1": ["Đèn diệt côn trùng HACCP"],
+                "meta_description": "Đèn diệt côn trùng keo dính đạt chuẩn an toàn thực phẩm.",
+            },
+        ]
+    }
+    res = kd.discover_keywords(vi_crawl)
+    kw_by_phrase = {row["keyword"]: row for row in res["keywords"]}
+
+    assert "cửa cuốn nhanh" in kw_by_phrase
+    assert len(kw_by_phrase["cửa cuốn nhanh"]["cluster"].split()) >= 2
+    # Multi-syllable brand suffix sub-ngrams stripped even when repeated in meta_description.
+    assert "sài gòn" not in kw_by_phrase
+    assert "gòn nam phát" not in kw_by_phrase
+    assert "nam phát" not in kw_by_phrase
+
+    questions = [q["question"] for q in res["questions"]]
+    assert any("là gì?" in q for q in questions)
+    assert any("Sàn nâng thủy lực giá bao nhiêu?" == q for q in questions)
+    assert not any(q.startswith("How does ") for q in questions)
+
+    vi_ac = kd._build_autocomplete_queries(["cửa cuốn nhanh"], [], max_queries=5)
+    assert "cửa cuốn nhanh là gì" in vi_ac
+    assert "cửa cuốn nhanh giá bao nhiêu" in vi_ac
+

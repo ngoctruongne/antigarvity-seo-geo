@@ -92,7 +92,8 @@ Allow: /
 > **Google's user-triggered fetchers generally ignore robots.txt rules** (other vendors differ: Anthropic's Claude-User honors it). Google now documents **Google-Agent** (user-triggered agentic browsing) plus **Google-GeminiNotebook** (formerly Google-NotebookLM) and **Google Messages** as *user-triggered* fetchers that **cannot be blocked via robots.txt**. Use server-side access controls instead. By contrast, `Google-Extended` and `Google-CloudVertexBot` obey robots.txt. Emerging: **Web Bot Auth** (RFC 9421) lets bots authenticate cryptographically via a `Signature-Agent` header + key directory at `agent.bot.goog` (used by Google-Agent); reverse-DNS verification remains the fallback.
 
 ### 2. Indexability
-- Canonical tags: self-referencing, no conflicts with noindex
+- Canonical tags: self-referencing, no conflicts with noindex; explicitly verify that canonical target URLs return HTTP 200 rather than **301-redirecting back to the source URL (Canonical <-> 301 loop)** or pointing across unrelated product slugs
+- Sitemap vs robots/meta hygiene: flag XML sitemaps that include `noindex` URLs (e.g., cart/checkout/account), internal test pages, default uncategorized archives (`/chua-phan-loai/`, `/category/uncategorized/`), or thin single-user author archives; flag internal navigation links that omit trailing slashes and trigger systematic 301 hops on every crawl
 - Duplicate content: near-duplicates, parameter URLs, www vs non-www
 - Canonicalization fixes can take time: Google may retain corrected pages in a
   duplicate cluster for **up to two weeks** while re-evaluating them. Do not
@@ -144,7 +145,7 @@ Allow: /
 - No horizontal scroll
 - Mobile-first indexing: Googlebot Smartphone is the primary crawler (rollout completed 2024). A mobile version is **not strictly required** (Google says "very strongly recommended"), sites that don't work on mobile can still be indexed, but the real risk is **content/parity loss**, not hard exclusion.
 - **Mobile/desktop content parity** (highest-value mobile check): equivalent primary content, matching robots meta tags, matching titles/descriptions, equivalent structured data, crawlable resources; avoid lazy-loading primary content that requires user interaction.
-- **Intrusive interstitials / ad density**: flag full-page interstitials, standalone consent-redirect pages, persistent blocking dialogs, and excessive/distracting ad density (a named page-experience aspect). Acceptable: small banners, standard CMS/legal dialogs.
+- **Intrusive interstitials / ad density & sticky mobile widgets**: flag full-page interstitials, standalone consent-redirect pages, persistent blocking dialogs, excessive/distracting ad density, and **floating chat/call widgets (e.g., Zalo, Messenger, click-to-call bars) that overlap primary CTA buttons or body text on `390x844` mobile viewports** (verify visually in `screenshots/*_mobile.png`). Acceptable: small banners, standard CMS/legal dialogs, compact bottom bars with body padding.
 - **"Read more" deep links**: keep key content **immediately visible on load** (not behind tabs/accordions), don't hijack scroll on load, and preserve URL hash fragments, content hidden behind expandable sections is less likely to qualify.
 
 > **Page experience is guidance, not a single ranking system.** Only **Core Web Vitals** feeds ranking directly; **HTTPS** is a confirmed but lightweight signal (Google called it very lightweight when it was announced in 2014). Relevance can still win even when page experience is sub-par, so don't over-weight security headers. Note: the standalone **Page Experience report was removed** from Search Console (monitor via the Core Web Vitals + HTTPS reports).

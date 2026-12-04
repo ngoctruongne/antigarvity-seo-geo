@@ -1,0 +1,9 @@
+{
+  "site": "https://saigonnamphat.vn/",
+  "discovery_url": "https://saigonnamphat.vn/.well-known/ucp",
+  "profile_present": false,
+  "status_code": 404,
+  "parse": null,
+  "endpoint_probes": [],
+  "summary": "no-ucp-profile (forward-looking opportunity)"
+}

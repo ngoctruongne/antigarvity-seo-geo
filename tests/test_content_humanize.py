@@ -128,3 +128,23 @@ def test_indentation_survives_a_phrase_swap_on_the_same_line():
 
 def test_spacing_inside_a_line_is_still_tidied():
     assert humanize("Roofs  and gutters , all year.")["cleaned"] == "Roofs and gutters, all year."
+
+
+def test_vietnamese_ai_filler_detected_and_humanized():
+    import content_quality
+
+    raw = (
+        "Trong bối cảnh hiện nay, không thể phủ nhận rằng cửa cuốn nhanh "
+        "đóng vai trò vô cùng quan trọng và mang tính đột phá."
+    )
+    cq = content_quality.analyse(raw)
+    assert cq["filler_score"] > 0
+    assert cq["ai_pattern_score"] > 0
+    assert "trong bối cảnh hiện nay" in cq["matches"]["filler"]
+    assert "đóng vai trò vô cùng quan trọng" in cq["matches"]["ai_patterns"]
+
+    res = humanize(raw)
+    assert res["change_count"] >= 3
+    assert "không thể phủ nhận rằng" not in res["cleaned"].lower()
+    assert "vô cùng quan trọng" not in res["cleaned"].lower()
+

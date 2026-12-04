@@ -1,0 +1,3336 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC, DataForSEO, or Ahrefs for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "c\u00f4n tr\u00f9ng",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 51,
+      "doc_frequency": 16,
+      "relevance_score": 545.0,
+      "cluster": "tr\u00f9ng",
+      "urls": [
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cua-truot-ohdi3-nf",
+        "https://saigonnamphat.vn/dem-bat-che",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "keyword": "c\u1eeda cu\u1ed1n",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 52,
+      "doc_frequency": 14,
+      "relevance_score": 506.25,
+      "cluster": "c\u1eeda",
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-chong-chay",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nan-la-nhom",
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-hsd05-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-xep-lop-hsd04-nf",
+        "https://saigonnamphat.vn/cua-cuon-phuc-hoi-hsd02-nf",
+        "https://saigonnamphat.vn/cua-cuon-tam-lien",
+        "https://saigonnamphat.vn/cua-cuon-thep-sieu-truong",
+        "https://saigonnamphat.vn/cua-truot-standard-lift-ohdi1-nf",
+        "https://saigonnamphat.vn/cua-truot-tran"
+      ]
+    },
+    {
+      "keyword": "di\u1ec7t c\u00f4n tr\u00f9ng",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 41,
+      "doc_frequency": 13,
+      "relevance_score": 459.42,
+      "cluster": "tr\u00f9ng",
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "keyword": "\u0111\u00e8n di\u1ec7t c\u00f4n",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 40,
+      "doc_frequency": 13,
+      "relevance_score": 452.09,
+      "cluster": "c\u00f4n",
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "keyword": "\u0111\u00e8n di\u1ec7t",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 43,
+      "doc_frequency": 13,
+      "relevance_score": 422.88,
+      "cluster": "\u0111\u00e8n",
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "keyword": "di\u1ec7t c\u00f4n",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 41,
+      "doc_frequency": 13,
+      "relevance_score": 399.5,
+      "cluster": "c\u00f4n",
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "keyword": "c\u00f4ng ty",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 30,
+      "doc_frequency": 16,
+      "relevance_score": 375.0,
+      "cluster": "c\u00f4ng",
+      "urls": [
+        "https://saigonnamphat.vn/",
+        "https://saigonnamphat.vn/cong-ty-co-phan-chuoi-thuc-pham-th",
+        "https://saigonnamphat.vn/cong-ty-co-phan-cong-nghe-chinh-xac-hong-hai-foxconn",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/cong-ty-co-phan-gonsa",
+        "https://saigonnamphat.vn/cong-ty-co-phan-sao-dau",
+        "https://saigonnamphat.vn/cong-ty-cp-bao-bi-nhua-tkt-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-cp-giai-phap-bao-bi-thong-minh-viet-nam-sps",
+        "https://saigonnamphat.vn/cong-ty-tnhh-lg-display-viet-nam-hai-phong",
+        "https://saigonnamphat.vn/cong-ty-tnhh-panasonic-appliances-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-tnhh-world-vina",
+        "https://saigonnamphat.vn/dich-vu",
+        "https://saigonnamphat.vn/sgnp-thong-bao-nghi-le-quoc-khanh-02-09",
+        "https://saigonnamphat.vn/thong-bao-lich-nghi-le-30-04-01-05-ky-niem-50-nam-giai-phong-mien-nam"
+      ]
+    },
+    {
+      "keyword": "s\u1ea3n xu\u1ea5t",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 27,
+      "doc_frequency": 19,
+      "relevance_score": 345.0,
+      "cluster": "s\u1ea3n",
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/cua-chong-chay",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-kho-lanh",
+        "https://saigonnamphat.vn/cua-truot-tran",
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-inox",
+        "https://saigonnamphat.vn/dac-tinh-ky-thuat-cua-mobile-ramp",
+        "https://saigonnamphat.vn/dem-bat-che",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/nang-luc-san-xuat",
+        "https://saigonnamphat.vn/san-nang-thuy-luc",
+        "https://saigonnamphat.vn/san-nang-tu-dong",
+        "https://saigonnamphat.vn/tieu-chuan-chat-luong-san-xuat"
+      ]
+    },
+    {
+      "keyword": "l\u1eafp \u0111\u1eb7t",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 18,
+      "doc_frequency": 16,
+      "relevance_score": 210.0,
+      "cluster": "\u0111\u1eb7t",
+      "urls": [
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/cua-cuon-nan-la-nhom",
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-hsd05-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-truot-high-lift-ohdrnf",
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-inox",
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/man-nhua-pvc",
+        "https://saigonnamphat.vn/quat-am-tran",
+        "https://saigonnamphat.vn/quat-chan-gio",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ]
+    },
+    {
+      "keyword": "d\u1ef1 \u00e1n",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 20,
+      "doc_frequency": 11,
+      "relevance_score": 196.88,
+      "cluster": "\u00e1n",
+      "urls": [
+        "https://saigonnamphat.vn/du-an",
+        "https://saigonnamphat.vn/du-an-noi-bat",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=che-bien-thuc-pham-dong-goi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=cong-nghe-o-to-che-tao",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=duoc-pham-thiet-bi-y-te",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=nhua-bao-bi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=thiet-bi-dien-tu",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=warehouse-logistics",
+        "https://saigonnamphat.vn/du-an-sunfair-campuchia",
+        "https://saigonnamphat.vn/san-nang-tu-dong",
+        "https://saigonnamphat.vn/sgnp-van-chuyen-va-ban-giao-cau-dan-hang-toan-quoc"
+      ]
+    },
+    {
+      "keyword": "s\u1ea3n ph\u1ea9m",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 21,
+      "doc_frequency": 15,
+      "relevance_score": 166.25,
+      "cluster": "s\u1ea3n",
+      "urls": [
+        "https://saigonnamphat.vn/",
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/cua-ban-le-kho-lanh",
+        "https://saigonnamphat.vn/cua-cuon-phuc-hoi-hsd02-nf",
+        "https://saigonnamphat.vn/cua-cuon-tam-lien",
+        "https://saigonnamphat.vn/cua-kho-lanh",
+        "https://saigonnamphat.vn/cua-thep-chong-chay-2-canh",
+        "https://saigonnamphat.vn/cua-truot-kho-lanh-cua-lua",
+        "https://saigonnamphat.vn/cua-truot-tran",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/quat-am-tran",
+        "https://saigonnamphat.vn/san-pham",
+        "https://saigonnamphat.vn/sgnp-van-chuyen-va-ban-giao-cau-dan-hang-toan-quoc",
+        "https://saigonnamphat.vn/tieu-chuan-chat-luong-san-xuat"
+      ]
+    },
+    {
+      "keyword": "c\u1eeda cu\u1ed1n nhanh",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 7,
+      "relevance_score": 159.71,
+      "cluster": "c\u1eeda",
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-hsd05-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-xep-lop-hsd04-nf",
+        "https://saigonnamphat.vn/cua-cuon-phuc-hoi-hsd02-nf"
+      ]
+    },
+    {
+      "keyword": "c\u00f4ng ty c\u1ed5",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 16,
+      "doc_frequency": 9,
+      "relevance_score": 155.11,
+      "cluster": "c\u00f4ng",
+      "urls": [
+        "https://saigonnamphat.vn/",
+        "https://saigonnamphat.vn/cong-ty-co-phan-chuoi-thuc-pham-th",
+        "https://saigonnamphat.vn/cong-ty-co-phan-cong-nghe-chinh-xac-hong-hai-foxconn",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/cong-ty-co-phan-gonsa",
+        "https://saigonnamphat.vn/cong-ty-co-phan-sao-dau",
+        "https://saigonnamphat.vn/thong-bao-lich-nghi-le-30-04-01-05-ky-niem-50-nam-giai-phong-mien-nam"
+      ]
+    },
+    {
+      "keyword": "ty c\u1ed5 ph\u1ea7n",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 16,
+      "doc_frequency": 9,
+      "relevance_score": 155.11,
+      "cluster": "ty",
+      "urls": [
+        "https://saigonnamphat.vn/",
+        "https://saigonnamphat.vn/cong-ty-co-phan-chuoi-thuc-pham-th",
+        "https://saigonnamphat.vn/cong-ty-co-phan-cong-nghe-chinh-xac-hong-hai-foxconn",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/cong-ty-co-phan-gonsa",
+        "https://saigonnamphat.vn/cong-ty-co-phan-sao-dau",
+        "https://saigonnamphat.vn/thong-bao-lich-nghi-le-30-04-01-05-ky-niem-50-nam-giai-phong-mien-nam"
+      ]
+    },
+    {
+      "keyword": "cu\u1ed1n nhanh",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 22,
+      "doc_frequency": 7,
+      "relevance_score": 138.88,
+      "cluster": "cu\u1ed1n",
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-hsd05-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-xep-lop-hsd04-nf",
+        "https://saigonnamphat.vn/cua-cuon-phuc-hoi-hsd02-nf"
+      ]
+    },
+    {
+      "keyword": "c\u1eeda tr\u01b0\u1ee3t",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 20,
+      "doc_frequency": 8,
+      "relevance_score": 138.0,
+      "cluster": "c\u1eeda",
+      "urls": [
+        "https://saigonnamphat.vn/5-dau-hieu-cua-truot-tran-can-sua-chua",
+        "https://saigonnamphat.vn/cua-kho-lanh",
+        "https://saigonnamphat.vn/cua-truot-high-lift-ohdrnf",
+        "https://saigonnamphat.vn/cua-truot-kho-lanh-cua-lua",
+        "https://saigonnamphat.vn/cua-truot-ohdi3-nf",
+        "https://saigonnamphat.vn/cua-truot-standard-lift-ohdi1-nf",
+        "https://saigonnamphat.vn/cua-truot-tran",
+        "https://saigonnamphat.vn/cua-truot-vertical-lift-ohdi2-nf"
+      ]
+    },
+    {
+      "keyword": "kho l\u1ea1nh",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 26,
+      "doc_frequency": 6,
+      "relevance_score": 135.0,
+      "cluster": "kho",
+      "urls": [
+        "https://saigonnamphat.vn/cua-ban-le-kho-lanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-kho-lanh",
+        "https://saigonnamphat.vn/cua-truot-kho-lanh-cua-lua",
+        "https://saigonnamphat.vn/cua-truot-ohdi3-nf"
+      ]
+    },
+    {
+      "keyword": "c\u1ed5 ph\u1ea7n",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 16,
+      "doc_frequency": 9,
+      "relevance_score": 134.88,
+      "cluster": "ph\u1ea7n",
+      "urls": [
+        "https://saigonnamphat.vn/",
+        "https://saigonnamphat.vn/cong-ty-co-phan-chuoi-thuc-pham-th",
+        "https://saigonnamphat.vn/cong-ty-co-phan-cong-nghe-chinh-xac-hong-hai-foxconn",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/cong-ty-co-phan-gonsa",
+        "https://saigonnamphat.vn/cong-ty-co-phan-sao-dau",
+        "https://saigonnamphat.vn/thong-bao-lich-nghi-le-30-04-01-05-ky-niem-50-nam-giai-phong-mien-nam"
+      ]
+    },
+    {
+      "keyword": "ty c\u1ed5",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 16,
+      "doc_frequency": 9,
+      "relevance_score": 134.88,
+      "cluster": "ty",
+      "urls": [
+        "https://saigonnamphat.vn/",
+        "https://saigonnamphat.vn/cong-ty-co-phan-chuoi-thuc-pham-th",
+        "https://saigonnamphat.vn/cong-ty-co-phan-cong-nghe-chinh-xac-hong-hai-foxconn",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/cong-ty-co-phan-gonsa",
+        "https://saigonnamphat.vn/cong-ty-co-phan-sao-dau",
+        "https://saigonnamphat.vn/thong-bao-lich-nghi-le-30-04-01-05-ky-niem-50-nam-giai-phong-mien-nam"
+      ]
+    },
+    {
+      "keyword": "c\u00f4n tr\u00f9ng np",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 16,
+      "doc_frequency": 7,
+      "relevance_score": 128.08,
+      "cluster": "tr\u00f9ng",
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w"
+      ]
+    },
+    {
+      "keyword": "den diet con",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 13,
+      "relevance_score": 127.08,
+      "cluster": "con",
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "keyword": "diet con trung",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 13,
+      "relevance_score": 127.08,
+      "cluster": "trung",
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "keyword": "d\u1ef1 \u00e1n n\u1ed5i",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 14,
+      "doc_frequency": 7,
+      "relevance_score": 121.76,
+      "cluster": "\u00e1n",
+      "urls": [
+        "https://saigonnamphat.vn/du-an-noi-bat",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=che-bien-thuc-pham-dong-goi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=cong-nghe-o-to-che-tao",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=duoc-pham-thiet-bi-y-te",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=nhua-bao-bi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=thiet-bi-dien-tu",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=warehouse-logistics"
+      ]
+    },
+    {
+      "keyword": "\u00e1n n\u1ed5i b\u1eadt",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 14,
+      "doc_frequency": 7,
+      "relevance_score": 121.76,
+      "cluster": "\u00e1n",
+      "urls": [
+        "https://saigonnamphat.vn/du-an-noi-bat",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=che-bien-thuc-pham-dong-goi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=cong-nghe-o-to-che-tao",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=duoc-pham-thiet-bi-y-te",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=nhua-bao-bi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=thiet-bi-dien-tu",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=warehouse-logistics"
+      ]
+    },
+    {
+      "keyword": "den diet",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 14,
+      "doc_frequency": 13,
+      "relevance_score": 119.0,
+      "cluster": "diet",
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "keyword": "tr\u00f9ng np",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 16,
+      "doc_frequency": 7,
+      "relevance_score": 111.38,
+      "cluster": "tr\u00f9ng",
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w"
+      ]
+    },
+    {
+      "keyword": "con trung",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 13,
+      "relevance_score": 110.5,
+      "cluster": "trung",
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "keyword": "diet con",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 13,
+      "relevance_score": 110.5,
+      "cluster": "con",
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "keyword": "cua cuon",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 13,
+      "relevance_score": 108.38,
+      "cluster": "cua",
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-chong-chay",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nan-la-nhom",
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-hsd05-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-xep-lop-hsd04-nf",
+        "https://saigonnamphat.vn/cua-cuon-phuc-hoi-hsd02-nf",
+        "https://saigonnamphat.vn/cua-cuon-tam-lien",
+        "https://saigonnamphat.vn/cua-cuon-thep-sieu-truong",
+        "https://saigonnamphat.vn/du-an-sunfair-campuchia"
+      ]
+    },
+    {
+      "keyword": "s\u1eed d\u1ee5ng",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 15,
+      "doc_frequency": 15,
+      "relevance_score": 106.88,
+      "cluster": "d\u1ee5ng",
+      "urls": [
+        "https://saigonnamphat.vn/5-dau-hieu-cua-truot-tran-can-sua-chua",
+        "https://saigonnamphat.vn/cua-ban-le-kho-lanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-tam-lien",
+        "https://saigonnamphat.vn/cua-kho-lanh",
+        "https://saigonnamphat.vn/cua-thep-chong-chay-2-canh",
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-inox",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/quat-am-tran",
+        "https://saigonnamphat.vn/san-nang-thuy-luc",
+        "https://saigonnamphat.vn/san-nang-tu-dong"
+      ]
+    },
+    {
+      "keyword": "n\u1ed5i b\u1eadt",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 14,
+      "doc_frequency": 7,
+      "relevance_score": 105.88,
+      "cluster": "n\u1ed5i",
+      "urls": [
+        "https://saigonnamphat.vn/du-an-noi-bat",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=che-bien-thuc-pham-dong-goi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=cong-nghe-o-to-che-tao",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=duoc-pham-thiet-bi-y-te",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=nhua-bao-bi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=thiet-bi-dien-tu",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=warehouse-logistics"
+      ]
+    },
+    {
+      "keyword": "\u00e1n n\u1ed5i",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 14,
+      "doc_frequency": 7,
+      "relevance_score": 105.88,
+      "cluster": "\u00e1n",
+      "urls": [
+        "https://saigonnamphat.vn/du-an-noi-bat",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=che-bien-thuc-pham-dong-goi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=cong-nghe-o-to-che-tao",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=duoc-pham-thiet-bi-y-te",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=nhua-bao-bi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=thiet-bi-dien-tu",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=warehouse-logistics"
+      ]
+    },
+    {
+      "keyword": "cong ty",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 12,
+      "relevance_score": 96.0,
+      "cluster": "ty",
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-co-phan-chuoi-thuc-pham-th",
+        "https://saigonnamphat.vn/cong-ty-co-phan-cong-nghe-chinh-xac-hong-hai-foxconn",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/cong-ty-co-phan-gonsa",
+        "https://saigonnamphat.vn/cong-ty-co-phan-sao-dau",
+        "https://saigonnamphat.vn/cong-ty-cp-bao-bi-nhua-tkt-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-cp-giai-phap-bao-bi-thong-minh-viet-nam-sps",
+        "https://saigonnamphat.vn/cong-ty-tnhh-lg-display-viet-nam-hai-phong",
+        "https://saigonnamphat.vn/cong-ty-tnhh-panasonic-appliances-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-tnhh-world-vina"
+      ]
+    },
+    {
+      "keyword": "v\u1eadn chuy\u1ec3n",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 8,
+      "relevance_score": 90.0,
+      "cluster": "v\u1eadn",
+      "urls": [
+        "https://saigonnamphat.vn/",
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/chinh-sach-van-chuyen",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/quat-chan-gio",
+        "https://saigonnamphat.vn/san-nang-tu-dong",
+        "https://saigonnamphat.vn/sgnp-van-chuyen-va-ban-giao-cau-dan-hang-toan-quoc"
+      ]
+    },
+    {
+      "keyword": "vi\u1ec7t nam",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 7,
+      "relevance_score": 88.0,
+      "cluster": "nam",
+      "urls": [
+        "https://saigonnamphat.vn/chuc-mung-80-nam-ngay-quoc-khanh-nuoc-chxhcn-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-cp-bao-bi-nhua-tkt-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-cp-giai-phap-bao-bi-thong-minh-viet-nam-sps",
+        "https://saigonnamphat.vn/cong-ty-tnhh-lg-display-viet-nam-hai-phong",
+        "https://saigonnamphat.vn/cong-ty-tnhh-panasonic-appliances-viet-nam",
+        "https://saigonnamphat.vn/lien-he",
+        "https://saigonnamphat.vn/sgnp-thong-bao-nghi-le-quoc-khanh-02-09"
+      ]
+    },
+    {
+      "keyword": "mi\u1ec5n ph\u00ed",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 87.75,
+      "cluster": "ph\u00ed",
+      "urls": [
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nan-la-nhom",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/man-nhua-pvc",
+        "https://saigonnamphat.vn/quat-chan-gio",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ]
+    },
+    {
+      "keyword": "chuy\u00ean s\u1ea3n xu\u1ea5t",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 8,
+      "relevance_score": 82.8,
+      "cluster": "s\u1ea3n",
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ]
+    },
+    {
+      "keyword": "c\u00f4ng nghi\u1ec7p",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 8,
+      "relevance_score": 76.5,
+      "cluster": "c\u00f4ng",
+      "urls": [
+        "https://saigonnamphat.vn/",
+        "https://saigonnamphat.vn/cua-cong-nghiep-naviflex",
+        "https://saigonnamphat.vn/cua-cong-nghiep-naviflex?e-page-afdd4a6=2",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/nang-luc-san-xuat",
+        "https://saigonnamphat.vn/quat-am-tran",
+        "https://saigonnamphat.vn/quat-cong-nghiep",
+        "https://saigonnamphat.vn/san-nang-tu-dong"
+      ]
+    },
+    {
+      "keyword": "gi\u1ea3i ph\u00e1p",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 8,
+      "relevance_score": 76.5,
+      "cluster": "gi\u1ea3i",
+      "urls": [
+        "https://saigonnamphat.vn/cau-dan-container",
+        "https://saigonnamphat.vn/cong-ty-cp-giai-phap-bao-bi-thong-minh-viet-nam-sps",
+        "https://saigonnamphat.vn/cua-chong-chay",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-xep-lop-hsd04-nf",
+        "https://saigonnamphat.vn/cua-kho-lanh",
+        "https://saigonnamphat.vn/dac-tinh-ky-thuat-cua-mobile-ramp",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/giai-phap-nganh-nghe"
+      ]
+    },
+    {
+      "keyword": "chuy\u00ean s\u1ea3n",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 8,
+      "relevance_score": 72.0,
+      "cluster": "s\u1ea3n",
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ]
+    },
+    {
+      "keyword": "np 2x15w",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 15,
+      "doc_frequency": 4,
+      "relevance_score": 67.0,
+      "cluster": "np",
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp"
+      ]
+    },
+    {
+      "keyword": "ch\u00ednh s\u00e1ch",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 4,
+      "relevance_score": 64.0,
+      "cluster": "ch\u00ednh",
+      "urls": [
+        "https://saigonnamphat.vn/chinh-sach-bao-hanh",
+        "https://saigonnamphat.vn/chinh-sach-doi-tra",
+        "https://saigonnamphat.vn/chinh-sach-thanh-toan",
+        "https://saigonnamphat.vn/chinh-sach-van-chuyen"
+      ]
+    },
+    {
+      "keyword": "ti\u00eau chu\u1ea9n",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 11,
+      "doc_frequency": 7,
+      "relevance_score": 57.75,
+      "cluster": "ti\u00eau",
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-xep-lop-hsd04-nf",
+        "https://saigonnamphat.vn/cua-kho-lanh",
+        "https://saigonnamphat.vn/cua-truot-standard-lift-ohdi1-nf",
+        "https://saigonnamphat.vn/cua-truot-tran",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/tieu-chuan-chat-luong-san-xuat"
+      ]
+    },
+    {
+      "keyword": "t\u1ef1 \u0111\u1ed9ng",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 5,
+      "relevance_score": 57.38,
+      "cluster": "\u0111\u1ed9ng",
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-chong-chay",
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-inox",
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-pvc",
+        "https://saigonnamphat.vn/san-nang-thuy-luc",
+        "https://saigonnamphat.vn/san-nang-tu-dong"
+      ]
+    },
+    {
+      "keyword": "ch\u1ed1ng ch\u00e1y",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 4,
+      "relevance_score": 56.0,
+      "cluster": "ch\u1ed1ng",
+      "urls": [
+        "https://saigonnamphat.vn/cua-chong-chay",
+        "https://saigonnamphat.vn/cua-cuon-chong-chay",
+        "https://saigonnamphat.vn/cua-thep-chong-chay-1-canh",
+        "https://saigonnamphat.vn/cua-thep-chong-chay-2-canh"
+      ]
+    },
+    {
+      "keyword": "tr\u01b0\u1ee3t tr\u1ea7n",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 4,
+      "relevance_score": 54.0,
+      "cluster": "tr\u01b0\u1ee3t",
+      "urls": [
+        "https://saigonnamphat.vn/5-dau-hieu-cua-truot-tran-can-sua-chua",
+        "https://saigonnamphat.vn/cua-truot-ohdi3-nf",
+        "https://saigonnamphat.vn/cua-truot-standard-lift-ohdi1-nf",
+        "https://saigonnamphat.vn/cua-truot-tran"
+      ]
+    },
+    {
+      "keyword": "l\u00e0 d\u00f2ng",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 10,
+      "relevance_score": 52.5,
+      "cluster": "l\u00e0",
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-phuc-hoi-hsd02-nf",
+        "https://saigonnamphat.vn/cua-kho-lanh",
+        "https://saigonnamphat.vn/cua-truot-kho-lanh-cua-lua",
+        "https://saigonnamphat.vn/cua-truot-standard-lift-ohdi1-nf",
+        "https://saigonnamphat.vn/cua-truot-tran",
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-inox",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/quat-am-tran"
+      ]
+    },
+    {
+      "keyword": "tr\u00f9ng np 2x15w",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 4,
+      "relevance_score": 51.75,
+      "cluster": "tr\u00f9ng",
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp"
+      ]
+    },
+    {
+      "keyword": "c\u00f4n tr\u00f9ng navilight",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 5,
+      "relevance_score": 46.58,
+      "cluster": "tr\u00f9ng",
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w"
+      ]
+    },
+    {
+      "keyword": "thi\u1ebft b\u1ecb",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 6,
+      "relevance_score": 46.25,
+      "cluster": "thi\u1ebft",
+      "urls": [
+        "https://saigonnamphat.vn/",
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/giai-phap-nganh-nghe",
+        "https://saigonnamphat.vn/san-nang-tu-dong",
+        "https://saigonnamphat.vn/thiet-bi-loading-dock-navidock"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does s\u1ea3n xu\u1ea5t work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/cua-chong-chay",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-kho-lanh",
+        "https://saigonnamphat.vn/cua-truot-tran",
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-inox",
+        "https://saigonnamphat.vn/dac-tinh-ky-thuat-cua-mobile-ramp",
+        "https://saigonnamphat.vn/dem-bat-che",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/nang-luc-san-xuat",
+        "https://saigonnamphat.vn/san-nang-thuy-luc",
+        "https://saigonnamphat.vn/san-nang-tu-dong",
+        "https://saigonnamphat.vn/tieu-chuan-chat-luong-san-xuat"
+      ]
+    },
+    {
+      "question": "What is s\u1ea3n xu\u1ea5t?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/cua-chong-chay",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-kho-lanh",
+        "https://saigonnamphat.vn/cua-truot-tran",
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-inox",
+        "https://saigonnamphat.vn/dac-tinh-ky-thuat-cua-mobile-ramp",
+        "https://saigonnamphat.vn/dem-bat-che",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/nang-luc-san-xuat",
+        "https://saigonnamphat.vn/san-nang-thuy-luc",
+        "https://saigonnamphat.vn/san-nang-tu-dong",
+        "https://saigonnamphat.vn/tieu-chuan-chat-luong-san-xuat"
+      ]
+    },
+    {
+      "question": "How does c\u00f4n tr\u00f9ng work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cua-truot-ohdi3-nf",
+        "https://saigonnamphat.vn/dem-bat-che",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "question": "How does c\u00f4ng ty work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/",
+        "https://saigonnamphat.vn/cong-ty-co-phan-chuoi-thuc-pham-th",
+        "https://saigonnamphat.vn/cong-ty-co-phan-cong-nghe-chinh-xac-hong-hai-foxconn",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/cong-ty-co-phan-gonsa",
+        "https://saigonnamphat.vn/cong-ty-co-phan-sao-dau",
+        "https://saigonnamphat.vn/cong-ty-cp-bao-bi-nhua-tkt-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-cp-giai-phap-bao-bi-thong-minh-viet-nam-sps",
+        "https://saigonnamphat.vn/cong-ty-tnhh-lg-display-viet-nam-hai-phong",
+        "https://saigonnamphat.vn/cong-ty-tnhh-panasonic-appliances-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-tnhh-world-vina",
+        "https://saigonnamphat.vn/dich-vu",
+        "https://saigonnamphat.vn/sgnp-thong-bao-nghi-le-quoc-khanh-02-09",
+        "https://saigonnamphat.vn/thong-bao-lich-nghi-le-30-04-01-05-ky-niem-50-nam-giai-phong-mien-nam"
+      ]
+    },
+    {
+      "question": "What is c\u00f4n tr\u00f9ng?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cua-truot-ohdi3-nf",
+        "https://saigonnamphat.vn/dem-bat-che",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "question": "What is c\u00f4ng ty?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/",
+        "https://saigonnamphat.vn/cong-ty-co-phan-chuoi-thuc-pham-th",
+        "https://saigonnamphat.vn/cong-ty-co-phan-cong-nghe-chinh-xac-hong-hai-foxconn",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/cong-ty-co-phan-gonsa",
+        "https://saigonnamphat.vn/cong-ty-co-phan-sao-dau",
+        "https://saigonnamphat.vn/cong-ty-cp-bao-bi-nhua-tkt-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-cp-giai-phap-bao-bi-thong-minh-viet-nam-sps",
+        "https://saigonnamphat.vn/cong-ty-tnhh-lg-display-viet-nam-hai-phong",
+        "https://saigonnamphat.vn/cong-ty-tnhh-panasonic-appliances-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-tnhh-world-vina",
+        "https://saigonnamphat.vn/dich-vu",
+        "https://saigonnamphat.vn/sgnp-thong-bao-nghi-le-quoc-khanh-02-09",
+        "https://saigonnamphat.vn/thong-bao-lich-nghi-le-30-04-01-05-ky-niem-50-nam-giai-phong-mien-nam"
+      ]
+    },
+    {
+      "question": "How does c\u1eeda cu\u1ed1n work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/cua-cuon-chong-chay",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nan-la-nhom",
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-hsd05-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-xep-lop-hsd04-nf",
+        "https://saigonnamphat.vn/cua-cuon-phuc-hoi-hsd02-nf",
+        "https://saigonnamphat.vn/cua-cuon-tam-lien",
+        "https://saigonnamphat.vn/cua-cuon-thep-sieu-truong",
+        "https://saigonnamphat.vn/cua-truot-standard-lift-ohdi1-nf",
+        "https://saigonnamphat.vn/cua-truot-tran"
+      ]
+    },
+    {
+      "question": "What is c\u1eeda cu\u1ed1n?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/cua-cuon-chong-chay",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nan-la-nhom",
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-hsd05-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-xep-lop-hsd04-nf",
+        "https://saigonnamphat.vn/cua-cuon-phuc-hoi-hsd02-nf",
+        "https://saigonnamphat.vn/cua-cuon-tam-lien",
+        "https://saigonnamphat.vn/cua-cuon-thep-sieu-truong",
+        "https://saigonnamphat.vn/cua-truot-standard-lift-ohdi1-nf",
+        "https://saigonnamphat.vn/cua-truot-tran"
+      ]
+    },
+    {
+      "question": "How does di\u1ec7t c\u00f4n tr\u00f9ng work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "question": "How does di\u1ec7t c\u00f4n work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "question": "How does \u0111\u00e8n di\u1ec7t c\u00f4n work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "question": "How does \u0111\u00e8n di\u1ec7t work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "question": "What is di\u1ec7t c\u00f4n tr\u00f9ng?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "question": "What is di\u1ec7t c\u00f4n?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "question": "What is \u0111\u00e8n di\u1ec7t c\u00f4n?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "question": "What is \u0111\u00e8n di\u1ec7t?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ]
+    },
+    {
+      "question": "[REVIEW] \u0110\u00c8N DI\u1ec6T C\u00d4N TR\u00d9NG N\u00c0O T\u1ed0T NH\u1ea4T N\u0102M 2023?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "c\u00f4n tr\u00f9ng",
+      "page_count": 13,
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1eeda cu\u1ed1n",
+      "page_count": 13,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-chong-chay",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nan-la-nhom",
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-hsd05-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-xep-lop-hsd04-nf",
+        "https://saigonnamphat.vn/cua-cuon-phuc-hoi-hsd02-nf",
+        "https://saigonnamphat.vn/cua-cuon-tam-lien",
+        "https://saigonnamphat.vn/cua-cuon-thep-sieu-truong",
+        "https://saigonnamphat.vn/cua-truot-tran"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "di\u1ec7t c\u00f4n",
+      "page_count": 13,
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "di\u1ec7t c\u00f4n tr\u00f9ng",
+      "page_count": 13,
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0111\u00e8n di\u1ec7t",
+      "page_count": 13,
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0111\u00e8n di\u1ec7t c\u00f4n",
+      "page_count": 13,
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w",
+        "https://saigonnamphat.vn/phu-kien-den-diet-con-trung",
+        "https://saigonnamphat.vn/review-den-diet-con-trung-nao-tot-nhat",
+        "https://saigonnamphat.vn/su-khac-nhau-giua-den-diet-con-trung-va-den-diet-muoi"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u00f4ng ty",
+      "page_count": 12,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-co-phan-chuoi-thuc-pham-th",
+        "https://saigonnamphat.vn/cong-ty-co-phan-cong-nghe-chinh-xac-hong-hai-foxconn",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/cong-ty-co-phan-gonsa",
+        "https://saigonnamphat.vn/cong-ty-co-phan-sao-dau",
+        "https://saigonnamphat.vn/cong-ty-cp-bao-bi-nhua-tkt-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-cp-giai-phap-bao-bi-thong-minh-viet-nam-sps",
+        "https://saigonnamphat.vn/cong-ty-tnhh-lg-display-viet-nam-hai-phong",
+        "https://saigonnamphat.vn/cong-ty-tnhh-panasonic-appliances-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-tnhh-world-vina"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "s\u1ea3n xu\u1ea5t",
+      "page_count": 11,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/dem-bat-che",
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/nang-luc-san-xuat",
+        "https://saigonnamphat.vn/san-nang-thuy-luc",
+        "https://saigonnamphat.vn/tieu-chuan-chat-luong-san-xuat"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "l\u1eafp \u0111\u1eb7t",
+      "page_count": 10,
+      "urls": [
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/cua-cuon-nan-la-nhom",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/man-nhua-pvc",
+        "https://saigonnamphat.vn/quat-chan-gio",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "d\u1ef1 \u00e1n",
+      "page_count": 9,
+      "urls": [
+        "https://saigonnamphat.vn/du-an",
+        "https://saigonnamphat.vn/du-an-noi-bat",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=che-bien-thuc-pham-dong-goi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=cong-nghe-o-to-che-tao",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=duoc-pham-thiet-bi-y-te",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=nhua-bao-bi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=thiet-bi-dien-tu",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=warehouse-logistics",
+        "https://saigonnamphat.vn/du-an-sunfair-campuchia"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "mi\u1ec5n ph\u00ed",
+      "page_count": 9,
+      "urls": [
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nan-la-nhom",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/man-nhua-pvc",
+        "https://saigonnamphat.vn/quat-chan-gio",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "chuy\u00ean s\u1ea3n",
+      "page_count": 8,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "chuy\u00ean s\u1ea3n xu\u1ea5t",
+      "page_count": 8,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "cu\u1ed1n nhanh",
+      "page_count": 7,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-hsd05-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-xep-lop-hsd04-nf",
+        "https://saigonnamphat.vn/cua-cuon-phuc-hoi-hsd02-nf"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u00f4n tr\u00f9ng np",
+      "page_count": 7,
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u00f4ng ty c\u1ed5",
+      "page_count": 7,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-co-phan-chuoi-thuc-pham-th",
+        "https://saigonnamphat.vn/cong-ty-co-phan-cong-nghe-chinh-xac-hong-hai-foxconn",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/cong-ty-co-phan-gonsa",
+        "https://saigonnamphat.vn/cong-ty-co-phan-sao-dau"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1ed5 ph\u1ea7n",
+      "page_count": 7,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-co-phan-chuoi-thuc-pham-th",
+        "https://saigonnamphat.vn/cong-ty-co-phan-cong-nghe-chinh-xac-hong-hai-foxconn",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/cong-ty-co-phan-gonsa",
+        "https://saigonnamphat.vn/cong-ty-co-phan-sao-dau"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1eeda cu\u1ed1n nhanh",
+      "page_count": 7,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-hsd05-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-xep-lop-hsd04-nf",
+        "https://saigonnamphat.vn/cua-cuon-phuc-hoi-hsd02-nf"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1eeda tr\u01b0\u1ee3t",
+      "page_count": 7,
+      "urls": [
+        "https://saigonnamphat.vn/5-dau-hieu-cua-truot-tran-can-sua-chua",
+        "https://saigonnamphat.vn/cua-truot-high-lift-ohdrnf",
+        "https://saigonnamphat.vn/cua-truot-kho-lanh-cua-lua",
+        "https://saigonnamphat.vn/cua-truot-ohdi3-nf",
+        "https://saigonnamphat.vn/cua-truot-standard-lift-ohdi1-nf",
+        "https://saigonnamphat.vn/cua-truot-tran",
+        "https://saigonnamphat.vn/cua-truot-vertical-lift-ohdi2-nf"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "d\u1ef1 \u00e1n n\u1ed5i",
+      "page_count": 7,
+      "urls": [
+        "https://saigonnamphat.vn/du-an-noi-bat",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=che-bien-thuc-pham-dong-goi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=cong-nghe-o-to-che-tao",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=duoc-pham-thiet-bi-y-te",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=nhua-bao-bi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=thiet-bi-dien-tu",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=warehouse-logistics"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "n\u1ed5i b\u1eadt",
+      "page_count": 7,
+      "urls": [
+        "https://saigonnamphat.vn/du-an-noi-bat",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=che-bien-thuc-pham-dong-goi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=cong-nghe-o-to-che-tao",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=duoc-pham-thiet-bi-y-te",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=nhua-bao-bi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=thiet-bi-dien-tu",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=warehouse-logistics"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "tr\u00f9ng np",
+      "page_count": 7,
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-4w"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ty c\u1ed5",
+      "page_count": 7,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-co-phan-chuoi-thuc-pham-th",
+        "https://saigonnamphat.vn/cong-ty-co-phan-cong-nghe-chinh-xac-hong-hai-foxconn",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/cong-ty-co-phan-gonsa",
+        "https://saigonnamphat.vn/cong-ty-co-phan-sao-dau"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ty c\u1ed5 ph\u1ea7n",
+      "page_count": 7,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-co-phan-chuoi-thuc-pham-th",
+        "https://saigonnamphat.vn/cong-ty-co-phan-cong-nghe-chinh-xac-hong-hai-foxconn",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/cong-ty-co-phan-gonsa",
+        "https://saigonnamphat.vn/cong-ty-co-phan-sao-dau"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u00e1n n\u1ed5i",
+      "page_count": 7,
+      "urls": [
+        "https://saigonnamphat.vn/du-an-noi-bat",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=che-bien-thuc-pham-dong-goi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=cong-nghe-o-to-che-tao",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=duoc-pham-thiet-bi-y-te",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=nhua-bao-bi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=thiet-bi-dien-tu",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=warehouse-logistics"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u00e1n n\u1ed5i b\u1eadt",
+      "page_count": 7,
+      "urls": [
+        "https://saigonnamphat.vn/du-an-noi-bat",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=che-bien-thuc-pham-dong-goi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=cong-nghe-o-to-che-tao",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=duoc-pham-thiet-bi-y-te",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=nhua-bao-bi",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=thiet-bi-dien-tu",
+        "https://saigonnamphat.vn/du-an-noi-bat?e-filter-dbba8f4-post_tag=warehouse-logistics"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "kho l\u1ea1nh",
+      "page_count": 6,
+      "urls": [
+        "https://saigonnamphat.vn/cua-ban-le-kho-lanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/cua-kho-lanh",
+        "https://saigonnamphat.vn/cua-truot-kho-lanh-cua-lua",
+        "https://saigonnamphat.vn/cua-truot-ohdi3-nf"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "t\u00ecm hi\u1ec3u",
+      "page_count": 5,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/cau-dan-container",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/dem-bat-che",
+        "https://saigonnamphat.vn/dock-houses"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "vi\u1ec7t nam",
+      "page_count": 5,
+      "urls": [
+        "https://saigonnamphat.vn/chuc-mung-80-nam-ngay-quoc-khanh-nuoc-chxhcn-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-cp-bao-bi-nhua-tkt-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-cp-giai-phap-bao-bi-thong-minh-viet-nam-sps",
+        "https://saigonnamphat.vn/cong-ty-tnhh-lg-display-viet-nam-hai-phong",
+        "https://saigonnamphat.vn/cong-ty-tnhh-panasonic-appliances-viet-nam"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "v\u00e0 l\u1eafp",
+      "page_count": 5,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/man-nhua-pvc",
+        "https://saigonnamphat.vn/quat-chan-gio"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "v\u00e0 l\u1eafp \u0111\u1eb7t",
+      "page_count": 5,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/man-nhua-pvc",
+        "https://saigonnamphat.vn/quat-chan-gio"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "v\u1eadn chuy\u1ec3n",
+      "page_count": 5,
+      "urls": [
+        "https://saigonnamphat.vn/chinh-sach-van-chuyen",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/quat-chan-gio",
+        "https://saigonnamphat.vn/sgnp-van-chuyen-va-ban-giao-cau-dan-hang-toan-quoc"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ch\u00ednh s\u00e1ch",
+      "page_count": 4,
+      "urls": [
+        "https://saigonnamphat.vn/chinh-sach-bao-hanh",
+        "https://saigonnamphat.vn/chinh-sach-doi-tra",
+        "https://saigonnamphat.vn/chinh-sach-thanh-toan",
+        "https://saigonnamphat.vn/chinh-sach-van-chuyen"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ch\u1ed1ng ch\u00e1y",
+      "page_count": 4,
+      "urls": [
+        "https://saigonnamphat.vn/cua-chong-chay",
+        "https://saigonnamphat.vn/cua-cuon-chong-chay",
+        "https://saigonnamphat.vn/cua-thep-chong-chay-1-canh",
+        "https://saigonnamphat.vn/cua-thep-chong-chay-2-canh"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "mi\u1ec5n ph\u00ed l\u1eafp",
+      "page_count": 4,
+      "urls": [
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/cua-cuon-nan-la-nhom",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "np 2x15w",
+      "page_count": 4,
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ph\u00ed l\u1eafp",
+      "page_count": 4,
+      "urls": [
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/cua-cuon-nan-la-nhom",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ph\u00ed l\u1eafp \u0111\u1eb7t",
+      "page_count": 4,
+      "urls": [
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/cua-cuon-nan-la-nhom",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "tr\u00f9ng np 2x15w",
+      "page_count": 4,
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-gp",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-ss",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x15w-wp"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "b\u1ea1t che",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dem-che",
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/dem-bat-che"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "chuy\u1ec3n v\u00e0",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/man-nhua-pvc",
+        "https://saigonnamphat.vn/quat-chan-gio",
+        "https://saigonnamphat.vn/sgnp-van-chuyen-va-ban-giao-cau-dan-hang-toan-quoc"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u00f4n tr\u00f9ng navilight",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u00f4ng nghi\u1ec7p",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cong-nghiep-naviflex",
+        "https://saigonnamphat.vn/cua-cong-nghiep-naviflex?e-page-afdd4a6=2",
+        "https://saigonnamphat.vn/quat-cong-nghiep"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u00f4ng ty tnhh",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-tnhh-lg-display-viet-nam-hai-phong",
+        "https://saigonnamphat.vn/cong-ty-tnhh-panasonic-appliances-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-tnhh-world-vina"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1ea7u d\u1eabn",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cau-dan-container",
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/sgnp-van-chuyen-va-ban-giao-cau-dan-hang-toan-quoc"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1ed5 ph\u1ea7n d\u01b0\u1ee3c",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1eeda tr\u01b0\u1ee3t tr\u1ea7n",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/5-dau-hieu-cua-truot-tran-can-sua-chua",
+        "https://saigonnamphat.vn/cua-truot-ohdi3-nf",
+        "https://saigonnamphat.vn/cua-truot-tran"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "gi\u1ea3i ph\u00e1p",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cau-dan-container",
+        "https://saigonnamphat.vn/cong-ty-cp-giai-phap-bao-bi-thong-minh-viet-nam-sps",
+        "https://saigonnamphat.vn/giai-phap-nganh-nghe"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "kim lo\u1ea1i",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-hsd05-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "mi\u1ec5n ph\u00ed v\u1eadn",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/quat-chan-gio"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "n\u00e2ng th\u1ee7y",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/ban-nang-thuy-luc",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "n\u00e2ng th\u1ee7y l\u1ef1c",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/ban-nang-thuy-luc",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ph\u00ed v\u1eadn",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/quat-chan-gio"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ph\u00ed v\u1eadn chuy\u1ec3n",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-kim-loai",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/quat-chan-gio"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ph\u1ea7n d\u01b0\u1ee3c",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-lieu-trung-uong-2-phytopharma",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "s\u1ea3n xu\u1ea5t v\u00e0",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/dock-houses"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "theo y\u00eau",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/dem-bat-che"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "theo y\u00eau c\u1ea7u",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/dem-bat-che"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "th\u1ee7y l\u1ef1c",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/ban-nang-thuy-luc",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ti\u00eau chu\u1ea9n",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf",
+        "https://saigonnamphat.vn/cua-truot-standard-lift-ohdi1-nf",
+        "https://saigonnamphat.vn/tieu-chuan-chat-luong-san-xuat"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "tr\u00f9ng navilight",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2015",
+        "https://saigonnamphat.vn/den-diet-con-trung-navilight-np2020"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "tr\u01b0\u1ee3t tr\u1ea7n",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/5-dau-hieu-cua-truot-tran-can-sua-chua",
+        "https://saigonnamphat.vn/cua-truot-ohdi3-nf",
+        "https://saigonnamphat.vn/cua-truot-tran"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ty tnhh",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-tnhh-lg-display-viet-nam-hai-phong",
+        "https://saigonnamphat.vn/cong-ty-tnhh-panasonic-appliances-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-tnhh-world-vina"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "t\u1ef1 \u0111\u1ed9ng",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-inox",
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-pvc",
+        "https://saigonnamphat.vn/san-nang-tu-dong"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "xu\u1ea5t v\u00e0",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/dock-houses"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "xu\u1ea5t v\u00e0 l\u1eafp",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter",
+        "https://saigonnamphat.vn/dock-houses"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "y\u00eau c\u1ea7u",
+      "page_count": 3,
+      "urls": [
+        "https://saigonnamphat.vn/cau-dan-xe-nang",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/dem-bat-che"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "bao b\u00ec",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-cp-bao-bi-nhua-tkt-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-cp-giai-phap-bao-bi-thong-minh-viet-nam-sps"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "b\u00e0n n\u00e2ng",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/ban-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "b\u00e0n n\u00e2ng th\u1ee7y",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/ban-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "b\u1ea1t che dock",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/dem-bat-che"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "b\u1ed9 tr\u00f9m",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dem-che",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "b\u1ed9 tr\u00f9m t\u00fai",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dem-che",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "che dock",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/dem-bat-che"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "chuy\u1ec3n v\u00e0 l\u1eafp",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/man-nhua-pvc",
+        "https://saigonnamphat.vn/quat-chan-gio"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ch\u00e1y c\u00e1nh",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-thep-chong-chay-1-canh",
+        "https://saigonnamphat.vn/cua-thep-chong-chay-2-canh"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ch\u1ed1ng ch\u00e1y c\u00e1nh",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-thep-chong-chay-1-canh",
+        "https://saigonnamphat.vn/cua-thep-chong-chay-2-canh"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "cu\u1ed1n nhanh kho",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "cu\u1ed1n nhanh kim",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-hsd05-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "cu\u1ed1n t\u1ed1c",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "cu\u1ed1n t\u1ed1c \u0111\u1ed9",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u00e1c lo\u1ea1i",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/ban-nang-cat-keo",
+        "https://saigonnamphat.vn/cua-cuon-kim-loai"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u00f4ng nghi\u1ec7p naviflex",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cong-nghiep-naviflex",
+        "https://saigonnamphat.vn/cua-cong-nghiep-naviflex?e-page-afdd4a6=2"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u00f4ng ty cp",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-cp-bao-bi-nhua-tkt-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-cp-giai-phap-bao-bi-thong-minh-viet-nam-sps"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1ea7u d\u1eabn xe",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cau-dan-container",
+        "https://saigonnamphat.vn/cau-dan-xe-nang"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1eeda cu\u1ed1n t\u1ed1c",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1eeda c\u00f4ng",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cong-nghiep-naviflex",
+        "https://saigonnamphat.vn/cua-cong-nghiep-naviflex?e-page-afdd4a6=2"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1eeda c\u00f4ng nghi\u1ec7p",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cong-nghiep-naviflex",
+        "https://saigonnamphat.vn/cua-cong-nghiep-naviflex?e-page-afdd4a6=2"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1eeda th\u00e9p",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-thep-chong-chay-1-canh",
+        "https://saigonnamphat.vn/cua-thep-chong-chay-2-canh"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1eeda th\u00e9p ch\u1ed1ng",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-thep-chong-chay-1-canh",
+        "https://saigonnamphat.vn/cua-thep-chong-chay-2-canh"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1eeda xoay",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-inox",
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-pvc"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "c\u1eeda xoay t\u1ef1",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-inox",
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-pvc"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "dock shelter",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dock-shelter",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "d\u01b0\u1ee3c ph\u1ea9m",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "d\u1eabn xe",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cau-dan-container",
+        "https://saigonnamphat.vn/cau-dan-xe-nang"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "d\u1eabn xe n\u00e2ng",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cau-dan-container",
+        "https://saigonnamphat.vn/cau-dan-xe-nang"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "hi\u1ec3u v\u1ec1",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cau-dan-container",
+        "https://saigonnamphat.vn/dock-houses"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "lift ohd",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-truot-standard-lift-ohdi1-nf",
+        "https://saigonnamphat.vn/cua-truot-vertical-lift-ohdi2-nf"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "l\u1eafp \u0111\u1eb7t t\u1eadn",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "nghi\u1ec7p naviflex",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cong-nghiep-naviflex",
+        "https://saigonnamphat.vn/cua-cong-nghiep-naviflex?e-page-afdd4a6=2"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ngh\u1ec9 l\u1ec5",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/sgnp-thong-bao-nghi-le-quoc-khanh-02-09",
+        "https://saigonnamphat.vn/thong-bao-lich-nghi-le-30-04-01-05-ky-niem-50-nam-giai-phong-mien-nam"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "nhanh kho",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "nhanh kho l\u1ea1nh",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kho-lanh-hsd03-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "nhanh kim",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-hsd05-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "nhanh kim lo\u1ea1i",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-hsd05-nf",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "np 2x20w",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ph\u1ea7n d\u01b0\u1ee3c ph\u1ea9m",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-dat-vi-phu",
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "qu\u1ed1c kh\u00e1nh",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/chuc-mung-80-nam-ngay-quoc-khanh-nuoc-chxhcn-viet-nam",
+        "https://saigonnamphat.vn/sgnp-thong-bao-nghi-le-quoc-khanh-02-09"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "s\u00e0n n\u00e2ng",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/san-nang-thuy-luc",
+        "https://saigonnamphat.vn/san-nang-tu-dong"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "s\u1ea3n xu\u1ea5t theo",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/dem-bat-che"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "thi\u1ebft b\u1ecb",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-co-phan-duoc-pham-thiet-bi-y-te-ha-noi-hapharco",
+        "https://saigonnamphat.vn/thiet-bi-loading-dock-navidock"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "th\u00e9p ch\u1ed1ng",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-thep-chong-chay-1-canh",
+        "https://saigonnamphat.vn/cua-thep-chong-chay-2-canh"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "th\u00e9p ch\u1ed1ng ch\u00e1y",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-thep-chong-chay-1-canh",
+        "https://saigonnamphat.vn/cua-thep-chong-chay-2-canh"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "th\u00f4ng b\u00e1o",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/sgnp-thong-bao-nghi-le-quoc-khanh-02-09",
+        "https://saigonnamphat.vn/thong-bao-lich-nghi-le-30-04-01-05-ky-niem-50-nam-giai-phong-mien-nam"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "tr\u00f9m t\u00fai",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dem-che",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "tr\u00f9m t\u00fai kh\u00ed",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dem-che",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "tr\u00f9ng np 2x20w",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-al",
+        "https://saigonnamphat.vn/den-diet-con-trung-np-2x20w-ss"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ty cp",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cong-ty-cp-bao-bi-nhua-tkt-viet-nam",
+        "https://saigonnamphat.vn/cong-ty-cp-giai-phap-bao-bi-thong-minh-viet-nam-sps"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "t\u00ecm hi\u1ec3u v\u1ec1",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cau-dan-container",
+        "https://saigonnamphat.vn/dock-houses"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "t\u00fai kh\u00ed",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/bat-che-dem-che",
+        "https://saigonnamphat.vn/bo-trum-tui-khi-inflatable-dock-shelter"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "t\u1eadn n\u01a1i",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "t\u1ed1c \u0111\u1ed9",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "t\u1ed1c \u0111\u1ed9 cao",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "v\u1eadn chuy\u1ec3n v\u00e0",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/quat-chan-gio",
+        "https://saigonnamphat.vn/sgnp-van-chuyen-va-ban-giao-cau-dan-hang-toan-quoc"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "xe n\u00e2ng",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cau-dan-container",
+        "https://saigonnamphat.vn/cau-dan-xe-nang"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "xoay t\u1ef1",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-inox",
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-pvc"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "xoay t\u1ef1 \u0111\u1ed9ng",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-inox",
+        "https://saigonnamphat.vn/cua-xoay-tu-dong-pvc"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "xu\u1ea5t theo",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/dem-bat-che"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "xu\u1ea5t theo y\u00eau",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh-kim-loai-kho-lanh",
+        "https://saigonnamphat.vn/dem-bat-che"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0111\u1eb7t t\u1eadn",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0111\u1eb7t t\u1eadn n\u01a1i",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/dock-houses",
+        "https://saigonnamphat.vn/san-nang-thuy-luc"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0111\u1ed9 cao",
+      "page_count": 2,
+      "urls": [
+        "https://saigonnamphat.vn/cua-cuon-nhanh",
+        "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    }
+  ]
+}

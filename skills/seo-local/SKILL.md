@@ -68,6 +68,7 @@ Detect from page signals and GBP category patterns. Routes to industry-specific 
 | **Home Services** | service area, emergency service, "free estimate", licensed/insured/bonded, "24/7" |
 | **Real Estate** | listings, MLS, properties for sale/rent, agent bio, brokerage, "open house" |
 | **Automotive** | inventory, VIN, test drive, dealership, service department, "new/used/certified" |
+| **Industrial / B2B Manufacturing & Contracting** | factory / nhà máy, industrial park / KCN, warehouse / kho vận, ISO / GMP / HACCP / CE, HQ + factory + regional branches, project portfolio |
 
 If no vertical detected, use generic `LocalBusiness` analysis path.
 
@@ -164,6 +165,8 @@ Citations declining for traditional pack rankings but **3 of top 5 AI visibility
 - Bing Places awareness (powers ChatGPT, Copilot, Alexa -- recommend claiming and optimizing)
 - Industry-specific directory recommendations: load `${CLAUDE_PLUGIN_ROOT}/skills/seo/references/local-schema-types.md` for per-vertical citation sources
 - Data aggregator awareness: Data Axle, Foursquare, Neustar/TransUnion (recommend submission for downstream distribution)
+- **Vietnam & APAC local/B2B entity ecosystem**: when auditing `.vn` or Vietnamese businesses, replace US-only directory checks (Yelp/BBB/HIPAA) with Vietnam-relevant trust & entity surfaces: **Google Business Profile** (separate pins for HQ, Factory/KCN, and Hanoi/Da Nang/HCMC branches), **Zalo Official Account (`zalo.me`)**, **Yellow Pages Vietnam (`yellowpages.com.vn`)**, **Tax ID (`Mã số thuế`) & legal registry mentions**, **industry associations** (e.g., SACA, VCCI, trade chambers), **Cốc Cốc Maps**, Facebook Page, YouTube, and LinkedIn Company Page.
+- **Administrative boundary merger consistency (Vietnam 2025-2026)**: explicitly check `/contact` (`/lien-he`), footer, and JSON-LD `PostalAddress` for conflicting pre-merger vs post-merger ward/district/city names on the same site (e.g., mixing old `Quận/Phường` with newly merged ward/city designations for the same branch). Flag any mismatch as a High NAP consistency finding and list the canonical legal address under `TO CONFIRM`.
 - Regional Search units: in the EEA, Google's aggregator and supplier units also cover local business queries since 2026-09-18; Türkiye has separate places-site features (see `seo-hreflang` section 5c); note this for businesses serving those markets
 
 **Scoring guide:**

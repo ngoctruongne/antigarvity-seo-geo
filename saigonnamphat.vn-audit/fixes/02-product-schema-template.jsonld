@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "@id": "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf/#product",
+      "name": "Cửa Cuốn Nhanh Tiêu Chuẩn HSD01-NF",
+      "sku": "HSD01-NF",
+      "url": "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf/",
+      "image": [
+        "https://saigonnamphat.vn/wp-content/uploads/2025/04/Banner-Intro.webp"
+      ],
+      "description": "Cửa cuốn nhanh tiêu chuẩn HSD01-NF thương hiệu Naviflex do Sài Gòn Nam Phát sản xuất và lắp đặt, ứng dụng cho nhà xưởng, kho lạnh và khu công nghiệp.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Naviflex"
+      },
+      "manufacturer": {
+        "@id": "https://saigonnamphat.vn/#organization"
+      },
+      "category": "Cửa Công Nghiệp",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://saigonnamphat.vn/cua-cuon-nhanh-hsd01-nf/",
+        "priceCurrency": "VND",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@id": "https://saigonnamphat.vn/#organization"
+        }
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://saigonnamphat.vn/san-nang-thuy-luc/#product",
+      "name": "Sàn Nâng Thủy Lực (Hydraulic Dock Leveler)",
+      "url": "https://saigonnamphat.vn/san-nang-thuy-luc/",
+      "description": "Sàn nâng thủy lực (Dock Leveler) thương hiệu Navidock do Công ty Cổ phần Sài Gòn Nam Phát sản xuất và lắp đặt tận nơi cho kho vận và nhà xưởng.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Navidock"
+      },
+      "manufacturer": {
+        "@id": "https://saigonnamphat.vn/#organization"
+      },
+      "category": "Thiết Bị Nâng Hạ & Docking Solutions",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://saigonnamphat.vn/san-nang-thuy-luc/",
+        "priceCurrency": "VND",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@id": "https://saigonnamphat.vn/#organization"
+        }
+      }
+    }
+  ]
+}

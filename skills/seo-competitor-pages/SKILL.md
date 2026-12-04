@@ -64,38 +64,33 @@ competitive intent keywords with accurate, structured content.
 
 ## Schema Markup Recommendations
 
-### Product Schema with AggregateRating
+> **Verified-Facts & Validator Gate:** Never emit bracketed placeholders (such as `<Price>`, `<Rating>`, or `TODO` / `TO CONFIRM` tokens) inside ready-to-paste `.jsonld` files; `validate_audit_data.py` rejects unverified placeholders and self-serving/fabricated `aggregateRating` values. Include `aggregateRating` or `offers.price` **only** when backed by real, visible on-page data, and record any unconfirmed competitor or product pricing under `TO CONFIRM` in `fixes/README.md`.
+
+### Product Schema (only include `aggregateRating` when verified on-page)
 ```json
 {
   "@context": "https://schema.org",
   "@type": "Product",
-  "name": "[Product Name]",
-  "description": "[Product Description]",
+  "name": "Example Industrial Door HSD01",
+  "description": "High-speed PVC roll-up door for cold storage and cleanrooms.",
   "brand": {
     "@type": "Brand",
-    "name": "[Brand Name]"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "[Rating]",
-    "reviewCount": "[Count]",
-    "bestRating": "5",
-    "worstRating": "1"
+    "name": "ExampleBrand"
   }
 }
 ```
 
-### SoftwareApplication (for software comparisons)
+### SoftwareApplication (for software comparisons with verified pricing)
 ```json
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "[Software Name]",
-  "applicationCategory": "[Category]",
-  "operatingSystem": "[OS]",
+  "name": "Example Analytics Pro",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
   "offers": {
     "@type": "Offer",
-    "price": "[Price]",
+    "price": "49.00",
     "priceCurrency": "USD"
   }
 }
@@ -106,15 +101,15 @@ competitive intent keywords with accurate, structured content.
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Best [Category] Tools [Year]",
+  "name": "Top Warehouse Dock Leveler Manufacturers (2026)",
   "itemListOrder": "https://schema.org/ItemListOrderDescending",
-  "numberOfItems": "[Count]",
+  "numberOfItems": 3,
   "itemListElement": [
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "[Product Name]",
-      "url": "[Product URL]"
+      "name": "Example Manufacturer A",
+      "url": "https://example.com/dock-leveler"
     }
   ]
 }

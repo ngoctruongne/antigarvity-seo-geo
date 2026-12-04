@@ -51,6 +51,13 @@ MAX_AUTOCOMPLETE_BYTES = 256 * 1024
 DEFAULT_AUTOCOMPLETE_DELAY = 1.0
 DEFAULT_AUTOCOMPLETE_TIMEOUT = 5
 QUESTION_PREFIXES = ("how ", "what ", "why ", "best ", "vs ")
+VI_AUTOCOMPLETE_TEMPLATES = (
+    "{seed} là gì",
+    "{seed} giá bao nhiêu",
+    "báo giá {seed}",
+    "cách chọn {seed}",
+    "{seed} loại nào tốt",
+)
 _QUESTION_STARTERS = (
     "how ",
     "what ",
@@ -66,7 +73,33 @@ _QUESTION_STARTERS = (
     "are ",
     "should ",
     "will ",
+    "cách ",
+    "làm sao ",
+    "tại sao ",
+    "vì sao ",
+    "khi nào ",
+    "ở đâu ",
+    "bao nhiêu ",
+    "nên chọn ",
+    "kinh nghiệm chọn ",
 )
+_VI_QUESTION_SUFFIXES = (
+    " là gì",
+    " giá bao nhiêu",
+    " bao nhiêu tiền",
+    " loại nào tốt",
+    " hãng nào tốt",
+    " ở đâu uy tín",
+    " như thế nào",
+)
+_VI_DIACRITIC_RE = re.compile(
+    r"[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]",
+    re.IGNORECASE,
+)
+
+
+def _is_vietnamese_text(text: str) -> bool:
+    return bool(text and _VI_DIACRITIC_RE.search(text))
 _CAPTCHA_MARKERS = ("captcha", "unusual traffic", "verify you are human", "sorry/index")
 
 _STOPWORDS = frozenset(
@@ -217,6 +250,58 @@ _STOPWORDS = frozenset(
         "yours",
         "yourself",
         "yourselves",
+        # Vietnamese function words & particles (pure grammar tokens only)
+        "bị",
+        "bởi",
+        "các",
+        "chưa",
+        "có",
+        "của",
+        "cùng",
+        "cũng",
+        "đã",
+        "đang",
+        "để",
+        "đến",
+        "đó",
+        "được",
+        "giữa",
+        "hoặc",
+        "hơn",
+        "không",
+        "là",
+        "lại",
+        "mà",
+        "mỗi",
+        "một",
+        "nào",
+        "này",
+        "nên",
+        "nếu",
+        "ngay",
+        "nhiều",
+        "như",
+        "nhưng",
+        "những",
+        "nơi",
+        "ở",
+        "rất",
+        "rằng",
+        "sẽ",
+        "tại",
+        "theo",
+        "thì",
+        "trên",
+        "trong",
+        "trước",
+        "từ",
+        "và",
+        "vào",
+        "vậy",
+        "về",
+        "vì",
+        "với",
+        "vừa",
     }
 )
 
@@ -261,8 +346,11 @@ _URL_ROUTE_SEGMENTS = frozenset(
         "article",
         "articles",
         "blog",
+        "blogs",
         "categories",
         "category",
+        "collections",
+        "danh-muc",
         "docs",
         "en",
         "news",
@@ -270,10 +358,15 @@ _URL_ROUTE_SEGMENTS = frozenset(
         "pages",
         "post",
         "posts",
+        "product",
+        "products",
+        "san-pham",
         "tag",
         "tags",
+        "tin-tuc",
         "topic",
         "topics",
+        "vi",
     }
 )
 
@@ -288,6 +381,8 @@ def _slug_token_segments(url: str) -> list[list[str]]:
     groups: list[list[str]] = []
     for seg in segments:
         seg = re.sub(r"\.(html?|php|aspx?|jsp)$", "", seg, flags=re.IGNORECASE)
+        if seg.lower() in _URL_ROUTE_SEGMENTS:
+            continue
         toks = _tokenize(seg.replace("-", " ").replace("_", " "))
         if not toks:
             continue
@@ -309,6 +404,8 @@ def _is_question_text(text: str) -> bool:
     if cleaned.endswith("?"):
         return True
     if any(cleaned.startswith(prefix) for prefix in _QUESTION_STARTERS):
+        return True
+    if any(cleaned.endswith(suffix) for suffix in _VI_QUESTION_SUFFIXES):
         return True
     return False
 
@@ -355,10 +452,15 @@ def _extract_onsite_keywords(
                 suffix_counts[last_norm] += 1
 
     brand_suffixes: set[str] = set()
+    brand_sub_ngrams: set[str] = set()
     if titled_count >= 4:
         for suffix, count in suffix_counts.items():
             if count > titled_count / 2:
                 brand_suffixes.add(suffix)
+                s_toks = suffix.split()
+                for n in (2, 3):
+                    for idx in range(len(s_toks) - n + 1):
+                        brand_sub_ngrams.add(" ".join(s_toks[idx : idx + n]))
 
     phrase_score: Counter[str] = Counter()
     phrase_tf: Counter[str] = Counter()
@@ -436,6 +538,8 @@ def _extract_onsite_keywords(
                 for n in (2, 3):
                     ngrams = _extract_ngrams(tokens, n)
                     for gram in ngrams:
+                        if gram in brand_sub_ngrams:
+                            continue
                         phrase_tf[gram] += 1
                         phrase_score[gram] += weight * (1.15 if n == 3 else 1.0)
                         phrase_pages[gram].add(url)
@@ -444,6 +548,8 @@ def _extract_onsite_keywords(
 
             if field_name in ("title", "h1"):
                 for gram in field_primary_ngrams:
+                    if gram in brand_sub_ngrams:
+                        continue
                     primary_phrase_pages[gram].add(url)
                     primary_phrase_fields[gram].add(field_name)
 
@@ -461,10 +567,19 @@ def _extract_onsite_keywords(
         ),
     )
 
+    corpus_is_vi = any(
+        _is_vietnamese_text(str(p.get("title") or "")) or _is_vietnamese_text(str(p.get("meta_description") or ""))
+        for p in valid_pages
+    )
+
     keywords: list[dict[str, Any]] = []
     for phrase in ranked_phrases[:max_keywords]:
         words = [w for w in phrase.split() if w not in _STOPWORDS]
-        cluster = max(words, key=lambda w: (token_df[w], w)) if words else phrase.split()[0]
+        if (_is_vietnamese_text(phrase) or corpus_is_vi) and len(words) >= 2:
+            # Vietnamese compounds are disyllabic; single syllables ("trùng", "nhanh") lose meaning.
+            cluster = " ".join(words[:2])
+        else:
+            cluster = max(words, key=lambda w: (token_df[w], w)) if words else phrase.split()[0]
         df = len(phrase_pages[phrase])
         relevance = round(phrase_score[phrase] * (1.0 + 0.25 * df), 2)
         keywords.append(
@@ -501,7 +616,15 @@ def _extract_onsite_keywords(
     for kw in keywords[:8]:
         phrase = kw["keyword"]
         urls = set(kw["urls"])
-        for template in (f"What is {phrase}?", f"How does {phrase} work?"):
+        if _is_vietnamese_text(phrase) or corpus_is_vi:
+            cap_phrase = phrase[:1].upper() + phrase[1:]
+            templates = (
+                f"{cap_phrase} là gì?",
+                f"{cap_phrase} giá bao nhiêu và loại nào tốt?",
+            )
+        else:
+            templates = (f"What is {phrase}?", f"How does {phrase} work?")
+        for template in templates:
             if len(question_candidates) >= max_questions and template.lower() not in question_candidates:
                 break
             _add_question(template, urls)
@@ -634,10 +757,16 @@ def _build_autocomplete_queries(
     for seed in base_seeds:
         _add(seed)
     for seed in base_seeds:
-        for prefix in QUESTION_PREFIXES:
-            _add(f"{prefix}{seed}")
-            if len(queries) >= cap:
-                return queries
+        if _is_vietnamese_text(seed):
+            for tpl in VI_AUTOCOMPLETE_TEMPLATES:
+                _add(tpl.format(seed=seed))
+                if len(queries) >= cap:
+                    return queries
+        else:
+            for prefix in QUESTION_PREFIXES:
+                _add(f"{prefix}{seed}")
+                if len(queries) >= cap:
+                    return queries
     return queries
 
 

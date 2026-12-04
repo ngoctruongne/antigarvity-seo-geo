@@ -27,7 +27,7 @@ descriptive comments) that other harnesses may ignore but do not reject.
 |---|---|
 | **Cursor** | Symlink or copy `skills/` and `agents/` into `.cursor/rules/`. Commands are invoked as text prompts; the harness reads `SKILL.md` body as system context. |
 | **Cursor Cloud Agents** | Push the repo; Cloud Agents read `AGENTS.md` automatically at session start. |
-| **Google Antigravity** | Point the workspace at this repo root; Antigravity reads `AGENTS.md` first, falls back to `skills/`. |
+| **Google Antigravity** | Point the workspace at this repo root; Antigravity reads `AGENTS.md` and `.agents/rules/claude-seo.md`, and auto-discovers all 29 skills via `.agents/skills.json`. |
 | **Gemini CLI** | `gemini init` in this repo loads `AGENTS.md`. Skills are activated via `activate_skill <name>` in conversation. |
 | **Grok Build** | Open this repository in Grok Build. It reads `AGENTS.md` and Claude Code compatible plugins and skills without a separate layout. Use `grok inspect` to verify discovery. See the [official compatibility guide](https://docs.x.ai/build/features/skills-plugins-marketplaces). |
 | **OpenAI Codex CLI** | Reads `AGENTS.md` from project root. Bash tools work as documented; some Claude-specific tool names (Read/Write/Edit) are aliased to Codex equivalents transparently. |
@@ -134,14 +134,21 @@ DATAFORSEO_USERNAME=user DATAFORSEO_PASSWORD=pass ./scripts/claude-seo run dataf
 - Run bundled tools through `claude-seo`; never call the venv interpreter directly.
 - Screenshots save to `/tmp/` not CWD. Check absolute paths.
 
-## Using with Google Antigravity
+## Using with Google Antigravity & Windows PowerShell
 
-Antigravity discovers this project via `.claude-plugin/plugin.json`.
-Place the repo in `~/.gemini/antigravity/plugins/claude-seo/` or install via:
+Antigravity auto-discovers this workspace via:
+- `.agents/skills.json` (mounts all 29 `skills/seo*` sub-skills natively)
+- `.agents/rules/claude-seo.md` and `AGENTS.md` (contextual Vietnamese SEO/GEO rules)
+- `.claude-plugin/plugin.json` (when installed globally in `~/.gemini/antigravity/plugins/claude-seo/` or via `install.ps1` / `bash install.sh`)
 
-```bash
-bash install.sh
+On Windows PowerShell or CMD, invoke bundled tools through `.\scripts\claude-seo.cmd` or `.\scripts\claude-seo.ps1` (which mirror `./scripts/claude-seo` and resolve Python 3.11–3.14 automatically):
+
+```powershell
+.\scripts\claude-seo.cmd doctor --json
+.\scripts\claude-seo.cmd run fetch_page.py https://example.com
 ```
+
+> **PowerShell 5.1 encoding note:** Avoid saving `--json` stdout via `>` in Windows PowerShell 5.1 (which writes UTF-16LE BOM); pass `--output <file>` where supported or write UTF-8 without BOM.
 
 ## Architecture
 

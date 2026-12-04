@@ -1,0 +1,68 @@
+# --- 1. ROBOTS.TXT (Ready-to-paste replacement for https://saigonnamphat.vn/robots.txt) ---
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Disallow: /wp-content/uploads/wc-logs/
+Disallow: /wp-content/uploads/woocommerce_transient_files/
+Disallow: /wp-content/uploads/woocommerce_uploads/
+Disallow: /*?add-to-cart=
+Disallow: /*?*add-to-cart=
+Disallow: /*?e-filter-
+Disallow: /*?e-page-
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+# Explicit AI search / user-fetch allow rules
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Optional training crawler policy (confirm with business owner before disallowing)
+# User-agent: GPTBot
+# Disallow: /
+# User-agent: ClaudeBot
+# Disallow: /
+
+Sitemap: https://saigonnamphat.vn/sitemap_index.xml
+
+
+# --- 2. /llms.txt (Deploy to https://saigonnamphat.vn/llms.txt) ---
+# Sài Gòn Nam Phát (SGNP)
+
+> Công ty Cổ phần Sài Gòn Nam Phát (SGNP) thành lập năm 2013, là doanh nghiệp nghiên cứu, sản xuất trực tiếp (nhà máy 5.000 m² tại KCN Tân Tạo, TP.HCM) và lắp đặt giải pháp cửa công nghiệp (Naviflex), thiết bị nâng hạ & bốc dỡ hàng hóa (Navidock), quạt chắn gió (Nafuji) và đèn diệt côn trùng (Navilight) đạt chuẩn ISO 9001:2015, CE, HACCP.
+
+## Sản phẩm & Giải pháp chính
+
+- [Sản phẩm tổng hợp](https://saigonnamphat.vn/san-pham/): Danh mục thiết bị phụ trợ công nghiệp và giải pháp kho vận
+- [Cửa công nghiệp Naviflex](https://saigonnamphat.vn/cua-cong-nghiep-naviflex/): Tổng hợp giải pháp cửa nhà xưởng và kho lạnh
+- [Cửa cuốn nhanh](https://saigonnamphat.vn/cua-cuon-nhanh/): Cửa cuốn PVC tốc độ cao, tự phục hồi, kho lạnh
+- [Cửa trượt trần (Overhead Door)](https://saigonnamphat.vn/cua-truot-tran/): Cửa panel cách nhiệt cho kho xưởng và loading bay
+- [Cửa kho lạnh](https://saigonnamphat.vn/cua-kho-lanh/): Cửa trượt và cửa bản lề kho lạnh âm sâu
+- [Cửa chống cháy](https://saigonnamphat.vn/cua-chong-chay/): Giải pháp cửa thép ngăn cháy nhà xưởng
+- [Màn nhựa PVC](https://saigonnamphat.vn/man-nhua-pvc/): Rèm nhựa ngăn lạnh, chống bụi, chống côn trùng và tia lửa hàn
+- [Sàn nâng thủy lực (Dock Leveler)](https://saigonnamphat.vn/san-nang-thuy-luc/): Thiết bị kết nối sàn kho và thùng container
+- [Cầu dẫn xe nâng (Mobile Ramp)](https://saigonnamphat.vn/cau-dan-xe-nang/): Cầu lên xuống container di động
+- [Bạt che, đệm che & Bộ trùm túi khí](https://saigonnamphat.vn/bat-che-dem-che/): Dock Shelter / Dock Seal cho cửa xuất nhập hàng
+- [Quạt chắn gió công nghiệp](https://saigonnamphat.vn/quat-chan-gio/): Quạt cắt gió ngăn thất thoát nhiệt và côn trùng
+- [Đèn diệt côn trùng Navilight](https://saigonnamphat.vn/den-diet-con-trung-navilight/): Đèn keo dính và đèn lưới điện chuẩn HACCP
+
+## Doanh nghiệp, Năng lực & Liên hệ
+
+- [Giới thiệu SGNP](https://saigonnamphat.vn/gioi-thieu/): Lịch sử hình thành từ 2013 và định hướng phát triển
+- [Năng lực sản xuất](https://saigonnamphat.vn/nang-luc-san-xuat/): Quy trình sản xuất tại nhà máy KCN Tân Tạo
+- [Giải pháp theo ngành nghề](https://saigonnamphat.vn/giai-phap-nganh-nghe/): Thực phẩm, Dược phẩm, Warehouse Logistics, Ô tô, Bao bì, Điện tử
+- [Dự án nổi bật](https://saigonnamphat.vn/du-an-noi-bat/): Hồ sơ triển khai thực tế tại các nhà máy FDI và khu công nghiệp
+- [Liên hệ & Chi nhánh](https://saigonnamphat.vn/lien-he/): Trụ sở TP.HCM, nhà máy KCN Tân Tạo, chi nhánh Hà Nội và Đà Nẵng
