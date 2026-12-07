@@ -27,6 +27,11 @@ ALLOWED_SCRIPTS = {
     "sitemap_discovery.py",
     "parse_html.py",
     "content_quality.py",
+    "content_humanize.py",
+    "keyword_discover.py",
+    "preload_check.py",
+    "portability_check.py",
+    "validate_audit_data.py",
     "agentic_check.py",
     "agent_ux_check.py",
     "schema_ecommerce_validate.py",
@@ -37,6 +42,13 @@ ALLOWED_SCRIPTS = {
     "backlinks_auth.py",
     "crawl_site.py",
 }
+
+
+def _utf8_env() -> dict[str, str]:
+    env = os.environ.copy()
+    env["PYTHONUTF8"] = "1"
+    env["PYTHONIOENCODING"] = "utf-8"
+    return env
 
 
 def discover_audits() -> list[dict]:
@@ -57,7 +69,16 @@ def discover_audits() -> list[dict]:
                     key_files.append(candidate)
             for html_file in sorted(entry.glob("*.html")):
                 key_files.append(html_file.name)
-            audits.append({"dir": entry.name, "files": key_files})
+            crawl_rel = f"{entry.name}/raw/crawl-summary.json"
+            has_crawl = (entry / "raw" / "crawl-summary.json").is_file()
+            audits.append(
+                {
+                    "dir": entry.name,
+                    "files": key_files,
+                    "has_crawl": has_crawl,
+                    "crawl_path": crawl_rel if has_crawl else None,
+                }
+            )
     return audits
 
 
@@ -84,13 +105,40 @@ class StudioHandler(SimpleHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_GET(self) -> None:
-        if urlparse(self.path).path == "/api/status":
+        route = urlparse(self.path).path
+        if route == "/api/status":
             self._send_json({"ok": True, "audits": discover_audits()})
+            return
+        if route == "/api/doctor":
+            try:
+                proc = subprocess.run(
+                    [sys.executable, str(RUNTIME_PY), "doctor", "--json"],
+                    cwd=str(ROOT_DIR),
+                    capture_output=True,
+                    text=True,
+                    encoding="utf-8",
+                    errors="replace",
+                    env=_utf8_env(),
+                    timeout=30,
+                )
+                self._send_json(
+                    {
+                        "returncode": proc.returncode,
+                        "stdout": proc.stdout,
+                        "stderr": proc.stderr,
+                    }
+                )
+            except Exception as exc:  # noqa: BLE001
+                self._send_json({"error": str(exc)}, HTTPStatus.INTERNAL_SERVER_ERROR)
             return
         super().do_GET()
 
     def do_POST(self) -> None:
-        if urlparse(self.path).path != "/api/run":
+        route = urlparse(self.path).path
+        if route == "/api/humanize":
+            self._handle_humanize()
+            return
+        if route != "/api/run":
             self._send_json({"error": "Not found"}, HTTPStatus.NOT_FOUND)
             return
 
@@ -111,7 +159,18 @@ class StudioHandler(SimpleHTTPRequestHandler):
             self._send_json({"error": "Script not allowlisted"}, HTTPStatus.FORBIDDEN)
             return
 
-        safe_args = [str(a) for a in args[:10]]
+        safe_args = [str(a) for a in args[:12]]
+        if script == "keyword_discover.py" and "--crawl" in safe_args:
+            idx = safe_args.index("--crawl")
+            if idx + 1 < len(safe_args):
+                crawl_target = (ROOT_DIR / safe_args[idx + 1]).resolve()
+                if not str(crawl_target).startswith(str(ROOT_DIR.resolve())) or not crawl_target.is_file():
+                    self._send_json(
+                        {"error": "File crawl-summary.json không hợp lệ hoặc chưa tồn tại."},
+                        HTTPStatus.BAD_REQUEST,
+                    )
+                    return
+
         cmd = [sys.executable, str(RUNTIME_PY), "run", script, *safe_args]
         try:
             proc = subprocess.run(
@@ -121,6 +180,7 @@ class StudioHandler(SimpleHTTPRequestHandler):
                 text=True,
                 encoding="utf-8",
                 errors="replace",
+                env=_utf8_env(),
                 timeout=90,
             )
             self._send_json(
@@ -131,27 +191,69 @@ class StudioHandler(SimpleHTTPRequestHandler):
                 }
             )
         except subprocess.TimeoutExpired:
-            self._send_json({"error": "Command timed out (90s)"}, HTTPStatus.GATEWAY_TIMEOUT)
+            self._send_json(
+                {"error": "Quá thời gian chờ 90 giây khi chạy script local."},
+                HTTPStatus.GATEWAY_TIMEOUT,
+            )
 
-    def log_message(self, format: str, *args) -> None:
-        # Keep terminal clean
-        pass
+    def _handle_humanize(self) -> None:
+        length = int(self.headers.get("Content-Length", "0"))
+        if length <= 0 or length > 262144:
+            self._send_json(
+                {"error": "Nội dung trống hoặc vượt quá giới hạn 256 KB."},
+                HTTPStatus.BAD_REQUEST,
+            )
+            return
+        try:
+            body = json.loads(self.rfile.read(length).decode("utf-8"))
+        except json.JSONDecodeError:
+            self._send_json({"error": "Invalid JSON"}, HTTPStatus.BAD_REQUEST)
+            return
+
+        text = str(body.get("text", ""))
+        cmd = [sys.executable, str(RUNTIME_PY), "run", "content_humanize.py", "--json"]
+        try:
+            proc = subprocess.run(
+                cmd,
+                input=text,
+                cwd=str(ROOT_DIR),
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                env=_utf8_env(),
+                timeout=30,
+            )
+            if proc.returncode != 0:
+                self._send_json(
+                    {"error": proc.stderr or "Lỗi khi chạy content_humanize.py"},
+                    HTTPStatus.INTERNAL_SERVER_ERROR,
+                )
+                return
+            self._send_json(json.loads(proc.stdout))
+        except Exception as exc:  # noqa: BLE001
+            self._send_json({"error": str(exc)}, HTTPStatus.INTERNAL_SERVER_ERROR)
+
+    def log_message(self, fmt: str, *args: object) -> None:
+        sys.stderr.write(f"[studio] {fmt % args}\n")
 
 
-def main() -> None:
+def main() -> int:
     port = int(os.environ.get("CLAUDE_SEO_STUDIO_PORT", "8765"))
-    server = ThreadingHTTPServer(("127.0.0.1", port), StudioHandler)
+    open_browser = "--no-browser" not in sys.argv
     url = f"http://127.0.0.1:{port}/"
-    print(f"Claude SEO Command Studio running locally at {url}")
-    print("Press Ctrl+C to stop.")
-    if "--no-browser" not in sys.argv:
+    server = ThreadingHTTPServer(("127.0.0.1", port), StudioHandler)
+    print(f"Claude SEO Command Studio đang chạy tại {url} (chỉ Local 127.0.0.1)")
+    if open_browser:
         webbrowser.open(url)
     try:
         server.serve_forever()
     except KeyboardInterrupt:
-        print("\nStopped.")
+        print("\nĐã dừng server.")
+    finally:
         server.server_close()
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

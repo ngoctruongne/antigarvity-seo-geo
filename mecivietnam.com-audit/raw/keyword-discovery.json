@@ -13,7 +13,7 @@
       "frequency": 146,
       "doc_frequency": 98,
       "relevance_score": 11392.76,
-      "cluster": "vi\u1ec7t",
+      "cluster": "meci vi\u1ec7t",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/blog-new/dich-vu",
@@ -125,7 +125,7 @@
       "frequency": 154,
       "doc_frequency": 98,
       "relevance_score": 10251.0,
-      "cluster": "vi\u1ec7t",
+      "cluster": "vi\u1ec7t nam",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/blog-new/dich-vu",
@@ -237,7 +237,7 @@
       "frequency": 146,
       "doc_frequency": 98,
       "relevance_score": 9906.75,
-      "cluster": "vi\u1ec7t",
+      "cluster": "meci vi\u1ec7t",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/blog-new/dich-vu",
@@ -349,7 +349,7 @@
       "frequency": 61,
       "doc_frequency": 33,
       "relevance_score": 1091.5,
-      "cluster": "c\u00f4n",
+      "cluster": "c\u00f4n tr\u00f9ng",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
@@ -396,7 +396,7 @@
       "frequency": 67,
       "doc_frequency": 23,
       "relevance_score": 884.25,
-      "cluster": "c\u1eeda",
+      "cluster": "c\u1eeda cu\u1ed1n",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/blog-new/dich-vu",
@@ -433,7 +433,7 @@
       "frequency": 60,
       "doc_frequency": 21,
       "relevance_score": 809.38,
-      "cluster": "nh\u1ef1a",
+      "cluster": "r\u00e8m nh\u1ef1a",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
@@ -468,7 +468,7 @@
       "frequency": 49,
       "doc_frequency": 21,
       "relevance_score": 718.75,
-      "cluster": "c\u1eeda",
+      "cluster": "c\u1eeda cu\u1ed1n",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
@@ -503,7 +503,7 @@
       "frequency": 58,
       "doc_frequency": 20,
       "relevance_score": 663.0,
-      "cluster": "pvc",
+      "cluster": "nh\u1ef1a pvc",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
@@ -537,7 +537,7 @@
       "frequency": 50,
       "doc_frequency": 21,
       "relevance_score": 634.38,
-      "cluster": "nhanh",
+      "cluster": "cu\u1ed1n nhanh",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
@@ -572,7 +572,7 @@
       "frequency": 38,
       "doc_frequency": 29,
       "relevance_score": 523.88,
-      "cluster": "nh\u00e0",
+      "cluster": "nh\u00e0 m\u00e1y",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/duoc-pham-thiet-bi-y-te/du-an-nanogen",
@@ -615,7 +615,7 @@
       "frequency": 34,
       "doc_frequency": 18,
       "relevance_score": 390.5,
-      "cluster": "s\u1ea3n",
+      "cluster": "s\u1ea3n ph\u1ea9m",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-cj-food",
@@ -647,7 +647,7 @@
       "frequency": 31,
       "doc_frequency": 11,
       "relevance_score": 277.5,
-      "cluster": "d\u1ee5ng",
+      "cluster": "tuy\u1ec3n d\u1ee5ng",
       "urls": [
         "https://mecivietnam.com/blogs/tuyen-dung",
         "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-ke-toan-tong-hop",
@@ -672,7 +672,7 @@
       "frequency": 24,
       "doc_frequency": 21,
       "relevance_score": 240.62,
-      "cluster": "gi\u1ea3i",
+      "cluster": "gi\u1ea3i ph\u00e1p",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/blog-new/dich-vu",
@@ -707,7 +707,7 @@
       "frequency": 25,
       "doc_frequency": 14,
       "relevance_score": 236.25,
-      "cluster": "nh\u00e0",
+      "cluster": "nh\u00e0 x\u01b0\u1edfng",
       "urls": [
         "https://mecivietnam.com/blogs/blog-new/dich-vu",
         "https://mecivietnam.com/blogs/duoc-pham-thiet-bi-y-te/du-an-nanogen",
@@ -735,7 +735,7 @@
       "frequency": 24,
       "doc_frequency": 19,
       "relevance_score": 235.75,
-      "cluster": "c\u00f4ng",
+      "cluster": "c\u00f4ng nghi\u1ec7p",
       "urls": [
         "https://mecivietnam.com/blogs/blog-new/dich-vu",
         "https://mecivietnam.com/blogs/logistics/du-an-dksh",
@@ -768,7 +768,7 @@
       "frequency": 27,
       "doc_frequency": 9,
       "relevance_score": 235.46,
-      "cluster": "d\u1ee5ng",
+      "cluster": "tuy\u1ec3n d\u1ee5ng",
       "urls": [
         "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-ke-toan-tong-hop",
         "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-ky-su-co-dien-tu-dong-hoa",
@@ -791,7 +791,7 @@
       "frequency": 27,
       "doc_frequency": 9,
       "relevance_score": 204.75,
-      "cluster": "d\u1ee5ng",
+      "cluster": "d\u1ee5ng th\u00e1ng",
       "urls": [
         "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-ke-toan-tong-hop",
         "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-ky-su-co-dien-tu-dong-hoa",
@@ -814,7 +814,7 @@
       "frequency": 21,
       "doc_frequency": 21,
       "relevance_score": 203.12,
-      "cluster": "b\u1ee5i",
+      "cluster": "b\u1ee5i b\u1ea9n",
       "urls": [
         "https://mecivietnam.com/blogs/tu-van",
         "https://mecivietnam.com/blogs/tu-van?page=14",
@@ -849,7 +849,7 @@
       "frequency": 22,
       "doc_frequency": 11,
       "relevance_score": 200.53,
-      "cluster": "pvc",
+      "cluster": "r\u00e8m nh\u1ef1a",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
@@ -874,7 +874,7 @@
       "frequency": 18,
       "doc_frequency": 18,
       "relevance_score": 198.0,
-      "cluster": "tu",
+      "cluster": "tu van",
       "urls": [
         "https://mecivietnam.com/blogs/tu-van",
         "https://mecivietnam.com/blogs/tu-van/bao-gia-cua-cuon-nhanh-pvc",
@@ -906,7 +906,7 @@
       "frequency": 17,
       "doc_frequency": 12,
       "relevance_score": 178.0,
-      "cluster": "\u00e1n",
+      "cluster": "d\u1ef1 \u00e1n",
       "urls": [
         "https://mecivietnam.com/blogs/du-an-khac",
         "https://mecivietnam.com/blogs/du-an-tieu-bieu",
@@ -932,7 +932,7 @@
       "frequency": 22,
       "doc_frequency": 8,
       "relevance_score": 165.6,
-      "cluster": "c\u00f4n",
+      "cluster": "di\u1ec7t c\u00f4n",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
@@ -954,7 +954,7 @@
       "frequency": 23,
       "doc_frequency": 12,
       "relevance_score": 164.0,
-      "cluster": "pvc",
+      "cluster": "nhanh pvc",
       "urls": [
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
         "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-cj-food",
@@ -980,7 +980,7 @@
       "frequency": 21,
       "doc_frequency": 8,
       "relevance_score": 160.43,
-      "cluster": "c\u00f4n",
+      "cluster": "\u0111\u00e8n di\u1ec7t",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
@@ -1002,7 +1002,7 @@
       "frequency": 16,
       "doc_frequency": 16,
       "relevance_score": 160.0,
-      "cluster": "nhua",
+      "cluster": "rem nhua",
       "urls": [
         "https://mecivietnam.com/blogs/tu-van/doi-trong-trong-rem-nhua-nam-cham-la-gi-vai-tro-va-tieu-chuan-ky-thuat",
         "https://mecivietnam.com/blogs/tu-van/quy-trinh-5-buoc-dat-hang-rem-nhua-nam-cham-tai-meci-viet-nam",
@@ -1032,7 +1032,7 @@
       "frequency": 19,
       "doc_frequency": 16,
       "relevance_score": 152.5,
-      "cluster": "tho\u00e1t",
+      "cluster": "th\u1ea5t tho\u00e1t",
       "urls": [
         "https://mecivietnam.com/blogs/tu-van",
         "https://mecivietnam.com/blogs/tu-van/rem-nhua-tu-tinh-cong-dung-va-ung-dung",
@@ -1062,7 +1062,7 @@
       "frequency": 20,
       "doc_frequency": 11,
       "relevance_score": 150.94,
-      "cluster": "pvc",
+      "cluster": "cu\u1ed1n nhanh",
       "urls": [
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
         "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-cj-food",
@@ -1087,7 +1087,7 @@
       "frequency": 20,
       "doc_frequency": 11,
       "relevance_score": 150.0,
-      "cluster": "dung",
+      "cluster": "tuyen dung",
       "urls": [
         "https://mecivietnam.com/blogs/tuyen-dung",
         "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-ke-toan-tong-hop",
@@ -1112,7 +1112,7 @@
       "frequency": 22,
       "doc_frequency": 8,
       "relevance_score": 144.0,
-      "cluster": "c\u00f4n",
+      "cluster": "di\u1ec7t c\u00f4n",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
@@ -1134,7 +1134,7 @@
       "frequency": 21,
       "doc_frequency": 8,
       "relevance_score": 139.5,
-      "cluster": "\u0111\u00e8n",
+      "cluster": "\u0111\u00e8n di\u1ec7t",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
@@ -1156,7 +1156,7 @@
       "frequency": 18,
       "doc_frequency": 13,
       "relevance_score": 136.0,
-      "cluster": "v\u1ef1c",
+      "cluster": "khu v\u1ef1c",
       "urls": [
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-spartronics",
         "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-cj-food",
@@ -1183,7 +1183,7 @@
       "frequency": 16,
       "doc_frequency": 16,
       "relevance_score": 125.0,
-      "cluster": "l\u1ea1nh",
+      "cluster": "h\u01a1i l\u1ea1nh",
       "urls": [
         "https://mecivietnam.com/blogs/tu-van",
         "https://mecivietnam.com/blogs/tu-van?page=14",
@@ -1213,7 +1213,7 @@
       "frequency": 10,
       "doc_frequency": 10,
       "relevance_score": 120.75,
-      "cluster": "vi\u1ec7t",
+      "cluster": "nam meci",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
@@ -1237,7 +1237,7 @@
       "frequency": 10,
       "doc_frequency": 10,
       "relevance_score": 120.75,
-      "cluster": "vi\u1ec7t",
+      "cluster": "vi\u1ec7t nam",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
@@ -1261,7 +1261,7 @@
       "frequency": 14,
       "doc_frequency": 14,
       "relevance_score": 113.85,
-      "cluster": "l\u1ea1nh",
+      "cluster": "tho\u00e1t h\u01a1i",
       "urls": [
         "https://mecivietnam.com/blogs/tu-van",
         "https://mecivietnam.com/blogs/tu-van?page=14",
@@ -1289,7 +1289,7 @@
       "frequency": 14,
       "doc_frequency": 11,
       "relevance_score": 112.13,
-      "cluster": "meci",
+      "cluster": "c\u00f4ng nghi\u1ec7p",
       "urls": [
         "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat",
         "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-ke-toan-tong-hop",
@@ -1314,7 +1314,7 @@
       "frequency": 18,
       "doc_frequency": 11,
       "relevance_score": 105.0,
-      "cluster": "s\u1ea3n",
+      "cluster": "s\u1ea3n xu\u1ea5t",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/blog-new/dich-vu",
@@ -1339,7 +1339,7 @@
       "frequency": 10,
       "doc_frequency": 10,
       "relevance_score": 105.0,
-      "cluster": "nam",
+      "cluster": "nam meci",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
@@ -1363,7 +1363,7 @@
       "frequency": 15,
       "doc_frequency": 12,
       "relevance_score": 104.0,
-      "cluster": "tr\u01b0\u1eddng",
+      "cluster": "m\u00f4i tr\u01b0\u1eddng",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/duoc-pham-thiet-bi-y-te/du-an-nanogen",
@@ -1389,7 +1389,7 @@
       "frequency": 14,
       "doc_frequency": 14,
       "relevance_score": 99.0,
-      "cluster": "tho\u00e1t",
+      "cluster": "tho\u00e1t h\u01a1i",
       "urls": [
         "https://mecivietnam.com/blogs/tu-van",
         "https://mecivietnam.com/blogs/tu-van?page=14",
@@ -1417,7 +1417,7 @@
       "frequency": 14,
       "doc_frequency": 11,
       "relevance_score": 97.5,
-      "cluster": "meci",
+      "cluster": "nghi\u1ec7p meci",
       "urls": [
         "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat",
         "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-ke-toan-tong-hop",
@@ -1442,7 +1442,7 @@
       "frequency": 14,
       "doc_frequency": 12,
       "relevance_score": 92.0,
-      "cluster": "hi\u1ec7u",
+      "cluster": "hi\u1ec7u qu\u1ea3",
       "urls": [
         "https://mecivietnam.com/blogs/duoc-pham-thiet-bi-y-te/du-an-nha-may-rohto-mentholatum",
         "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
@@ -1468,7 +1468,7 @@
       "frequency": 15,
       "doc_frequency": 5,
       "relevance_score": 90.56,
-      "cluster": "d\u1ee5ng",
+      "cluster": "d\u1ee5ng th\u00e1ng",
       "urls": [
         "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-ky-su-co-dien-tu-dong-hoa",
         "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-leader-content",
@@ -1487,7 +1487,7 @@
       "frequency": 15,
       "doc_frequency": 5,
       "relevance_score": 90.56,
-      "cluster": "th\u00e1ng",
+      "cluster": "th\u00e1ng 04",
       "urls": [
         "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-ky-su-co-dien-tu-dong-hoa",
         "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-leader-content",
@@ -1506,7 +1506,7 @@
       "frequency": 12,
       "doc_frequency": 11,
       "relevance_score": 90.0,
-      "cluster": "cua",
+      "cluster": "cua cuon",
       "urls": [
         "https://mecivietnam.com/blogs/tu-van/bao-gia-cua-cuon-nhanh-pvc",
         "https://mecivietnam.com/blogs/tu-van/cua-cuon-nha-xuong-va-cua-cuon-gia-dung",
@@ -1531,7 +1531,7 @@
       "frequency": 14,
       "doc_frequency": 9,
       "relevance_score": 87.75,
-      "cluster": "so\u00e1t",
+      "cluster": "ki\u1ec3m so\u00e1t",
       "urls": [
         "https://mecivietnam.com/blogs/duoc-pham-thiet-bi-y-te/du-an-nha-may-rohto-mentholatum",
         "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
@@ -1554,7 +1554,7 @@
       "frequency": 12,
       "doc_frequency": 12,
       "relevance_score": 87.4,
-      "cluster": "tho\u00e1t",
+      "cluster": "th\u1ea5t tho\u00e1t",
       "urls": [
         "https://mecivietnam.com/blogs/tu-van",
         "https://mecivietnam.com/blogs/tu-van?page=14",
@@ -1580,7 +1580,7 @@
       "frequency": 15,
       "doc_frequency": 5,
       "relevance_score": 78.75,
-      "cluster": "th\u00e1ng",
+      "cluster": "th\u00e1ng 04",
       "urls": [
         "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-ky-su-co-dien-tu-dong-hoa",
         "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-leader-content",
@@ -1599,7 +1599,7 @@
       "frequency": 13,
       "doc_frequency": 10,
       "relevance_score": 77.0,
-      "cluster": "ti\u00eau",
+      "cluster": "ti\u00eau chu\u1ea9n",
       "urls": [
         "https://mecivietnam.com/",
         "https://mecivietnam.com/blogs/tu-van",
@@ -1614,32 +1614,29 @@
       ]
     },
     {
-      "keyword": "thi\u1ebft b\u1ecb",
+      "keyword": "pvc meci vi\u1ec7t",
       "data_source": "unmeasured_discovery",
       "source_type": "onsite_ngram",
       "search_volume": null,
       "difficulty_score": null,
       "current_position": null,
-      "frequency": 12,
-      "doc_frequency": 9,
-      "relevance_score": 74.75,
-      "cluster": "thi\u1ebft",
+      "frequency": 10,
+      "doc_frequency": 6,
+      "relevance_score": 71.87,
+      "cluster": "pvc meci",
       "urls": [
-        "https://mecivietnam.com/blogs/blog-new/dich-vu",
-        "https://mecivietnam.com/blogs/duoc-pham-thiet-bi-y-te",
-        "https://mecivietnam.com/blogs/logistics/du-an-dksh",
-        "https://mecivietnam.com/blogs/nhua-va-bao-bi/du-an-ojitex",
-        "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat",
-        "https://mecivietnam.com/collections/dem-che-dock-shelter",
-        "https://mecivietnam.com/collections/den-diet-con-trung",
-        "https://mecivietnam.com/collections/thiet-bi-loading-dock",
-        "https://mecivietnam.com/products/san-nang-thuy-luc"
+        "https://mecivietnam.com/collections/cua-cuon-nhanh-pvc",
+        "https://mecivietnam.com/collections/he-nhua-pvc",
+        "https://mecivietnam.com/collections/he-nhua-pvc?page=2",
+        "https://mecivietnam.com/collections/rem-nhua-pvc",
+        "https://mecivietnam.com/products/cuon-nhua-pvc",
+        "https://mecivietnam.com/products/vach-ngan-nhua-pvc"
       ]
     }
   ],
   "questions": [
     {
-      "question": "How does meci vi\u1ec7t nam work?",
+      "question": "Meci vi\u1ec7t gi\u00e1 bao nhi\u00eau v\u00e0 lo\u1ea1i n\u00e0o t\u1ed1t?",
       "data_source": "unmeasured_discovery",
       "source_type": "inferred_question",
       "related_urls": [
@@ -1744,7 +1741,7 @@
       ]
     },
     {
-      "question": "How does meci vi\u1ec7t work?",
+      "question": "Meci vi\u1ec7t l\u00e0 g\u00ec?",
       "data_source": "unmeasured_discovery",
       "source_type": "inferred_question",
       "related_urls": [
@@ -1849,7 +1846,7 @@
       ]
     },
     {
-      "question": "How does vi\u1ec7t nam work?",
+      "question": "Meci vi\u1ec7t nam gi\u00e1 bao nhi\u00eau v\u00e0 lo\u1ea1i n\u00e0o t\u1ed1t?",
       "data_source": "unmeasured_discovery",
       "source_type": "inferred_question",
       "related_urls": [
@@ -1954,7 +1951,7 @@
       ]
     },
     {
-      "question": "What is meci vi\u1ec7t nam?",
+      "question": "Meci vi\u1ec7t nam l\u00e0 g\u00ec?",
       "data_source": "unmeasured_discovery",
       "source_type": "inferred_question",
       "related_urls": [
@@ -2059,7 +2056,7 @@
       ]
     },
     {
-      "question": "What is meci vi\u1ec7t?",
+      "question": "Vi\u1ec7t nam gi\u00e1 bao nhi\u00eau v\u00e0 lo\u1ea1i n\u00e0o t\u1ed1t?",
       "data_source": "unmeasured_discovery",
       "source_type": "inferred_question",
       "related_urls": [
@@ -2164,7 +2161,7 @@
       ]
     },
     {
-      "question": "What is vi\u1ec7t nam?",
+      "question": "Vi\u1ec7t nam l\u00e0 g\u00ec?",
       "data_source": "unmeasured_discovery",
       "source_type": "inferred_question",
       "related_urls": [
@@ -2269,7 +2266,7 @@
       ]
     },
     {
-      "question": "How does c\u00f4n tr\u00f9ng work?",
+      "question": "C\u00f4n tr\u00f9ng gi\u00e1 bao nhi\u00eau v\u00e0 lo\u1ea1i n\u00e0o t\u1ed1t?",
       "data_source": "unmeasured_discovery",
       "source_type": "inferred_question",
       "related_urls": [
@@ -2309,7 +2306,7 @@
       ]
     },
     {
-      "question": "What is c\u00f4n tr\u00f9ng?",
+      "question": "C\u00f4n tr\u00f9ng l\u00e0 g\u00ec?",
       "data_source": "unmeasured_discovery",
       "source_type": "inferred_question",
       "related_urls": [
@@ -2349,7 +2346,7 @@
       ]
     },
     {
-      "question": "How does c\u1eeda cu\u1ed1n work?",
+      "question": "C\u1eeda cu\u1ed1n gi\u00e1 bao nhi\u00eau v\u00e0 lo\u1ea1i n\u00e0o t\u1ed1t?",
       "data_source": "unmeasured_discovery",
       "source_type": "inferred_question",
       "related_urls": [
@@ -2379,7 +2376,7 @@
       ]
     },
     {
-      "question": "What is c\u1eeda cu\u1ed1n?",
+      "question": "C\u1eeda cu\u1ed1n l\u00e0 g\u00ec?",
       "data_source": "unmeasured_discovery",
       "source_type": "inferred_question",
       "related_urls": [
@@ -2409,91 +2406,7 @@
       ]
     },
     {
-      "question": "How does c\u1eeda cu\u1ed1n nhanh work?",
-      "data_source": "unmeasured_discovery",
-      "source_type": "inferred_question",
-      "related_urls": [
-        "https://mecivietnam.com/",
-        "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
-        "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-cj-food",
-        "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-nutrifood",
-        "https://mecivietnam.com/blogs/nhua-va-bao-bi/du-an-nha-may-thuan-loi",
-        "https://mecivietnam.com/blogs/tin-tuc/5-buoc-xay-dung-nha-xuong-dat-chuan",
-        "https://mecivietnam.com/blogs/tu-van",
-        "https://mecivietnam.com/blogs/tu-van/bao-gia-cua-cuon-nhanh-pvc",
-        "https://mecivietnam.com/blogs/tu-van/ly-do-nen-chon-cua-cuon-nhanh-pvc-viet-nam",
-        "https://mecivietnam.com/blogs/tu-van/vi-sao-can-bao-tri-dinh-ky-cua-cuon-nhanh-trong-moi-truong-nha-xuong",
-        "https://mecivietnam.com/blogs/tu-van?page=14",
-        "https://mecivietnam.com/blogs/tu-van?page=2",
-        "https://mecivietnam.com/blogs/tu-van?page=3",
-        "https://mecivietnam.com/collections/cua-cong-nghiep-meci-viet-nam",
-        "https://mecivietnam.com/collections/cua-cuon-nhanh-pvc",
-        "https://mecivietnam.com/products/cua-cuon-dang-luoi",
-        "https://mecivietnam.com/products/cua-cuon-nhanh-dang-xep",
-        "https://mecivietnam.com/products/cua-cuon-nhanh-kho-lanh",
-        "https://mecivietnam.com/products/cua-cuon-nhanh-nan-nhom",
-        "https://mecivietnam.com/products/cua-cuon-nhanh-tieu-chuan-meci",
-        "https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi"
-      ]
-    },
-    {
-      "question": "How does r\u00e8m nh\u1ef1a work?",
-      "data_source": "unmeasured_discovery",
-      "source_type": "inferred_question",
-      "related_urls": [
-        "https://mecivietnam.com/",
-        "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
-        "https://mecivietnam.com/blogs/tu-van/doi-trong-trong-rem-nhua-nam-cham-la-gi-vai-tro-va-tieu-chuan-ky-thuat",
-        "https://mecivietnam.com/blogs/tu-van/quy-trinh-5-buoc-dat-hang-rem-nhua-nam-cham-tai-meci-viet-nam",
-        "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-la-gi-cong-dung-phan-loai-va-cach-chon-cho-nha-xuong",
-        "https://mecivietnam.com/blogs/tu-van/rem-nhua-tu-tinh-cong-dung-va-ung-dung",
-        "https://mecivietnam.com/collections/he-nhua-pvc",
-        "https://mecivietnam.com/collections/he-nhua-pvc?page=2",
-        "https://mecivietnam.com/collections/rem-nhua-pvc",
-        "https://mecivietnam.com/products/cuon-nhua-pvc",
-        "https://mecivietnam.com/products/rem-nhua-chong-tinh-dien",
-        "https://mecivietnam.com/products/rem-nhua-co-dinh",
-        "https://mecivietnam.com/products/rem-nhua-he-keo-dat",
-        "https://mecivietnam.com/products/rem-nhua-he-lua",
-        "https://mecivietnam.com/products/rem-nhua-he-xep-xoay",
-        "https://mecivietnam.com/products/rem-nhua-keo-xep",
-        "https://mecivietnam.com/products/rem-nhua-nam-cham",
-        "https://mecivietnam.com/products/rem-nhua-ngan-tia-lua-han",
-        "https://mecivietnam.com/products/rem-nhua-pvc-ngan-bui",
-        "https://mecivietnam.com/products/rem-nhua-pvc-ngan-con-trung",
-        "https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh"
-      ]
-    },
-    {
-      "question": "What is c\u1eeda cu\u1ed1n nhanh?",
-      "data_source": "unmeasured_discovery",
-      "source_type": "inferred_question",
-      "related_urls": [
-        "https://mecivietnam.com/",
-        "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-lap-dat-bo-giai-phap-ngan-con-trung-tai-nha-may-fc-viet-nam",
-        "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-cj-food",
-        "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-nutrifood",
-        "https://mecivietnam.com/blogs/nhua-va-bao-bi/du-an-nha-may-thuan-loi",
-        "https://mecivietnam.com/blogs/tin-tuc/5-buoc-xay-dung-nha-xuong-dat-chuan",
-        "https://mecivietnam.com/blogs/tu-van",
-        "https://mecivietnam.com/blogs/tu-van/bao-gia-cua-cuon-nhanh-pvc",
-        "https://mecivietnam.com/blogs/tu-van/ly-do-nen-chon-cua-cuon-nhanh-pvc-viet-nam",
-        "https://mecivietnam.com/blogs/tu-van/vi-sao-can-bao-tri-dinh-ky-cua-cuon-nhanh-trong-moi-truong-nha-xuong",
-        "https://mecivietnam.com/blogs/tu-van?page=14",
-        "https://mecivietnam.com/blogs/tu-van?page=2",
-        "https://mecivietnam.com/blogs/tu-van?page=3",
-        "https://mecivietnam.com/collections/cua-cong-nghiep-meci-viet-nam",
-        "https://mecivietnam.com/collections/cua-cuon-nhanh-pvc",
-        "https://mecivietnam.com/products/cua-cuon-dang-luoi",
-        "https://mecivietnam.com/products/cua-cuon-nhanh-dang-xep",
-        "https://mecivietnam.com/products/cua-cuon-nhanh-kho-lanh",
-        "https://mecivietnam.com/products/cua-cuon-nhanh-nan-nhom",
-        "https://mecivietnam.com/products/cua-cuon-nhanh-tieu-chuan-meci",
-        "https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi"
-      ]
-    },
-    {
-      "question": "What is r\u00e8m nh\u1ef1a?",
+      "question": "R\u00e8m nh\u1ef1a l\u00e0 g\u00ec?",
       "data_source": "unmeasured_discovery",
       "source_type": "inferred_question",
       "related_urls": [
@@ -2522,6 +2435,14 @@
     },
     {
       "question": "?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://mecivietnam.com/pages/giai-phap-nha-xuong"
+      ]
+    },
+    {
+      "question": "BAO NHI\u00caU V\u00cc?",
       "data_source": "unmeasured_discovery",
       "source_type": "inferred_question",
       "related_urls": [
@@ -2561,7 +2482,23 @@
       ]
     },
     {
+      "question": "V\u00ec sao c\u1ea7n b\u1ea3o tr\u00ec \u0111\u1ecbnh k\u1ef3 c\u1eeda cu\u1ed1n nhanh trong m\u00f4i tr\u01b0\u1eddng nh\u00e0 x\u01b0\u1edfng? \u2013 MECI Vi\u1ec7t Nam?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://mecivietnam.com/blogs/tu-van/vi-sao-can-bao-tri-dinh-ky-cua-cuon-nhanh-trong-moi-truong-nha-xuong"
+      ]
+    },
+    {
       "question": "V\u00ec sao nh\u00e0 m\u00e1y th\u1ef1c ph\u1ea9m c\u1ea7n ki\u1ec3m so\u00e1t lu\u1ed3ng kh\u00ed gi\u1eefa c\u00e1c khu v\u1ef1c?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://mecivietnam.com/blogs/tu-van/vi-sao-nha-may-thuc-pham-can-kiem-soat-luong-khi-giua-cac-khu-vuc"
+      ]
+    },
+    {
+      "question": "V\u00ec sao nh\u00e0 m\u00e1y th\u1ef1c ph\u1ea9m c\u1ea7n ki\u1ec3m so\u00e1t lu\u1ed3ng kh\u00ed gi\u1eefa c\u00e1c khu v\u1ef1c? \u2013 MECI Vi\u1ec7t Nam?",
       "data_source": "unmeasured_discovery",
       "source_type": "inferred_question",
       "related_urls": [
@@ -3835,17 +3772,6 @@
       ]
     },
     {
-      "phrase": "chi ti\u1ebft v\u1ec1",
-      "page_count": 2,
-      "urls": [
-        "https://mecivietnam.com/collections/cua-cong-nghiep-meci-viet-nam",
-        "https://mecivietnam.com/products/cua-cuon-nhanh-nan-nhom"
-      ],
-      "matched_in": [
-        "h1"
-      ]
-    },
-    {
       "phrase": "chu\u1ea9n meci",
       "page_count": 2,
       "urls": [
@@ -4038,18 +3964,6 @@
       "urls": [
         "https://mecivietnam.com/collections/dem-che-dock-shelter",
         "https://mecivietnam.com/collections/thiet-bi-loading-dock"
-      ],
-      "matched_in": [
-        "h1",
-        "title"
-      ]
-    },
-    {
-      "phrase": "l\u00e0 g\u00ec",
-      "page_count": 2,
-      "urls": [
-        "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
-        "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-la-gi-cong-dung-phan-loai-va-cach-chon-cho-nha-xuong"
       ],
       "matched_in": [
         "h1",
@@ -4303,18 +4217,6 @@
       ]
     },
     {
-      "phrase": "thi\u1ebft b\u1ecb",
-      "page_count": 2,
-      "urls": [
-        "https://mecivietnam.com/blogs/duoc-pham-thiet-bi-y-te",
-        "https://mecivietnam.com/collections/thiet-bi-loading-dock"
-      ],
-      "matched_in": [
-        "h1",
-        "title"
-      ]
-    },
-    {
       "phrase": "th\u00f4ng tin",
       "page_count": 2,
       "urls": [
@@ -4381,17 +4283,6 @@
       ]
     },
     {
-      "phrase": "ti\u1ebft v\u1ec1",
-      "page_count": 2,
-      "urls": [
-        "https://mecivietnam.com/collections/cua-cong-nghiep-meci-viet-nam",
-        "https://mecivietnam.com/products/cua-cuon-nhanh-nan-nhom"
-      ],
-      "matched_in": [
-        "h1"
-      ]
-    },
-    {
       "phrase": "ti\u1ebft v\u1ec1 s\u1ea3n",
       "page_count": 2,
       "urls": [
@@ -4422,18 +4313,6 @@
         "https://mecivietnam.com/blogs/tuyen-dung?page=2"
       ],
       "matched_in": [
-        "title"
-      ]
-    },
-    {
-      "phrase": "t\u1ea1i meci",
-      "page_count": 2,
-      "urls": [
-        "https://mecivietnam.com/blogs/tu-van/quy-trinh-5-buoc-dat-hang-rem-nhua-nam-cham-tai-meci-viet-nam",
-        "https://mecivietnam.com/blogs/tu-van/ve-sinh-quat-cat-gio-bao-nhieu-tien-bang-gia-tham-khao-2026-tai-meci"
-      ],
-      "matched_in": [
-        "h1",
         "title"
       ]
     },
@@ -4472,30 +4351,6 @@
       ]
     },
     {
-      "phrase": "v\u00e0 c\u00e1ch",
-      "page_count": 2,
-      "urls": [
-        "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
-        "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-la-gi-cong-dung-phan-loai-va-cach-chon-cho-nha-xuong"
-      ],
-      "matched_in": [
-        "h1",
-        "title"
-      ]
-    },
-    {
-      "phrase": "v\u00ec sao",
-      "page_count": 2,
-      "urls": [
-        "https://mecivietnam.com/blogs/tu-van/vi-sao-can-bao-tri-dinh-ky-cua-cuon-nhanh-trong-moi-truong-nha-xuong",
-        "https://mecivietnam.com/blogs/tu-van/vi-sao-nha-may-thuc-pham-can-kiem-soat-luong-khi-giua-cac-khu-vuc"
-      ],
-      "matched_in": [
-        "h1",
-        "title"
-      ]
-    },
-    {
       "phrase": "v\u1ea5n page meci",
       "page_count": 2,
       "urls": [
@@ -4504,28 +4359,6 @@
       ],
       "matched_in": [
         "title"
-      ]
-    },
-    {
-      "phrase": "v\u1ec1 s\u1ea3n",
-      "page_count": 2,
-      "urls": [
-        "https://mecivietnam.com/collections/cua-cong-nghiep-meci-viet-nam",
-        "https://mecivietnam.com/products/cua-cuon-nhanh-nan-nhom"
-      ],
-      "matched_in": [
-        "h1"
-      ]
-    },
-    {
-      "phrase": "v\u1ec1 s\u1ea3n ph\u1ea9m",
-      "page_count": 2,
-      "urls": [
-        "https://mecivietnam.com/collections/cua-cong-nghiep-meci-viet-nam",
-        "https://mecivietnam.com/products/cua-cuon-nhanh-nan-nhom"
-      ],
-      "matched_in": [
-        "h1"
       ]
     },
     {
@@ -4593,17 +4426,6 @@
       ],
       "matched_in": [
         "title"
-      ]
-    },
-    {
-      "phrase": "\u0111\u00e2u l\u00e0",
-      "page_count": 2,
-      "urls": [
-        "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
-        "https://mecivietnam.com/collections/san-pham-ngan-lanh"
-      ],
-      "matched_in": [
-        "h1"
       ]
     }
   ]

@@ -1,102 +1,87 @@
-# Báo Cáo Audit SEO Toàn Diện — `mecivietnam.com`
+# Báo Cáo Audit SEO & GEO Toàn Diện — `mecivietnam.com`
 
-**Ngày audit:** 2026-12-01  
-**Loại hình doanh nghiệp:** Thương mại điện tử & Giải pháp công nghiệp B2B (nền tảng Haravan)  
-**Điểm Sức Khỏe SEO (SEO Health Score):** **55 / 100**
+**Ngày cập nhật audit:** `2026-12-05` (Haravan Theme `v=1892`)  
+**Loại hình doanh nghiệp:** Thương mại điện tử & Giải pháp thiết bị nhà xưởng công nghiệp B2B (Pháp nhân: CTCP Công Nghiệp MECI Sài Gòn — MST `0312569553`)  
+**Điểm Sức Khỏe SEO (SEO Health Score):** **81 / 100** *(Tăng +26 điểm so với mốc ban đầu `55/100` ngày 01/12 và vượt lên dẫn đầu nhóm đối sánh!)*
 
 ---
 
-## 1. Kết Luận Nhanh (Executive Verdict)
+## 1. Kết Luận Điều Hành (Executive Verdict)
 
-`mecivietnam.com` có nền tảng nội dung sản phẩm kỹ thuật tốt (3.100–4.779 từ trên các trang sản phẩm chủ lực, hồ sơ dự án thực tế tại các nhà máy lớn như Rohto, DKSH, CJ Food, Nutrifood) và bảo mật HTTPS/TLSv1.3 ổn định. Tuy nhiên, hiệu quả SEO và khả năng hiển thị trên AI Search đang bị kìm hãm nghiêm trọng bởi **3 điểm nghẽn cốt lõi**: (1) `/sitemap.xml` trả về lỗi **HTTP 404** dù được khai báo 3 lần trong `robots.txt`; (2) **0/100 trang có dữ liệu có cấu trúc JSON-LD** (`Organization`, `LocalBusiness`, `Product`); và (3) cấu trúc On-Page/Entity bị phân mảnh (trang chủ thiếu thẻ `<h1>`, `/pages/giai-phap-nha-xuong` có 47 thẻ `<h1>`, bản `www` chưa redirect 301, và thực thể thương hiệu bị chia rẽ giữa `mecivietnam.com`, `meci.vn`, `mecifactory.com`).
+Qua các đợt tối ưu liên tiếp lên bản giao diện `v=1892`, **`mecivietnam.com` đã lột xác về mặt hạ tầng kỹ thuật, dữ liệu có cấu trúc và độ sẵn sàng cho AI Search**, chính thức vươn lên vị trí số 1 về điểm sức khỏe kỹ thuật trong toàn bộ nhóm website đã kiểm toán (`mecivietnam.com`: **81/100** > `mecifactory.com`: **79/100** > `saigonnamphat.vn`: **74/100** > `thinhthanhphat.com.vn`: **64/100**).
 
-**Đòn bẩy lớn nhất (Single Biggest Lever):** Khôi phục `/sitemap.xml` (HTTP 200) + triển khai đồng bộ JSON-LD (`Organization` & `Product`) + sửa cấu trúc `<h1>` và redirect `www` — bộ 3 thay đổi này xử lý trực tiếp khả năng index, hiển thị Rich Results và nhận diện thực thể cho AI Search.
+**5 Hạng mục lớn đã khắc phục thành công 100% trên bản `v=1892`:**
+1. **`/llms.txt` đạt chuẩn `PASS` Google Lighthouse 13.5.0:** Phản hồi `HTTP 200 OK` (`12.959 bytes`, `0 lỗi`, `0 cảnh báo`), giúp toàn bộ bộ kiểm tra `agentic_check.py` đạt **`0 FAIL`** (P0: `3/3 pass`, P1: `3 pass`).
+2. **Đóng đinh thực thể độc lập bằng `@graph` JSON-LD trên 117 trang:** Đã xuất đồng thời `WebSite` (`MECI Việt Nam - MECI Sài Gòn`), `Organization` + `LocalBusiness` (khai báo rõ `legalName`, `taxID: 0312569553`, `foundingDate: 2013-12-02`, hotline `+84-979-337-070`, `subOrganization` và `15` liên kết `sameAs`), cùng `BreadcrumbList` (116 trang) và `Product` (29/29 trang sản phẩm) với `0` lỗi cú pháp.
+3. **Chấm dứt rò rỉ thẩm quyền từ Menu chính:** Đã gỡ các liên kết điều hướng đẩy khách và PageRank từ Menu trang chủ sang `mecifactory.com`.
+4. **Làm sạch Metadata toàn site:** `0` trang trùng Title, `0` trang thiếu Title/Meta Description, và đã xử lý dứt điểm `14` trang bị trùng mô tả `"MECI Việt Nam"`.
+5. **Hạ tầng Index & Sitemap ổn định:** `/sitemap.xml` trả về `HTTP 200` với **238 URL** (`0` cảnh báo trong `robots.txt`), `www` chuyển hướng `301` sạch và `0` chuỗi redirect nội bộ.
+
+**Đòn bẩy tiếp theo để bứt phá lên 88–92/100 & thu hồi SOV:** (1) Sửa cấu trúc thẻ `<h1>` (trang chủ đang để `"SẢN PHẨM"`, trang `/pages/giai-phap-nha-xuong` lặp `47` thẻ `<h1>`, và nhóm bài dự án thiếu `<h1>`); (2) Sửa `2` link nội bộ bị lỗi `404` trong bài blog tư vấn + lỗi gõ `mailto:kinhdoanh@mecfactory.com` ở Footer; (3) Bổ sung thẻ `alt` cho ảnh trang sản phẩm và hoàn tất đồng bộ link Website ngược từ các kênh Off-Site.
 
 ---
 
 ## 2. Phạm Vi Dữ Liệu & Giới Hạn (Coverage & Data Limitations)
 
-| Hạng mục | Trạng thái / Số liệu | Ghi chú |
+| Hạng mục | Trạng thái / Số liệu (`2026-12-05`) | Ghi chú |
 | :--- | :--- | :--- |
-| **Số trang đã crawl** | 100 trang (100 HTML, HTTP 200) | Dừng ở mức giới hạn mặc định 100 trang (`truncated: true`). Phân bổ: 29 sản phẩm, 14 danh mục, 53 bài blog, 3 trang tĩnh, 1 trang chủ. |
-| **XML Sitemap** | `0` URL (`HTTP 404`) | `/sitemap.xml`, `/sitemap_index.xml`, `/wp-sitemap.xml` đều trả về 404. |
-| **Công cụ đã chạy** | `render_page`, `crawl_site`, `transport_check`, `page_checks`, `parse_html`, `sitemap_discovery`, `agentic_check`, `agent_ux_check`, `preload_check`, `content_quality`, `keyword_discover`, `capture_screenshot`, `WebSearch` | Đã chụp ảnh desktop & mobile tại `screenshots/`. |
-| **Dữ liệu chưa có** | `GSC`, `GA4`, `CrUX`, `PSI`, `DataForSEO`, `Moz`, `Bing Webmaster`, `Common Crawl Graph` | Chưa cấu hình Google API key / OAuth hoặc API SEO trả phí; lưu lượng tìm kiếm, lượng tìm kiếm từ khóa và Core Web Vitals thực tế chưa đo được. |
+| **Số trang đã crawl** | **120 URL** (`116` trang HTML 200 OK, `2` URL lỗi 404) | Quét theo chiều rộng tới giới hạn `--max-pages 120` (`errors_count: 0`, `redirect_chains: 0`). |
+| **XML Sitemap** | **`238` URL** (`HTTP 200 OK`, `valid: true`) | Khai báo chuẩn 1 dòng trong `robots.txt` (`warnings: []`). |
+| **File `/llms.txt`** | **`PASS`** (`HTTP 200 OK`, `12.959 bytes`) | Đạt chuẩn Google Lighthouse 13.5.0 với `0 errors`, `0 warnings`. |
+| **Công cụ đã chạy** | `crawl_site`, `page_checks`, `parse_html`, `transport_check`, `sitemap_discovery`, `agentic_check`, `agent_ux_check`, `preload_check`, `content_quality`, `keyword_discover`, `WebSearch` | Dữ liệu thô lưu đầy đủ tại `mecivietnam.com-audit/raw/*20261205*`. |
+| **Dữ liệu chưa kết nối** | `GSC`, `GA4`, `CrUX`, `PSI`, `DataForSEO`, `Ahrefs`, `Moz`, `Bing Webmaster` | Chưa cấu hình khóa API; các trường lượng tìm kiếm từ khóa giữ `null` theo nguyên tắc trung thực dữ liệu. |
 
 ---
 
-## 3. Bảng Điểm Theo Danh Mục (Weighted Score Breakdown)
+## 3. Bảng Điểm Chi Tiết Theo Hạng Mục (Weighted Score Breakdown)
 
-| Danh mục | Trọng số | Điểm thô | Điểm quy đổi | Điểm nhấn chính |
-| :--- | :---: | :---: | :---: | :--- |
-| **Technical SEO** | 22% | 58 / 100 | 12.76 | HTTPS/TLSv1.3 tốt; lỗi Critical `/sitemap.xml` 404 và chưa redirect `www`. |
-| **Content Quality** | 23% | 70 / 100 | 16.10 | Nội dung sản phẩm sâu, mật độ thông tin cao (`0.999`); link dịch vụ trỏ ra `mecifactory.com`, 14 trang trùng meta description `"MECI Việt Nam"`. |
-| **On-Page SEO** | 20% | 52 / 100 | 10.40 | 16 trang thiếu `<h1>` (kể cả trang chủ), 1 trang có 47 `<h1>`, 58 trang bị cắt meta description ở 320 ký tự. |
-| **Schema / Structured Data** | 10% | 15 / 100 | 1.50 | **0 / 100 trang** có JSON-LD (`Organization`, `LocalBusiness`, `Product`, `BreadcrumbList` đều thiếu). |
-| **Performance (CWV)** | 10% | 60 / 100 | 6.00 | Có preload ảnh LCP & critical CSS; bị `unload` listener chặn bfcache và 35/56 ảnh trang chủ thiếu `width/height`. |
-| **AI Search Readiness** | 10% | 55 / 100 | 5.50 | HTML render từ server, bot AI Search được phép; thiếu `/llms.txt`, 7 input thiếu label, AI đang trích dẫn `meci.vn` thay vì `mecivietnam.com`. |
-| **Images** | 5% | 48 / 100 | 2.40 | 1.256 / 3.666 ảnh (34,3%) trên toàn site thiếu thuộc tính `alt`. |
-| **Tổng điểm (SEO Health Score)** | **100%** | — | **55 / 100** | — |
-
----
-
-## 4. Cơ Hội Từ Khóa & Câu Hỏi Người Dùng (Zero-Paid-Tool Fallback)
-
-> *Lưu ý: Do chưa kết nối GSC / DataForSEO / Ahrefs, các chỉ số `search_volume`, `difficulty_score`, `current_position` được giữ `null` theo quy tắc minh bạch dữ liệu.*
-
-| Từ khóa mục tiêu | Cụm chủ đề | Ý định | Cơ hội (Suy luận SERP) | Thứ hạng quan sát | Hành động đề xuất |
-| :--- | :--- | :--- | :---: | :--- | :--- |
-| `rèm nhựa pvc ngăn lạnh` | Rèm nhựa PVC | Commercial | Cao | Not in top 10 (WebSearch) | Tối ưu H1, Schema & meta description cho `/products/rem-nhua-pvc-ngan-lanh` |
-| `rèm nhựa pvc ngăn côn trùng` | Rèm nhựa PVC | Commercial | Cao | Not in top 10 (WebSearch) | Tối ưu alt ảnh (60/93 thiếu alt) & Product Schema |
-| `cửa cuốn nhanh pvc công nghiệp` | Cửa cuốn nhanh | Commercial | Cao | Not in top 10 (WebSearch) | Tối ưu `/products/cua-cuon-nhanh-tieu-chuan-meci` |
-| `cửa cuốn nhanh tự phục hồi` | Cửa cuốn nhanh | Commercial | Cao | Not in top 10 (WebSearch) | Sửa lỗi 3 thẻ `<h1>` trên `/products/cua-cuon-nhanh-tu-phuc-hoi` |
-| `báo giá rèm nhựa pvc` | Rèm nhựa PVC | Transactional | Cao | Not in top 10 (WebSearch) | Tạo trang/bảng giá tham khảo theo mét & cuộn |
-| `đèn diệt côn trùng công nghiệp haccp` | Kiểm soát môi trường | Commercial | Cao | Not in top 10 (WebSearch) | Tối ưu mô tả danh mục `/collections/den-diet-con-trung` |
-| `sửa chữa bảo trì cửa cuốn nhanh nhà xưởng` | Dịch vụ bảo trì | Transactional | Cao | Not in top 10 (WebSearch) | Đưa trang dịch vụ về `mecivietnam.com` thay vì trỏ ra `mecifactory.com` |
-| `thi công rèm nhựa pvc bình dương đồng nai` | Local B2B | Transactional | Cao | Not in top 10 (WebSearch) | Tạo landing page khu vực + LocalBusiness Schema |
-
-**Câu hỏi trọng tâm (Question-Mining Fallback):**
-- *Rèm nhựa PVC ngăn lạnh giá bao nhiêu 1m hoặc 1 cuộn?* (BOFU — **Chưa trả lời trên site** → Cần bổ sung bảng giá tham khảo).
-- *Quạt cắt gió và rèm nhựa PVC loại nào tiết kiệm điện hơn cho kho lạnh?* (MOFU — **Chưa trả lời trên site** → Bổ sung bảng so sánh tại `/collections/san-pham-ngan-lanh`).
-- *Nên chọn rèm nhựa PVC độ dày 1.5mm, 2.0mm hay 3.0mm?* (MOFU — Đã có bài trên `/blogs/tu-van`).
+| Danh mục | Trọng số | Điểm cũ (01/12) | Điểm mới (05/12) | Quy đổi | Ghi nhận chính |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Technical SEO** | 22% | 58 | **88 / 100** | 19.36 | Sitemap 238 URL chuẩn, `www` 301 sạch, 0 Soft-404; còn 2 link bài viết trỏ vào 404 và HSTS 7 ngày. |
+| **Content Quality** | 23% | 70 | **84 / 100** | 19.32 | Đã gỡ link Menu sang `mecifactory.com`, sửa 14 mô tả trùng, `content_quality` 95/100; còn lỗi gõ `mecfactory.com` ở Footer & 1 cặp dự án trùng mô tả. |
+| **On-Page SEO** | 20% | 52 | **80 / 100** | 16.00 | Trang chủ `0` lỗi Critical/High, `0` trùng Title toàn site; còn `<h1>SẢN PHẨM</h1>` trang chủ, 47 `<h1>` trang Giải pháp & bài dự án thiếu `<h1>`. |
+| **Schema / Structured Data** | 10% | 15 | **97 / 100** | 9.70 | `@graph` (`WebSite` + `Organization` + `LocalBusiness` MST `0312569553` + `BreadcrumbList` + `Product`) hợp lệ trên toàn site; chỉ còn `price: 0` cho hàng báo giá B2B. |
+| **Performance (CWV)** | 10% | 60 | **60 / 100** | 6.00 | DOM gọn (759 nodes), preload ảnh LCP chuẩn; còn sự kiện `unload` chặn bfcache & 35/56 ảnh trang chủ thiếu `width/height`. |
+| **AI Search Readiness** | 10% | 55 | **82 / 100** | 8.20 | `/llms.txt` đạt `PASS`, `0` lỗi FAIL trên `agentic_check`, SSR đầy đủ; cần thêm khối *Answer-First* và đồng bộ ngược Off-Site để kéo SOV. |
+| **Images** | 5% | 48 | **48 / 100** | 2.40 | Trang chủ `0` ảnh thiếu `alt`; trên 120 trang con còn `1.346 / 4.054` ảnh (33,2%) thiếu `alt`. |
+| **Tổng điểm (SEO Health Score)** | **100%** | **55 / 100** | **81 / 100** | **80.98** | **Xếp hạng #1 trong 4 website cùng nhóm đã kiểm toán** |
 
 ---
 
-## 5. Đối Thủ SERP & Khoảng Trống Nội Dung (Competitor Snapshot)
+## 4. Các Điểm Cần Khắc Phục Tiếp Theo (Có Bằng Chứng Cụ Thể)
 
-Đối thủ trực tiếp trên các truy vấn thương mại qua WebSearch: `saigonnamphat.vn`, `cuacuonnhanhdta.com`, `giahungpro.vn`.
+### 4.1. Sửa ngay 2 liên kết nội bộ bị gãy (HTTP 404) & lỗi gõ Email Footer (5 phút)
+1. **Link 404 số 1:** Trong bài `https://mecivietnam.com/blogs/tu-van/ket-hop-rem-nhua-pvc-va-quat-cat-gio-giai-phap-ngan-lanh-2-lop` đang có link trỏ vào `.../ket-hop-rem-nhua-pvc-va-quat-cat-gio:-giai-phap-ngan-lanh-2-lop` (dư dấu hai chấm `:` trong URL gây lỗi `404`).
+2. **Link 404 số 2:** Trong bài `https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-la-gi-cong-dung-phan-loai-va-cach-chon-cho-nha-xuong` đang gắn link tới `https://mecivietnam.com/collections/rem-nhua-pvc-kho-dong-lanh` (`404`) -> đổi về `https://mecivietnam.com/collections/san-pham-ngan-lanh` hoặc `/products/rem-nhua-pvc-ngan-lanh`.
+3. **Email dưới Footer:** Dòng 566 & 575 trang chủ đang ghi `<a href="mailto:kinhdoanh@mecfactory.com">kinhdoanh@mecfactory.com</a>` (thiếu chữ `i` và lệch với `kinhdoanh@mecivietnam.com` trong Schema).
+4. **Cặp mô tả trùng duy nhất còn sót:** Bài `https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-cj-food` đang để nhầm Meta Description mở đầu bằng chữ *"NutiFood là một trong những doanh nghiệp..."*.
 
-| Tiêu chí | `mecivietnam.com` | Đối thủ SERP | Bên thắng |
-| :--- | :--- | :--- | :--- |
-| **Sitemap & Canonical** | `/sitemap.xml` lỗi 404, `www` chưa redirect | Sitemap đầy đủ, canonical thống nhất | Đối thủ |
-| **Structured Data** | 0 JSON-LD trên 100 trang | Có Organization / Product / LocalBusiness | Đối thủ |
-| **Độ sâu thông số kỹ thuật** | 3.100–4.779 từ + Case study nhà máy lớn | Mô tả sản phẩm ngắn hơn (800–2.000 từ) | **mecivietnam.com** |
-| **Minh bạch giá tham khảo** | Hiển thị `0đ` / Chỉ báo giá | Có bảng giá tham khảo theo mét/cuộn | Đối thủ |
+### 4.2. Chuẩn hóa hệ thống thẻ `<h1>` trên Template Haravan
+- **Trang chủ (`/`):** Đổi `<h1>SẢN PHẨM</h1>` thành tiêu đề chứa giải pháp chủ lực & khu vực phục vụ phía Nam (ví dụ: *`<h1>Giải Pháp Rèm Nhựa PVC, Cửa Cuốn Nhanh & Thiết Bị Nhà Xưởng Miền Nam</h1>`*).
+- **Trang `/pages/giai-phap-nha-xuong`:** Hạ 46 thẻ `<h1>` lặp lại trong danh sách mục con xuống `<h2>`/`<h3>`.
+- **Template bài viết dự án (`article.liquid` của các blog dự án):** Hiện hơn 10 bài công trình thực tế (`du-an-nanogen`, `du-an-nha-may-rohto-mentholatum`, `du-an-dksh`, `du-an-cj-food`, `du-an-nutrifood`, `du-an-olam-group`...) đang có `h1_count: 0` — cần bọc tiêu đề bài viết trong đúng 1 thẻ `<h1>{{ article.title }}</h1>`.
 
----
-
-## 6. AI/Agentic Readiness & Kiểm Tra Thực Thể (WebSearch Proxy)
-
-- **Bot AI Search:** `OAI-SearchBot`, `ChatGPT-User`, `Claude-User`, `Perplexity-User` đều được phép (`Allow: /`); bot training (`GPTBot`, `ClaudeBot`, `Google-Extended`, `CCBot`) bị chặn theo Cloudflare Managed Content.
-- **Agentic Check:** Nội dung chính render trực tiếp từ HTML (`562` từ không cần JS). Tuy nhiên `/llms.txt` trả về **404**, 4 biểu mẫu chưa gắn thuộc tính WebMCP và **7 ô nhập liệu thiếu label truy cập (`agent_ux_check: 80/100`)**.
-
-**Search & Entity Grounding Check (WebSearch Proxy — ngày kiểm tra 2026-12-01, kiểm tra lại 2026-12-31):**
-
-| Truy vấn kiểm tra | Loại | Xuất hiện? | Trích dẫn `mecivietnam.com`? | Nguồn được trích dẫn |
-| :--- | :--- | :---: | :---: | :--- |
-| `"MECI Việt Nam" OR site:mecivietnam.com` | Brand | Có | **Có** | `mecivietnam.com`, `meci.vn`, `zalo.me`, `youtube.com` |
-| `rèm nhựa PVC công nghiệp cửa cuốn nhanh MECI` | Brand | Có | **Không** | `meci.vn`, `remnhuapvc.com.vn`, `mecifactory.com` |
-| `rèm nhựa PVC công nghiệp cửa cuốn nhanh giá tốt Việt Nam` | Category | Có | **Không** | `mecifactory.com`, `remnhuapvc.com.vn`, `cuacuonnhanhdta.com` |
-| `quạt cắt gió công nghiệp đèn diệt côn trùng nhà xưởng Việt Nam` | Category | Có | **Không** | `saigonnamphat.vn`, `airtechthelong.com.vn`, `mecifactory.com` |
-| `sàn nâng thủy lực dock leveler nhà kho công nghiệp Việt Nam` | Category | Không | **Không** | `leveler.vn`, `thinhthanhphat.com.vn`, `austdoor.com` |
+### 4.3. Thu hồi Share of Voice (SOV) & Tách thực thể Off-Site
+Xem phân tích chuyên sâu và lộ trình trình bày Ban Giám đốc tại báo cáo trực quan: [BAO-CAO-SOV-VA-TACH-THUC-THE-MECI.html](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/BAO-CAO-SOV-VA-TACH-THUC-THE-MECI.html) và [GEO-ANALYSIS.md](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/GEO-ANALYSIS.md).
 
 ---
 
-## 7. Bộ File Sửa Lỗi Sẵn Sàng Triển Khai (`mecivietnam.com-audit/fixes/`)
+## 5. Đối Sánh Trực Tiếp Với Nhóm Đối Thủ & Domain Anh Em
 
-- [01-organization-schema.jsonld](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/fixes/01-organization-schema.jsonld) — Schema `Organization` + `LocalBusiness` cho trang chủ.
-- [02-product-schema-template.jsonld](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/fixes/02-product-schema-template.jsonld) — Template Liquid `Product` + `BreadcrumbList` cho Haravan.
-- [03-robots-or-llms.txt](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/fixes/03-robots-or-llms.txt) — File mẫu `/llms.txt` và hướng dẫn sửa `robots.txt` / `/sitemap.xml`.
-- [04-titles-and-descriptions.csv](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/fixes/04-titles-and-descriptions.csv) — Title & Meta Description viết lại cho các trang trọng yếu.
-- [05-copy-and-offsite.md](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/fixes/05-copy-and-offsite.md) — Nội dung `<h1>` trang chủ, sửa 47 thẻ `<h1>`, sửa lỗi mobile UI và đồng bộ thực thể.
-- [README.md](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/fixes/README.md) — Hướng dẫn triển khai & danh sách thông tin cần xác minh (`TO CONFIRM`).
+| Website | Điểm SEO Health | Sitemap | `/llms.txt` | Soft-404 | Schema Thực Thể |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **`mecivietnam.com` (v=1892)** | **81 / 100** | 238 URL (`200`) | **`PASS` (0 lỗi)** | Chuẩn `404` | `@graph` đầy đủ (`WebSite` + `Organization` MST `0312569553` + `Product`) |
+| `mecifactory.com` | 79 / 100 | 649 URL (`200`) | `PASS` | **Lỗi `FAIL` (trả `200`)** | Có `Organization`, DOM nặng 35 cấp |
+| `saigonnamphat.vn` | 74 / 100 | Có (`200`) | Chưa có (`404`) | Chuẩn `404` | Có Schema cơ bản, `.com` lỗi TLS |
+| `thinhthanhphat.com.vn` | 64 / 100 | Có (`200`) | Chưa có (`404`) | Chuẩn `404` | Thiếu nhiều tối ưu On-Page & Schema |
+
+---
+
+## 6. Bộ Tài Liệu & File Sửa Lỗi Trong `mecivietnam.com-audit/`
+
+- [BAO-CAO-SOV-VA-TACH-THUC-THE-MECI.html](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/BAO-CAO-SOV-VA-TACH-THUC-THE-MECI.html) — Báo cáo điều hành SOV & chiến lược tách thực thể khỏi `meci.vn`.
+- [GEO-ANALYSIS.md](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/GEO-ANALYSIS.md) — Phân tích GEO / AI Overviews chuyên sâu.
+- [haravan-page.llms-txt.liquid](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/fixes/haravan-page.llms-txt.liquid) — Template Liquid `/llms.txt` đã triển khai đạt `PASS`.
+- [01-organization-schema.jsonld](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/fixes/01-organization-schema.jsonld) — Mã `@graph` JSON-LD trang chủ.
+- [02-product-schema-template.jsonld](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/fixes/02-product-schema-template.jsonld) — Template `Product` + `BreadcrumbList` cho Haravan.
+- [04-titles-and-descriptions.csv](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/fixes/04-titles-and-descriptions.csv) & [05-copy-and-offsite.md](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/fixes/05-copy-and-offsite.md).
