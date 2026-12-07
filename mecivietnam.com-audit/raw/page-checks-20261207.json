@@ -1,0 +1,126 @@
+﻿{
+  "url": "https://mecivietnam.com/",
+  "source": "file",
+  "status_code": null,
+  "headers_available": false,
+  "facts": {
+    "title": "MECI Vi\u1ec7t Nam - Ch\u00fang t\u00f4i l\u00e0 \"\u00d4 Sin\" nh\u00e0 x\u01b0\u1edfng",
+    "title_length": 46,
+    "title_count": 1,
+    "meta_description": "MECI Vi\u1ec7t Nam cung c\u1ea5p r\u00e8m nh\u1ef1a PVC, c\u1eeda cu\u1ed1n nhanh, qu\u1ea1t c\u1eaft gi\u00f3, \u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng v\u00e0 r\u1ea5t nhi\u1ec1u gi\u1ea3i ph\u00e1p kh\u00e1c gi\u00fap nh\u00e0 x\u01b0\u1edfng s\u1ea1ch, \u0111\u1ea1t chu\u1ea9n ki\u1ec3m ...",
+    "meta_description_length": 155,
+    "h1": [
+      "S\u1ea2N PH\u1ea8M"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 1,
+    "template_heading_level_skips": 0,
+    "canonical": "https://mecivietnam.com/",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index,follow,noodp",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 1,
+    "lang": "vi",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": null,
+    "has_viewport": true,
+    "images": {
+      "total": 56,
+      "missing_alt": 0,
+      "empty_alt": 2,
+      "missing_dimensions": 0,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 88,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 24,
+      "query_params": []
+    },
+    "html_bytes": 190571,
+    "dom": {
+      "nodes": 762,
+      "max_depth": 15,
+      "max_children": 67,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:type": "website",
+      "og:title": "MECI Vi\u1ec7t Nam - Ch\u00fang t\u00f4i l\u00e0 \"\u00d4 Sin\" nh\u00e0 x\u01b0\u1edfng",
+      "og:image": "http://cdn.hstatic.net/themes/200001017411/1001401203/14/share_fb_home.png?v=1925",
+      "og:image:secure_url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/share_fb_home.png?v=1925",
+      "og:description": "MECI Vi\u1ec7t Nam cung c\u1ea5p r\u00e8m nh\u1ef1a PVC, c\u1eeda cu\u1ed1n nhanh, qu\u1ea1t c\u1eaft gi\u00f3, \u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng v\u00e0 r\u1ea5t nhi\u1ec1u gi\u1ea3i ph\u00e1p kh\u00e1c gi\u00fap nh\u00e0 x\u01b0\u1edfng s\u1ea1ch, \u0111\u1ea1t chu\u1ea9n ki\u1ec3m \u0111\u1ecbnh.",
+      "og:url": "https://mecivietnam.com/",
+      "og:site_name": "MECI Vi\u1ec7t Nam"
+    },
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "word_count": 480,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": 0.77
+  },
+  "findings": [
+    {
+      "id": "heading-level-skip",
+      "severity": "Low",
+      "message": "Heading levels skip inside the main content, for example from H2 to H4. Google Search does not mind heading order, but screen reader users move through a page by heading level.",
+      "evidence": "1 skipped heading level(s) in the main content",
+      "count": 1
+    },
+    {
+      "id": "deprecated-html-tags",
+      "severity": "Low",
+      "message": "The page uses HTML tags that are obsolete, such as <center> or <font>.",
+      "evidence": "<font>",
+      "count": 1
+    },
+    {
+      "id": "wide-dom-node",
+      "severity": "Low",
+      "message": "One element has more than 60 direct children, which is slow to lay out (Lighthouse guidance).",
+      "evidence": "<head> has 67 direct children"
+    }
+  ],
+  "not_checked": [
+    {
+      "id": "noindex-header",
+      "reason": "no response headers were supplied"
+    },
+    {
+      "id": "charset-mismatch",
+      "reason": "no response headers were supplied"
+    }
+  ],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 3,
+    "total": 3,
+    "checks_run": 45
+  }
+}

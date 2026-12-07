@@ -1,0 +1,9 @@
+{
+  "sites": [
+    {
+      "url": "sc-domain:mecivietnam.com",
+      "permission": "siteRestrictedUser"
+    }
+  ],
+  "error": null
+}

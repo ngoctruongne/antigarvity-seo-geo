@@ -61,6 +61,7 @@ def discover_audits() -> list[dict]:
                 "FULL-AUDIT-REPORT.md",
                 "ACTION-PLAN.md",
                 "GEO-ANALYSIS.md",
+                "AGENTIC-READINESS.md",
                 "COMPARISON-PAGE.md",
                 "audit-data.json",
                 "comparison-schema.json",

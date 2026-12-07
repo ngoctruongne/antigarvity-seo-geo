@@ -1,0 +1,562 @@
+{
+  "property": "sc-domain:mecivietnam.com",
+  "rows": [
+    {
+      "keys": [
+        "meci"
+      ],
+      "clicks": 17,
+      "impressions": 195,
+      "ctr": 8.72,
+      "position": 5.5,
+      "query": "meci"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n"
+      ],
+      "clicks": 12,
+      "impressions": 1807,
+      "ctr": 0.66,
+      "position": 3.5,
+      "query": "con thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a pvc"
+      ],
+      "clicks": 4,
+      "impressions": 182,
+      "ctr": 2.2,
+      "position": 8.3,
+      "query": "r\u00e8m nh\u1ef1a pvc"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty meci"
+      ],
+      "clicks": 3,
+      "impressions": 23,
+      "ctr": 13.04,
+      "position": 3.3,
+      "query": "c\u00f4ng ty meci"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n l\u00e0 g\u00ec"
+      ],
+      "clicks": 2,
+      "impressions": 145,
+      "ctr": 1.38,
+      "position": 3.0,
+      "query": "con thi\u00eau th\u00e2n l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n s\u1ed1ng bao l\u00e2u"
+      ],
+      "clicks": 2,
+      "impressions": 21,
+      "ctr": 9.52,
+      "position": 1.7,
+      "query": "con thi\u00eau th\u00e2n s\u1ed1ng bao l\u00e2u"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty c\u1ed5 ph\u1ea7n c\u00f4ng nghi\u1ec7p m.e.c.i"
+      ],
+      "clicks": 2,
+      "impressions": 33,
+      "ctr": 6.06,
+      "position": 5.2,
+      "query": "c\u00f4ng ty c\u1ed5 ph\u1ea7n c\u00f4ng nghi\u1ec7p m.e.c.i"
+    },
+    {
+      "keys": [
+        "olam ph\u00fa y\u00ean"
+      ],
+      "clicks": 2,
+      "impressions": 35,
+      "ctr": 5.71,
+      "position": 13.9,
+      "query": "olam ph\u00fa y\u00ean"
+    },
+    {
+      "keys": [
+        "con thieu than"
+      ],
+      "clicks": 1,
+      "impressions": 22,
+      "ctr": 4.55,
+      "position": 1.5,
+      "query": "con thieu than"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n l\u00e0 con g\u00ec"
+      ],
+      "clicks": 1,
+      "impressions": 371,
+      "ctr": 0.27,
+      "position": 3.2,
+      "query": "con thi\u00eau th\u00e2n l\u00e0 con g\u00ec"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n ngh\u0129a l\u00e0 g\u00ec"
+      ],
+      "clicks": 1,
+      "impressions": 25,
+      "ctr": 4.0,
+      "position": 2.2,
+      "query": "con thi\u00eau th\u00e2n ngh\u0129a l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n nh\u1ecf"
+      ],
+      "clicks": 1,
+      "impressions": 25,
+      "ctr": 4.0,
+      "position": 1.9,
+      "query": "con thi\u00eau th\u00e2n nh\u1ecf"
+    },
+    {
+      "keys": [
+        "con t\u00ed th\u00e2n"
+      ],
+      "clicks": 1,
+      "impressions": 23,
+      "ctr": 4.35,
+      "position": 4.1,
+      "query": "con t\u00ed th\u00e2n"
+    },
+    {
+      "keys": [
+        "con t\u00fd th\u00e2n l\u00e0 con g\u00ec"
+      ],
+      "clicks": 1,
+      "impressions": 18,
+      "ctr": 5.56,
+      "position": 7.6,
+      "query": "con t\u00fd th\u00e2n l\u00e0 con g\u00ec"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty c\u1ed5 ph\u1ea7n c\u00f4ng nghi\u1ec7p meci s\u00e0i g\u00f2n"
+      ],
+      "clicks": 1,
+      "impressions": 81,
+      "ctr": 1.23,
+      "position": 23.5,
+      "query": "c\u00f4ng ty c\u1ed5 ph\u1ea7n c\u00f4ng nghi\u1ec7p meci s\u00e0i g\u00f2n"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty olam ph\u00fa y\u00ean"
+      ],
+      "clicks": 1,
+      "impressions": 18,
+      "ctr": 5.56,
+      "position": 4.2,
+      "query": "c\u00f4ng ty olam ph\u00fa y\u00ean"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n nhanh pvc"
+      ],
+      "clicks": 1,
+      "impressions": 57,
+      "ctr": 1.75,
+      "position": 18.5,
+      "query": "c\u1eeda cu\u1ed1n nhanh pvc"
+    },
+    {
+      "keys": [
+        "c\u1eeda tr\u01b0\u1ee3t tr\u1ea7n"
+      ],
+      "clicks": 1,
+      "impressions": 47,
+      "ctr": 2.13,
+      "position": 6.7,
+      "query": "c\u1eeda tr\u01b0\u1ee3t tr\u1ea7n"
+    },
+    {
+      "keys": [
+        "olam long b\u00ecnh"
+      ],
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 100,
+      "position": 37,
+      "query": "olam long b\u00ecnh"
+    },
+    {
+      "keys": [
+        "olam ti\u1ebfn nga"
+      ],
+      "clicks": 1,
+      "impressions": 56,
+      "ctr": 1.79,
+      "position": 8.3,
+      "query": "olam ti\u1ebfn nga"
+    },
+    {
+      "keys": [
+        "r\u00e8m pvc"
+      ],
+      "clicks": 1,
+      "impressions": 41,
+      "ctr": 2.44,
+      "position": 9.0,
+      "query": "r\u00e8m pvc"
+    },
+    {
+      "keys": [
+        "s\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c"
+      ],
+      "clicks": 1,
+      "impressions": 94,
+      "ctr": 1.06,
+      "position": 13.4,
+      "query": "s\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c"
+    },
+    {
+      "keys": [
+        "thi\u00eau th\u00e2n bay v\u00e0o nh\u00e0"
+      ],
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 12.5,
+      "position": 5.4,
+      "query": "thi\u00eau th\u00e2n bay v\u00e0o nh\u00e0"
+    },
+    {
+      "keys": [
+        "thi\u00eau th\u00e2n l\u00e0 g\u00ec"
+      ],
+      "clicks": 1,
+      "impressions": 91,
+      "ctr": 1.1,
+      "position": 5.1,
+      "query": "thi\u00eau th\u00e2n l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "thi\u00eau th\u00e2n l\u00e0 j"
+      ],
+      "clicks": 1,
+      "impressions": 21,
+      "ctr": 4.76,
+      "position": 2.9,
+      "query": "thi\u00eau th\u00e2n l\u00e0 j"
+    },
+    {
+      "keys": [
+        "t\u00e0i li\u1ec7u h\u01b0\u1edbng d\u1eabn"
+      ],
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 100,
+      "position": 2,
+      "query": "t\u00e0i li\u1ec7u h\u01b0\u1edbng d\u1eabn"
+    },
+    {
+      "keys": [
+        "v\u00f2ng \u0111\u1eddi con thi\u00eau th\u00e2n"
+      ],
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 8.33,
+      "position": 2.2,
+      "query": "v\u00f2ng \u0111\u1eddi con thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "v\u00f2ng \u0111\u1eddi c\u1ee7a thi\u00eau th\u00e2n"
+      ],
+      "clicks": 1,
+      "impressions": 14,
+      "ctr": 7.14,
+      "position": 2.1,
+      "query": "v\u00f2ng \u0111\u1eddi c\u1ee7a thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "\u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 1,
+      "impressions": 34,
+      "ctr": 2.94,
+      "position": 11.7,
+      "query": "\u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "\u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng c\u00f4ng nghi\u1ec7p"
+      ],
+      "clicks": 1,
+      "impressions": 13,
+      "ctr": 7.69,
+      "position": 8.9,
+      "query": "\u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng c\u00f4ng nghi\u1ec7p"
+    },
+    {
+      "keys": [
+        "0312569553"
+      ],
+      "clicks": 0,
+      "impressions": 36,
+      "ctr": 0,
+      "position": 7.6,
+      "query": "0312569553"
+    },
+    {
+      "keys": [
+        "216 ho\u00e0ng ng\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 64,
+      "query": "216 ho\u00e0ng ng\u00e2n"
+    },
+    {
+      "keys": [
+        "21791"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4,
+      "query": "21791"
+    },
+    {
+      "keys": [
+        "434 b\u00ecnh \u0111\u00e1ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11,
+      "query": "434 b\u00ecnh \u0111\u00e1ng"
+    },
+    {
+      "keys": [
+        "a loading dock"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "a loading dock"
+    },
+    {
+      "keys": [
+        "acson air curtain catalogue"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 80,
+      "query": "acson air curtain catalogue"
+    },
+    {
+      "keys": [
+        "b\u00e1o gi\u00e1 c\u1eeda cu\u1ed1n nhanh"
+      ],
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 52.5,
+      "query": "b\u00e1o gi\u00e1 c\u1eeda cu\u1ed1n nhanh"
+    },
+    {
+      "keys": [
+        "b\u00e1o gi\u00e1 c\u1eeda cu\u1ed1n nhanh pvc"
+      ],
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 27,
+      "query": "b\u00e1o gi\u00e1 c\u1eeda cu\u1ed1n nhanh pvc"
+    },
+    {
+      "keys": [
+        "b\u00f3ng \u0111\u00e8n b\u1eaft c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "query": "b\u00f3ng \u0111\u00e8n b\u1eaft c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "b\u1ea1t che"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 85,
+      "query": "b\u1ea1t che"
+    },
+    {
+      "keys": [
+        "b\u1ea1t cu\u1ed1n"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 72,
+      "query": "b\u1ea1t cu\u1ed1n"
+    },
+    {
+      "keys": [
+        "b\u1eaft c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "query": "b\u1eaft c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "b\u1ecd thiu"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "query": "b\u1ecd thiu"
+    },
+    {
+      "keys": [
+        "b\u1ecd thi\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4,
+      "query": "b\u1ecd thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "b\u1ed9 tr\u00f9m t\u00fai kh\u00ed"
+      ],
+      "clicks": 0,
+      "impressions": 47,
+      "ctr": 0,
+      "position": 5.2,
+      "query": "b\u1ed9 tr\u00f9m t\u00fai kh\u00ed"
+    },
+    {
+      "keys": [
+        "cargo dock"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "query": "cargo dock"
+    },
+    {
+      "keys": [
+        "chi nh\u00e1nh c\u00f4ng ty tnhh olam vi\u1ec7t nam t\u1ea1i kcn bi\u00ean h\u00f2a ii"
+      ],
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 5.9,
+      "query": "chi nh\u00e1nh c\u00f4ng ty tnhh olam vi\u1ec7t nam t\u1ea1i kcn bi\u00ean h\u00f2a ii"
+    },
+    {
+      "keys": [
+        "chi nh\u00e1nh c\u00f4ng ty tnhh olam vi\u1ec7t nam t\u1ea1i khu c\u00f4ng nghi\u1ec7p bi\u00ean h\u00f2a ii"
+      ],
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 7,
+      "query": "chi nh\u00e1nh c\u00f4ng ty tnhh olam vi\u1ec7t nam t\u1ea1i khu c\u00f4ng nghi\u1ec7p bi\u00ean h\u00f2a ii"
+    },
+    {
+      "keys": [
+        "chi nh\u00e1nh c\u00f4ng ty tr\u00e1ch nhi\u1ec7m h\u1eefu h\u1ea1n olam vi\u1ec7t nam t\u1ea1i khu c\u00f4ng nghi\u1ec7p bi\u00ean h\u00f2a ii"
+      ],
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 7.6,
+      "query": "chi nh\u00e1nh c\u00f4ng ty tr\u00e1ch nhi\u1ec7m h\u1eefu h\u1ea1n olam vi\u1ec7t nam t\u1ea1i khu c\u00f4ng nghi\u1ec7p bi\u00ean h\u00f2a ii"
+    },
+    {
+      "keys": [
+        "chi nh\u00e1nh c\u00f4ng ty tr\u00e1ch nhi\u1ec7m h\u1eefu h\u1ea1n olam vi\u1ec7t nam t\u1ea1i ti\u1ebfn nga"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 9.2,
+      "query": "chi nh\u00e1nh c\u00f4ng ty tr\u00e1ch nhi\u1ec7m h\u1eefu h\u1ea1n olam vi\u1ec7t nam t\u1ea1i ti\u1ebfn nga"
+    }
+  ],
+  "totals": {
+    "clicks": 251,
+    "impressions": 13855,
+    "ctr": 1.81,
+    "position": 7.4
+  },
+  "totals_source": "dimensionless_aggregate",
+  "totals_complete": true,
+  "quick_wins": [
+    {
+      "keys": [
+        "meci"
+      ],
+      "position": 5.5,
+      "impressions": 195,
+      "clicks": 17,
+      "ctr": 8.72,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a pvc"
+      ],
+      "position": 8.3,
+      "impressions": 182,
+      "clicks": 4,
+      "ctr": 2.2,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    },
+    {
+      "keys": [
+        "thi\u00eau th\u00e2n l\u00e0 g\u00ec"
+      ],
+      "position": 5.1,
+      "impressions": 91,
+      "clicks": 1,
+      "ctr": 1.1,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    },
+    {
+      "keys": [
+        "olam ti\u1ebfn nga"
+      ],
+      "position": 8.3,
+      "impressions": 56,
+      "clicks": 1,
+      "ctr": 1.79,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    }
+  ],
+  "warnings": [],
+  "row_count": 50,
+  "error": null,
+  "date_range": {
+    "start": "2026-11-07",
+    "end": "2026-12-04"
+  }
+}

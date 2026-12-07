@@ -2,457 +2,483 @@
   "meta": {
     "domain": "mecivietnam.com",
     "url": "https://mecivietnam.com/",
-    "audit_date": "2026-12-05",
-    "pages_crawled": 120,
-    "html_pages": 116,
-    "sitemap_urls": 238,
+    "audit_date": "2026-12-07",
+    "pages_crawled": 100,
+    "html_pages": 100,
+    "sitemap_urls": 237,
     "data_sources": [
       "render_page",
       "crawl_site",
       "transport_check",
       "page_checks",
-      "parse_html",
       "sitemap_discovery",
-      "agentic_check",
-      "agent_ux_check",
-      "preload_check",
       "content_quality",
       "keyword_discover",
-      "capture_screenshot",
+      "PageSpeed Insights v5",
+      "CrUX",
+      "CrUX History (25 weeks)",
+      "Google Search Console",
+      "GSC URL Inspection",
+      "GA4 Data API",
+      "Lighthouse 13.6.0 Agentic",
+      "Bing Webmaster Tools",
       "WebSearch"
     ],
     "unavailable": [
-      "GSC",
-      "GA4",
-      "CrUX",
-      "PSI",
       "DataForSEO",
-      "Moz",
-      "Bing Webmaster",
-      "Common Crawl Graph (timed out)"
+      "Moz"
     ]
   },
   "summary": {
-    "health_score": 81,
-    "business_type": "Thương mại điện tử & Giải pháp công nghiệp B2B (Haravan)",
+    "health_score": 83,
+    "business_type": "Thương mại điện tử & Giải pháp công nghiệp B2B (Haravan v=1925)",
     "top_findings": [
-      "ĐÃ SỬA XUẤT SẮC (v=1892): /llms.txt đạt PASS chuẩn Lighthouse 13.5.0 (HTTP 200, 12.959 bytes, 0 lỗi); @graph JSON-LD (WebSite + Organization + LocalBusiness gắn MST 0312569553, +84-979-337-070, 15 link sameAs) hoạt động trên 117 trang; đã gỡ link Menu rò rỉ sang mecifactory.com và xử lý 14 trang trùng Meta Description",
-      "<h1> trang chủ vẫn là \"SẢN PHẨM\"; trang /pages/giai-phap-nha-xuong còn lặp 47 thẻ <h1> và 10+ bài hồ sơ dự án thiếu thẻ <h1>",
-      "Phát hiện 2 liên kết nội bộ lỗi HTTP 404 trong bài blog tư vấn và lỗi gõ email mailto:kinhdoanh@mecfactory.com ở Footer",
-      "1.346 / 4.054 ảnh (33,2%) trên 120 trang đã quét thiếu thuộc tính alt; 35/56 ảnh trang chủ thiếu width/height",
-      "Cần hoàn tất đồng bộ link Website ngược từ tài khoản Off-Site (Google Maps, MXH, thông báo trên meci.vn) để thu hồi SOV về mecivietnam.com"
+      "TIẾN BỘ RÕ RỆT (Haravan v=1925): 0 liên kết nội bộ lỗi 404 (đã sửa 2 link cũ), 99,9% ảnh có thuộc tính alt (chỉ còn 5/3.617 ảnh thiếu alt), 0 trùng lặp Title/Meta Description, đã sửa lỗi gõ mecfactory.com và Lighthouse SEO đạt 100/100 (Mobile & Desktop).",
+      "DỮ LIỆU THẬT GOOGLE (CrUX 25 tuần): Chỉ số CLS xuất sắc 0,00 (98,2% Tốt), nhưng toàn origin bị suy giảm tốc độ so với 25 tuần trước — LCP tăng từ 2,53s lên 3,86s (49,1% Tốt), TTFB tăng từ 930ms lên 1,45s, INP tăng từ 251ms lên 349ms; Lighthouse Performance đạt 61 (Mobile) / 69 (Desktop).",
+      "DỮ LIỆU THẬT GSC & GA4 (28 ngày): 251 lượt nhấp / 13.855 hiển thị (CTR 1,81%, vị trí TB 7,4) và 565 phiên Organic (382 người dùng, trang chủ có tỷ lệ tương tác 82,5%). Riêng bài blog 'con thiêu thân là gì' chiếm tới 41,7% tổng hiển thị (5.781) nhưng CTR chỉ 0,83%, trong khi truy vấn tên pháp nhân 'công ty cổ phần công nghiệp meci sài gòn' mới đứng vị trí 23,5.",
+      "LIGHTHOUSE 13.6.0 AGENTIC ĐẠT 2/3 (Mobile & Desktop): /llms.txt (12.959 bytes) và CLS đều PASS, chỉ rớt duy nhất 1 lỗi agent-accessibility-tree do nút slick-prev trên banner trang chủ thiếu tên truy cập (aria-label).",
+      "CẤU TRÚC H1 CHƯA CHUẨN: Trang chủ vẫn đặt <h1> là 'SẢN PHẨM'; /pages/giai-phap-nha-xuong còn 47 thẻ <h1>; 30 trang có từ 2 thẻ <h1> trở lên và 13 trang (chủ yếu bài dự án) thiếu hoàn toàn <h1>."
     ],
     "quick_wins": [
-      "Sửa ngay 2 link nội bộ bị lỗi HTTP 404 trong chuyên mục /blogs/tu-van và lỗi chính tả mailto:kinhdoanh@mecfactory.com dưới Footer",
-      "Đổi <h1> trang chủ từ \"SẢN PHẨM\" sang tiêu đề giải pháp gắn địa bàn miền Nam và thêm đoạn mở đầu Answer-First 140–160 từ",
-      "Hạ 46 thẻ <h1> thừa trên /pages/giai-phap-nha-xuong xuống <h2>/<h3> và gắn thẻ <h1> cho các bài dự án (/blogs/.../du-an-*)",
-      "Viết lại Meta Description riêng cho bài /blogs/luong-thuc-thuc-pham/du-an-cj-food (đang trùng với bài NutiFood)",
-      "Bổ sung width/height cho 35 ảnh trang chủ và alt mô tả kỹ thuật cho ảnh trang sản phẩm chủ lực"
+      "Thêm aria-label='Slide trước' / 'Slide tiếp' cho nút slick-prev/slick-next trên banner trang chủ để đưa Lighthouse Agentic Browsing từ 2/3 lên 3/3 ngay trong 15 phút.",
+      "Đổi <h1> trang chủ từ 'SẢN PHẨM' sang tiêu đề giải pháp gắn khu vực miền Nam, hạ 46 thẻ <h1> thừa trên /pages/giai-phap-nha-xuong xuống <h2>/<h3> và gắn <h1> cho 13 trang dự án/giới thiệu.",
+      "Bổ sung fetchpriority='high' + preload cho ảnh Hero banner, tối ưu WebP và gắn width/height cho 15 ảnh trang chủ còn thiếu để kéo Origin LCP từ 3,86s xuống dưới 2,5s.",
+      "Đồng bộ email Footer từ kinhdoanh@mecifactory.com về kinhdoanh@mecivietnam.com (khớp với JSON-LD) và đẩy nhóm từ khóa thương mại đang ở top 5–10 (rèm nhựa pvc pos 8,3; đèn diệt côn trùng pos 8,4; quạt cắt gió).",
+      "Kiểm tra Cloudflare Security Events để mở khóa cho PerplexityBot (403) và Claude-SearchBot/Claude-User (429), đồng thời tăng HSTS lên max-age=31536000; includeSubDomains."
     ]
   },
   "categories": [
     {
       "name": "Technical SEO",
-      "score": 88,
+      "score": 92,
       "weight": 22,
       "what_works": [
-        "XML Sitemap (/sitemap.xml) hoạt động chuẩn ở HTTP 200 với 238 URL và 0 cảnh báo trong robots.txt",
-        "www.mecivietnam.com chuyển hướng 301 một bước về https://mecivietnam.com/; chứng chỉ TLSv1.3 hợp lệ (còn 76 ngày)",
-        "0 chuỗi redirect nội bộ (redirect_chains: 0) và URL lạ trả về đúng HTTP 404 (không bị Soft-404)"
+        "100/100 trang quét (crawl_site.py, phạm vi 100 trang trong tổng 237 URL sitemap) trả về HTTP 200 với 0 liên kết nội bộ lỗi 404 và 0 chuỗi redirect.",
+        "GSC URL Inspection xác nhận trang chủ đạt PASS (Submitted and indexed, Googlebot Mobile thu thập ngày 06/12/2026, Canonical trùng khớp 100%).",
+        "4 tệp Sitemap con trong GSC đều 0 lỗi, 0 cảnh báo; chứng chỉ TLSv1.3 hợp lệ (còn 73 ngày), header X-Content-Type-Options: nosniff hoạt động chuẩn."
       ],
       "findings": [
         {
-          "title": "2 liên kết nội bộ trong bài blog tư vấn trả về lỗi HTTP 404",
-          "severity": "Medium",
-          "description": "Bài ket-hop-rem-nhua-pvc-va-quat-cat-gio-giai-phap-ngan-lanh-2-lop chứa link dư dấu hai chấm (: -> 404), và bài rem-nhua-pvc-la-gi... trỏ tới /collections/rem-nhua-pvc-kho-dong-lanh (404).",
-          "recommendation": "Sửa lại 2 đường dẫn nội bộ trên trong trình soạn thảo bài viết Haravan về đúng URL HTTP 200.",
-          "effort": "Low",
-          "surface": "Codebase/CMS",
-          "verify_check": "crawl_site.py báo broken_internal_links == []."
-        },
-        {
-          "title": "HSTS max-age còn ngắn (7 ngày) và thiếu Referrer-Policy",
+          "title": "HSTS max-age còn ngắn (7 ngày) và CSP thiếu chỉ thị bảo vệ script-src/object-src/base-uri",
           "severity": "Low",
-          "description": "HSTS hiện đặt max-age=604800 (thiếu includeSubDomains) và chưa bật header Referrer-Policy.",
-          "recommendation": "Tăng HSTS lên max-age=31536000; includeSubDomains và thêm Referrer-Policy: strict-origin-when-cross-origin trên Cloudflare.",
+          "description": "transport_check.py ghi nhận Strict-Transport-Security đang đặt max-age=604800 (thiếu includeSubDomains và preload) và CSP chưa giới hạn script-src, object-src, base-uri.",
+          "recommendation": "Nâng HSTS lên max-age=31536000; includeSubDomains trên Cloudflare và bổ sung giới hạn object-src 'none'; base-uri 'self' trong CSP.",
           "effort": "Low",
           "surface": "Hosting/DNS",
-          "verify_check": "transport_check.py báo HSTS và Referrer-Policy đạt chuẩn."
+          "verify_check": "transport_check.py báo HSTS đạt >= 31536000 và có includeSubDomains."
+        },
+        {
+          "title": "Phạm vi quét dừng ở giới hạn 100/237 URL sitemap (crawl một phần)",
+          "severity": "Info",
+          "description": "crawl_site.py quét đủ 100 trang đầu tiên với 0 lỗi (truncated: true do chạm ngưỡng mặc định max_pages=100 trên tổng 237 URL sitemap), nên các thống kê toàn site mang tính cận dưới.",
+          "recommendation": "Chạy định kỳ với --max-pages 300 mỗi tháng một lần để kiểm soát 100% URL trong sitemap.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "crawl_site.py báo crawl_complete: true."
         }
       ]
     },
     {
       "name": "Content Quality",
-      "score": 84,
+      "score": 86,
       "weight": 23,
       "what_works": [
-        "Đã gỡ bỏ liên kết Menu Dịch vụ trỏ ra mecifactory.com trên trang chủ, giữ trọn thẩm quyền nội bộ cho mecivietnam.com",
-        "Đã khắc phục 14 trang trùng Meta Description \"MECI Việt Nam\" (0 trang thiếu mô tả)",
-        "Điểm content_quality.py đạt 95/100 (0 từ sáo rỗng AI, mật độ thông tin 0,996) và trang sản phẩm sâu 3.100–4.779 từ"
+        "content_quality.py đạt 95/100 (0 từ sáo rỗng AI, 0 filler, mật độ thông tin 1,00 trên 26.790 token); 0 trang trùng lặp Meta Description trên toàn bộ 100 trang quét.",
+        "Đã khắc phục lỗi gõ kinhdoanh@mecfactory.com; thông tin pháp nhân MST 0312569553 hiển thị minh bạch ở Footer và trang Về chúng tôi.",
+        "GA4 xác nhận mức độ tương tác thực tế rất cao: trang chủ đạt Engagement Rate 82,5% (bounce rate 17,5%), trang /products/quat-cat-gio đạt 74,4%."
       ],
       "findings": [
         {
-          "title": "Lỗi gõ email mailto:kinhdoanh@mecfactory.com ở Footer & 1 cặp bài dự án trùng mô tả",
+          "title": "41,7% tổng hiển thị GSC dồn vào 1 bài blog thông tin có CTR thấp (0,83%)",
           "severity": "Medium",
-          "description": "Footer vẫn còn link mailto:kinhdoanh@mecfactory.com (thiếu chữ i, lệch với kinhdoanh@mecivietnam.com trong Schema); bài du-an-cj-food đang dùng nhầm Meta Description của NutiFood; trang /blogs/blog-new/dich-vu mỏng (<300 từ).",
-          "recommendation": "Sửa email chân trang thống nhất về kinhdoanh@mecivietnam.com, cập nhật mô tả riêng cho bài CJ Food và bổ sung nội dung cho trang dịch vụ.",
+          "description": "Trong 28 ngày gần nhất, bài /blogs/tin-tuc/con-thieu-than-la-gi mang về 5.781/13.855 hiển thị (vị trí TB 4,1) nhưng chỉ có 48 click (CTR 0,83%), trong khi nhóm trang thương mại chủ lực mới có lượng hiển thị thấp.",
+          "recommendation": "Tối ưu lại Title/Meta Description tăng CTR cho bài blog kéo traffic và chèn hộp CTA nổi bật dẫn trực tiếp về /collections/den-diet-con-trung và /products/den-diet-con-trung-bang-keo-dinh.",
           "effort": "Low",
           "surface": "Codebase/CMS",
-          "verify_check": "Không còn chuỗi mecfactory.com trong HTML và duplicate_descriptions == []."
+          "verify_check": "CTR trang /blogs/tin-tuc/con-thieu-than-la-gi tăng lên > 2% và lượt chuyển đổi sang danh mục đèn diệt côn trùng tăng trên GA4."
+        },
+        {
+          "title": "1 trang dịch vụ nội dung mỏng (< 300 từ) và email Footer chưa đồng nhất hoàn toàn với Schema",
+          "severity": "Low",
+          "description": "Trang /blogs/blog-new/dich-vu có độ dài dưới 300 từ; Footer hiện hiển thị mailto:kinhdoanh@mecifactory.com trong khi JSON-LD khai báo kinhdoanh@mecivietnam.com.",
+          "recommendation": "Bổ sung quy trình lắp đặt, khu vực phục vụ miền Nam và bảng thông số cho trang dịch vụ; thống nhất email Footer về kinhdoanh@mecivietnam.com.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "thin_pages_under_300w == [] và email Footer khớp 100% với JSON-LD."
         }
       ]
     },
     {
       "name": "On-Page SEO",
-      "score": 80,
+      "score": 81,
       "weight": 20,
       "what_works": [
-        "Trang chủ đạt 0 lỗi Critical / 0 lỗi High trên 47 tiêu chí page_checks.py (Title 46 ký tự, Meta Description 155 ký tự, 0 link rỗng)",
-        "Toàn bộ 116 trang HTML đạt 0 trang trùng Title (duplicate_titles: 0) và 0 trang thiếu Title/Meta Description"
+        "Lighthouse 13.6.0 chấm SEO 100/100 trên cả Mobile và Desktop; page_checks.py đạt 0 Critical, 0 High, 0 Medium trên 45 tiêu chí.",
+        "0 trang trùng lặp Title, 0 trang thiếu Title và 0 trang thiếu Meta Description trên toàn bộ 100 trang đã quét."
       ],
       "findings": [
         {
-          "title": "<h1> trang chủ vẫn là \"SẢN PHẨM\"; 1 trang lặp 47 <h1> và nhóm bài dự án thiếu <h1>",
+          "title": "<h1> trang chủ là 'SẢN PHẨM'; 30 trang lặp nhiều <h1> và 13 trang thiếu <h1>",
           "severity": "High",
-          "description": "Trang chủ đặt <h1>SẢN PHẨM</h1>; /pages/giai-phap-nha-xuong xuất 47 thẻ <h1>; 8 trang khác có 2–6 thẻ <h1>; và hơn 10 bài hồ sơ dự án (/blogs/.../du-an-*) đang có h1_count == 0.",
-          "recommendation": "Đặt đúng 1 thẻ <h1> chứa từ khóa chính + khu vực miền Nam cho trang chủ, hạ thẻ <h1> lặp trên trang Giải pháp xuống <h2>/<h3> và bọc tiêu đề bài dự án bằng <h1>.",
+          "description": "Trang chủ vẫn đặt <h1>SẢN PHẨM</h1>; /pages/giai-phap-nha-xuong lặp 47 thẻ <h1>; 29 trang khác có 2–5 thẻ <h1>; và 13 trang (chủ yếu bài dự án /blogs/.../du-an-* và /pages/ve-chung-toi) có h1_count == 0.",
+          "recommendation": "Đặt đúng 1 thẻ <h1> cho trang chủ gắn từ khóa giải pháp + khu vực miền Nam, hạ 46 thẻ <h1> thừa trên trang Giải pháp nhà xưởng xuống <h2>/<h3> và bọc tiêu đề 13 trang còn thiếu bằng <h1>.",
           "effort": "Low",
           "surface": "Codebase/CMS",
-          "verify_check": "crawl_site.py xác nhận mọi trang sản phẩm/dự án/trang chủ có đúng h1_count == 1."
+          "verify_check": "crawl_site.py xác nhận 100% trang HTML có h1_count == 1."
+        },
+        {
+          "title": "Nhóm từ khóa thương mại chủ lực đang ở vùng top 5–10 (Quick Win tăng trưởng ngay)",
+          "severity": "Medium",
+          "description": "Dữ liệu GSC 28 ngày cho thấy 'rèm nhựa pvc' đứng vị trí 8,3 (182 hiển thị, CTR 2,2%), trang /collections/den-diet-con-trung đứng vị trí 8,4 (231 hiển thị, CTR 5,63%) và 'meci' đứng vị trí 5,5 (195 hiển thị).",
+          "recommendation": "Tối ưu Title/H1/nội dung đầu trang và liên kết nội bộ trỏ về 3 danh mục chủ lực (Rèm nhựa PVC, Đèn diệt côn trùng, Quạt cắt gió) để đẩy vào Top 3.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "GSC ghi nhận vị trí trung bình nhóm từ khóa thương mại cải thiện lên Top 3–5 sau 30 ngày."
         }
       ]
     },
     {
       "name": "Schema / Structured Data",
-      "score": 97,
+      "score": 85,
       "weight": 10,
       "what_works": [
-        "Triển khai chuẩn @graph gồm WebSite + Organization + LocalBusiness trên 117 trang (khai báo rõ legalName CTCP Công Nghiệp MECI Sài Gòn, MST 0312569553, hotline +84-979-337-070, subOrganization và 15 link sameAs)",
-        "BreadcrumbList hợp lệ trên 116 trang và Product Schema đầy đủ trên 29/29 trang sản phẩm đã quét với 0 lỗi cú pháp"
+        "Khối @graph JSON-LD (WebSite + Organization + LocalBusiness) khai báo chuẩn pháp nhân Công ty Cổ phần Công nghiệp MECI Sài Gòn, MST 0312569553, hotline +84-979-337-070 và 15 hồ sơ sameAs.",
+        "Cấu trúc department kết nối minh bạch với mecifactory.com giúp định danh rõ quan hệ thực thể."
       ],
       "findings": [
         {
-          "title": "Sản phẩm báo giá dự án B2B vẫn xuất price: 0 VND trong Offer",
-          "severity": "Low",
-          "description": "Các mặt hàng thiết kế theo kích thước nhà xưởng chưa có giá cố định trên Haravan đang xuất price: \"0\" VND trong Product Offer; bài tư vấn chưa có Article JSON-LD kèm dateModified.",
-          "recommendation": "Ẩn khối Offer khi product.price == 0 trong product.liquid và thêm Article Schema cho chuyên mục /blogs/tu-van.",
+          "title": "Thiếu FAQPage cho danh mục thương mại và cần bổ sung đầy đủ thuộc tính Product/Offer",
+          "severity": "Medium",
+          "description": "Các trang danh mục chủ lực và sản phẩm chưa khai thác tối đa FAQPage/Product Offer (giá tham khảo hoặc chính sách bảo hành/vận chuyển đã xác thực) để tăng tỷ lệ hiển thị Rich Results và trích dẫn AI.",
+          "recommendation": "Bổ sung JSON-LD FAQPage (4–5 câu hỏi kỹ thuật) trên 3 danh mục chủ lực và hoàn thiện Product/Offer bằng các dữ liệu đã xác thực trên trang.",
           "effort": "Low",
           "surface": "Codebase/CMS",
-          "verify_check": "Google Rich Results Test báo 0 cảnh báo giá 0đ."
+          "verify_check": "Google Rich Results Test báo hợp lệ 0 lỗi cho Organization, Product và FAQPage."
         }
       ]
     },
     {
       "name": "Performance (CWV)",
-      "score": 60,
+      "score": 64,
       "weight": 10,
       "what_works": [
-        "Nhúng sẵn Critical CSS trong <head>, font-display: swap, preload ảnh LCP với fetchpriority=\"high\"",
-        "DOM trang chủ gọn nhẹ (759 nodes, độ sâu 15 cấp, HTML 186 KB)"
+        "CrUX người dùng thực tế 28 ngày: CLS toàn origin đạt 0,00 (98,2% Tốt — tăng mạnh từ 86,2% của 25 tuần trước).",
+        "CrUX cấp URL trang chủ đạt mức Tốt ở LCP (1,99s), FCP (1,21s) và CLS (0,00); Lighthouse Total Blocking Time đạt 210ms (điểm 0,89)."
       ],
       "findings": [
         {
-          "title": "Sự kiện unload chặn bfcache và 35/56 ảnh trang chủ thiếu width/height",
-          "severity": "Medium",
-          "description": "preload_check.py đạt 50/100 do unload listener ngăn bfcache; 35/56 ảnh trang chủ chưa khai báo thuộc tính width và height.",
-          "recommendation": "Bổ sung width/height cho các thẻ <img> trong trang chủ Haravan và thêm Speculation Rules prefetch.",
+          "title": "Lịch sử CrUX 25 tuần ghi nhận suy giảm mạnh LCP (2,53s -> 3,86s) và TTFB (930ms -> 1,45s)",
+          "severity": "High",
+          "description": "Dữ liệu thực tế Chrome 25 tuần cho thấy toàn origin mecivietnam.com từng đạt 74,8% LCP Tốt (2,53s) nhưng đã tụt xuống 49,1% Tốt (3,86s); FCP tăng từ 1,76s lên 2,93s; TTFB tăng từ 930ms lên 1,45s. Phòng lab Lighthouse Mobile chấm Performance 61 (Desktop 69), Lab LCP 14,9s.",
+          "recommendation": "Kiểm tra lại các script/app Haravan cài thêm trong 5 tháng gần đây, preload ảnh Hero kèm fetchpriority='high', kích hoạt cache HTML/asset trên Cloudflare và trì hoãn (defer) script bên thứ 3 không thiết yếu.",
           "effort": "Medium",
           "surface": "Codebase/CMS",
-          "verify_check": "page_checks.py báo missing_dimensions == 0."
+          "verify_check": "CrUX Origin LCP giảm xuống < 2,5s (>75% Tốt) và Lighthouse Mobile Performance đạt >= 75."
+        },
+        {
+          "title": "INP người dùng thực tế toàn origin ở mức Cần cải thiện (349ms, 54,7% Tốt)",
+          "severity": "Medium",
+          "description": "INP p75 toàn site tăng từ 251ms (67,3% Tốt) lên 349ms (54,7% Tốt); cấp URL trang chủ là 243ms (Needs Improvement).",
+          "recommendation": "Giảm kích thước JavaScript thực thi trên luồng chính (Slick slider, chat widget, tracking pixels) và dùng cơ chế nạp chậm theo tương tác người dùng.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "CrUX Origin INP p75 giảm xuống <= 200ms."
         }
       ]
     },
     {
       "name": "AI Search Readiness",
-      "score": 82,
+      "score": 74,
       "weight": 10,
       "what_works": [
-        "/llms.txt chính thức đạt PASS chuẩn Google Lighthouse 13.5.0 (HTTP 200, 12.959 bytes, 0 lỗi, 0 cảnh báo)",
-        "0 lỗi FAIL trên toàn bộ bộ kiểm tra agentic_check.py (P0: 3/3 pass, P1: 3 pass); toàn bộ crawler tìm kiếm AI được mở cửa và HTML render phía server",
-        "Thực thể pháp nhân độc lập miền Nam (MST 0312569553) đã thống nhất giữa Schema và /llms.txt"
+        "/llms.txt vượt qua kiểm định Lighthouse 13.6.0 (HTTP 200, 12.959 bytes, 0 lỗi, 0 cảnh báo) với cấu trúc rõ ràng cho hệ thống AI.",
+        "Lighthouse 13.6.0 Agentic Browsing đạt 2/3 trên cả Mobile và Desktop (llms-txt PASS, CLS PASS); OAI-SearchBot, ChatGPT-User và Perplexity-User truy cập HTTP 200."
       ],
       "findings": [
         {
-          "title": "Cần hoàn tất đồng bộ link Off-Site & khối Answer-First để thu hồi SOV từ meci.vn",
+          "title": "Lighthouse Agentic Browsing rớt 1/3 tiêu chí do nút slick-prev thiếu tên truy cập",
+          "severity": "High",
+          "description": "Kiểm định agent-accessibility-tree của Lighthouse 13.6.0 báo lỗi duy nhất ở phần tử <button type='button' class='slick-prev slick-arrow'> trong .home-bigbanner-items không có văn bản hoặc aria-label.",
+          "recommendation": "Bổ sung aria-label cho nút slick-prev và slick-next trong cấu hình Slick Slider của theme Haravan.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "lighthouse_agentic.py báo đạt 3/3 (100%) trên cả Mobile và Desktop."
+        },
+        {
+          "title": "Cloudflare WAF trả 403 cho PerplexityBot & 429 cho Claude-SearchBot; tách thực thể Off-Site còn yếu",
           "severity": "Medium",
-          "description": "Dữ liệu On-Site đã tách thực thể chuẩn, nhưng cần đồng bộ link Website ngược trên Google Maps/MXH/thông báo meci.vn và thêm đoạn mở đầu Answer-First 140–160 từ; 7 ô input chưa gắn aria-label.",
-          "recommendation": "Hoàn tất checklist Off-Site trong BAO-CAO-SOV-VA-TACH-THUC-THE-MECI.html, gắn aria-label cho ô tìm kiếm/form và đo lại SOV sau 30 ngày.",
+          "description": "Kiểm tra User-Agent matrix ghi nhận PerplexityBot bị chặn 403 và Claude-SearchBot/Claude-User bị giới hạn 429. Trên GSC, truy vấn tên pháp nhân đầy đủ 'công ty cổ phần công nghiệp meci sài gòn' mới đứng vị trí 23,5 (81 hiển thị, 1 click) do phân tán thực thể với meci.vn.",
+          "recommendation": "Kiểm tra Cloudflare Security -> Events để cho phép bot tìm kiếm AI đã xác thực, đồng thời hoàn tất đồng bộ link Website ngược từ Google Business Profile, MXH và trang tin về mecivietnam.com.",
           "effort": "Medium",
           "surface": "Off-Site Accounts",
-          "verify_check": "Tỷ lệ trích dẫn mecivietnam.com tăng lên >= 3/6 truy vấn ở kỳ recheck 2027-01-04."
+          "verify_check": "PerplexityBot và Claude-SearchBot trả HTTP 200; truy vấn tên pháp nhân vào Top 3 trên GSC."
         }
       ]
     },
     {
       "name": "Images",
-      "score": 48,
+      "score": 88,
       "weight": 5,
       "what_works": [
-        "Trang chủ đạt 0 lỗi ảnh thiếu alt (ảnh banner đầu trang tải eager chuẩn)"
+        "Cải thiện vượt bậc ở bản v=1925: chỉ còn 5 / 3.617 ảnh (0,1%) thiếu thuộc tính alt trên toàn bộ 100 trang quét (giảm mạnh từ mức 33,2% trước đây).",
+        "Số lượng ảnh trang chủ thiếu width/height giảm hơn một nửa (từ 35/56 xuống còn 15/56), góp phần đưa CLS thực tế về 0,00."
       ],
       "findings": [
         {
-          "title": "1.346 / 4.054 ảnh (33,2%) trên 120 trang con thiếu thuộc tính alt",
-          "severity": "High",
-          "description": "Nhiều ảnh chi tiết kỹ thuật trong bài viết và trang sản phẩm chưa có văn bản thay thế alt.",
-          "recommendation": "Bổ sung alt tiếng Việt mô tả đúng chủng loại sản phẩm & công trình cho 29 trang sản phẩm chủ lực trước.",
-          "effort": "Medium",
+          "title": "15/56 ảnh trang chủ còn thiếu width/height và 17 ảnh có alt rỗng/chưa mô tả kỹ thuật",
+          "severity": "Low",
+          "description": "Phân tích homepage.html (v=1925) cho thấy vẫn còn 15 thẻ <img> thiếu khai báo kích thước tường minh và 17 ảnh dùng alt rỗng (chủ yếu icon/banner phụ).",
+          "recommendation": "Bổ sung thuộc tính width/height cho 15 ảnh còn lại và điền alt mô tả sản phẩm/thông số cho các ảnh banner & sản phẩm quan trọng; giữ alt='' cho icon trang trí thuần túy.",
+          "effort": "Low",
           "surface": "Codebase/CMS",
-          "verify_check": "Tỷ lệ thiếu alt trên nhóm trang /products/ giảm xuống dưới 5%."
+          "verify_check": "0 ảnh nội dung quan trọng trên trang chủ thiếu width/height hoặc alt mô tả."
         }
       ]
     }
   ],
   "keyword_opportunities": {
-    "data_source": "WebSearch (zero-paid-tool fallback)",
-    "note": "Monthly search volume, difficulty score, and exact rank are unmeasured without GSC, DataForSEO, or Ahrefs.",
+    "data_source": "Google Search Console",
+    "note": "Dữ liệu thực tế 28 ngày từ Google Search Console (sc-domain:mecivietnam.com, 09/11/2026–06/12/2026). Volume và KD để null vì chưa kết nối DataForSEO.",
     "items": [
       {
-        "keyword": "rèm nhựa pvc ngăn lạnh",
-        "cluster": "Rèm nhựa PVC",
+        "keyword": "meci",
+        "intent": "Navigational / Brand",
+        "target_url": "https://mecivietnam.com/",
+        "clicks": 17,
+        "impressions": 195,
+        "ctr": 8.72,
+        "position": 5.5,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 17 click / 195 hiển thị (CTR 8.72%, vị trí 5.5)"
+      },
+      {
+        "keyword": "con thiêu thân",
         "intent": "Commercial",
-        "est_difficulty": "Medium (SERP-inferred)",
-        "opportunity": "High",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "AI Overview",
-          "Images",
-          "Local Pack"
-        ],
-        "recommended_action": "Optimize existing URL",
-        "target_url": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh"
+        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung",
+        "clicks": 12,
+        "impressions": 1807,
+        "ctr": 0.66,
+        "position": 3.5,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 12 click / 1807 hiển thị (CTR 0.66%, vị trí 3.5)"
       },
       {
-        "keyword": "rèm nhựa pvc ngăn côn trùng",
-        "cluster": "Rèm nhựa PVC",
+        "keyword": "rèm nhựa pvc",
         "intent": "Commercial",
-        "est_difficulty": "Medium (SERP-inferred)",
-        "opportunity": "High",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "AI Overview",
-          "Images"
-        ],
-        "recommended_action": "Optimize existing URL",
-        "target_url": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-con-trung"
+        "target_url": "https://mecivietnam.com/collections/rem-nhua-pvc",
+        "clicks": 4,
+        "impressions": 182,
+        "ctr": 2.2,
+        "position": 8.3,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 4 click / 182 hiển thị (CTR 2.2%, vị trí 8.3)"
       },
       {
-        "keyword": "cửa cuốn nhanh pvc công nghiệp",
-        "cluster": "Cửa cuốn nhanh",
-        "intent": "Commercial",
-        "est_difficulty": "Medium (SERP-inferred)",
-        "opportunity": "High",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "AI Overview",
-          "Images"
-        ],
-        "recommended_action": "Optimize existing URL",
-        "target_url": "https://mecivietnam.com/products/cua-cuon-nhanh-tieu-chuan-meci"
+        "keyword": "công ty meci",
+        "intent": "Navigational / Brand",
+        "target_url": "https://mecivietnam.com/",
+        "clicks": 3,
+        "impressions": 23,
+        "ctr": 13.04,
+        "position": 3.3,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 3 click / 23 hiển thị (CTR 13.04%, vị trí 3.3)"
       },
       {
-        "keyword": "cửa cuốn nhanh tự phục hồi",
-        "cluster": "Cửa cuốn nhanh",
-        "intent": "Commercial",
-        "est_difficulty": "Low (SERP-inferred)",
-        "opportunity": "High",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "AI Overview"
-        ],
-        "recommended_action": "Fix multi-H1 and add Product schema",
-        "target_url": "https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi"
-      },
-      {
-        "keyword": "báo giá rèm nhựa pvc",
-        "cluster": "Rèm nhựa PVC",
-        "intent": "Transactional",
-        "est_difficulty": "Medium (SERP-inferred)",
-        "opportunity": "High",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "AI Overview",
-          "Tables"
-        ],
-        "recommended_action": "Create dedicated pricing guide page",
-        "target_url": "https://mecivietnam.com/blogs/tu-van/bao-gia-rem-nhua-pvc"
-      },
-      {
-        "keyword": "quạt cắt gió công nghiệp nhà xưởng",
-        "cluster": "Kiểm soát môi trường",
-        "intent": "Commercial",
-        "est_difficulty": "Medium (SERP-inferred)",
-        "opportunity": "Medium",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "AI Overview",
-          "Local Pack"
-        ],
-        "recommended_action": "Optimize existing URL",
-        "target_url": "https://mecivietnam.com/products/quat-cat-gio"
-      },
-      {
-        "keyword": "đèn diệt côn trùng công nghiệp haccp",
-        "cluster": "Kiểm soát môi trường",
-        "intent": "Commercial",
-        "est_difficulty": "Low (SERP-inferred)",
-        "opportunity": "High",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "AI Overview"
-        ],
-        "recommended_action": "Optimize collection description & schema",
-        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung"
-      },
-      {
-        "keyword": "sàn nâng thủy lực dock leveler",
-        "cluster": "Loading Dock",
-        "intent": "Commercial",
-        "est_difficulty": "Medium (SERP-inferred)",
-        "opportunity": "Medium",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "AI Overview",
-          "Images"
-        ],
-        "recommended_action": "Optimize existing URL",
-        "target_url": "https://mecivietnam.com/products/san-nang-thuy-luc"
-      },
-      {
-        "keyword": "vách ngăn nhựa pvc nhà xưởng",
-        "cluster": "Rèm nhựa PVC",
-        "intent": "Commercial",
-        "est_difficulty": "Low (SERP-inferred)",
-        "opportunity": "Medium",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "Images"
-        ],
-        "recommended_action": "Fix 44 missing image alts",
-        "target_url": "https://mecivietnam.com/products/vach-ngan-nhua-pvc"
-      },
-      {
-        "keyword": "rèm nhựa pvc nam châm từ",
-        "cluster": "Rèm nhựa PVC",
-        "intent": "Commercial",
-        "est_difficulty": "Low (SERP-inferred)",
-        "opportunity": "Medium",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "AI Overview"
-        ],
-        "recommended_action": "Optimize existing URL",
-        "target_url": "https://mecivietnam.com/blogs/tu-van/rem-nhua-tu-tinh-cong-dung-va-ung-dung"
-      },
-      {
-        "keyword": "cửa cuốn nhanh kho lạnh",
-        "cluster": "Cửa cuốn nhanh",
-        "intent": "Commercial",
-        "est_difficulty": "Low (SERP-inferred)",
-        "opportunity": "High",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "AI Overview"
-        ],
-        "recommended_action": "Optimize existing URL",
-        "target_url": "https://mecivietnam.com/products/cua-cuon-nhanh-kho-lanh"
-      },
-      {
-        "keyword": "bộ trùm túi khí dock shelter",
-        "cluster": "Loading Dock",
-        "intent": "Commercial",
-        "est_difficulty": "Low (SERP-inferred)",
-        "opportunity": "Medium",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "Images"
-        ],
-        "recommended_action": "Optimize existing URL",
-        "target_url": "https://mecivietnam.com/products/bo-trum-tui-khi"
-      },
-      {
-        "keyword": "thi công rèm nhựa pvc bình dương đồng nai",
-        "cluster": "Local B2B",
-        "intent": "Transactional",
-        "est_difficulty": "Low (SERP-inferred)",
-        "opportunity": "High",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "Local Pack"
-        ],
-        "recommended_action": "Create dedicated regional landing pages",
-        "target_url": "https://mecivietnam.com/pages/lien-he"
-      },
-      {
-        "keyword": "giải pháp ngăn côn trùng nhà máy thực phẩm iso 22000",
-        "cluster": "Giải pháp ngành",
+        "keyword": "con thiêu thân là gì",
         "intent": "Informational",
-        "est_difficulty": "Low (SERP-inferred)",
-        "opportunity": "Medium",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "AI Overview"
-        ],
-        "recommended_action": "Optimize existing URL",
-        "target_url": "https://mecivietnam.com/blogs/tu-van/iso-22000-va-kiem-soat-con-trung-trong-nha-may-thuc-pham"
+        "target_url": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
+        "clicks": 2,
+        "impressions": 145,
+        "ctr": 1.38,
+        "position": 3.0,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 2 click / 145 hiển thị (CTR 1.38%, vị trí 3.0)"
       },
       {
-        "keyword": "sửa chữa bảo trì cửa cuốn nhanh nhà xưởng",
-        "cluster": "Dịch vụ bảo trì",
-        "intent": "Transactional",
-        "est_difficulty": "Low (SERP-inferred)",
-        "opportunity": "High",
-        "search_volume": null,
-        "difficulty_score": null,
-        "current_position": null,
-        "current_ranking": "Not in top 10 (WebSearch)",
-        "serp_features": [
-          "Local Pack"
-        ],
-        "recommended_action": "Host service page on mecivietnam.com instead of external link",
-        "target_url": "https://mecivietnam.com/blogs/blog-new/dich-vu"
+        "keyword": "con thiêu thân sống bao lâu",
+        "intent": "Informational",
+        "target_url": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
+        "clicks": 2,
+        "impressions": 21,
+        "ctr": 9.52,
+        "position": 1.7,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 2 click / 21 hiển thị (CTR 9.52%, vị trí 1.7)"
+      },
+      {
+        "keyword": "công ty cổ phần công nghiệp m.e.c.i",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung",
+        "clicks": 2,
+        "impressions": 33,
+        "ctr": 6.06,
+        "position": 5.2,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 2 click / 33 hiển thị (CTR 6.06%, vị trí 5.2)"
+      },
+      {
+        "keyword": "olam phú yên",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung",
+        "clicks": 2,
+        "impressions": 35,
+        "ctr": 5.71,
+        "position": 13.9,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 2 click / 35 hiển thị (CTR 5.71%, vị trí 13.9)"
+      },
+      {
+        "keyword": "con thieu than",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung",
+        "clicks": 1,
+        "impressions": 22,
+        "ctr": 4.55,
+        "position": 1.5,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 1 click / 22 hiển thị (CTR 4.55%, vị trí 1.5)"
+      },
+      {
+        "keyword": "con thiêu thân là con gì",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung",
+        "clicks": 1,
+        "impressions": 371,
+        "ctr": 0.27,
+        "position": 3.2,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 1 click / 371 hiển thị (CTR 0.27%, vị trí 3.2)"
+      },
+      {
+        "keyword": "con thiêu thân nghĩa là gì",
+        "intent": "Informational",
+        "target_url": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
+        "clicks": 1,
+        "impressions": 25,
+        "ctr": 4.0,
+        "position": 2.2,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 1 click / 25 hiển thị (CTR 4.0%, vị trí 2.2)"
+      },
+      {
+        "keyword": "con thiêu thân nhỏ",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung",
+        "clicks": 1,
+        "impressions": 25,
+        "ctr": 4.0,
+        "position": 1.9,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 1 click / 25 hiển thị (CTR 4.0%, vị trí 1.9)"
+      },
+      {
+        "keyword": "con tí thân",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung",
+        "clicks": 1,
+        "impressions": 23,
+        "ctr": 4.35,
+        "position": 4.1,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 1 click / 23 hiển thị (CTR 4.35%, vị trí 4.1)"
+      },
+      {
+        "keyword": "con tý thân là con gì",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung",
+        "clicks": 1,
+        "impressions": 18,
+        "ctr": 5.56,
+        "position": 7.6,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 1 click / 18 hiển thị (CTR 5.56%, vị trí 7.6)"
+      },
+      {
+        "keyword": "công ty cổ phần công nghiệp meci sài gòn",
+        "intent": "Navigational / Brand",
+        "target_url": "https://mecivietnam.com/",
+        "clicks": 1,
+        "impressions": 81,
+        "ctr": 1.23,
+        "position": 23.5,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 1 click / 81 hiển thị (CTR 1.23%, vị trí 23.5)"
+      },
+      {
+        "keyword": "công ty olam phú yên",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung",
+        "clicks": 1,
+        "impressions": 18,
+        "ctr": 5.56,
+        "position": 4.2,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 1 click / 18 hiển thị (CTR 5.56%, vị trí 4.2)"
+      },
+      {
+        "keyword": "cửa cuốn nhanh pvc",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung",
+        "clicks": 1,
+        "impressions": 57,
+        "ctr": 1.75,
+        "position": 18.5,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 1 click / 57 hiển thị (CTR 1.75%, vị trí 18.5)"
+      },
+      {
+        "keyword": "cửa trượt trần",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung",
+        "clicks": 1,
+        "impressions": 47,
+        "ctr": 2.13,
+        "position": 6.7,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 1 click / 47 hiển thị (CTR 2.13%, vị trí 6.7)"
+      },
+      {
+        "keyword": "olam long bình",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung",
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 100.0,
+        "position": 37.0,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 1 click / 1 hiển thị (CTR 100.0%, vị trí 37.0)"
+      },
+      {
+        "keyword": "olam tiến nga",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/collections/den-diet-con-trung",
+        "clicks": 1,
+        "impressions": 56,
+        "ctr": 1.79,
+        "position": 8.3,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày: 1 click / 56 hiển thị (CTR 1.79%, vị trí 8.3)"
       }
     ]
   },
@@ -622,19 +648,18 @@
     }
   ],
   "ai_readiness": {
-    "summary": "Server-rendered HTML and AI search crawlers are allowed, but /llms.txt is 404, schema is absent, and AI grounding cites sister domains (meci.vn, mecifactory.com) instead of mecivietnam.com.",
-    "score": 55,
-    "citability_score": 48,
-    "agentic_fraction": "5/9 (agentic_check P0+P1)",
-    "llms_txt": "Missing",
+    "summary": "Nền tảng kỹ thuật AI đã rất tốt (/llms.txt PASS Lighthouse 13.6.0, Agentic Browsing 2/3 trên Mobile & Desktop), chỉ cần thêm aria-label cho nút slick-prev để lên 3/3 và mở khóa Cloudflare WAF cho PerplexityBot/Claude-SearchBot.",
+    "score": 74,
+    "citability_score": 70,
+    "agentic_fraction": "2/3",
+    "llms_txt": "PASS (HTTP 200, 12.959 bytes, 0 lỗi, 0 cảnh báo trên Lighthouse 13.6.0)",
     "crawlers": {
-      "OAI-SearchBot": "Allowed",
-      "ChatGPT-User": "Allowed",
-      "Claude-User": "Allowed",
-      "Perplexity-User": "Allowed",
-      "GPTBot": "Disallowed",
-      "ClaudeBot": "Disallowed",
-      "Google-Extended": "Disallowed"
+      "OAI-SearchBot": "HTTP 200 (Allowed)",
+      "ChatGPT-User": "HTTP 200 (Allowed)",
+      "Perplexity-User": "HTTP 200 (Allowed)",
+      "PerplexityBot": "HTTP 403 (Blocked by Cloudflare WAF)",
+      "Claude-SearchBot": "HTTP 429 (Rate-limited by Cloudflare WAF)",
+      "Claude-User": "HTTP 429 (Rate-limited by Cloudflare WAF)"
     }
   },
   "assistant_visibility": {
@@ -810,8 +835,10 @@
   },
   "supplementary": {
     "backlinks": {
-      "tier": "Tier 0 (no Moz/Bing credentials; Common Crawl timed out)",
-      "note": "Backlink metrics unmeasured; configure Moz or Bing Webmaster API for DA/PA and referring domains."
+      "source": "Bing Webmaster Tools API",
+      "status": "Đã kết nối thành công (Verified site: mecivietnam.com, 0 cảnh báo)",
+      "sampled_inbound_link_count": 0,
+      "note": "Site vừa được đẩy/xác minh trên Bing Webmaster Tools ngày 07/12/2026; Bing thường cần 24–48 giờ để bắt đầu đổ dữ liệu lịch sử backlink và crawl."
     },
     "sxo": {
       "above_the_fold": "Hero uses static image banner without HTML H1, value proposition text, or CTA button.",
@@ -820,49 +847,125 @@
     "visual_mobile": {
       "desktop_screenshot": "screenshots/desktop.png/mecivietnam_com_desktop.png",
       "mobile_screenshot": "screenshots/mobile.png/mecivietnam_com_mobile.png"
-    }
+    },
+    "ga4_organic": {
+      "property": "properties/519346565",
+      "date_range": {
+        "start": "2026-11-09",
+        "end": "2026-12-06"
+      },
+      "totals": {
+        "sessions": 565,
+        "users": 382,
+        "pageviews": 1551,
+        "avg_daily_sessions": 20.2
+      },
+      "top_pages": [
+        {
+          "landing_page": "/",
+          "sessions": 103,
+          "users": 51,
+          "pageviews": 662,
+          "bounce_rate": 17.5,
+          "engagement_rate": 82.5
+        },
+        {
+          "landing_page": "/products/cua-truot-tran-panel",
+          "sessions": 55,
+          "users": 53,
+          "pageviews": 64,
+          "bounce_rate": 50.9,
+          "engagement_rate": 49.1
+        },
+        {
+          "landing_page": "/blogs/tin-tuc/con-thieu-than-la-gi",
+          "sessions": 52,
+          "users": 50,
+          "pageviews": 57,
+          "bounce_rate": 36.5,
+          "engagement_rate": 63.5
+        },
+        {
+          "landing_page": "/products/quat-cat-gio",
+          "sessions": 43,
+          "users": 33,
+          "pageviews": 75,
+          "bounce_rate": 25.6,
+          "engagement_rate": 74.4
+        },
+        {
+          "landing_page": "(not set)",
+          "sessions": 33,
+          "users": 19,
+          "pageviews": 0,
+          "bounce_rate": 42.4,
+          "engagement_rate": 57.6
+        },
+        {
+          "landing_page": "/pages/lien-he",
+          "sessions": 22,
+          "users": 22,
+          "pageviews": 49,
+          "bounce_rate": 36.4,
+          "engagement_rate": 63.6
+        }
+      ]
+    },
+    "google_updates_window": [
+      "November 2026 core update (10/11/2026 – 24/11/2026): trùng trong cửa sổ dữ liệu GSC/GA4 28 ngày.",
+      "December 2026 core update (công bố trước 24/11/2026, triển khai tháng 12/2026): ưu tiên nội dung trả lời câu hỏi phức tạp và rõ thực thể."
+    ]
   },
   "limitations": [
-    "Chưa kết nối thông tin xác thực Google APIs (GSC, GA4, CrUX, PageSpeed Insights).",
-    "Chưa cấu hình API công cụ trả phí (DataForSEO, Ahrefs, Moz, Bing Webmaster).",
-    "Lượt crawl dừng ở ngưỡng 120 trang (116 trang 200 OK, 2 link lỗi 404) trên tổng 238 URL trong Sitemap."
+    "Phạm vi quét crawl_site.py dừng ở giới hạn mặc định 100/237 URL sitemap (truncated: true, 0 lỗi) — số liệu toàn site là cận dưới.",
+    "Bing Webmaster Tools API đã kết nối thành công nhưng site mới xác minh trong ngày 07/12/2026 nên dữ liệu backlink lịch sử đang chờ Bing đồng bộ (24–48 giờ).",
+    "Chưa kết nối DataForSEO và Moz nên không có chỉ số Search Volume, Keyword Difficulty (KD) và Domain Authority (DA) bên thứ ba."
   ],
   "recheck": {
-    "target_date": "2027-01-04",
+    "target_date": "2027-01-06",
     "checks": [
-      "Kiểm tra Google Search hiển thị Site Name \"MECI Việt Nam - MECI Sài Gòn\" trên SERP sau khi re-index @graph WebSite Schema",
-      "Xác nhận 0 lỗi broken_internal_links (404) và 100% trang có đúng 1 thẻ <h1>",
-      "Chạy lại bộ truy vấn đo lường SOV đối sánh giữa mecivietnam.com, meci.vn và mecifactory.com"
+      "Xác nhận Lighthouse Agentic Browsing đạt 3/3 sau khi thêm aria-label cho nút slick-prev/slick-next.",
+      "Theo dõi CrUX Origin LCP (mục tiêu < 2,5s) và INP (mục tiêu <= 200ms) sau khi tối ưu ảnh Hero và script Haravan.",
+      "Kiểm tra lại GSC vị trí từ khóa 'công ty cổ phần công nghiệp meci sài gòn' (từ 23,5 -> Top 3) và nhóm 'rèm nhựa pvc', 'đèn diệt côn trùng'.",
+      "Kéo lại dữ liệu backlink và chỉ mục từ Bing Webmaster Tools sau 48 giờ – 30 ngày."
     ]
   },
   "action_plan": {
     "phases": [
       {
-        "name": "Giai đoạn 1: Đã Hoàn Thành Trên Theme v=1892",
-        "timeframe": "Hoàn tất 05/12/2026",
+        "name": "Giai đoạn 1: Sửa lỗi nhanh & Quick Wins",
+        "timeframe": "Tuần 1 (Ngày 1–7)",
         "items": [
-          "[HOÀN THÀNH] Khôi phục /sitemap.xml (238 URLs, HTTP 200) và hợp nhất redirect 301 www",
-          "[HOÀN THÀNH] Triển khai @graph WebSite + Organization + LocalBusiness (MST 0312569553, +84-979-337-070, 15 sameAs) + Product + BreadcrumbList",
-          "[HOÀN THÀNH] Xuất bản /llms.txt đạt chuẩn PASS Google Lighthouse 13.5.0 (0 lỗi)",
-          "[HOÀN THÀNH] Gỡ link Menu rò rỉ sang mecifactory.com và sửa 14 trang trùng Meta Description \"MECI Việt Nam\""
+          "Thêm aria-label cho nút slick-prev/slick-next trên banner trang chủ -> đẩy Lighthouse Agentic lên 3/3.",
+          "Đổi <h1> trang chủ từ 'SẢN PHẨM' sang tiêu đề giải pháp gắn khu vực miền Nam; hạ 46 <h1> thừa trên /pages/giai-phap-nha-xuong và gắn <h1> cho 13 trang dự án.",
+          "Thống nhất email Footer về kinhdoanh@mecivietnam.com để khớp tuyệt đối với JSON-LD.",
+          "Kiểm tra Cloudflare Security Events để mở khóa cho PerplexityBot (403) và Claude-SearchBot (429)."
         ]
       },
       {
-        "name": "Giai đoạn 2: Xử Lý Dứt Điểm Lỗi On-Page & Link 404",
-        "timeframe": "Tuần 1",
+        "name": "Giai đoạn 2: Tối ưu tốc độ CrUX & Thương mại",
+        "timeframe": "Tuần 2–3",
         "items": [
-          "Sửa 2 link nội bộ lỗi 404 trong /blogs/tu-van và lỗi gõ mailto:kinhdoanh@mecfactory.com ở Footer",
-          "Đổi <h1> trang chủ sang tiêu đề giải pháp miền Nam, sửa 47 thẻ <h1> trên /pages/giai-phap-nha-xuong và thêm <h1> cho các bài dự án",
-          "Sửa Meta Description bị trùng trên bài du-an-cj-food và thêm aria-label cho 7 ô input"
+          "Preload ảnh Hero banner (fetchpriority='high'), bổ sung width/height cho 15 ảnh trang chủ và kiểm toán app/script Haravan gây tụt TTFB/LCP 25 tuần qua.",
+          "Tối ưu Title/H1/nội dung + Internal link đẩy 3 danh mục thương mại (Rèm nhựa PVC, Đèn diệt côn trùng, Quạt cắt gió) từ top 5–10 vào Top 3.",
+          "Chèn khối CTA thương mại nổi bật trong bài /blogs/tin-tuc/con-thieu-than-la-gi (5.781 hiển thị/28 ngày) trỏ về danh mục Đèn diệt côn trùng."
         ]
       },
       {
-        "name": "Giai đoạn 3: Hình Ảnh, Nội Dung GEO & Đồng Bộ Off-Site",
-        "timeframe": "Tuần 2–4",
+        "name": "Giai đoạn 3: Thẩm quyền Thực thể & Schema",
+        "timeframe": "Tháng 2",
         "items": [
-          "Thêm khối Answer-First (140–160 từ) + bảng thông số/khoảng giá tham khảo đầu trang chủ & 5 danh mục chính",
-          "Bổ sung alt mô tả kỹ thuật cho ảnh sản phẩm và thuộc tính width/height cho 35 ảnh trang chủ",
-          "Đồng bộ link Website ngược về https://mecivietnam.com/ trên Google Maps, MXH, Favicon riêng và thông báo trên meci.vn"
+          "Đồng bộ link Website ngược về mecivietnam.com trên Google Business Profile, Facebook, YouTube, LinkedIn để kéo truy vấn pháp nhân từ vị trí 23,5 lên Top 3.",
+          "Triển khai JSON-LD FAQPage trên 3 danh mục chủ lực và làm dày nội dung trang /blogs/blog-new/dich-vu (>800 từ).",
+          "Nâng HSTS lên max-age=31536000; includeSubDomains trên Cloudflare."
+        ]
+      },
+      {
+        "name": "Giai đoạn 4: Theo dõi định kỳ & Drift",
+        "timeframe": "Hàng tháng",
+        "items": [
+          "Chụp mốc drift_baseline.py cho mecivietnam.com để tự động phát hiện thay đổi HTML/Schema sau mỗi lần sửa theme Haravan.",
+          "Theo dõi dữ liệu Bing Webmaster Tools (backlink & chỉ mục Copilot), CrUX 28 ngày và GSC/GA4 định kỳ 30 ngày."
         ]
       }
     ]
@@ -871,5 +974,3964 @@
     "findings_dir": "findings/",
     "screenshots_dir": "screenshots/",
     "fixes_dir": "fixes/"
+  },
+  "psi": {
+    "mobile": {
+      "url": "https://mecivietnam.com/",
+      "strategy": "mobile",
+      "lighthouse_version": "13.6.0",
+      "lighthouse_scores": {
+        "performance": 61,
+        "accessibility": 93,
+        "best-practices": 73,
+        "seo": 100
+      },
+      "lab_metrics": {
+        "first-contentful-paint": {
+          "value": 3219.003346342851,
+          "display": "3.2 s",
+          "score": 0.42
+        },
+        "largest-contentful-paint": {
+          "value": 14910.03146071359,
+          "display": "14.9 s",
+          "score": 0
+        },
+        "total-blocking-time": {
+          "value": 206,
+          "display": "210 ms",
+          "score": 0.89
+        },
+        "cumulative-layout-shift": {
+          "value": 0.011192857034943667,
+          "display": "0.011",
+          "score": 1
+        },
+        "speed-index": {
+          "value": 5726.8301557354025,
+          "display": "5.7 s",
+          "score": 0.51
+        },
+        "interactive": {
+          "value": 18693.19791787501,
+          "display": "18.7 s",
+          "score": 0.03
+        }
+      },
+      "field_metrics": {
+        "url_largest_contentful_paint": {
+          "p75": 1988,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_interaction_to_next_paint": {
+          "p75": 243,
+          "rating": "average",
+          "source": "PSI url-level"
+        },
+        "url_cumulative_layout_shift": {
+          "p75": 0.0,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_first_contentful_paint": {
+          "p75": 1207,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_experimental_time_to_first_byte": {
+          "p75": 468,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "origin_largest_contentful_paint": {
+          "p75": 3875,
+          "rating": "average",
+          "source": "PSI origin-level"
+        },
+        "origin_interaction_to_next_paint": {
+          "p75": 352,
+          "rating": "average",
+          "source": "PSI origin-level"
+        },
+        "origin_cumulative_layout_shift": {
+          "p75": 0.0,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        },
+        "origin_first_contentful_paint": {
+          "p75": 2939,
+          "rating": "average",
+          "source": "PSI origin-level"
+        },
+        "origin_experimental_time_to_first_byte": {
+          "p75": 1447,
+          "rating": "average",
+          "source": "PSI origin-level"
+        }
+      },
+      "opportunities": [
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "savings_ms": 1350,
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/)."
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "savings_ms": 600,
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "savings_ms": 150,
+          "description": "Minifying CSS files can reduce network payload sizes. [Learn how to minify CSS](https://developer.chrome.com/docs/lighthouse/performance/unminified-css/)."
+        },
+        {
+          "id": "server-response-time",
+          "title": "Initial server response time was short",
+          "savings_ms": 35,
+          "description": "Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/)."
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "display": "Total size was 3,453 KiB",
+          "score": 0.5,
+          "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/)."
+        },
+        {
+          "id": "mainthread-work-breakdown",
+          "title": "Minimizes main-thread work",
+          "display": "2.0 s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)"
+        },
+        {
+          "id": "bootup-time",
+          "title": "JavaScript execution time",
+          "display": "0.8 s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/)."
+        },
+        {
+          "id": "layout-shifts",
+          "title": "Avoid large layout shifts",
+          "display": "3 layout shifts found",
+          "score": 1,
+          "description": "These are the largest layout shifts observed on the page. Each table item represents a single layout shift, and shows the element that shifted the most. Below each item are possible root causes that led to the layout shift. Some of these layout shifts may not be included in the CLS metric value due to [windowing](https://web.dev/articles/cls#what_is_cls). [Learn how to improve CLS](https://web.dev/articles/optimize-cls)"
+        },
+        {
+          "id": "long-tasks",
+          "title": "Avoid long main-thread tasks",
+          "display": "6 long tasks found",
+          "score": 1,
+          "description": "Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. [Learn how to avoid long main-thread tasks](https://web.dev/articles/optimize-long-tasks)"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "display": "Est savings of 420 KiB",
+          "score": 0,
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/)."
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 97 KiB",
+          "score": 0,
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        }
+      ],
+      "failed_audits": [
+        {
+          "id": "font-display-insight",
+          "title": "Font display",
+          "score": 0,
+          "display": "Est savings of 80 ms",
+          "description": "Consider setting [`font-display`](https://developer.chrome.com/docs/performance/insights/font-display) to `swap` or `optional` to ensure text is consistently visible. `swap` can be further optimized to mitigate layout shifts with [font metric overrides](https://developer.chrome.com/blog/font-fallbacks)."
+        },
+        {
+          "id": "forced-reflow-insight",
+          "title": "Forced reflow",
+          "score": 0,
+          "display": "",
+          "description": "A forced reflow occurs when JavaScript queries geometric properties (such as `offsetWidth`) after styles have been invalidated by a change to the DOM state. This can result in poor performance. Learn more about [forced reflows](https://developer.chrome.com/docs/performance/insights/forced-reflow) and possible mitigations."
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "score": 0,
+          "display": "",
+          "description": "Source maps translate minified code to the original source code. This helps developers debug in production. In addition, Lighthouse is able to provide further insights. Consider deploying source maps to take advantage of these benefits. [Learn more about source maps](https://developer.chrome.com/docs/devtools/javascript/source-maps/)."
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "score": 0,
+          "display": "4 cookies found",
+          "description": "Third-party cookies may be blocked in some contexts. [Learn more about preparing for third-party cookie restrictions](https://privacysandbox.google.com/cookies/prepare/overview)."
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "score": 0,
+          "display": "",
+          "description": "Image display dimensions should match natural aspect ratio. [Learn more about image aspect ratio](https://developer.chrome.com/docs/lighthouse/best-practices/image-aspect-ratio/)."
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "score": 0,
+          "display": "",
+          "description": "When a button doesn't have an accessible name, screen readers announce it as \"button\", making it unusable for users who rely on screen readers. [Learn how to make buttons more accessible](https://dequeuniversity.com/rules/axe/4.14/button-name)."
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "display": "Est savings of 87 KiB",
+          "description": "Reducing the download time of images can improve the perceived load time of the page and LCP. [Learn more about optimizing image size](https://developer.chrome.com/docs/performance/insights/image-delivery)."
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0,
+          "display": "14.9 s",
+          "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)"
+        },
+        {
+          "id": "legacy-javascript-insight",
+          "title": "Legacy JavaScript",
+          "score": 0,
+          "display": "Est savings of 10 KiB",
+          "description": "Polyfills and transforms enable older browsers to use new JavaScript features. However, many aren’t necessary for modern browsers. Consider modifying your JavaScript build process to not transpile [Baseline](https://web.dev/articles/baseline-and-polyfills) features, unless you know you must support older browsers. [Learn why most sites can deploy ES6+ code without transpiling](https://developer.chrome.com/docs/performance/insights/legacy-javascript)."
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "display": "",
+          "description": "[Avoid chaining critical requests](https://developer.chrome.com/docs/performance/insights/network-dependency-tree) by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "display": "Est savings of 300 ms",
+          "description": "Requests are blocking the page’s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path."
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "score": 0,
+          "display": "",
+          "description": "Issues logged to the `Issues` panel in Chrome Devtools indicate unresolved problems. They can come from network request failures, insufficient security controls, and other browser concerns. Open up the Issues panel in Chrome DevTools for more details on each issue."
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "score": 0,
+          "display": "",
+          "description": "Properly ordered headings that do not skip levels convey the semantic structure of the page, making it easier to navigate and understand when using assistive technologies. [Learn more about heading order](https://dequeuniversity.com/rules/axe/4.14/heading-order)."
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.03,
+          "display": "18.7 s",
+          "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/)."
+        },
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.42,
+          "display": "3.2 s",
+          "description": "First Contentful Paint marks the time at which the first text or image is painted. [Learn more about the First Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/first-contentful-paint/)."
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "display": "Est savings of 33 KiB",
+          "description": "A long cache lifetime can speed up repeat visits to your page. [Learn more about caching](https://developer.chrome.com/docs/performance/insights/cache)."
+        },
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "score": 0.5,
+          "display": "Total size was 3,453 KiB",
+          "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/)."
+        },
+        {
+          "id": "unminified-javascript",
+          "title": "Minify JavaScript",
+          "score": 0.5,
+          "display": "Est savings of 2 KiB",
+          "description": "Minifying JavaScript files can reduce payload sizes and script parse time. [Learn how to minify JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unminified-javascript/)."
+        },
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5,
+          "display": "",
+          "description": "Set an explicit width and height on image elements to reduce layout shifts and improve CLS. [Learn how to set image dimensions](https://web.dev/articles/optimize-cls#images_without_dimensions)"
+        },
+        {
+          "id": "speed-index",
+          "title": "Speed Index",
+          "score": 0.51,
+          "display": "5.7 s",
+          "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/)."
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.7,
+          "display": "190 ms",
+          "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task. [Learn more about the Maximum Potential First Input Delay metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-max-potential-fid/)."
+        },
+        {
+          "id": "total-blocking-time",
+          "title": "Total Blocking Time",
+          "score": 0.89,
+          "display": "210 ms",
+          "description": "Sum of all time periods between FCP and Time to Interactive, when task length exceeded 50ms, expressed in milliseconds. [Learn more about the Total Blocking Time metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-total-blocking-time/)."
+        }
+      ],
+      "passed_audits_count": 73,
+      "seo_audits": [
+        {
+          "id": "is-crawlable",
+          "title": "Page isn’t blocked from indexing",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "document-title",
+          "title": "Document has a `<title>` element",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "meta-description",
+          "title": "Document has a meta description",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has successful HTTP status code",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "link-text",
+          "title": "Links have descriptive text",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are crawlable",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is valid",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements have `[alt]` attributes",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "hreflang",
+          "title": "Document has a valid `hreflang`",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "canonical",
+          "title": "Document has a valid `rel=canonical`",
+          "score": 1,
+          "pass": true
+        }
+      ],
+      "accessibility_audits": [
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "score": 0,
+          "display": ""
+        }
+      ],
+      "audit_details": {
+        "font-display-insight": {
+          "title": "Font display",
+          "headings": [
+            "url",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/webfonts/fa-light-300.woff2",
+              "wastedMs": 80
+            },
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/webfonts/fa-solid-900.woff2",
+              "wastedMs": 25
+            }
+          ],
+          "total_items": 2
+        },
+        "baseline": {
+          "title": "Baseline Features",
+          "headings": [
+            "featureId",
+            "displayStatus",
+            "source"
+          ],
+          "items": [
+            {
+              "featureId": "https://webstatus.dev/features/ua-client-hints",
+              "displayStatus": "{'displayString': 'Limited Availability', 'type': 'baseline-status', 'status': 'limited'}",
+              "source": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/marker",
+              "displayStatus": "{'type': 'baseline-status', 'status': 'limited', 'displayString': 'Limited Availability'}",
+              "source": "https://mecivietnam.com/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/background-clip-text",
+              "displayStatus": "{'type': 'baseline-status', 'displayString': 'Limited Availability', 'status': 'limited'}",
+              "source": "https://mecivietnam.com/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/requestidlecallback",
+              "displayStatus": "{'displayString': 'Limited Availability', 'status': 'limited', 'type': 'baseline-status'}",
+              "source": "_lighthouse-eval.js"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/interaction-contentful-paint",
+              "displayStatus": "{'displayString': 'Limited Availability', 'status': 'limited', 'type': 'baseline-status'}",
+              "source": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+            }
+          ],
+          "total_items": 31
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "headings": [
+            "url",
+            "responseTime"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/",
+              "responseTime": 135
+            }
+          ],
+          "total_items": 1
+        },
+        "js-libraries": {
+          "title": "Detected JavaScript libraries",
+          "headings": [
+            "name",
+            "version"
+          ],
+          "items": [
+            {
+              "name": "Bootstrap",
+              "version": "4.5.3"
+            },
+            {
+              "name": "jQuery",
+              "version": "3.6.1"
+            },
+            {
+              "name": "Moment.js",
+              "version": "2.29.4"
+            },
+            {
+              "name": "core-js",
+              "version": "core-js-global@2.5.7"
+            }
+          ],
+          "total_items": 4
+        },
+        "valid-source-maps": {
+          "title": "Missing source maps for large first-party JavaScript",
+          "headings": [
+            "scriptUrl",
+            "sourceMapUrl"
+          ],
+          "items": [
+            {
+              "scriptUrl": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5MyoLiI"
+            },
+            {
+              "scriptUrl": "https://mecivietnam.com/zogz/"
+            },
+            {
+              "scriptUrl": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825",
+              "sourceMapUrl": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.js.map"
+            },
+            {
+              "scriptUrl": "https://cdn.jsdelivr.net/npm/swiper@11/swiper.min.js",
+              "sourceMapUrl": "https://cdn.jsdelivr.net/npm/swiper@11/swiper.min.js.map"
+            },
+            {
+              "scriptUrl": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/effect-material.js?v=1894",
+              "sourceMapUrl": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/effect-material.min.js.map"
+            }
+          ],
+          "total_items": 5
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "headings": [
+            "url",
+            "total",
+            "scripting",
+            "scriptParseCompile"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/",
+              "total": 828.8856000000106,
+              "scripting": 49.92600000000002,
+              "scriptParseCompile": 15.158400000000006
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "total": 215.7431999999999,
+              "scripting": 145.5635999999999,
+              "scriptParseCompile": 60.71039999999999
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5MyoLiI",
+              "total": 191.37839999999983,
+              "scripting": 136.27199999999985,
+              "scriptParseCompile": 54.1272
+            },
+            {
+              "url": "Unattributable",
+              "total": 188.98080000000076,
+              "scripting": 4.1628,
+              "scriptParseCompile": 0
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "total": 159.24480000000008,
+              "scripting": 105.57960000000007,
+              "scriptParseCompile": 52.14000000000001
+            }
+          ],
+          "total_items": 7
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "headings": [
+            "url",
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5MyoLiI",
+              "startTime": 19391.05086950213,
+              "duration": 190
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "startTime": 6633.003346342851,
+              "duration": 95
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "startTime": 6728.003346342851,
+              "duration": 80
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "startTime": 14884.031460713592,
+              "duration": 79
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "startTime": 14963.031460713592,
+              "duration": 78
+            }
+          ],
+          "total_items": 6
+        },
+        "third-party-cookies": {
+          "title": "Uses third-party cookies",
+          "headings": [
+            "name",
+            "url"
+          ],
+          "items": [
+            {
+              "name": "_cc_dc",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            },
+            {
+              "name": "_cc_id",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            },
+            {
+              "name": "_cc_cc",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            },
+            {
+              "name": "_cc_aud",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            }
+          ],
+          "total_items": 4
+        },
+        "csp-xss": {
+          "title": "Ensure CSP is effective against XSS attacks",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "`script-src` directive is missing. This can allow the execution of unsafe scripts.",
+              "directive": "script-src",
+              "severity": "High"
+            },
+            {
+              "description": "Missing `object-src` allows the injection of plugins that execute unsafe scripts. Consider setting `object-src` to `'none'` if you can.",
+              "directive": "object-src",
+              "severity": "High"
+            }
+          ],
+          "total_items": 2
+        },
+        "network-rtt": {
+          "title": "Network Round Trip Times",
+          "headings": [
+            "origin",
+            "rtt"
+          ],
+          "items": [
+            {
+              "origin": "https://s4.histats.com",
+              "rtt": 62.59720499999999
+            },
+            {
+              "origin": "https://e.dtscout.com",
+              "rtt": 28.302794999999996
+            },
+            {
+              "origin": "https://t.dtscout.com",
+              "rtt": 16.68654
+            },
+            {
+              "origin": "https://t.dtscdn.com",
+              "rtt": 11.67741
+            },
+            {
+              "origin": "https://s10.histats.com",
+              "rtt": 3.1434749999999996
+            }
+          ],
+          "total_items": 26
+        },
+        "cache-insight": {
+          "title": "Use efficient cache lifetimes",
+          "headings": [
+            "url",
+            "cacheLifetimeMs",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://p.mrktmtrcs.net/mm.js",
+              "cacheLifetimeMs": 14400000,
+              "totalBytes": 14994
+            },
+            {
+              "url": "https://tags.crwdcntrl.net/lt/c/3825/lt.min.js",
+              "cacheLifetimeMs": 86400000,
+              "totalBytes": 21100
+            },
+            {
+              "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+              "cacheLifetimeMs": 86400000,
+              "totalBytes": 10615
+            },
+            {
+              "url": "https://s10.histats.com/js15_as.js",
+              "cacheLifetimeMs": 28800000,
+              "totalBytes": 4900
+            },
+            {
+              "url": "https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.min.js",
+              "cacheLifetimeMs": 604800000,
+              "totalBytes": 26515
+            }
+          ],
+          "total_items": 9
+        },
+        "has-hsts": {
+          "title": "Use a strong HSTS policy",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "`max-age` is too low",
+              "directive": "max-age",
+              "severity": "High"
+            },
+            {
+              "description": "No `includeSubDomains` directive found",
+              "directive": "includeSubDomains",
+              "severity": "Medium"
+            },
+            {
+              "description": "No `preload` directive found",
+              "directive": "preload",
+              "severity": "Medium"
+            }
+          ],
+          "total_items": 3
+        },
+        "image-aspect-ratio": {
+          "title": "Displays images with incorrect aspect ratio",
+          "headings": [
+            "node",
+            "url",
+            "displayedAspectRatio",
+            "actualAspectRatio"
+          ],
+          "items": [
+            {
+              "node": "{'nodeLabel': 'MECI Việt Nam', 'type': 'node', 'boundingRect': {'width': 223, 'left': -382, 'bottom': 100, 'right': -159, 'height': 85, 'top': 15}, 'selector': 'li.header-menu-horizontal-head > div.he",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/logo_mobile.png?v=1894",
+              "displayedAspectRatio": "223 x 85\n        (2.62)",
+              "actualAspectRatio": "105 x 78\n        (1.35)"
+            }
+          ],
+          "total_items": 1
+        },
+        "network-server-latency": {
+          "title": "Server Backend Latencies",
+          "headings": [
+            "origin",
+            "serverResponseTime"
+          ],
+          "items": [
+            {
+              "origin": "https://mecivietnam.com",
+              "serverResponseTime": 10
+            },
+            {
+              "origin": "https://pro.fontawesome.com",
+              "serverResponseTime": 6
+            },
+            {
+              "origin": "https://www.googletagmanager.com",
+              "serverResponseTime": 5
+            },
+            {
+              "origin": "https://cdn.jsdelivr.net",
+              "serverResponseTime": 2
+            },
+            {
+              "origin": "https://stats.hstatic.net",
+              "serverResponseTime": 1
+            }
+          ],
+          "total_items": 26
+        },
+        "main-thread-tasks": {
+          "title": "Tasks",
+          "headings": [
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "startTime": 1234.78,
+              "duration": 15.177
+            },
+            {
+              "startTime": 1250.421,
+              "duration": 5.065
+            },
+            {
+              "startTime": 1281.08,
+              "duration": 79.327
+            },
+            {
+              "startTime": 1361.389,
+              "duration": 66.748
+            },
+            {
+              "startTime": 1431.175,
+              "duration": 5.235
+            }
+          ],
+          "total_items": 41
+        },
+        "unminified-css": {
+          "title": "Minify CSS",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/main.scss.css?v=1894",
+              "totalBytes": 29749,
+              "wastedBytes": 7958
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/cus.scss.css?v=1894",
+              "totalBytes": 16893,
+              "wastedBytes": 4054
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/index.scss.css?v=1894",
+              "totalBytes": 10183,
+              "wastedBytes": 2131
+            }
+          ],
+          "total_items": 3
+        },
+        "non-composited-animations": {
+          "title": "Avoid non-composited animations",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'boundingRect': {'width': 59, 'left': 15, 'bottom': 722, 'right': 74, 'height': 59, 'top': 663}, 'type': 'node', 'snippet': '<div class=\"phone-vr-circle-fill\">', 'nodeLabel': 'div#gom-all-in-one > di"
+            },
+            {
+              "node": "{'boundingRect': {'right': 74, 'height': 59, 'left': 15, 'width': 59, 'bottom': 807, 'top': 748}, 'selector': 'div#gom-all-in-one > div#phone-vr > div.phone-vr > div.phone-vr-circle-fill', 'type': 'no"
+            }
+          ],
+          "total_items": 2
+        },
+        "button-name": {
+          "title": "Buttons do not have an accessible name",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'section.home-bigbanner > div.home-bigbanner-wrap > div.home-bigbanner-items > button.slick-prev', 'type': 'node', 'snippet': '<button type=\"button\" class=\"slick-prev slick-arrow\" aria-di"
+            },
+            {
+              "node": "{'type': 'node', 'selector': 'section.home-bigbanner > div.home-bigbanner-wrap > div.home-bigbanner-items > button.slick-next', 'explanation': 'Fix any of the following:\\n  Element does not have inner"
+            },
+            {
+              "node": "{'boundingRect': {'height': 35, 'top': 3982, 'left': 365, 'right': 400, 'width': 35, 'bottom': 4017}, 'type': 'node', 'explanation': 'Fix any of the following:\\n  Element does not have inner text that"
+            }
+          ],
+          "total_items": 3
+        },
+        "network-requests": {
+          "title": "Network Requests",
+          "headings": [
+            "url",
+            "protocol",
+            "networkRequestTime",
+            "networkEndTime",
+            "transferSize",
+            "resourceSize",
+            "statusCode",
+            "mimeType",
+            "resourceType"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/",
+              "protocol": "h2",
+              "networkRequestTime": 1.2030000686645508,
+              "networkEndTime": 1231.527000427246,
+              "transferSize": 56016,
+              "resourceSize": 186053,
+              "statusCode": 200,
+              "mimeType": "text/html",
+              "resourceType": "Document"
+            },
+            {
+              "url": "https://stats.hstatic.net/beacon.min.js",
+              "protocol": "h2",
+              "networkRequestTime": 1246.6799998283386,
+              "networkEndTime": 1276.2080001831055,
+              "transferSize": 14249,
+              "resourceSize": 42325,
+              "statusCode": 200,
+              "mimeType": "text/javascript",
+              "resourceType": "Script"
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "protocol": "h2",
+              "networkRequestTime": 1246.768000125885,
+              "networkEndTime": 1277.9720001220703,
+              "transferSize": 200845,
+              "resourceSize": 614637,
+              "statusCode": 200,
+              "mimeType": "application/javascript",
+              "resourceType": "Script"
+            },
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/css/all.css",
+              "protocol": "h2",
+              "networkRequestTime": 1246.8750004768372,
+              "networkEndTime": 1291.625,
+              "transferSize": 32747,
+              "resourceSize": 171080,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_bbi_mobile_1.png?v=1894",
+              "protocol": "h2",
+              "networkRequestTime": 1247.0570001602173,
+              "networkEndTime": 1388.0920000076294,
+              "transferSize": 47770,
+              "resourceSize": 47258,
+              "statusCode": 200,
+              "mimeType": "image/png",
+              "resourceType": "Image"
+            }
+          ],
+          "total_items": 122
+        },
+        "third-parties-insight": {
+          "title": "3rd parties",
+          "headings": [
+            "entity",
+            "transferSize",
+            "mainThreadTime"
+          ],
+          "items": [
+            {
+              "entity": "Google Tag Manager",
+              "transferSize": 370701,
+              "mainThreadTime": 220.94599771499634
+            },
+            {
+              "entity": "hstatic.net",
+              "transferSize": 2225717,
+              "mainThreadTime": 127.968994140625
+            },
+            {
+              "entity": "Crowd Control",
+              "transferSize": 25817,
+              "mainThreadTime": 21.31400156021118
+            },
+            {
+              "entity": "JSDelivr CDN",
+              "transferSize": 51353,
+              "mainThreadTime": 13.896999835968018
+            },
+            {
+              "entity": "mrktmtrcs.net",
+              "transferSize": 14994,
+              "mainThreadTime": 12.050999641418457
+            }
+          ],
+          "total_items": 17
+        },
+        "viewport-insight": {
+          "title": "Optimize viewport for mobile",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'type': 'node', 'selector': 'head > meta', 'snippet': '<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\">', 'boundingRect': {'height': 0, 'width': 0, 'left': 0, 'top"
+            }
+          ],
+          "total_items": 1
+        },
+        "image-redundant-alt": {
+          "title": "Image elements do not have `[alt]` attributes that are redundant text.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'snippet': '<img decoding=\"async\" src=\"//cdn.hstatic.net/themes/200001017411/1001401203/14/home_project_item_imag…\" alt=\"NUTIFOOD\" width=\"\" height=\"\">', 'boundingRect': {'width': 225, 'height': 150, "
+            },
+            {
+              "node": "{'nodeLabel': 'THUẬN LỢI', 'snippet': '<img decoding=\"async\" src=\"//cdn.hstatic.net/themes/200001017411/1001401203/14/home_project_item_imag…\" alt=\"THUẬN LỢI\" width=\"\" height=\"\">', 'type': 'node', 'ex"
+            },
+            {
+              "node": "{'boundingRect': {'bottom': 4684, 'width': 225, 'left': 539, 'height': 150, 'right': 764, 'top': 4534}, 'snippet': '<img decoding=\"async\" src=\"//cdn.hstatic.net/themes/200001017411/1001401203/14/home_"
+            },
+            {
+              "node": "{'explanation': 'Fix all of the following:\\n  Element contains <img> element with alt text that duplicates existing text', 'boundingRect': {'top': 4534, 'bottom': 4684, 'width': 225, 'height': 150, 'l"
+            },
+            {
+              "node": "{'type': 'node', 'selector': 'div#swiper-wrapper-de119c8fc71a72da > div.swiper-slide > a > img', 'explanation': 'Fix all of the following:\\n  Element contains <img> element with alt text that duplicat"
+            }
+          ],
+          "total_items": 5
+        },
+        "image-delivery-insight": {
+          "title": "Improve image delivery",
+          "headings": [
+            "node",
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "node": "{'type': 'node', 'path': '1,HTML,1,BODY,3,MAIN,4,SECTION,0,DIV,1,A,0,DIV,0,PICTURE,2,IMG', 'lhId': 'page-0-IMG', 'snippet': '<img class=\"w-100 w-full\" decoding=\"async\" src=\"https://cdn.hstatic.net/the",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_bbi2_mobile.png?v=1894",
+              "totalBytes": 76624,
+              "wastedBytes": 42381
+            },
+            {
+              "node": "{'type': 'node', 'selector': 'div.container > div.home-count-wrap > div.home-count-image > img', 'snippet': '<img decoding=\"async\" src=\"//cdn.hstatic.net/themes/200001017411/1001401203/14/home_count.p",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_count.png?v=1894",
+              "totalBytes": 44294,
+              "wastedBytes": 31504
+            },
+            {
+              "node": "{'boundingRect': {'height': 150, 'width': 225, 'left': 794, 'top': 4534, 'right': 1019, 'bottom': 4684}, 'selector': 'div#swiper-wrapper-de119c8fc71a72da > div.swiper-slide > a > img', 'nodeLabel': 'O",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_project_item_image_4.png?v=1894",
+              "totalBytes": 15496,
+              "wastedBytes": 5859
+            },
+            {
+              "node": "{'nodeLabel': 'THUẬN LỢI', 'path': '1,HTML,1,BODY,3,MAIN,6,SECTION,0,DIV,0,DIV,1,I,0,I,0,DIV,0,DIV,0,DIV,1,DIV,0,A,0,IMG', 'lhId': 'page-3-IMG', 'boundingRect': {'right': 509, 'height': 150, 'bottom':",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_project_item_image_2.png?v=1894",
+              "totalBytes": 14402,
+              "wastedBytes": 4851
+            },
+            {
+              "node": "{'boundingRect': {'width': 74, 'left': 35, 'bottom': 67, 'right': 109, 'top': 12, 'height': 55}, 'selector': 'div.headers2-wrap > div.headers2-left > a > img.w-100', 'path': '1,HTML,1,BODY,0,HEADER,0,",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/shop_logo_image.png?v=1894",
+              "totalBytes": 6198,
+              "wastedBytes": 4111
+            }
+          ],
+          "total_items": 5
+        },
+        "origin-isolation": {
+          "title": "Ensure proper origin isolation with COOP",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No COOP header found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "layout-shifts": {
+          "title": "Avoid large layout shifts",
+          "headings": [
+            "node",
+            "score"
+          ],
+          "items": [
+            {
+              "node": "{'path': '1,HTML,1,BODY,3,MAIN,2,SECTION,0,DIV,1,DIV', 'lhId': 'page-6-DIV', 'selector': 'main.main-layout > section.home-collection > div.container > div.row', 'snippet': '<div class=\"row\">', 'boundi",
+              "score": 0.008317561669669156
+            },
+            {
+              "node": "{'selector': 'body.page_index > main.main-layout > section.home-collection', 'type': 'node', 'snippet': '<section class=\"home-collection pb-0\">', 'path': '1,HTML,1,BODY,3,MAIN,2,SECTION', 'lhId': 'pag",
+              "score": 0.001954736915147587
+            },
+            {
+              "node": "{'selector': 'header.headers2 > div.container > div.headers2-wrap > div.headers2-right', 'type': 'node', 'snippet': '<div class=\"headers2-right\">', 'nodeLabel': '\\n\\t\\t\\t\\t\\t\\t\\n\\t\\t\\t\\t\\t', 'bounding",
+              "score": 0.0009205584501269242
+            }
+          ],
+          "total_items": 3
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-5T594XC5",
+              "totalBytes": 168596,
+              "wastedBytes": 120984
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "totalBytes": 181597,
+              "wastedBytes": 79438
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "totalBytes": 200156,
+              "wastedBytes": 76866
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5MyoLiI",
+              "totalBytes": 179481,
+              "wastedBytes": 71035
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/plugin.js?v=1894",
+              "totalBytes": 55159,
+              "wastedBytes": 36122
+            }
+          ],
+          "total_items": 7
+        },
+        "legacy-javascript-insight": {
+          "title": "Legacy JavaScript",
+          "headings": [
+            "url",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+              "wastedBytes": 10620
+            }
+          ],
+          "total_items": 1
+        },
+        "total-byte-weight": {
+          "title": "Avoid enormous network payloads",
+          "headings": [
+            "url",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://cdn.hstatic.net/files/200001017411/file/nunitosans-variablefont_ytlc_opsz_wdth_wght.ttf",
+              "totalBytes": 569855
+            },
+            {
+              "url": "https://cdn.hstatic.net/files/200001017411/file/nunitosans-italic-variablefont_ytlc_opsz_wdth_wght.ttf",
+              "totalBytes": 556475
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "totalBytes": 200845
+            },
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/webfonts/fa-light-300.woff2",
+              "totalBytes": 186362
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "totalBytes": 182529
+            }
+          ],
+          "total_items": 10
+        },
+        "unminified-javascript": {
+          "title": "Minify JavaScript",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/main.js?v=1894",
+              "totalBytes": 10209,
+              "wastedBytes": 2199
+            }
+          ],
+          "total_items": 1
+        },
+        "render-blocking-insight": {
+          "title": "Render-blocking requests",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/index.scss.css?v=1894",
+              "totalBytes": 10183,
+              "wastedMs": 751
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/main.scss.css?v=1894",
+              "totalBytes": 29749,
+              "wastedMs": 1201
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/cus.scss.css?v=1894",
+              "totalBytes": 16893,
+              "wastedMs": 901
+            }
+          ],
+          "total_items": 3
+        },
+        "identical-links-same-purpose": {
+          "title": "Identical links have the same purpose.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'div.home-project-left > i > i > a.home-project-button', 'boundingRect': {'height': 31, 'width': 119, 'right': 134, 'top': 4479, 'bottom': 4510, 'left': 15}, 'path': '1,HTML,1,BODY,3,MAIN"
+            }
+          ],
+          "total_items": 1
+        },
+        "mainthread-work-breakdown": {
+          "title": "Minimizes main-thread work",
+          "headings": [
+            "groupLabel",
+            "duration"
+          ],
+          "items": [
+            {
+              "groupLabel": "Script Evaluation",
+              "duration": 648.5975999999919
+            },
+            {
+              "groupLabel": "Other",
+              "duration": 508.6871999999935
+            },
+            {
+              "groupLabel": "Script Parsing & Compilation",
+              "duration": 300.27119999999996
+            },
+            {
+              "groupLabel": "Rendering",
+              "duration": 260.6304000000115
+            },
+            {
+              "groupLabel": "Style & Layout",
+              "duration": 201.3432000000001
+            }
+          ],
+          "total_items": 7
+        },
+        "unsized-images": {
+          "title": "Image elements do not have explicit `width` and `height`",
+          "headings": [
+            "node",
+            "url"
+          ],
+          "items": [
+            {
+              "node": "{'boundingRect': {'left': 15, 'bottom': 2871, 'width': 382, 'top': 2650, 'height': 222, 'right': 397}, 'path': '1,HTML,1,BODY,3,MAIN,3,SECTION,0,DIV,0,DIV,0,DIV,0,IMG', 'lhId': '1-148-IMG', 'selector'",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_count.png?v=1894"
+            },
+            {
+              "node": "{'selector': 'div.partner-item > div.partner-item__inner > div > img.w-100', 'snippet': '<img class=\"w-100 w-full\" decoding=\"async\" src=\"//cdn.hstatic.net/themes/200001017411/1001401203/14/home_partne",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_partner_img_1.png?v=1894"
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,3,MAIN,5,SECTION,0,DIV,1,DIV,1,DIV,0,DIV,0,DIV,1,DIV,0,DIV,0,DIV,0,DIV,0,IMG', 'lhId': '1-151-IMG', 'boundingRect': {'top': 3999, 'bottom': 4098, 'width': 184, 'left': 15, 'hei",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_partner_img_2.png?v=1894"
+            },
+            {
+              "node": "{'nodeLabel': '20 năm kinh nghiệm', 'lhId': '1-152-IMG', 'path': '1,HTML,1,BODY,3,MAIN,5,SECTION,0,DIV,1,DIV,1,DIV,0,DIV,1,DIV,0,DIV,0,DIV,0,DIV,0,DIV,0,IMG', 'type': 'node', 'selector': 'div.partner-",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_partner_img_3.png?v=1894"
+            },
+            {
+              "node": "{'snippet': '<img class=\"w-100 w-full\" decoding=\"async\" src=\"//cdn.hstatic.net/themes/200001017411/1001401203/14/home_partner_img_4.png…\" alt=\"20 năm kinh nghiệm\" width=\"\" height=\"\">', 'path': '1,HTML",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_partner_img_4.png?v=1894"
+            }
+          ],
+          "total_items": 27
+        },
+        "dom-size-insight": {
+          "title": "Optimize DOM size",
+          "headings": [
+            "statistic",
+            "node",
+            "value"
+          ],
+          "items": [
+            {
+              "statistic": "Total elements",
+              "value": "{'value': 768, 'granularity': 1, 'type': 'numeric'}"
+            },
+            {
+              "statistic": "DOM depth",
+              "node": "{'boundingRect': {'right': 0, 'left': 0, 'height': 0, 'width': 0, 'bottom': 0, 'top': 0}, 'type': 'node', 'snippet': '<input style=\"color: #FFF;\" type=\"text\" name=\"entry.993142348\" placeholder=\"Họ và ",
+              "value": "{'granularity': 1, 'type': 'numeric', 'value': 16}"
+            },
+            {
+              "statistic": "Most children",
+              "node": "{'nodeLabel': 'body.page_index', 'type': 'node', 'snippet': '<body class=\"page_index\" style=\"--spacing-2ben: 15px;\">', 'boundingRect': {'width': 412, 'left': 0, 'height': 7428, 'top': 0, 'right': 412,",
+              "value": "{'granularity': 1, 'value': 17, 'type': 'numeric'}"
+            }
+          ],
+          "total_items": 3
+        },
+        "trusted-types-xss": {
+          "title": "Mitigate DOM-based XSS with Trusted Types",
+          "headings": [
+            "description",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No `Content-Security-Policy` header with Trusted Types directive found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "resource-summary": {
+          "title": "Resources Summary",
+          "headings": [
+            "label",
+            "requestCount",
+            "transferSize"
+          ],
+          "items": [
+            {
+              "label": "Total",
+              "requestCount": 122,
+              "transferSize": 3535588
+            },
+            {
+              "label": "Font",
+              "requestCount": 6,
+              "transferSize": 1646878
+            },
+            {
+              "label": "Script",
+              "requestCount": 27,
+              "transferSize": 1002424
+            },
+            {
+              "label": "Image",
+              "requestCount": 61,
+              "transferSize": 682393
+            },
+            {
+              "label": "Stylesheet",
+              "requestCount": 8,
+              "transferSize": 129496
+            }
+          ],
+          "total_items": 9
+        },
+        "inspector-issues": {
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "headings": [
+            "issueType"
+          ],
+          "items": [
+            {
+              "issueType": "Cookie"
+            }
+          ],
+          "total_items": 1
+        },
+        "heading-order": {
+          "title": "Heading elements are not in a sequentially-descending order",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'explanation': 'Fix any of the following:\\n  Heading order invalid', 'path': '1,HTML,1,BODY,3,MAIN,2,SECTION,0,DIV,1,DIV,0,DIV,0,DIV,0,DIV,1,DIV,0,H3', 'lhId': '1-3-H3', 'boundingRect': {'top': 768, "
+            }
+          ],
+          "total_items": 1
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/css/all.css",
+              "totalBytes": 32235,
+              "wastedBytes": 32148
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/main.scss.css?v=1894",
+              "totalBytes": 29238,
+              "wastedBytes": 27842
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/plugin.css?v=1894",
+              "totalBytes": 27242,
+              "wastedBytes": 26468
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/cus.scss.css?v=1894",
+              "totalBytes": 16371,
+              "wastedBytes": 12956
+            }
+          ],
+          "total_items": 4
+        }
+      },
+      "analysis_timestamp": "2026-12-07T02:25:24.568Z",
+      "error": null
+    },
+    "desktop": {
+      "url": "https://mecivietnam.com/",
+      "strategy": "desktop",
+      "lighthouse_version": "13.6.0",
+      "lighthouse_scores": {
+        "performance": 69,
+        "accessibility": 93,
+        "best-practices": 77,
+        "seo": 100
+      },
+      "lab_metrics": {
+        "first-contentful-paint": {
+          "value": 890.5067669928922,
+          "display": "0.9 s",
+          "score": 0.91
+        },
+        "largest-contentful-paint": {
+          "value": 2675.5094746348177,
+          "display": "2.7 s",
+          "score": 0.42
+        },
+        "total-blocking-time": {
+          "value": 307.9999999999998,
+          "display": "310 ms",
+          "score": 0.57
+        },
+        "cumulative-layout-shift": {
+          "value": 0.008030595135597661,
+          "display": "0.008",
+          "score": 1
+        },
+        "speed-index": {
+          "value": 1804.3676545828018,
+          "display": "1.8 s",
+          "score": 0.7
+        },
+        "interactive": {
+          "value": 3314.509726058711,
+          "display": "3.3 s",
+          "score": 0.74
+        }
+      },
+      "field_metrics": {},
+      "opportunities": [
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "savings_ms": 200,
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/)."
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "savings_ms": 80,
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        },
+        {
+          "id": "server-response-time",
+          "title": "Initial server response time was short",
+          "savings_ms": 60,
+          "description": "Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/)."
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "display": "Total size was 3,675 KiB",
+          "score": 0.5,
+          "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/)."
+        },
+        {
+          "id": "mainthread-work-breakdown",
+          "title": "Minimizes main-thread work",
+          "display": "1.9 s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)"
+        },
+        {
+          "id": "bootup-time",
+          "title": "JavaScript execution time",
+          "display": "0.8 s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/)."
+        },
+        {
+          "id": "layout-shifts",
+          "title": "Avoid large layout shifts",
+          "display": "3 layout shifts found",
+          "score": 1,
+          "description": "These are the largest layout shifts observed on the page. Each table item represents a single layout shift, and shows the element that shifted the most. Below each item are possible root causes that led to the layout shift. Some of these layout shifts may not be included in the CLS metric value due to [windowing](https://web.dev/articles/cls#what_is_cls). [Learn how to improve CLS](https://web.dev/articles/optimize-cls)"
+        },
+        {
+          "id": "long-tasks",
+          "title": "Avoid long main-thread tasks",
+          "display": "6 long tasks found",
+          "score": 1,
+          "description": "Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. [Learn how to avoid long main-thread tasks](https://web.dev/articles/optimize-long-tasks)"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "display": "Est savings of 422 KiB",
+          "score": 0,
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/)."
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 97 KiB",
+          "score": 0,
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        }
+      ],
+      "failed_audits": [
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "display": "Est savings of 249 KiB",
+          "description": "Reducing the download time of images can improve the perceived load time of the page and LCP. [Learn more about optimizing image size](https://developer.chrome.com/docs/performance/insights/image-delivery)."
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "score": 0,
+          "display": "",
+          "description": "Source maps translate minified code to the original source code. This helps developers debug in production. In addition, Lighthouse is able to provide further insights. Consider deploying source maps to take advantage of these benefits. [Learn more about source maps](https://developer.chrome.com/docs/devtools/javascript/source-maps/)."
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "score": 0,
+          "display": "",
+          "description": "When a button doesn't have an accessible name, screen readers announce it as \"button\", making it unusable for users who rely on screen readers. [Learn how to make buttons more accessible](https://dequeuniversity.com/rules/axe/4.14/button-name)."
+        },
+        {
+          "id": "forced-reflow-insight",
+          "title": "Forced reflow",
+          "score": 0,
+          "display": "",
+          "description": "A forced reflow occurs when JavaScript queries geometric properties (such as `offsetWidth`) after styles have been invalidated by a change to the DOM state. This can result in poor performance. Learn more about [forced reflows](https://developer.chrome.com/docs/performance/insights/forced-reflow) and possible mitigations."
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "score": 0,
+          "display": "",
+          "description": "Properly ordered headings that do not skip levels convey the semantic structure of the page, making it easier to navigate and understand when using assistive technologies. [Learn more about heading order](https://dequeuniversity.com/rules/axe/4.14/heading-order)."
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "score": 0,
+          "display": "4 cookies found",
+          "description": "Third-party cookies may be blocked in some contexts. [Learn more about preparing for third-party cookie restrictions](https://privacysandbox.google.com/cookies/prepare/overview)."
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "display": "",
+          "description": "[Avoid chaining critical requests](https://developer.chrome.com/docs/performance/insights/network-dependency-tree) by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load"
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "score": 0,
+          "display": "",
+          "description": "Issues logged to the `Issues` panel in Chrome Devtools indicate unresolved problems. They can come from network request failures, insufficient security controls, and other browser concerns. Open up the Issues panel in Chrome DevTools for more details on each issue."
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.42,
+          "display": "2.7 s",
+          "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "display": "Est savings of 33 KiB",
+          "description": "A long cache lifetime can speed up repeat visits to your page. [Learn more about caching](https://developer.chrome.com/docs/performance/insights/cache)."
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5,
+          "display": "",
+          "description": "Requests are blocking the page’s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path."
+        },
+        {
+          "id": "font-display-insight",
+          "title": "Font display",
+          "score": 0.5,
+          "display": "Est savings of 20 ms",
+          "description": "Consider setting [`font-display`](https://developer.chrome.com/docs/performance/insights/font-display) to `swap` or `optional` to ensure text is consistently visible. `swap` can be further optimized to mitigate layout shifts with [font metric overrides](https://developer.chrome.com/blog/font-fallbacks)."
+        },
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5,
+          "display": "",
+          "description": "Set an explicit width and height on image elements to reduce layout shifts and improve CLS. [Learn how to set image dimensions](https://web.dev/articles/optimize-cls#images_without_dimensions)"
+        },
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "score": 0.5,
+          "display": "Total size was 3,675 KiB",
+          "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/)."
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "score": 0.5,
+          "display": "Est savings of 14 KiB",
+          "description": "Minifying CSS files can reduce network payload sizes. [Learn how to minify CSS](https://developer.chrome.com/docs/lighthouse/performance/unminified-css/)."
+        },
+        {
+          "id": "unminified-javascript",
+          "title": "Minify JavaScript",
+          "score": 0.5,
+          "display": "Est savings of 2 KiB",
+          "description": "Minifying JavaScript files can reduce payload sizes and script parse time. [Learn how to minify JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unminified-javascript/)."
+        },
+        {
+          "id": "legacy-javascript-insight",
+          "title": "Legacy JavaScript",
+          "score": 0.5,
+          "display": "Est savings of 10 KiB",
+          "description": "Polyfills and transforms enable older browsers to use new JavaScript features. However, many aren’t necessary for modern browsers. Consider modifying your JavaScript build process to not transpile [Baseline](https://web.dev/articles/baseline-and-polyfills) features, unless you know you must support older browsers. [Learn why most sites can deploy ES6+ code without transpiling](https://developer.chrome.com/docs/performance/insights/legacy-javascript)."
+        },
+        {
+          "id": "total-blocking-time",
+          "title": "Total Blocking Time",
+          "score": 0.57,
+          "display": "310 ms",
+          "description": "Sum of all time periods between FCP and Time to Interactive, when task length exceeded 50ms, expressed in milliseconds. [Learn more about the Total Blocking Time metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-total-blocking-time/)."
+        },
+        {
+          "id": "speed-index",
+          "title": "Speed Index",
+          "score": 0.7,
+          "display": "1.8 s",
+          "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/)."
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.73,
+          "display": "180 ms",
+          "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task. [Learn more about the Maximum Potential First Input Delay metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-max-potential-fid/)."
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.74,
+          "display": "3.3 s",
+          "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/)."
+        }
+      ],
+      "passed_audits_count": 79,
+      "seo_audits": [
+        {
+          "id": "is-crawlable",
+          "title": "Page isn’t blocked from indexing",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "document-title",
+          "title": "Document has a `<title>` element",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "meta-description",
+          "title": "Document has a meta description",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has successful HTTP status code",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "link-text",
+          "title": "Links have descriptive text",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are crawlable",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is valid",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements have `[alt]` attributes",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "hreflang",
+          "title": "Document has a valid `hreflang`",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "canonical",
+          "title": "Document has a valid `rel=canonical`",
+          "score": 1,
+          "pass": true
+        }
+      ],
+      "accessibility_audits": [
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "score": 0,
+          "display": ""
+        }
+      ],
+      "audit_details": {
+        "cache-insight": {
+          "title": "Use efficient cache lifetimes",
+          "headings": [
+            "url",
+            "cacheLifetimeMs",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://p.mrktmtrcs.net/mm.js",
+              "cacheLifetimeMs": 14400000,
+              "totalBytes": 15000
+            },
+            {
+              "url": "https://tags.crwdcntrl.net/lt/c/3825/lt.min.js",
+              "cacheLifetimeMs": 86400000,
+              "totalBytes": 21100
+            },
+            {
+              "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+              "cacheLifetimeMs": 86400000,
+              "totalBytes": 10615
+            },
+            {
+              "url": "https://s10.histats.com/js15_as.js",
+              "cacheLifetimeMs": 28800000,
+              "totalBytes": 4900
+            },
+            {
+              "url": "https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.min.js",
+              "cacheLifetimeMs": 604800000,
+              "totalBytes": 26515
+            }
+          ],
+          "total_items": 9
+        },
+        "csp-xss": {
+          "title": "Ensure CSP is effective against XSS attacks",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "`script-src` directive is missing. This can allow the execution of unsafe scripts.",
+              "directive": "script-src",
+              "severity": "High"
+            },
+            {
+              "description": "Missing `object-src` allows the injection of plugins that execute unsafe scripts. Consider setting `object-src` to `'none'` if you can.",
+              "directive": "object-src",
+              "severity": "High"
+            }
+          ],
+          "total_items": 2
+        },
+        "render-blocking-insight": {
+          "title": "Render-blocking requests",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/main.scss.css?v=1894",
+              "totalBytes": 29157,
+              "wastedMs": 281
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/cus.scss.css?v=1894",
+              "totalBytes": 16786,
+              "wastedMs": 241
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/index.scss.css?v=1894",
+              "totalBytes": 10006,
+              "wastedMs": 201
+            }
+          ],
+          "total_items": 3
+        },
+        "font-display-insight": {
+          "title": "Font display",
+          "headings": [
+            "url",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/webfonts/fa-light-300.woff2",
+              "wastedMs": 15
+            },
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/webfonts/fa-solid-900.woff2",
+              "wastedMs": 15
+            }
+          ],
+          "total_items": 2
+        },
+        "resource-summary": {
+          "title": "Resources Summary",
+          "headings": [
+            "label",
+            "requestCount",
+            "transferSize"
+          ],
+          "items": [
+            {
+              "label": "Total",
+              "requestCount": 121,
+              "transferSize": 3763643
+            },
+            {
+              "label": "Font",
+              "requestCount": 6,
+              "transferSize": 1646878
+            },
+            {
+              "label": "Script",
+              "requestCount": 27,
+              "transferSize": 1002471
+            },
+            {
+              "label": "Image",
+              "requestCount": 60,
+              "transferSize": 911475
+            },
+            {
+              "label": "Stylesheet",
+              "requestCount": 8,
+              "transferSize": 128639
+            }
+          ],
+          "total_items": 9
+        },
+        "js-libraries": {
+          "title": "Detected JavaScript libraries",
+          "headings": [
+            "name",
+            "version"
+          ],
+          "items": [
+            {
+              "name": "Bootstrap",
+              "version": "4.5.3"
+            },
+            {
+              "name": "jQuery",
+              "version": "3.6.1"
+            },
+            {
+              "name": "Moment.js",
+              "version": "2.29.4"
+            },
+            {
+              "name": "core-js",
+              "version": "core-js-global@2.5.7"
+            }
+          ],
+          "total_items": 4
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-5T594XC5",
+              "totalBytes": 168613,
+              "wastedBytes": 120987
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "totalBytes": 181708,
+              "wastedBytes": 79505
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "totalBytes": 200249,
+              "wastedBytes": 76933
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5M2pBV0uIg",
+              "totalBytes": 179601,
+              "wastedBytes": 71900
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/plugin.js?v=1894",
+              "totalBytes": 55064,
+              "wastedBytes": 36969
+            }
+          ],
+          "total_items": 7
+        },
+        "image-redundant-alt": {
+          "title": "Image elements do not have `[alt]` attributes that are redundant text.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'path': '1,HTML,1,BODY,3,MAIN,6,SECTION,0,DIV,0,DIV,1,I,0,I,0,DIV,0,DIV,0,DIV,0,DIV,0,A,0,IMG', 'snippet': '<img decoding=\"async\" src=\"//cdn.hstatic.net/themes/200001017411/1001401203/14/home_project"
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,3,MAIN,6,SECTION,0,DIV,0,DIV,1,I,0,I,0,DIV,0,DIV,0,DIV,1,DIV,0,A,0,IMG', 'selector': 'div#swiper-wrapper-d92c4d9288e1a71a > div.swiper-slide > a > img', 'nodeLabel': 'THUẬN LỢI"
+            },
+            {
+              "node": "{'boundingRect': {'bottom': 4581, 'top': 4384, 'width': 294, 'right': 1467, 'left': 1173, 'height': 196}, 'path': '1,HTML,1,BODY,3,MAIN,6,SECTION,0,DIV,0,DIV,1,I,0,I,0,DIV,0,DIV,0,DIV,2,DIV,0,A,0,IMG'"
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,3,MAIN,6,SECTION,0,DIV,0,DIV,1,I,0,I,0,DIV,0,DIV,0,DIV,3,DIV,0,A,0,IMG', 'nodeLabel': 'OJITEX', 'explanation': 'Fix all of the following:\\n  Element contains <img> element with"
+            },
+            {
+              "node": "{'explanation': 'Fix all of the following:\\n  Element contains <img> element with alt text that duplicates existing text', 'lhId': '1-8-IMG', 'selector': 'div#swiper-wrapper-d92c4d9288e1a71a > div.swi"
+            }
+          ],
+          "total_items": 5
+        },
+        "image-delivery-insight": {
+          "title": "Improve image delivery",
+          "headings": [
+            "node",
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "node": "{'path': '1,HTML,1,BODY,3,MAIN,0,SECTION,0,DIV,0,DIV,1,DIV,0,DIV,0,DIV,0,A,0,DIV,0,PICTURE,5,IMG', 'selector': 'a.home-bigbanner-item-link > div.home-bigbanner-item-image > picture > img.w-100', 'boun",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_bbi_desktop_1.png?v=1894",
+              "totalBytes": 121914,
+              "wastedBytes": 62974
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,3,MAIN,4,SECTION,0,DIV,1,A,0,DIV,0,PICTURE,2,IMG', 'boundingRect': {'top': 3048, 'right': 1320, 'height': 680, 'bottom': 3727, 'width': 1305, 'left': 15}, 'nodeLabel': 'Văn hóa",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_bbi2_desktop.png?v=1894",
+              "totalBytes": 113856,
+              "wastedBytes": 61257
+            },
+            {
+              "node": "{'lhId': 'page-2-IMG', 'nodeLabel': 'a.home-bigbanner-item-link > div.home-bigbanner-item-image > picture > img.w-100', 'selector': 'a.home-bigbanner-item-link > div.home-bigbanner-item-image > pictur",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_bbi_desktop_3.png?v=1894",
+              "totalBytes": 116536,
+              "wastedBytes": 60196
+            },
+            {
+              "node": "{'selector': 'a.home-bigbanner-item-link > div.home-bigbanner-item-image > picture > img.w-100', 'path': '1,HTML,1,BODY,3,MAIN,0,SECTION,0,DIV,0,DIV,1,DIV,0,DIV,3,DIV,0,A,0,DIV,0,PICTURE,5,IMG', 'lhId",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_bbi_desktop_4.png?v=1894",
+              "totalBytes": 105104,
+              "wastedBytes": 54290
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,3,MAIN,6,SECTION,0,DIV,0,DIV,1,I,0,I,0,DIV,0,DIV,0,DIV,3,DIV,0,A,0,IMG', 'snippet': '<img decoding=\"async\" src=\"//cdn.hstatic.net/themes/200001017411/1001401203/14/home_project",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_project_item_image_4.png?v=1894",
+              "totalBytes": 15496,
+              "wastedBytes": 5859
+            }
+          ],
+          "total_items": 7
+        },
+        "has-hsts": {
+          "title": "Use a strong HSTS policy",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "`max-age` is too low",
+              "directive": "max-age",
+              "severity": "High"
+            },
+            {
+              "description": "No `includeSubDomains` directive found",
+              "directive": "includeSubDomains",
+              "severity": "Medium"
+            },
+            {
+              "description": "No `preload` directive found",
+              "directive": "preload",
+              "severity": "Medium"
+            }
+          ],
+          "total_items": 3
+        },
+        "trusted-types-xss": {
+          "title": "Mitigate DOM-based XSS with Trusted Types",
+          "headings": [
+            "description",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No `Content-Security-Policy` header with Trusted Types directive found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "network-rtt": {
+          "title": "Network Round Trip Times",
+          "headings": [
+            "origin",
+            "rtt"
+          ],
+          "items": [
+            {
+              "origin": "https://s4.histats.com",
+              "rtt": 60.945074999999996
+            },
+            {
+              "origin": "https://e.dtscout.com",
+              "rtt": 25.49898
+            },
+            {
+              "origin": "https://t.dtscout.com",
+              "rtt": 17.04479999999999
+            },
+            {
+              "origin": "https://t.dtscdn.com",
+              "rtt": 10.82691
+            },
+            {
+              "origin": "https://stats.hstatic.net",
+              "rtt": 1.5673499999999996
+            }
+          ],
+          "total_items": 26
+        },
+        "valid-source-maps": {
+          "title": "Missing source maps for large first-party JavaScript",
+          "headings": [
+            "scriptUrl",
+            "sourceMapUrl"
+          ],
+          "items": [
+            {
+              "scriptUrl": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5M2pBV0uIg"
+            },
+            {
+              "scriptUrl": "https://mecivietnam.com/zogz/"
+            },
+            {
+              "scriptUrl": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825",
+              "sourceMapUrl": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.js.map"
+            },
+            {
+              "scriptUrl": "https://cdn.jsdelivr.net/npm/swiper@11/swiper.min.js",
+              "sourceMapUrl": "https://cdn.jsdelivr.net/npm/swiper@11/swiper.min.js.map"
+            },
+            {
+              "scriptUrl": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/effect-material.js?v=1894",
+              "sourceMapUrl": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/effect-material.min.js.map"
+            }
+          ],
+          "total_items": 5
+        },
+        "button-name": {
+          "title": "Buttons do not have an accessible name",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'section.home-bigbanner > div.home-bigbanner-wrap > div.home-bigbanner-items > button.slick-prev', 'type': 'node', 'snippet': '<button type=\"button\" class=\"slick-prev slick-arrow\" aria-di"
+            },
+            {
+              "node": "{'type': 'node', 'boundingRect': {'right': 1325, 'top': 343, 'left': 1290, 'bottom': 378, 'height': 35, 'width': 35}, 'selector': 'section.home-bigbanner > div.home-bigbanner-wrap > div.home-bigbanner"
+            },
+            {
+              "node": "{'lhId': '1-2-BUTTON', 'explanation': 'Fix any of the following:\\n  Element does not have inner text that is visible to screen readers\\n  aria-label attribute does not exist or is empty\\n  aria-labell"
+            }
+          ],
+          "total_items": 3
+        },
+        "unsized-images": {
+          "title": "Image elements do not have explicit `width` and `height`",
+          "headings": [
+            "node",
+            "url"
+          ],
+          "items": [
+            {
+              "node": "{'boundingRect': {'top': 1892, 'right': 1290, 'height': 722, 'bottom': 2614, 'width': 1244, 'left': 46}, 'snippet': '<img decoding=\"async\" src=\"//cdn.hstatic.net/themes/200001017411/1001401203/14/home",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_count.png?v=1894"
+            },
+            {
+              "node": "{'boundingRect': {'height': 680, 'right': 1320, 'width': 1305, 'left': 15, 'top': 3048, 'bottom': 3727}, 'path': '1,HTML,1,BODY,3,MAIN,4,SECTION,0,DIV,1,A,0,DIV,0,PICTURE,2,IMG', 'nodeLabel': 'Văn hóa",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_bbi2_desktop.png?v=1894"
+            },
+            {
+              "node": "{'nodeLabel': '20 năm kinh nghiệm', 'boundingRect': {'left': 15, 'top': 3930, 'bottom': 4063, 'width': 249, 'right': 264, 'height': 133}, 'type': 'node', 'lhId': '1-150-IMG', 'path': '1,HTML,1,BODY,3,",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_partner_img_1.png?v=1894"
+            },
+            {
+              "node": "{'type': 'node', 'lhId': '1-151-IMG', 'nodeLabel': '20 năm kinh nghiệm', 'path': '1,HTML,1,BODY,3,MAIN,5,SECTION,0,DIV,1,DIV,1,DIV,0,DIV,0,DIV,1,DIV,0,DIV,0,DIV,0,DIV,0,IMG', 'snippet': '<img class=\"w",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_partner_img_2.png?v=1894"
+            },
+            {
+              "node": "{'lhId': '1-152-IMG', 'boundingRect': {'top': 3930, 'bottom': 4063, 'width': 249, 'right': 528, 'height': 133, 'left': 279}, 'type': 'node', 'selector': 'div.partner-item > div.partner-item__inner > d",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_partner_img_3.png?v=1894"
+            }
+          ],
+          "total_items": 28
+        },
+        "dom-size-insight": {
+          "title": "Optimize DOM size",
+          "headings": [
+            "statistic",
+            "node",
+            "value"
+          ],
+          "items": [
+            {
+              "statistic": "Total elements",
+              "value": "{'value': 768, 'type': 'numeric', 'granularity': 1}"
+            },
+            {
+              "statistic": "DOM depth",
+              "node": "{'lhId': 'page-19-INPUT', 'type': 'node', 'boundingRect': {'top': 0, 'width': 0, 'bottom': 0, 'height': 0, 'right': 0, 'left': 0}, 'nodeLabel': 'form.js-submit-meciform > div.form-pricing-wrapper > di",
+              "value": "{'value': 16, 'granularity': 1, 'type': 'numeric'}"
+            },
+            {
+              "statistic": "Most children",
+              "node": "{'nodeLabel': 'body.page_index', 'path': '1,HTML,1,BODY', 'snippet': '<body class=\"page_index\" style=\"--spacing-2ben: 22.5px;\">', 'lhId': 'page-18-BODY', 'type': 'node', 'selector': 'body.page_index',",
+              "value": "{'type': 'numeric', 'value': 17, 'granularity': 1}"
+            }
+          ],
+          "total_items": 3
+        },
+        "identical-links-same-purpose": {
+          "title": "Identical links have the same purpose.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'div.home-project-left > i > i > a.home-project-button', 'lhId': '1-10-A', 'type': 'node', 'snippet': '<a href=\"https://mecivietnam.com/blogs/du-an-tieu-bieu\" class=\"home-project-button\">"
+            }
+          ],
+          "total_items": 1
+        },
+        "total-byte-weight": {
+          "title": "Avoid enormous network payloads",
+          "headings": [
+            "url",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://cdn.hstatic.net/files/200001017411/file/nunitosans-variablefont_ytlc_opsz_wdth_wght.ttf",
+              "totalBytes": 569855
+            },
+            {
+              "url": "https://cdn.hstatic.net/files/200001017411/file/nunitosans-italic-variablefont_ytlc_opsz_wdth_wght.ttf",
+              "totalBytes": 556475
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "totalBytes": 200938
+            },
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/webfonts/fa-light-300.woff2",
+              "totalBytes": 186362
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "totalBytes": 182633
+            }
+          ],
+          "total_items": 10
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "headings": [
+            "url",
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5M2pBV0uIg",
+              "startTime": 2912.5098130900583,
+              "duration": 181
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "startTime": 1068.5324815658823,
+              "duration": 116
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "startTime": 1267.5067669928922,
+              "duration": 94.99999999999977
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "startTime": 1476.506766992892,
+              "duration": 78
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "startTime": 1362.506766992892,
+              "duration": 77
+            }
+          ],
+          "total_items": 6
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "headings": [
+            "url",
+            "responseTime"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/",
+              "responseTime": 160
+            }
+          ],
+          "total_items": 1
+        },
+        "unminified-css": {
+          "title": "Minify CSS",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/main.scss.css?v=1894",
+              "totalBytes": 29157,
+              "wastedBytes": 7800
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/cus.scss.css?v=1894",
+              "totalBytes": 16786,
+              "wastedBytes": 4028
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/index.scss.css?v=1894",
+              "totalBytes": 10006,
+              "wastedBytes": 2094
+            }
+          ],
+          "total_items": 3
+        },
+        "network-requests": {
+          "title": "Network Requests",
+          "headings": [
+            "url",
+            "protocol",
+            "networkRequestTime",
+            "networkEndTime",
+            "transferSize",
+            "resourceSize",
+            "statusCode",
+            "mimeType",
+            "resourceType"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/",
+              "protocol": "h2",
+              "networkRequestTime": 1.3319997787475586,
+              "networkEndTime": 945.0419998168945,
+              "transferSize": 56016,
+              "resourceSize": 186053,
+              "statusCode": 200,
+              "mimeType": "text/html",
+              "resourceType": "Document"
+            },
+            {
+              "url": "https://stats.hstatic.net/beacon.min.js",
+              "protocol": "h2",
+              "networkRequestTime": 955.9640002250671,
+              "networkEndTime": 990.8010001182556,
+              "transferSize": 14249,
+              "resourceSize": 42325,
+              "statusCode": 200,
+              "mimeType": "text/javascript",
+              "resourceType": "Script"
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "protocol": "h2",
+              "networkRequestTime": 956.0639996528625,
+              "networkEndTime": 978.7260003089905,
+              "transferSize": 200938,
+              "resourceSize": 614908,
+              "statusCode": 200,
+              "mimeType": "application/javascript",
+              "resourceType": "Script"
+            },
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/css/all.css",
+              "protocol": "h2",
+              "networkRequestTime": 956.1440000534058,
+              "networkEndTime": 994.5299997329712,
+              "transferSize": 32747,
+              "resourceSize": 171080,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_bbi_desktop_1.png?v=1894",
+              "protocol": "h2",
+              "networkRequestTime": 956.2239999771118,
+              "networkEndTime": 1062.3559999465942,
+              "transferSize": 122505,
+              "resourceSize": 121914,
+              "statusCode": 200,
+              "mimeType": "image/webp",
+              "resourceType": "Image"
+            }
+          ],
+          "total_items": 121
+        },
+        "heading-order": {
+          "title": "Heading elements are not in a sequentially-descending order",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'div.product-item > div.product-item-wrap > div.product-item-detail > h3.product-item-detail-title', 'snippet': '<h3 class=\"product-item-detail-title fontTitle\">', 'path': '1,HTML,1,BODY,"
+            }
+          ],
+          "total_items": 1
+        },
+        "non-composited-animations": {
+          "title": "Avoid non-composited animations",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'nodeLabel': 'div#gom-all-in-one > div#phone-vr > div.phone-vr > div.phone-vr-circle-fill', 'path': '1,HTML,1,BODY,4,I,0,I,0,FONT,0,FONT,8,DIV,0,DIV,5,DIV,0,DIV,0,DIV', 'snippet': '<div class=\"phone-"
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,4,I,0,I,0,FONT,0,FONT,8,DIV,0,DIV,2,DIV,0,DIV,0,DIV', 'snippet': '<div class=\"phone-vr-circle-fill\">', 'nodeLabel': 'div#gom-all-in-one > div#zalo-vr > div.phone-vr > div.phone"
+            }
+          ],
+          "total_items": 2
+        },
+        "main-thread-tasks": {
+          "title": "Tasks",
+          "headings": [
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "startTime": 948.567,
+              "duration": 15.231
+            },
+            {
+              "startTime": 964.443,
+              "duration": 6.113
+            },
+            {
+              "startTime": 990.277,
+              "duration": 94.719
+            },
+            {
+              "startTime": 1093.55,
+              "duration": 77.049
+            },
+            {
+              "startTime": 1170.613,
+              "duration": 17.966
+            }
+          ],
+          "total_items": 42
+        },
+        "layout-shifts": {
+          "title": "Avoid large layout shifts",
+          "headings": [
+            "node",
+            "score"
+          ],
+          "items": [
+            {
+              "node": "{'path': '1,HTML,1,BODY,3,MAIN,2,SECTION,0,DIV,1,DIV', 'snippet': '<div class=\"row\">', 'boundingRect': {'height': 1003, 'right': 1335, 'width': 1335, 'bottom': 1829, 'left': 0, 'top': 826}, 'type': 'n",
+              "score": 0.006584145690950388
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,3,MAIN,2,SECTION', 'nodeLabel': 'SẢN PHẨM\\nCỬA CUỐN NHANH PVC\\nRÈM NHỰA PVC\\nĐÈN DIỆT CÔN TRÙNG\\nQUẠT CẮT GIÓ\\nCỬA TR…', 'lhId': 'page-13-SECTION', 'selector': 'body.page_index",
+              "score": 0.0009361271383743294
+            },
+            {
+              "node": "{'nodeLabel': 'VỀ MECI\\nSẢN PHẨM\\nDỊCH VỤ\\nGIẢI PHÁP\\nLIÊN HỆ', 'type': 'node', 'lhId': 'page-7-DIV', 'path': '1,HTML,1,BODY,0,HEADER,0,DIV,0,DIV,1,DIV', 'selector': 'header.headers2 > div.container >",
+              "score": 0.0005103223062729439
+            }
+          ],
+          "total_items": 3
+        },
+        "mainthread-work-breakdown": {
+          "title": "Minimizes main-thread work",
+          "headings": [
+            "groupLabel",
+            "duration"
+          ],
+          "items": [
+            {
+              "groupLabel": "Script Evaluation",
+              "duration": 656.7809999999918
+            },
+            {
+              "groupLabel": "Other",
+              "duration": 487.1539999999939
+            },
+            {
+              "groupLabel": "Script Parsing & Compilation",
+              "duration": 319.01800000000003
+            },
+            {
+              "groupLabel": "Rendering",
+              "duration": 206.2070000000111
+            },
+            {
+              "groupLabel": "Style & Layout",
+              "duration": 200.8179999999999
+            }
+          ],
+          "total_items": 7
+        },
+        "baseline": {
+          "title": "Baseline Features",
+          "headings": [
+            "featureId",
+            "displayStatus",
+            "source"
+          ],
+          "items": [
+            {
+              "featureId": "https://webstatus.dev/features/ua-client-hints",
+              "displayStatus": "{'status': 'limited', 'type': 'baseline-status', 'displayString': 'Limited Availability'}",
+              "source": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/marker",
+              "displayStatus": "{'status': 'limited', 'type': 'baseline-status', 'displayString': 'Limited Availability'}",
+              "source": "https://mecivietnam.com/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/background-clip-text",
+              "displayStatus": "{'status': 'limited', 'displayString': 'Limited Availability', 'type': 'baseline-status'}",
+              "source": "https://mecivietnam.com/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/requestidlecallback",
+              "displayStatus": "{'type': 'baseline-status', 'displayString': 'Limited Availability', 'status': 'limited'}",
+              "source": "_lighthouse-eval.js"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/interaction-contentful-paint",
+              "displayStatus": "{'type': 'baseline-status', 'status': 'limited', 'displayString': 'Limited Availability'}",
+              "source": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+            }
+          ],
+          "total_items": 31
+        },
+        "unminified-javascript": {
+          "title": "Minify JavaScript",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/main.js?v=1894",
+              "totalBytes": 10125,
+              "wastedBytes": 2181
+            }
+          ],
+          "total_items": 1
+        },
+        "network-server-latency": {
+          "title": "Server Backend Latencies",
+          "headings": [
+            "origin",
+            "serverResponseTime"
+          ],
+          "items": [
+            {
+              "origin": "https://mecivietnam.com",
+              "serverResponseTime": 7.5
+            },
+            {
+              "origin": "https://www.googletagmanager.com",
+              "serverResponseTime": 5
+            },
+            {
+              "origin": "https://stats.hstatic.net",
+              "serverResponseTime": 2
+            },
+            {
+              "origin": "https://pro.fontawesome.com",
+              "serverResponseTime": 2
+            },
+            {
+              "origin": "https://cdn.jsdelivr.net",
+              "serverResponseTime": 2
+            }
+          ],
+          "total_items": 26
+        },
+        "origin-isolation": {
+          "title": "Ensure proper origin isolation with COOP",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No COOP header found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "third-party-cookies": {
+          "title": "Uses third-party cookies",
+          "headings": [
+            "name",
+            "url"
+          ],
+          "items": [
+            {
+              "name": "_cc_dc",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            },
+            {
+              "name": "_cc_id",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            },
+            {
+              "name": "_cc_cc",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            },
+            {
+              "name": "_cc_aud",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            }
+          ],
+          "total_items": 4
+        },
+        "legacy-javascript-insight": {
+          "title": "Legacy JavaScript",
+          "headings": [
+            "url",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+              "wastedBytes": 10620
+            }
+          ],
+          "total_items": 1
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "headings": [
+            "url",
+            "total",
+            "scripting",
+            "scriptParseCompile"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/",
+              "total": 740.6710000000114,
+              "scripting": 49.62300000000004,
+              "scriptParseCompile": 11.773000000000001
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "total": 297.3069999999996,
+              "scripting": 225.64799999999963,
+              "scriptParseCompile": 60.77700000000001
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5M2pBV0uIg",
+              "total": 182.4289999999994,
+              "scripting": 135.7619999999994,
+              "scriptParseCompile": 45.801
+            },
+            {
+              "url": "Unattributable",
+              "total": 158.24399999999858,
+              "scripting": 4.714999999999999,
+              "scriptParseCompile": 0
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "total": 116.76399999999998,
+              "scripting": 32.76999999999997,
+              "scriptParseCompile": 65.087
+            }
+          ],
+          "total_items": 8
+        },
+        "viewport-insight": {
+          "title": "Optimize viewport for mobile",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'path': '1,HTML,0,HEAD,8,META', 'nodeLabel': 'head > meta', 'snippet': '<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\">', 'boundingRect': {'height': 0, 'right': 0"
+            }
+          ],
+          "total_items": 1
+        },
+        "inspector-issues": {
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "headings": [
+            "issueType"
+          ],
+          "items": [
+            {
+              "issueType": "Cookie"
+            }
+          ],
+          "total_items": 1
+        },
+        "third-parties-insight": {
+          "title": "3rd parties",
+          "headings": [
+            "entity",
+            "transferSize",
+            "mainThreadTime"
+          ],
+          "items": [
+            {
+              "entity": "Google Tag Manager",
+              "transferSize": 370810,
+              "mainThreadTime": 341.57399892807007
+            },
+            {
+              "entity": "hstatic.net",
+              "transferSize": 2453710,
+              "mainThreadTime": 145.43699979782104
+            },
+            {
+              "entity": "Crowd Control",
+              "transferSize": 25821,
+              "mainThreadTime": 27.857999801635742
+            },
+            {
+              "entity": "JSDelivr CDN",
+              "transferSize": 51349,
+              "mainThreadTime": 20.34999942779541
+            },
+            {
+              "entity": "Cloudflare",
+              "transferSize": 10615,
+              "mainThreadTime": 17.54000234603882
+            }
+          ],
+          "total_items": 17
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/css/all.css",
+              "totalBytes": 32235,
+              "wastedBytes": 32154
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/main.scss.css?v=1894",
+              "totalBytes": 28638,
+              "wastedBytes": 27159
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/plugin.css?v=1894",
+              "totalBytes": 27257,
+              "wastedBytes": 26420
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/cus.scss.css?v=1894",
+              "totalBytes": 16266,
+              "wastedBytes": 13881
+            }
+          ],
+          "total_items": 4
+        }
+      },
+      "analysis_timestamp": "2026-12-07T02:25:52.337Z",
+      "error": null
+    }
+  },
+  "crux": {
+    "target": "https://mecivietnam.com/",
+    "origin_p75": {
+      "lcp_ms": 3863,
+      "inp_ms": 349,
+      "cls": 0.0,
+      "fcp_ms": 2932,
+      "ttfb_ms": 1446
+    },
+    "good_percentages": {
+      "lcp": 49.1,
+      "inp": 54.7,
+      "cls": 98.2,
+      "fcp": 46.0,
+      "ttfb": 40.9
+    }
+  },
+  "crux_history": {
+    "target": "https://mecivietnam.com/",
+    "form_factor": "ALL",
+    "metrics": {
+      "first_contentful_paint": {
+        "label": "FCP",
+        "unit": "ms",
+        "p75_values": [
+          1761,
+          1738,
+          1777,
+          1778,
+          1841,
+          2329,
+          2663,
+          2797,
+          2808,
+          2847,
+          2869,
+          2883,
+          2910,
+          2896,
+          2867,
+          2825,
+          2776,
+          2738,
+          2817,
+          2874,
+          2968,
+          3038,
+          3035,
+          3032,
+          2932
+        ],
+        "good_percentages": [
+          76.4,
+          76.8,
+          75.8,
+          75.6,
+          73.6,
+          61.1,
+          52.0,
+          48.6,
+          47.3,
+          46.2,
+          44.9,
+          43.9,
+          43.2,
+          43.1,
+          43.8,
+          45.1,
+          46.3,
+          47.3,
+          46.2,
+          45.3,
+          44.3,
+          43.8,
+          44.3,
+          44.5,
+          46.0
+        ],
+        "needs_improvement_percentages": [
+          14.3,
+          13.8,
+          14.4,
+          14.7,
+          16.2,
+          24.0,
+          28.5,
+          30.1,
+          31.0,
+          31.4,
+          32.2,
+          32.9,
+          33.2,
+          33.7,
+          33.6,
+          33.0,
+          32.7,
+          32.4,
+          32.1,
+          31.8,
+          31.2,
+          30.4,
+          30.1,
+          29.8,
+          30.1
+        ],
+        "poor_percentages": [
+          9.3,
+          9.3,
+          9.8,
+          9.7,
+          10.2,
+          14.9,
+          19.5,
+          21.3,
+          21.7,
+          22.4,
+          22.9,
+          23.2,
+          23.6,
+          23.3,
+          22.7,
+          21.9,
+          21.0,
+          20.3,
+          21.7,
+          22.9,
+          24.5,
+          25.8,
+          25.6,
+          25.7,
+          23.9
+        ],
+        "latest_p75": 2932,
+        "good_threshold": 1800,
+        "poor_threshold": 3000
+      },
+      "largest_contentful_paint": {
+        "label": "LCP",
+        "unit": "ms",
+        "p75_values": [
+          2531,
+          2481,
+          2563,
+          2541,
+          2646,
+          3451,
+          4096,
+          4268,
+          4163,
+          4032,
+          3946,
+          3875,
+          3879,
+          3845,
+          3810,
+          3757,
+          3692,
+          3673,
+          3760,
+          3795,
+          3839,
+          3877,
+          3856,
+          3887,
+          3863
+        ],
+        "good_percentages": [
+          74.8,
+          75.5,
+          74.1,
+          74.1,
+          72.2,
+          58.2,
+          47.4,
+          44.0,
+          44.1,
+          45.1,
+          46.0,
+          46.8,
+          46.5,
+          46.7,
+          47.2,
+          47.9,
+          49.1,
+          49.5,
+          47.9,
+          47.5,
+          47.4,
+          47.8,
+          48.7,
+          48.7,
+          49.1
+        ],
+        "needs_improvement_percentages": [
+          14.5,
+          13.9,
+          14.9,
+          15.6,
+          17.2,
+          22.6,
+          26.5,
+          28.1,
+          29.0,
+          29.3,
+          29.5,
+          29.7,
+          29.8,
+          30.0,
+          30.0,
+          30.1,
+          29.8,
+          29.8,
+          30.2,
+          30.0,
+          29.5,
+          28.5,
+          27.9,
+          27.6,
+          27.4
+        ],
+        "poor_percentages": [
+          10.7,
+          10.7,
+          11.0,
+          10.3,
+          10.7,
+          19.2,
+          26.0,
+          27.9,
+          27.0,
+          25.6,
+          24.5,
+          23.6,
+          23.7,
+          23.2,
+          22.7,
+          22.0,
+          21.0,
+          20.6,
+          21.9,
+          22.4,
+          23.1,
+          23.7,
+          23.4,
+          23.7,
+          23.5
+        ],
+        "latest_p75": 3863,
+        "good_threshold": 2500,
+        "poor_threshold": 4000
+      },
+      "experimental_time_to_first_byte": {
+        "label": "TTFB",
+        "unit": "ms",
+        "p75_values": [
+          930,
+          962,
+          955,
+          938,
+          983,
+          1372,
+          1521,
+          1573,
+          1573,
+          1561,
+          1557,
+          1563,
+          1582,
+          1595,
+          1599,
+          1586,
+          1554,
+          1535,
+          1581,
+          1596,
+          1601,
+          1577,
+          1526,
+          1480,
+          1446
+        ],
+        "good_percentages": [
+          71.8,
+          71.2,
+          71.0,
+          70.5,
+          68.9,
+          51.2,
+          42.6,
+          39.4,
+          37.9,
+          36.7,
+          35.2,
+          33.7,
+          32.6,
+          31.9,
+          32.0,
+          32.9,
+          34.1,
+          35.0,
+          34.4,
+          35.5,
+          37.3,
+          39.1,
+          40.3,
+          41.0,
+          40.9
+        ],
+        "needs_improvement_percentages": [
+          20.6,
+          20.3,
+          20.8,
+          21.1,
+          21.7,
+          33.9,
+          39.3,
+          41.4,
+          43.1,
+          44.8,
+          46.6,
+          48.1,
+          48.7,
+          48.9,
+          48.8,
+          48.1,
+          47.9,
+          47.5,
+          46.5,
+          44.9,
+          42.7,
+          41.5,
+          41.6,
+          41.9,
+          43.1
+        ],
+        "poor_percentages": [
+          7.6,
+          8.4,
+          8.2,
+          8.4,
+          9.4,
+          14.9,
+          18.1,
+          19.2,
+          19.0,
+          18.5,
+          18.2,
+          18.2,
+          18.7,
+          19.2,
+          19.1,
+          19.0,
+          17.9,
+          17.4,
+          19.1,
+          19.6,
+          20.0,
+          19.4,
+          18.1,
+          17.1,
+          16.0
+        ],
+        "latest_p75": 1446,
+        "good_threshold": 800,
+        "poor_threshold": 1800
+      },
+      "cumulative_layout_shift": {
+        "label": "CLS",
+        "unit": "",
+        "p75_values": [
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "good_percentages": [
+          86.2,
+          86.0,
+          85.9,
+          86.5,
+          86.5,
+          91.6,
+          95.2,
+          96.4,
+          97.2,
+          97.5,
+          97.7,
+          97.9,
+          97.9,
+          97.9,
+          97.8,
+          97.8,
+          97.9,
+          97.5,
+          97.2,
+          97.0,
+          97.1,
+          97.4,
+          97.7,
+          98.1,
+          98.2
+        ],
+        "needs_improvement_percentages": [
+          1.6,
+          1.6,
+          1.9,
+          2.3,
+          2.5,
+          1.8,
+          1.5,
+          1.2,
+          1.2,
+          1.1,
+          1.0,
+          0.9,
+          0.8,
+          0.9,
+          0.9,
+          1.0,
+          0.9,
+          1.1,
+          1.2,
+          1.2,
+          1.3,
+          1.3,
+          1.2,
+          1.2,
+          1.2
+        ],
+        "poor_percentages": [
+          12.1,
+          12.4,
+          12.2,
+          11.3,
+          11.0,
+          6.6,
+          3.4,
+          2.4,
+          1.6,
+          1.4,
+          1.4,
+          1.3,
+          1.3,
+          1.2,
+          1.2,
+          1.2,
+          1.2,
+          1.4,
+          1.6,
+          1.7,
+          1.6,
+          1.4,
+          1.0,
+          0.8,
+          0.6
+        ],
+        "latest_p75": 0.0,
+        "good_threshold": 0.1,
+        "poor_threshold": 0.25
+      },
+      "interaction_to_next_paint": {
+        "label": "INP",
+        "unit": "ms",
+        "p75_values": [
+          251,
+          232,
+          242,
+          253,
+          259,
+          314,
+          351,
+          368,
+          370,
+          361,
+          355,
+          351,
+          350,
+          348,
+          348,
+          347,
+          344,
+          341,
+          344,
+          344,
+          344,
+          346,
+          346,
+          350,
+          349
+        ],
+        "good_percentages": [
+          67.3,
+          69.5,
+          68.6,
+          67.6,
+          66.1,
+          60.5,
+          53.2,
+          53.6,
+          52.9,
+          54.7,
+          55.5,
+          56.3,
+          56.5,
+          56.4,
+          56.7,
+          56.6,
+          57.0,
+          57.2,
+          56.9,
+          57.2,
+          57.0,
+          56.5,
+          55.7,
+          54.9,
+          54.7
+        ],
+        "needs_improvement_percentages": [
+          24.1,
+          22.3,
+          22.4,
+          22.9,
+          23.3,
+          27.4,
+          30.9,
+          29.7,
+          29.9,
+          28.6,
+          28.1,
+          27.6,
+          27.4,
+          27.4,
+          27.4,
+          27.4,
+          27.5,
+          27.6,
+          27.5,
+          27.3,
+          27.5,
+          28.0,
+          29.1,
+          29.8,
+          30.0
+        ],
+        "poor_percentages": [
+          8.6,
+          8.2,
+          8.9,
+          9.5,
+          10.6,
+          12.1,
+          15.9,
+          16.7,
+          17.2,
+          16.7,
+          16.4,
+          16.2,
+          16.1,
+          16.3,
+          16.0,
+          16.0,
+          15.5,
+          15.2,
+          15.5,
+          15.5,
+          15.5,
+          15.6,
+          15.2,
+          15.3,
+          15.3
+        ],
+        "latest_p75": 349,
+        "good_threshold": 200,
+        "poor_threshold": 500
+      }
+    },
+    "collection_periods": [
+      {
+        "first": "2026-05-24",
+        "last": "2026-06-20"
+      },
+      {
+        "first": "2026-05-31",
+        "last": "2026-06-27"
+      },
+      {
+        "first": "2026-06-07",
+        "last": "2026-07-04"
+      },
+      {
+        "first": "2026-06-14",
+        "last": "2026-07-11"
+      },
+      {
+        "first": "2026-06-21",
+        "last": "2026-07-18"
+      },
+      {
+        "first": "2026-06-28",
+        "last": "2026-07-25"
+      },
+      {
+        "first": "2026-07-05",
+        "last": "2026-08-01"
+      },
+      {
+        "first": "2026-07-12",
+        "last": "2026-08-08"
+      },
+      {
+        "first": "2026-07-19",
+        "last": "2026-08-15"
+      },
+      {
+        "first": "2026-07-26",
+        "last": "2026-08-22"
+      },
+      {
+        "first": "2026-08-02",
+        "last": "2026-08-29"
+      },
+      {
+        "first": "2026-08-09",
+        "last": "2026-09-05"
+      },
+      {
+        "first": "2026-08-16",
+        "last": "2026-09-12"
+      },
+      {
+        "first": "2026-08-23",
+        "last": "2026-09-19"
+      },
+      {
+        "first": "2026-08-30",
+        "last": "2026-09-26"
+      },
+      {
+        "first": "2026-09-06",
+        "last": "2026-10-03"
+      },
+      {
+        "first": "2026-09-13",
+        "last": "2026-10-10"
+      },
+      {
+        "first": "2026-09-20",
+        "last": "2026-10-17"
+      },
+      {
+        "first": "2026-09-27",
+        "last": "2026-10-24"
+      },
+      {
+        "first": "2026-10-04",
+        "last": "2026-10-31"
+      },
+      {
+        "first": "2026-10-11",
+        "last": "2026-11-07"
+      },
+      {
+        "first": "2026-10-18",
+        "last": "2026-11-14"
+      },
+      {
+        "first": "2026-10-25",
+        "last": "2026-11-21"
+      },
+      {
+        "first": "2026-11-01",
+        "last": "2026-11-28"
+      },
+      {
+        "first": "2026-11-08",
+        "last": "2026-12-05"
+      }
+    ],
+    "trends": {
+      "first_contentful_paint": {
+        "direction": "degrading",
+        "change_pct": 70.6,
+        "earliest_avg": 1764,
+        "latest_avg": 3009,
+        "label": "FCP",
+        "data_points": 25
+      },
+      "largest_contentful_paint": {
+        "direction": "degrading",
+        "change_pct": 53.1,
+        "earliest_avg": 2529,
+        "latest_avg": 3871,
+        "label": "LCP",
+        "data_points": 25
+      },
+      "experimental_time_to_first_byte": {
+        "direction": "degrading",
+        "change_pct": 59.3,
+        "earliest_avg": 946,
+        "latest_avg": 1507,
+        "label": "TTFB",
+        "data_points": 25
+      },
+      "cumulative_layout_shift": {
+        "direction": "improving",
+        "change_pct": -100.0,
+        "earliest_avg": 0.01,
+        "latest_avg": 0.0,
+        "label": "CLS",
+        "data_points": 25
+      },
+      "interaction_to_next_paint": {
+        "direction": "degrading",
+        "change_pct": 42.2,
+        "earliest_avg": 244,
+        "latest_avg": 348,
+        "label": "INP",
+        "data_points": 25
+      }
+    },
+    "error": null
+  },
+  "gsc": {
+    "property": "sc-domain:mecivietnam.com",
+    "date_range": "2026-11-09 to 2026-12-06 (28 days)",
+    "totals": {
+      "clicks": 211,
+      "impressions": 10757,
+      "avg_ctr_pct": 1.81,
+      "avg_position": 7.4
+    },
+    "top_queries": [
+      {
+        "keys": [
+          "meci"
+        ],
+        "clicks": 17,
+        "impressions": 195,
+        "ctr": 8.72,
+        "position": 5.5,
+        "query": "meci"
+      },
+      {
+        "keys": [
+          "con thiêu thân"
+        ],
+        "clicks": 12,
+        "impressions": 1807,
+        "ctr": 0.66,
+        "position": 3.5,
+        "query": "con thiêu thân"
+      },
+      {
+        "keys": [
+          "rèm nhựa pvc"
+        ],
+        "clicks": 4,
+        "impressions": 182,
+        "ctr": 2.2,
+        "position": 8.3,
+        "query": "rèm nhựa pvc"
+      },
+      {
+        "keys": [
+          "công ty meci"
+        ],
+        "clicks": 3,
+        "impressions": 23,
+        "ctr": 13.04,
+        "position": 3.3,
+        "query": "công ty meci"
+      },
+      {
+        "keys": [
+          "con thiêu thân là gì"
+        ],
+        "clicks": 2,
+        "impressions": 145,
+        "ctr": 1.38,
+        "position": 3.0,
+        "query": "con thiêu thân là gì"
+      },
+      {
+        "keys": [
+          "con thiêu thân sống bao lâu"
+        ],
+        "clicks": 2,
+        "impressions": 21,
+        "ctr": 9.52,
+        "position": 1.7,
+        "query": "con thiêu thân sống bao lâu"
+      },
+      {
+        "keys": [
+          "công ty cổ phần công nghiệp m.e.c.i"
+        ],
+        "clicks": 2,
+        "impressions": 33,
+        "ctr": 6.06,
+        "position": 5.2,
+        "query": "công ty cổ phần công nghiệp m.e.c.i"
+      },
+      {
+        "keys": [
+          "olam phú yên"
+        ],
+        "clicks": 2,
+        "impressions": 35,
+        "ctr": 5.71,
+        "position": 13.9,
+        "query": "olam phú yên"
+      },
+      {
+        "keys": [
+          "con thieu than"
+        ],
+        "clicks": 1,
+        "impressions": 22,
+        "ctr": 4.55,
+        "position": 1.5,
+        "query": "con thieu than"
+      },
+      {
+        "keys": [
+          "con thiêu thân là con gì"
+        ],
+        "clicks": 1,
+        "impressions": 371,
+        "ctr": 0.27,
+        "position": 3.2,
+        "query": "con thiêu thân là con gì"
+      },
+      {
+        "keys": [
+          "con thiêu thân nghĩa là gì"
+        ],
+        "clicks": 1,
+        "impressions": 25,
+        "ctr": 4.0,
+        "position": 2.2,
+        "query": "con thiêu thân nghĩa là gì"
+      },
+      {
+        "keys": [
+          "con thiêu thân nhỏ"
+        ],
+        "clicks": 1,
+        "impressions": 25,
+        "ctr": 4.0,
+        "position": 1.9,
+        "query": "con thiêu thân nhỏ"
+      },
+      {
+        "keys": [
+          "con tí thân"
+        ],
+        "clicks": 1,
+        "impressions": 23,
+        "ctr": 4.35,
+        "position": 4.1,
+        "query": "con tí thân"
+      },
+      {
+        "keys": [
+          "con tý thân là con gì"
+        ],
+        "clicks": 1,
+        "impressions": 18,
+        "ctr": 5.56,
+        "position": 7.6,
+        "query": "con tý thân là con gì"
+      },
+      {
+        "keys": [
+          "công ty cổ phần công nghiệp meci sài gòn"
+        ],
+        "clicks": 1,
+        "impressions": 81,
+        "ctr": 1.23,
+        "position": 23.5,
+        "query": "công ty cổ phần công nghiệp meci sài gòn"
+      }
+    ],
+    "top_pages": [
+      {
+        "keys": [
+          "https://mecivietnam.com/"
+        ],
+        "clicks": 48,
+        "impressions": 1058,
+        "ctr": 4.54,
+        "position": 13.3,
+        "page": "https://mecivietnam.com/"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi"
+        ],
+        "clicks": 48,
+        "impressions": 5781,
+        "ctr": 0.83,
+        "position": 4.1,
+        "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/collections/den-diet-con-trung"
+        ],
+        "clicks": 13,
+        "impressions": 231,
+        "ctr": 5.63,
+        "position": 8.4,
+        "page": "https://mecivietnam.com/collections/den-diet-con-trung"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/den-diet-con-trung-bang-keo-dinh"
+        ],
+        "clicks": 11,
+        "impressions": 160,
+        "ctr": 6.88,
+        "position": 5.7,
+        "page": "https://mecivietnam.com/products/den-diet-con-trung-bang-keo-dinh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/quat-cat-gio"
+        ],
+        "clicks": 9,
+        "impressions": 101,
+        "ctr": 8.91,
+        "position": 12.2,
+        "page": "https://mecivietnam.com/products/quat-cat-gio"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/cua-cuon-nhanh-chay-cham-keu-to-nguyen-nhan-va-cach-xu-ly"
+        ],
+        "clicks": 6,
+        "impressions": 177,
+        "ctr": 3.39,
+        "position": 6.1,
+        "page": "https://mecivietnam.com/blogs/tu-van/cua-cuon-nhanh-chay-cham-keu-to-nguyen-nhan-va-cach-xu-ly"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/collections/rem-nhua-pvc"
+        ],
+        "clicks": 6,
+        "impressions": 447,
+        "ctr": 1.34,
+        "position": 7.7,
+        "page": "https://mecivietnam.com/collections/rem-nhua-pvc"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-phu-yen"
+        ],
+        "clicks": 5,
+        "impressions": 171,
+        "ctr": 2.92,
+        "position": 6.2,
+        "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-phu-yen"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai"
+        ],
+        "clicks": 5,
+        "impressions": 514,
+        "ctr": 0.97,
+        "position": 8.0,
+        "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong"
+        ],
+        "clicks": 5,
+        "impressions": 235,
+        "ctr": 2.13,
+        "position": 6.7,
+        "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/he-thong-kiem-soat-con-trung-nha-may"
+        ],
+        "clicks": 5,
+        "impressions": 164,
+        "ctr": 3.05,
+        "position": 7.3,
+        "page": "https://mecivietnam.com/blogs/tu-van/he-thong-kiem-soat-con-trung-nha-may"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/rem-nhua-ngan-tia-lua-han"
+        ],
+        "clicks": 5,
+        "impressions": 100,
+        "ctr": 5.0,
+        "position": 4.6,
+        "page": "https://mecivietnam.com/products/rem-nhua-ngan-tia-lua-han"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/collections/cua-cuon-nhanh-pvc"
+        ],
+        "clicks": 4,
+        "impressions": 263,
+        "ctr": 1.52,
+        "position": 16.1,
+        "page": "https://mecivietnam.com/collections/cua-cuon-nhanh-pvc"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/5-loai-con-trung-gay-hai-trong-nha-may-thuc-pham"
+        ],
+        "clicks": 3,
+        "impressions": 95,
+        "ctr": 3.16,
+        "position": 6.0,
+        "page": "https://mecivietnam.com/blogs/tu-van/5-loai-con-trung-gay-hai-trong-nha-may-thuc-pham"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat"
+        ],
+        "clicks": 3,
+        "impressions": 29,
+        "ctr": 10.34,
+        "position": 7.1,
+        "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat"
+      }
+    ],
+    "sitemaps": [
+      {
+        "path": "https://mecivietnam.com/sitemap_blogs_1.xml",
+        "last_submitted": "2026-05-05T10:09:32.204Z",
+        "is_pending": false,
+        "is_index": false,
+        "type": "sitemap",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "188"
+          }
+        ],
+        "indexation_note": "Sitemaps API contents[].submitted reflects submitted URL counts only. Use the URL Inspection API as the indexation truth for whether specific URLs are indexed."
+      },
+      {
+        "path": "https://mecivietnam.com/sitemap_products_1.xml",
+        "last_submitted": "2026-05-05T10:09:05.438Z",
+        "is_pending": false,
+        "is_index": false,
+        "type": "sitemap",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "28"
+          },
+          {
+            "type": "image",
+            "submitted": "27"
+          }
+        ],
+        "indexation_note": "Sitemaps API contents[].submitted reflects submitted URL counts only. Use the URL Inspection API as the indexation truth for whether specific URLs are indexed."
+      },
+      {
+        "path": "https://mecivietnam.com/sitemap_pages_1.xml",
+        "last_submitted": "2026-05-05T10:08:50.446Z",
+        "is_pending": false,
+        "is_index": false,
+        "type": "sitemap",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "12"
+          }
+        ],
+        "indexation_note": "Sitemaps API contents[].submitted reflects submitted URL counts only. Use the URL Inspection API as the indexation truth for whether specific URLs are indexed."
+      },
+      {
+        "path": "https://mecivietnam.com/sitemap_collections_1.xml",
+        "last_submitted": "2026-05-05T10:08:39.092Z",
+        "is_pending": false,
+        "is_index": false,
+        "type": "sitemap",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "10"
+          }
+        ],
+        "indexation_note": "Sitemaps API contents[].submitted reflects submitted URL counts only. Use the URL Inspection API as the indexation truth for whether specific URLs are indexed."
+      },
+      {
+        "path": "https://mecivietnam.com/sitemap.xml",
+        "last_submitted": "2026-01-10T09:17:24.422Z",
+        "is_pending": false,
+        "is_index": true,
+        "type": null,
+        "warnings": "1",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "238"
+          },
+          {
+            "type": "image",
+            "submitted": "27"
+          }
+        ],
+        "indexation_note": "Sitemaps API contents[].submitted reflects submitted URL counts only. Use the URL Inspection API as the indexation truth for whether specific URLs are indexed."
+      }
+    ]
+  },
+  "inspection": {
+    "url": "https://mecivietnam.com/",
+    "property": "sc-domain:mecivietnam.com",
+    "index_status": {
+      "verdict": "PASS",
+      "coverage_state": "Submitted and indexed",
+      "robots_txt_state": "ALLOWED",
+      "indexing_state": "INDEXING_ALLOWED",
+      "page_fetch_state": "SUCCESSFUL",
+      "last_crawl_time": "2026-12-06T14:36:24Z",
+      "crawled_as": "MOBILE",
+      "referring_urls": []
+    },
+    "crawl_info": null,
+    "canonical": {
+      "google_canonical": "https://mecivietnam.com/",
+      "user_canonical": "https://mecivietnam.com/",
+      "match": true
+    },
+    "mobile_usability": {
+      "deprecated": true,
+      "verdict": "VERDICT_UNSPECIFIED",
+      "issues": []
+    },
+    "rich_results": null,
+    "verdict": "PASS",
+    "error": null
   }
 }

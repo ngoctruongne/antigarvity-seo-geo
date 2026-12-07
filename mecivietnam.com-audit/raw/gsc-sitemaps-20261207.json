@@ -1,0 +1,94 @@
+{
+  "property": "sc-domain:mecivietnam.com",
+  "sitemaps": [
+    {
+      "path": "https://mecivietnam.com/sitemap_blogs_1.xml",
+      "last_submitted": "2026-05-05T10:09:32.204Z",
+      "is_pending": false,
+      "is_index": false,
+      "type": "sitemap",
+      "warnings": "0",
+      "errors": "0",
+      "contents": [
+        {
+          "type": "web",
+          "submitted": "188"
+        }
+      ],
+      "indexation_note": "Sitemaps API contents[].submitted reflects submitted URL counts only. Use the URL Inspection API as the indexation truth for whether specific URLs are indexed."
+    },
+    {
+      "path": "https://mecivietnam.com/sitemap_products_1.xml",
+      "last_submitted": "2026-05-05T10:09:05.438Z",
+      "is_pending": false,
+      "is_index": false,
+      "type": "sitemap",
+      "warnings": "0",
+      "errors": "0",
+      "contents": [
+        {
+          "type": "web",
+          "submitted": "28"
+        },
+        {
+          "type": "image",
+          "submitted": "27"
+        }
+      ],
+      "indexation_note": "Sitemaps API contents[].submitted reflects submitted URL counts only. Use the URL Inspection API as the indexation truth for whether specific URLs are indexed."
+    },
+    {
+      "path": "https://mecivietnam.com/sitemap_pages_1.xml",
+      "last_submitted": "2026-05-05T10:08:50.446Z",
+      "is_pending": false,
+      "is_index": false,
+      "type": "sitemap",
+      "warnings": "0",
+      "errors": "0",
+      "contents": [
+        {
+          "type": "web",
+          "submitted": "12"
+        }
+      ],
+      "indexation_note": "Sitemaps API contents[].submitted reflects submitted URL counts only. Use the URL Inspection API as the indexation truth for whether specific URLs are indexed."
+    },
+    {
+      "path": "https://mecivietnam.com/sitemap_collections_1.xml",
+      "last_submitted": "2026-05-05T10:08:39.092Z",
+      "is_pending": false,
+      "is_index": false,
+      "type": "sitemap",
+      "warnings": "0",
+      "errors": "0",
+      "contents": [
+        {
+          "type": "web",
+          "submitted": "10"
+        }
+      ],
+      "indexation_note": "Sitemaps API contents[].submitted reflects submitted URL counts only. Use the URL Inspection API as the indexation truth for whether specific URLs are indexed."
+    },
+    {
+      "path": "https://mecivietnam.com/sitemap.xml",
+      "last_submitted": "2026-01-10T09:17:24.422Z",
+      "is_pending": false,
+      "is_index": true,
+      "type": null,
+      "warnings": "1",
+      "errors": "0",
+      "contents": [
+        {
+          "type": "web",
+          "submitted": "238"
+        },
+        {
+          "type": "image",
+          "submitted": "27"
+        }
+      ],
+      "indexation_note": "Sitemaps API contents[].submitted reflects submitted URL counts only. Use the URL Inspection API as the indexation truth for whether specific URLs are indexed."
+    }
+  ],
+  "error": null
+}
