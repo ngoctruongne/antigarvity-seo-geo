@@ -1,0 +1,418 @@
+﻿{
+  "property": "519346565",
+  "report": "top_organic_pages",
+  "date_range": {
+    "start": "2026-11-13",
+    "end": "2026-12-10"
+  },
+  "pages": [
+    {
+      "landing_page": "/",
+      "sessions": 102,
+      "users": 49,
+      "pageviews": 911,
+      "bounce_rate": 14.7,
+      "engagement_rate": 85.3
+    },
+    {
+      "landing_page": "/blogs/tin-tuc/con-thieu-than-la-gi",
+      "sessions": 59,
+      "users": 56,
+      "pageviews": 64,
+      "bounce_rate": 33.9,
+      "engagement_rate": 66.1
+    },
+    {
+      "landing_page": "/products/cua-truot-tran-panel",
+      "sessions": 54,
+      "users": 52,
+      "pageviews": 62,
+      "bounce_rate": 53.7,
+      "engagement_rate": 46.3
+    },
+    {
+      "landing_page": "/products/quat-cat-gio",
+      "sessions": 43,
+      "users": 31,
+      "pageviews": 84,
+      "bounce_rate": 20.9,
+      "engagement_rate": 79.1
+    },
+    {
+      "landing_page": "(not set)",
+      "sessions": 35,
+      "users": 20,
+      "pageviews": 0,
+      "bounce_rate": 34.3,
+      "engagement_rate": 65.7
+    },
+    {
+      "landing_page": "/pages/lien-he",
+      "sessions": 27,
+      "users": 27,
+      "pageviews": 56,
+      "bounce_rate": 33.3,
+      "engagement_rate": 66.7
+    },
+    {
+      "landing_page": "/collections/rem-nhua-pvc",
+      "sessions": 22,
+      "users": 16,
+      "pageviews": 42,
+      "bounce_rate": 18.2,
+      "engagement_rate": 81.8
+    },
+    {
+      "landing_page": "/products/den-diet-con-trung-bang-keo-dinh",
+      "sessions": 17,
+      "users": 14,
+      "pageviews": 26,
+      "bounce_rate": 23.5,
+      "engagement_rate": 76.5
+    },
+    {
+      "landing_page": "/collections/den-diet-con-trung",
+      "sessions": 15,
+      "users": 15,
+      "pageviews": 132,
+      "bounce_rate": 13.3,
+      "engagement_rate": 86.7
+    },
+    {
+      "landing_page": "/products/rem-nhua-ngan-tia-lua-han",
+      "sessions": 15,
+      "users": 12,
+      "pageviews": 22,
+      "bounce_rate": 20.0,
+      "engagement_rate": 80.0
+    },
+    {
+      "landing_page": "/products/rem-nhua-nam-cham",
+      "sessions": 13,
+      "users": 8,
+      "pageviews": 33,
+      "bounce_rate": 7.7,
+      "engagement_rate": 92.3
+    },
+    {
+      "landing_page": "/collections/cua-cong-nghiep-meci-viet-nam",
+      "sessions": 11,
+      "users": 11,
+      "pageviews": 19,
+      "bounce_rate": 36.4,
+      "engagement_rate": 63.6
+    },
+    {
+      "landing_page": "/products/cuon-nhua-pvc",
+      "sessions": 10,
+      "users": 5,
+      "pageviews": 26,
+      "bounce_rate": 20.0,
+      "engagement_rate": 80.0
+    },
+    {
+      "landing_page": "/blogs/tu-van/cua-cuon-nhanh-chay-cham-keu-to-nguyen-nhan-va-cach-xu-ly",
+      "sessions": 9,
+      "users": 6,
+      "pageviews": 9,
+      "bounce_rate": 22.2,
+      "engagement_rate": 77.8
+    },
+    {
+      "landing_page": "/collections/cua-cuon-nhanh-pvc",
+      "sessions": 7,
+      "users": 7,
+      "pageviews": 16,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/products/rem-nhua-he-keo-dat",
+      "sessions": 7,
+      "users": 4,
+      "pageviews": 11,
+      "bounce_rate": 14.3,
+      "engagement_rate": 85.7
+    },
+    {
+      "landing_page": "/blogs/du-an-khac/du-an-olam-phu-yen",
+      "sessions": 6,
+      "users": 6,
+      "pageviews": 6,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai",
+      "sessions": 6,
+      "users": 6,
+      "pageviews": 6,
+      "bounce_rate": 16.7,
+      "engagement_rate": 83.3
+    },
+    {
+      "landing_page": "/blogs/tu-van/he-thong-kiem-soat-con-trung-nha-may",
+      "sessions": 6,
+      "users": 5,
+      "pageviews": 8,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/blogs/tu-van/kich-thuoc-quat-cat-gio-pho-bien-va-cach-lua-chon-phu-hop",
+      "sessions": 5,
+      "users": 3,
+      "pageviews": 5,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/products/vach-ngan-nhua-pvc",
+      "sessions": 5,
+      "users": 4,
+      "pageviews": 8,
+      "bounce_rate": 40.0,
+      "engagement_rate": 60.0
+    },
+    {
+      "landing_page": "/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai",
+      "sessions": 4,
+      "users": 4,
+      "pageviews": 8,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/blogs/luong-thuc-thuc-pham/du-an-olam-group",
+      "sessions": 4,
+      "users": 4,
+      "pageviews": 10,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/blogs/tu-van/loading-bay-la-gi-vi-sao-nha-may-hien-dai-khong-the-thieu",
+      "sessions": 4,
+      "users": 3,
+      "pageviews": 11,
+      "bounce_rate": 50.0,
+      "engagement_rate": 50.0
+    },
+    {
+      "landing_page": "/products/he-co-dinh",
+      "sessions": 4,
+      "users": 1,
+      "pageviews": 15,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/products/rem-nhua-co-dinh",
+      "sessions": 4,
+      "users": 2,
+      "pageviews": 5,
+      "bounce_rate": 25.0,
+      "engagement_rate": 75.0
+    },
+    {
+      "landing_page": "/products/san-nang-thuy-luc",
+      "sessions": 4,
+      "users": 4,
+      "pageviews": 4,
+      "bounce_rate": 25.0,
+      "engagement_rate": 75.0
+    },
+    {
+      "landing_page": "/blogs/tin-tuc/hoc-duoc-gi-tu-su-co-mot-con-ruoi-xuat-hien-trong-chai-nuoc",
+      "sessions": 3,
+      "users": 1,
+      "pageviews": 6,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/blogs/tu-van/den-diet-con-trung-co-the-xu-ly-toan-bo-con-trung-trong-nha-may-khong",
+      "sessions": 3,
+      "users": 2,
+      "pageviews": 4,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/blogs/tu-van/quat-cat-gio-chay-yeu-khong-ra-gio-nguyen-nhan-va-cach-ve-sinh",
+      "sessions": 3,
+      "users": 3,
+      "pageviews": 6,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/blogs/tu-van/quat-cat-gio-co-ton-dien-khong",
+      "sessions": 3,
+      "users": 2,
+      "pageviews": 4,
+      "bounce_rate": 66.7,
+      "engagement_rate": 33.3
+    },
+    {
+      "landing_page": "/blogs/tu-van/rem-nhua-pvc-co-giup-tiet-kiem-hoa-don-dien-lanh",
+      "sessions": 3,
+      "users": 1,
+      "pageviews": 3,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/collections/all",
+      "sessions": 3,
+      "users": 3,
+      "pageviews": 4,
+      "bounce_rate": 33.3,
+      "engagement_rate": 66.7
+    },
+    {
+      "landing_page": "/collections/he-nhua-pvc",
+      "sessions": 3,
+      "users": 3,
+      "pageviews": 3,
+      "bounce_rate": 33.3,
+      "engagement_rate": 66.7
+    },
+    {
+      "landing_page": "/products/bo-trum-tui-khi",
+      "sessions": 3,
+      "users": 3,
+      "pageviews": 3,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/products/cua-cuon-dang-luoi",
+      "sessions": 3,
+      "users": 3,
+      "pageviews": 3,
+      "bounce_rate": 33.3,
+      "engagement_rate": 66.7
+    },
+    {
+      "landing_page": "/products/cua-cuon-nhanh-kho-lanh",
+      "sessions": 3,
+      "users": 3,
+      "pageviews": 3,
+      "bounce_rate": 33.3,
+      "engagement_rate": 66.7
+    },
+    {
+      "landing_page": "/blogs/du-an-khac/du-an-cj-cau-tre-long-an",
+      "sessions": 2,
+      "users": 2,
+      "pageviews": 5,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/blogs/tu-van",
+      "sessions": 2,
+      "users": 2,
+      "pageviews": 3,
+      "bounce_rate": 50.0,
+      "engagement_rate": 50.0
+    },
+    {
+      "landing_page": "/blogs/tu-van/5-loai-con-trung-gay-hai-trong-nha-may-thuc-pham",
+      "sessions": 2,
+      "users": 2,
+      "pageviews": 2,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat",
+      "sessions": 2,
+      "users": 2,
+      "pageviews": 4,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong",
+      "sessions": 2,
+      "users": 2,
+      "pageviews": 2,
+      "bounce_rate": 100.0,
+      "engagement_rate": 0.0
+    },
+    {
+      "landing_page": "/blogs/tu-van/iso-22000-va-kiem-soat-con-trung-trong-nha-may-thuc-pham",
+      "sessions": 2,
+      "users": 2,
+      "pageviews": 5,
+      "bounce_rate": 50.0,
+      "engagement_rate": 50.0
+    },
+    {
+      "landing_page": "/blogs/tu-van/nen-lap-rem-nhua-pvc-he-co-dinh-hay-he-keo-xep-cho-cua-kho",
+      "sessions": 2,
+      "users": 1,
+      "pageviews": 2,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet",
+      "sessions": 2,
+      "users": 2,
+      "pageviews": 2,
+      "bounce_rate": 50.0,
+      "engagement_rate": 50.0
+    },
+    {
+      "landing_page": "/blogs/tu-van/quat-cat-gio-chan-con-trung",
+      "sessions": 2,
+      "users": 2,
+      "pageviews": 10,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/blogs/tu-van/vi-sao-can-bao-tri-dinh-ky-cua-cuon-nhanh-trong-moi-truong-nha-xuong",
+      "sessions": 2,
+      "users": 2,
+      "pageviews": 6,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/pages/giai-phap-cua-kho-nha-xuong",
+      "sessions": 2,
+      "users": 2,
+      "pageviews": 2,
+      "bounce_rate": 100.0,
+      "engagement_rate": 0.0
+    },
+    {
+      "landing_page": "/pages/giai-phap-nha-xuong",
+      "sessions": 2,
+      "users": 2,
+      "pageviews": 2,
+      "bounce_rate": 100.0,
+      "engagement_rate": 0.0
+    },
+    {
+      "landing_page": "/pages/trang-ve-chung-toi",
+      "sessions": 2,
+      "users": 2,
+      "pageviews": 8,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    }
+  ],
+  "total_organic_sessions": 605,
+  "quota_tokens_used": {
+    "daily_consumed": 1,
+    "daily_remaining": 199996,
+    "hourly_consumed": 1,
+    "hourly_remaining": 39996
+  },
+  "error": null
+}

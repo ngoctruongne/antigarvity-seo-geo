@@ -1,0 +1,2796 @@
+﻿{
+  "url": "https://mecivietnam.com/",
+  "psi": {
+    "mobile": {
+      "url": "https://mecivietnam.com/",
+      "strategy": "mobile",
+      "lighthouse_version": "13.8.0",
+      "lighthouse_scores": {
+        "performance": 83,
+        "accessibility": 98,
+        "best-practices": 69,
+        "seo": 100
+      },
+      "lab_metrics": {
+        "first-contentful-paint": {
+          "value": 1809.0115268706609,
+          "display": "1.8\u00a0s",
+          "score": 0.89
+        },
+        "largest-contentful-paint": {
+          "value": 4230.518617887972,
+          "display": "4.2\u00a0s",
+          "score": 0.43
+        },
+        "total-blocking-time": {
+          "value": 86.5,
+          "display": "90\u00a0ms",
+          "score": 0.99
+        },
+        "cumulative-layout-shift": {
+          "value": 0.008332950858216111,
+          "display": "0.008",
+          "score": 1
+        },
+        "speed-index": {
+          "value": 3807.5132407733845,
+          "display": "3.8\u00a0s",
+          "score": 0.84
+        },
+        "interactive": {
+          "value": 16235.346003120225,
+          "display": "16.2\u00a0s",
+          "score": 0.05
+        }
+      },
+      "field_metrics": {
+        "url_largest_contentful_paint": {
+          "p75": 1889,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_interaction_to_next_paint": {
+          "p75": 244,
+          "rating": "average",
+          "source": "PSI url-level"
+        },
+        "url_cumulative_layout_shift": {
+          "p75": 0.0,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_first_contentful_paint": {
+          "p75": 1187,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_experimental_time_to_first_byte": {
+          "p75": 447,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "origin_largest_contentful_paint": {
+          "p75": 3845,
+          "rating": "average",
+          "source": "PSI origin-level"
+        },
+        "origin_interaction_to_next_paint": {
+          "p75": 356,
+          "rating": "average",
+          "source": "PSI origin-level"
+        },
+        "origin_cumulative_layout_shift": {
+          "p75": 0.0,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        },
+        "origin_first_contentful_paint": {
+          "p75": 2862,
+          "rating": "average",
+          "source": "PSI origin-level"
+        },
+        "origin_experimental_time_to_first_byte": {
+          "p75": 1450,
+          "rating": "average",
+          "source": "PSI origin-level"
+        }
+      },
+      "opportunities": [
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "savings_ms": 150,
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        },
+        {
+          "id": "server-response-time",
+          "title": "Initial server response time was short",
+          "savings_ms": 12,
+          "description": "Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/)."
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "total-byte-weight",
+          "title": "Avoids enormous network payloads",
+          "display": "Total size was 2,105\u00a0KiB",
+          "score": 1,
+          "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/)."
+        },
+        {
+          "id": "mainthread-work-breakdown",
+          "title": "Minimizes main-thread work",
+          "display": "1.2\u00a0s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)"
+        },
+        {
+          "id": "bootup-time",
+          "title": "JavaScript execution time",
+          "display": "0.4\u00a0s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/)."
+        },
+        {
+          "id": "layout-shifts",
+          "title": "Avoid large layout shifts",
+          "display": "2 layout shifts found",
+          "score": 1,
+          "description": "These are the largest layout shifts observed on the page. Each table item represents a single layout shift, and shows the element that shifted the most. Below each item are possible root causes that led to the layout shift. Some of these layout shifts may not be included in the CLS metric value due to [windowing](https://web.dev/articles/cls#what_is_cls). [Learn how to improve CLS](https://web.dev/articles/optimize-cls)"
+        },
+        {
+          "id": "long-tasks",
+          "title": "Avoid long main-thread tasks",
+          "display": "5 long tasks found",
+          "score": 1,
+          "description": "Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. [Learn how to avoid long main-thread tasks](https://web.dev/articles/optimize-long-tasks)"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "display": "Est savings of 407\u00a0KiB",
+          "score": 0.5,
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/)."
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 96\u00a0KiB",
+          "score": 0,
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        }
+      ],
+      "failed_audits": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "score": 0,
+          "display": "4 cookies found",
+          "description": "Third-party cookies may be blocked in some contexts. [Learn more about preparing for third-party cookie restrictions](https://privacysandbox.google.com/cookies/prepare/overview)."
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "score": 0,
+          "display": "",
+          "description": "Source maps translate minified code to the original source code. This helps developers debug in production. In addition, Lighthouse is able to provide further insights. Consider deploying source maps to take advantage of these benefits. [Learn more about source maps](https://developer.chrome.com/docs/devtools/javascript/source-maps/)."
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "score": 0,
+          "display": "",
+          "description": "Errors logged to the console indicate unresolved problems. They can come from network request failures and other browser concerns. [Learn more about this errors in console diagnostic audit](https://developer.chrome.com/docs/lighthouse/best-practices/errors-in-console/)"
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "score": 0,
+          "display": "Est savings of 14\u00a0KiB",
+          "description": "Minifying CSS files can reduce network payload sizes. [Learn how to minify CSS](https://developer.chrome.com/docs/lighthouse/performance/unminified-css/)."
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "score": 0,
+          "display": "",
+          "description": "Issues logged to the `Issues` panel in Chrome Devtools indicate unresolved problems. They can come from network request failures, insufficient security controls, and other browser concerns. Open up the Issues panel in Chrome DevTools for more details on each issue."
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "display": "Est savings of 890\u00a0ms",
+          "description": "Requests are blocking the page\u2019s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path."
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "display": "",
+          "description": "[Avoid chaining critical requests](https://developer.chrome.com/docs/performance/insights/network-dependency-tree) by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load"
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "score": 0,
+          "display": "",
+          "description": "Properly ordered headings that do not skip levels convey the semantic structure of the page, making it easier to navigate and understand when using assistive technologies. [Learn more about heading order](https://dequeuniversity.com/rules/axe/4.14/heading-order)."
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "score": 0,
+          "display": "",
+          "description": "Image display dimensions should match natural aspect ratio. [Learn more about image aspect ratio](https://developer.chrome.com/docs/lighthouse/best-practices/image-aspect-ratio/)."
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.05,
+          "display": "16.2\u00a0s",
+          "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/)."
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.43,
+          "display": "4.2\u00a0s",
+          "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)"
+        },
+        {
+          "id": "font-display-insight",
+          "title": "Font display",
+          "score": 0.5,
+          "display": "Est savings of 20\u00a0ms",
+          "description": "Consider setting [`font-display`](https://developer.chrome.com/docs/performance/insights/font-display) to `swap` or `optional` to ensure text is consistently visible. `swap` can be further optimized to mitigate layout shifts with [font metric overrides](https://developer.chrome.com/blog/font-fallbacks)."
+        },
+        {
+          "id": "legacy-javascript-insight",
+          "title": "Legacy JavaScript",
+          "score": 0.5,
+          "display": "Est savings of 10\u00a0KiB",
+          "description": "Polyfills and transforms enable older browsers to use new JavaScript features. However, many aren\u2019t necessary for modern browsers. Consider modifying your JavaScript build process to not transpile [Baseline](https://web.dev/articles/baseline-and-polyfills) features, unless you know you must support older browsers. [Learn why most sites can deploy ES6+ code without transpiling](https://developer.chrome.com/docs/performance/insights/legacy-javascript)."
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "display": "Est savings of 76\u00a0KiB",
+          "description": "Reducing the download time of images can improve the perceived load time of the page and LCP. [Learn more about optimizing image size](https://developer.chrome.com/docs/performance/insights/image-delivery)."
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "score": 0.5,
+          "display": "Est savings of 407\u00a0KiB",
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/)."
+        },
+        {
+          "id": "unminified-javascript",
+          "title": "Minify JavaScript",
+          "score": 0.5,
+          "display": "Est savings of 2\u00a0KiB",
+          "description": "Minifying JavaScript files can reduce payload sizes and script parse time. [Learn how to minify JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unminified-javascript/)."
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "display": "Est savings of 28\u00a0KiB",
+          "description": "A long cache lifetime can speed up repeat visits to your page. [Learn more about caching](https://developer.chrome.com/docs/performance/insights/cache)."
+        },
+        {
+          "id": "speed-index",
+          "title": "Speed Index",
+          "score": 0.84,
+          "display": "3.8\u00a0s",
+          "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/)."
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.88,
+          "display": "140\u00a0ms",
+          "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task. [Learn more about the Maximum Potential First Input Delay metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-max-potential-fid/)."
+        },
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.89,
+          "display": "1.8\u00a0s",
+          "description": "First Contentful Paint marks the time at which the first text or image is painted. [Learn more about the First Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/first-contentful-paint/)."
+        }
+      ],
+      "passed_audits_count": 75,
+      "seo_audits": [
+        {
+          "id": "is-crawlable",
+          "title": "Page isn\u2019t blocked from indexing",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "document-title",
+          "title": "Document has a `<title>` element",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "meta-description",
+          "title": "Document has a meta description",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has successful HTTP status code",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "link-text",
+          "title": "Links have descriptive text",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are crawlable",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is valid",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements have `[alt]` attributes",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "hreflang",
+          "title": "Document has a valid `hreflang`",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "canonical",
+          "title": "Document has a valid `rel=canonical`",
+          "score": 1,
+          "pass": true
+        }
+      ],
+      "accessibility_audits": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "score": 0,
+          "display": ""
+        }
+      ],
+      "audit_details": {
+        "viewport-insight": {
+          "title": "Optimize viewport for mobile",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'nodeLabel': 'head > meta', 'lhId': 'page-11-META', 'path': '1,HTML,0,HEAD,9,META', 'boundingRect': {'top': 0, 'width': 0, 'bottom': 0, 'right': 0, 'height': 0, 'left': 0}, 'selector': 'head > meta',"
+            }
+          ],
+          "total_items": 1
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "headings": [
+            "url",
+            "responseTime"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/",
+              "responseTime": 112
+            }
+          ],
+          "total_items": 1
+        },
+        "network-rtt": {
+          "title": "Network Round Trip Times",
+          "headings": [
+            "origin",
+            "rtt"
+          ],
+          "items": [
+            {
+              "origin": "https://s4.histats.com",
+              "rtt": 57.526785
+            },
+            {
+              "origin": "https://s.amazon-adsystem.com",
+              "rtt": 36.57258
+            },
+            {
+              "origin": "https://sync.smartadserver.com",
+              "rtt": 32.077799999999996
+            },
+            {
+              "origin": "https://loadus.exelator.com",
+              "rtt": 26.648819999999997
+            },
+            {
+              "origin": "https://e.dtscout.com",
+              "rtt": 18.84168
+            }
+          ],
+          "total_items": 42
+        },
+        "third-party-cookies": {
+          "title": "Uses third-party cookies",
+          "headings": [
+            "name",
+            "url"
+          ],
+          "items": [
+            {
+              "name": "_cc_dc",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            },
+            {
+              "name": "_cc_id",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            },
+            {
+              "name": "_cc_cc",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            },
+            {
+              "name": "_cc_aud",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            }
+          ],
+          "total_items": 4
+        },
+        "valid-source-maps": {
+          "title": "Missing source maps for large first-party JavaScript",
+          "headings": [
+            "scriptUrl",
+            "sourceMapUrl"
+          ],
+          "items": [
+            {
+              "scriptUrl": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5JyoLiI"
+            },
+            {
+              "scriptUrl": "https://mecivietnam.com/zogz/fKXB8AlSYUwTCOy96i5Zs_Rc_Qnrdjmbk_B3YUFvGEEwti4i"
+            },
+            {
+              "scriptUrl": "https://mecivietnam.com/zogz/"
+            },
+            {
+              "scriptUrl": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825",
+              "sourceMapUrl": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.js.map"
+            },
+            {
+              "scriptUrl": "https://cdn.jsdelivr.net/npm/swiper@11/swiper.min.js",
+              "sourceMapUrl": "https://cdn.jsdelivr.net/npm/swiper@11/swiper.min.js.map"
+            }
+          ],
+          "total_items": 5
+        },
+        "network-requests": {
+          "title": "Network Requests",
+          "headings": [
+            "url",
+            "protocol",
+            "networkRequestTime",
+            "networkEndTime",
+            "transferSize",
+            "resourceSize",
+            "statusCode",
+            "mimeType",
+            "resourceType"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/",
+              "protocol": "h2",
+              "networkRequestTime": 0.847000002861023,
+              "networkEndTime": 771.7230000495911,
+              "transferSize": 23972,
+              "resourceSize": 104805,
+              "statusCode": 200,
+              "mimeType": "text/html",
+              "resourceType": "Document"
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_bbi_mobile_1.png?v=2037",
+              "protocol": "h2",
+              "networkRequestTime": 781.8700000047684,
+              "networkEndTime": 916.5160000324249,
+              "transferSize": 38774,
+              "resourceSize": 38262,
+              "statusCode": 200,
+              "mimeType": "image/png",
+              "resourceType": "Image"
+            },
+            {
+              "url": "https://stats.hstatic.net/beacon.min.js",
+              "protocol": "h2",
+              "networkRequestTime": 781.9390000104904,
+              "networkEndTime": 796.4570000171661,
+              "transferSize": 14249,
+              "resourceSize": 42325,
+              "statusCode": 200,
+              "mimeType": "text/javascript",
+              "resourceType": "Script"
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "protocol": "h2",
+              "networkRequestTime": 813.1520000696182,
+              "networkEndTime": 850.6910001039505,
+              "transferSize": 202306,
+              "resourceSize": 613890,
+              "statusCode": 200,
+              "mimeType": "application/javascript",
+              "resourceType": "Script"
+            },
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/css/all.css",
+              "protocol": "h2",
+              "networkRequestTime": 782.0130000114441,
+              "networkEndTime": 827.9930000305176,
+              "transferSize": 32649,
+              "resourceSize": 171080,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            }
+          ],
+          "total_items": 123
+        },
+        "dom-size-insight": {
+          "title": "Optimize DOM size",
+          "headings": [
+            "statistic",
+            "node",
+            "value"
+          ],
+          "items": [
+            {
+              "statistic": "Total elements",
+              "value": "{'granularity': 1, 'value': 760, 'type': 'numeric'}"
+            },
+            {
+              "statistic": "DOM depth",
+              "node": "{'nodeLabel': 'form.js-submit-meciform > div.form-pricing-wrapper > div.form-pricing-item > input', 'boundingRect': {'bottom': 0, 'left': 0, 'right': 0, 'height': 0, 'width': 0, 'top': 0}, 'path': '1,",
+              "value": "{'value': 16, 'granularity': 1, 'type': 'numeric'}"
+            },
+            {
+              "statistic": "Most children",
+              "node": "{'type': 'node', 'snippet': '<body class=\"page_index \" style=\"--spacing-2ben: 15px;\">', 'nodeLabel': 'body.page_index', 'lhId': 'page-12-BODY', 'boundingRect': {'width': 412, 'bottom': 7213, 'left': 0",
+              "value": "{'granularity': 1, 'value': 16, 'type': 'numeric'}"
+            }
+          ],
+          "total_items": 3
+        },
+        "errors-in-console": {
+          "title": "Browser errors were logged to the console",
+          "headings": [
+            "sourceLocation",
+            "description"
+          ],
+          "items": [
+            {
+              "sourceLocation": "https://sync.search.spotxchange.com/audience_sync/7?gdpr=0&redir=https%3A%2F%2Fsync.crwdcntrl.net%2Fqmap%3Fc%3D16299%26tp%3DSPXC%26tpid%3D%24SPOTX_AUDIENCE_ID%26gdpr%3D0",
+              "description": "Failed to load resource: net::ERR_CONNECTION_FAILED"
+            },
+            {
+              "sourceLocation": "https://dmp.truoptik.com/f2d2e39fc16bc9cc/sync.gif?cbp=tpid&cbk=https%3A%2F%2Fsync.crwdcntrl.net%2Fmap%2Fc%3D10832%2Ftp%3DTRUP",
+              "description": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+            },
+            {
+              "sourceLocation": "https://mecivietnam.com/",
+              "description": "ReferenceError: $ is not defined\n    at https://mecivietnam.com/:1517:11"
+            },
+            {
+              "sourceLocation": "https://mecivietnam.com/",
+              "description": "ReferenceError: $ is not defined\n    at https://mecivietnam.com/:1689:3"
+            },
+            {
+              "sourceLocation": "https://mecivietnam.com/",
+              "description": "ReferenceError: $ is not defined\n    at https://mecivietnam.com/:1727:5"
+            }
+          ],
+          "total_items": 6
+        },
+        "unminified-css": {
+          "title": "Minify CSS",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/main.scss.css?v=2037",
+              "totalBytes": 29155,
+              "wastedBytes": 7799
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/cus.scss.css?v=2037",
+              "totalBytes": 16784,
+              "wastedBytes": 4028
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/index.scss.css?v=2037",
+              "totalBytes": 9993,
+              "wastedBytes": 2091
+            }
+          ],
+          "total_items": 3
+        },
+        "inspector-issues": {
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "headings": [
+            "issueType"
+          ],
+          "items": [
+            {
+              "issueType": "Cookie"
+            }
+          ],
+          "total_items": 1
+        },
+        "js-libraries": {
+          "title": "Detected JavaScript libraries",
+          "headings": [
+            "name",
+            "version"
+          ],
+          "items": [
+            {
+              "name": "Bootstrap",
+              "version": "4.5.3"
+            },
+            {
+              "name": "jQuery",
+              "version": "3.7.1"
+            },
+            {
+              "name": "Moment.js",
+              "version": "2.29.4"
+            },
+            {
+              "name": "core-js",
+              "version": "core-js-global@2.5.7"
+            }
+          ],
+          "total_items": 4
+        },
+        "render-blocking-insight": {
+          "title": "Render-blocking requests",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/cus.scss.css?v=2037",
+              "totalBytes": 16784,
+              "wastedMs": 901
+            }
+          ],
+          "total_items": 1
+        },
+        "third-parties-insight": {
+          "title": "3rd parties",
+          "headings": [
+            "entity",
+            "transferSize",
+            "mainThreadTime"
+          ],
+          "items": [
+            {
+              "entity": "Google Tag Manager",
+              "transferSize": 202834,
+              "mainThreadTime": 111.757
+            },
+            {
+              "entity": "hstatic.net",
+              "transferSize": 724279,
+              "mainThreadTime": 65.02
+            },
+            {
+              "entity": "JSDelivr CDN",
+              "transferSize": 52315,
+              "mainThreadTime": 17.584
+            },
+            {
+              "entity": "Crowd Control",
+              "transferSize": 32083,
+              "mainThreadTime": 16.144
+            },
+            {
+              "entity": "mrktmtrcs.net",
+              "transferSize": 15002,
+              "mainThreadTime": 8.87
+            }
+          ],
+          "total_items": 24
+        },
+        "baseline": {
+          "title": "Baseline Features",
+          "headings": [
+            "featureId",
+            "displayStatus",
+            "source"
+          ],
+          "items": [
+            {
+              "featureId": "https://webstatus.dev/features/marker",
+              "displayStatus": "{'displayString': 'Limited Availability', 'type': 'baseline-status', 'status': 'limited'}",
+              "source": "https://mecivietnam.com/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/background-clip-text",
+              "displayStatus": "{'status': 'limited', 'displayString': 'Limited Availability', 'type': 'baseline-status'}",
+              "source": "https://mecivietnam.com/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/speculation-rules",
+              "displayStatus": "{'status': 'limited', 'displayString': 'Limited Availability', 'type': 'baseline-status'}",
+              "source": "https://mecivietnam.com/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/requestidlecallback",
+              "displayStatus": "{'status': 'limited', 'type': 'baseline-status', 'displayString': 'Limited Availability'}",
+              "source": "_lighthouse-eval.js"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/ua-client-hints",
+              "displayStatus": "{'displayString': 'Limited Availability', 'type': 'baseline-status', 'status': 'limited'}",
+              "source": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+            }
+          ],
+          "total_items": 32
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "headings": [
+            "url",
+            "total",
+            "scripting",
+            "scriptParseCompile"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/",
+              "total": 459.3492000000021,
+              "scripting": 13.979999999999995,
+              "scriptParseCompile": 3.1751999999999976
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5JyoLiI",
+              "total": 138.41400000000058,
+              "scripting": 93.06360000000058,
+              "scriptParseCompile": 29.261999999999997
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "total": 136.2264000000003,
+              "scripting": 98.4336000000003,
+              "scriptParseCompile": 36.012
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "total": 116.97239999999992,
+              "scripting": 85.41719999999991,
+              "scriptParseCompile": 30.327600000000004
+            },
+            {
+              "url": "Unattributable",
+              "total": 107.06280000000045,
+              "scripting": 1.8455999999999972,
+              "scriptParseCompile": 0
+            }
+          ],
+          "total_items": 6
+        },
+        "non-composited-animations": {
+          "title": "Avoid non-composited animations",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'type': 'node', 'nodeLabel': 'div#gom-all-in-one > div#phone-vr > div.phone-vr > div.phone-vr-circle-fill', 'snippet': '<div class=\"phone-vr-circle-fill\">', 'boundingRect': {'left': 15, 'width': 59, "
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,4,I,0,I,0,FONT,0,FONT,8,DIV,0,DIV,2,DIV,0,DIV,0,DIV', 'lhId': 'page-5-DIV', 'type': 'node', 'boundingRect': {'right': 74, 'top': 663, 'left': 15, 'bottom': 722, 'height': 59, '"
+            }
+          ],
+          "total_items": 2
+        },
+        "resource-summary": {
+          "title": "Resources Summary",
+          "headings": [
+            "label",
+            "requestCount",
+            "transferSize"
+          ],
+          "items": [
+            {
+              "label": "Total",
+              "requestCount": 123,
+              "transferSize": 2155723
+            },
+            {
+              "label": "Script",
+              "requestCount": 23,
+              "transferSize": 980282
+            },
+            {
+              "label": "Font",
+              "requestCount": 8,
+              "transferSize": 625889
+            },
+            {
+              "label": "Image",
+              "requestCount": 49,
+              "transferSize": 361713
+            },
+            {
+              "label": "Stylesheet",
+              "requestCount": 8,
+              "transferSize": 126791
+            }
+          ],
+          "total_items": 9
+        },
+        "font-display-insight": {
+          "title": "Font display",
+          "headings": [
+            "url",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/webfonts/fa-light-300.woff2",
+              "wastedMs": 20
+            },
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/webfonts/fa-solid-900.woff2",
+              "wastedMs": 15
+            }
+          ],
+          "total_items": 2
+        },
+        "image-redundant-alt": {
+          "title": "Image elements do not have `[alt]` attributes that are redundant text.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'explanation': 'Fix all of the following:\\n  Element contains <img> element with alt text that duplicates existing text', 'snippet': '<img loading=\"lazy\" decoding=\"async\" src=\"\" alt=\"NUTIFOOD\" width="
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,3,MAIN,6,SECTION,0,DIV,0,DIV,1,I,0,I,0,DIV,0,DIV,0,DIV,1,DIV,0,A,0,IMG', 'selector': 'div.swiper-wrapper > div.swiper-slide > a > img', 'lhId': '2-3-IMG', 'snippet': '<img load"
+            },
+            {
+              "node": "{'boundingRect': {'bottom': 4678, 'width': 225, 'height': 150, 'left': 536, 'top': 4528, 'right': 761}, 'selector': 'div.swiper-wrapper > div.swiper-slide > a > img', 'explanation': 'Fix all of the fo"
+            },
+            {
+              "node": "{'type': 'node', 'explanation': 'Fix all of the following:\\n  Element contains <img> element with alt text that duplicates existing text', 'lhId': '2-5-IMG', 'snippet': '<img loading=\"lazy\" decoding=\""
+            },
+            {
+              "node": "{'type': 'node', 'nodeLabel': 'OLAM GROUP', 'snippet': '<img loading=\"lazy\" decoding=\"async\" src=\"\" alt=\"OLAM GROUP\" width=\"600\" height=\"400\">', 'selector': 'div.swiper-wrapper > div.swiper-slide > a "
+            }
+          ],
+          "total_items": 5
+        },
+        "network-server-latency": {
+          "title": "Server Backend Latencies",
+          "headings": [
+            "origin",
+            "serverResponseTime"
+          ],
+          "items": [
+            {
+              "origin": "https://dpm.demdex.net",
+              "serverResponseTime": 8.5
+            },
+            {
+              "origin": "https://mecivietnam.com",
+              "serverResponseTime": 8
+            },
+            {
+              "origin": "https://pro.fontawesome.com",
+              "serverResponseTime": 4
+            },
+            {
+              "origin": "https://www.googletagmanager.com",
+              "serverResponseTime": 2.5
+            },
+            {
+              "origin": "https://stats.hstatic.net",
+              "serverResponseTime": 2
+            }
+          ],
+          "total_items": 42
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/css/all.css",
+              "totalBytes": 32137,
+              "wastedBytes": 32058
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/main.scss.css?v=2037",
+              "totalBytes": 28638,
+              "wastedBytes": 27271
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/plugin.css?v=2037",
+              "totalBytes": 27257,
+              "wastedBytes": 26482
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/cus.scss.css?v=2037",
+              "totalBytes": 16267,
+              "wastedBytes": 12839
+            }
+          ],
+          "total_items": 4
+        },
+        "legacy-javascript-insight": {
+          "title": "Legacy JavaScript",
+          "headings": [
+            "url",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+              "wastedBytes": 10616
+            }
+          ],
+          "total_items": 1
+        },
+        "image-delivery-insight": {
+          "title": "Improve image delivery",
+          "headings": [
+            "node",
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'a.home-bigbanner-link > div.home-bigbanner-image > picture > img.w-100', 'lhId': 'page-8-IMG', 'path': '1,HTML,1,BODY,3,MAIN,4,SECTION,0,DIV,1,A,0,DIV,0,PICTURE,2,IMG', 'snippet': '<img ",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_bbi2_mobile.png?v=2037",
+              "totalBytes": 76624,
+              "wastedBytes": 42381
+            },
+            {
+              "node": "{'selector': 'div.container > div.home-count-wrap > div.home-count-image > img', 'type': 'node', 'lhId': 'page-9-IMG', 'snippet': '<img loading=\"lazy\" decoding=\"async\" src=\"//cdn.hstatic.net/themes/20",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_count.png?v=2037",
+              "totalBytes": 44294,
+              "wastedBytes": 31503
+            },
+            {
+              "node": "{'boundingRect': {'right': 109, 'height': 55, 'bottom': 67, 'left': 35, 'top': 12, 'width': 74}, 'type': 'node', 'lhId': 'page-10-IMG', 'path': '1,HTML,1,BODY,0,HEADER,0,DIV,0,DIV,0,DIV,0,A,0,IMG', 'n",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/shop_logo_image.png?v=2037",
+              "totalBytes": 6198,
+              "wastedBytes": 4111
+            }
+          ],
+          "total_items": 3
+        },
+        "origin-isolation": {
+          "title": "Ensure proper origin isolation with COOP",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No COOP header found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "has-hsts": {
+          "title": "Use a strong HSTS policy",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "`max-age` is too low",
+              "directive": "max-age",
+              "severity": "High"
+            },
+            {
+              "description": "No `includeSubDomains` directive found",
+              "directive": "includeSubDomains",
+              "severity": "Medium"
+            },
+            {
+              "description": "No `preload` directive found",
+              "directive": "preload",
+              "severity": "Medium"
+            }
+          ],
+          "total_items": 3
+        },
+        "layout-shifts": {
+          "title": "Avoid large layout shifts",
+          "headings": [
+            "node",
+            "score"
+          ],
+          "items": [
+            {
+              "node": "{'type': 'node', 'snippet': '<div class=\"row\">', 'boundingRect': {'height': 2018, 'left': 5, 'top': 585, 'right': 407, 'bottom': 2602, 'width': 402}, 'selector': 'main.main-layout > section.home-colle",
+              "score": 0.008317561669669156
+            },
+            {
+              "node": "{'boundingRect': {'width': 18, 'left': 343, 'bottom': 49, 'height': 18, 'top': 31, 'right': 361}, 'type': 'node', 'snippet': '<button class=\"shop-tool mobile-search-trigger\" id=\"mobile-search-open\" ty",
+              "score": 1.538918854695486e-05
+            }
+          ],
+          "total_items": 2
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSYUwTCOy96i5Zs_Rc_Qnrdjmbk_B3YUFvGEEwti4i",
+              "totalBytes": 211155,
+              "wastedBytes": 145551
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "totalBytes": 201617,
+              "wastedBytes": 80794
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "totalBytes": 183412,
+              "wastedBytes": 79523
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5JyoLiI",
+              "totalBytes": 180700,
+              "wastedBytes": 73935
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/plugin.js?v=2037",
+              "totalBytes": 55065,
+              "wastedBytes": 37221
+            }
+          ],
+          "total_items": 5
+        },
+        "total-byte-weight": {
+          "title": "Avoids enormous network payloads",
+          "headings": [
+            "url",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSYUwTCOy96i5Zs_Rc_Qnrdjmbk_B3YUFvGEEwti4i",
+              "totalBytes": 212040
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "totalBytes": 202306
+            },
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/webfonts/fa-light-300.woff2",
+              "totalBytes": 186362
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "totalBytes": 184337
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5JyoLiI",
+              "totalBytes": 181595
+            }
+          ],
+          "total_items": 10
+        },
+        "unminified-javascript": {
+          "title": "Minify JavaScript",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/main.js?v=2037",
+              "totalBytes": 10162,
+              "wastedBytes": 2184
+            }
+          ],
+          "total_items": 1
+        },
+        "main-thread-tasks": {
+          "title": "Tasks",
+          "headings": [
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "startTime": 774.349,
+              "duration": 10.09
+            },
+            {
+              "startTime": 812.774,
+              "duration": 14.232
+            },
+            {
+              "startTime": 828.202,
+              "duration": 5.667
+            },
+            {
+              "startTime": 835.465,
+              "duration": 9.272
+            },
+            {
+              "startTime": 846.058,
+              "duration": 41.442
+            }
+          ],
+          "total_items": 22
+        },
+        "cache-insight": {
+          "title": "Use efficient cache lifetimes",
+          "headings": [
+            "url",
+            "cacheLifetimeMs",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://p.mrktmtrcs.net/mm.js",
+              "cacheLifetimeMs": 14400000,
+              "totalBytes": 15002
+            },
+            {
+              "url": "https://tags.crwdcntrl.net/lt/c/3825/lt.min.js",
+              "cacheLifetimeMs": 86400000,
+              "totalBytes": 21096
+            },
+            {
+              "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+              "cacheLifetimeMs": 86400000,
+              "totalBytes": 10611
+            },
+            {
+              "url": "https://s10.histats.com/js15_as.js",
+              "cacheLifetimeMs": 28800000,
+              "totalBytes": 4900
+            },
+            {
+              "url": "https://cdn.jsdelivr.net/npm/swiper@11/swiper.min.js",
+              "cacheLifetimeMs": 604800000,
+              "totalBytes": 19213
+            }
+          ],
+          "total_items": 8
+        },
+        "trusted-types-xss": {
+          "title": "Mitigate DOM-based XSS with Trusted Types",
+          "headings": [
+            "description",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No `Content-Security-Policy` header with Trusted Types directive found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "csp-xss": {
+          "title": "Ensure CSP is effective against XSS attacks",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "`script-src` directive is missing. This can allow the execution of unsafe scripts.",
+              "directive": "script-src",
+              "severity": "High"
+            },
+            {
+              "description": "Missing `object-src` allows the injection of plugins that execute unsafe scripts. Consider setting `object-src` to `'none'` if you can.",
+              "directive": "object-src",
+              "severity": "High"
+            }
+          ],
+          "total_items": 2
+        },
+        "heading-order": {
+          "title": "Heading elements are not in a sequentially-descending order",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'div.product-item > div.product-item-wrap > div.product-item-detail > h3.product-item-detail-title', 'type': 'node', 'boundingRect': {'left': 28, 'right': 183, 'height': 39, 'width': 155,"
+            }
+          ],
+          "total_items": 1
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "headings": [
+            "url",
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5JyoLiI",
+              "startTime": 17882.16824858792,
+              "duration": 137
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "startTime": 9689.034129488344,
+              "duration": 77
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "startTime": 9574.034129488344,
+              "duration": 58
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "startTime": 9632.034129488344,
+              "duration": 57
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "startTime": 9523.034129488344,
+              "duration": 51
+            }
+          ],
+          "total_items": 5
+        },
+        "image-aspect-ratio": {
+          "title": "Displays images with incorrect aspect ratio",
+          "headings": [
+            "node",
+            "url",
+            "displayedAspectRatio",
+            "actualAspectRatio"
+          ],
+          "items": [
+            {
+              "node": "{'type': 'node', 'boundingRect': {'bottom': 100, 'top': 15, 'width': 223, 'height': 85, 'right': -159, 'left': -382}, 'path': '1,HTML,1,BODY,0,HEADER,0,DIV,0,DIV,1,DIV,0,NAV,0,UL,0,LI,0,DIV,0,A,0,IMG'",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/logo_mobile.png?v=2037",
+              "displayedAspectRatio": "223 x 85\n        (2.62)",
+              "actualAspectRatio": "105 x 78\n        (1.35)"
+            }
+          ],
+          "total_items": 1
+        },
+        "identical-links-same-purpose": {
+          "title": "Identical links have the same purpose.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'boundingRect': {'width': 120, 'top': 4473, 'left': 15, 'bottom': 4504, 'height': 31, 'right': 135}, 'type': 'node', 'selector': 'div.home-project-left > i > i > a.home-project-button', 'explanation'"
+            }
+          ],
+          "total_items": 1
+        },
+        "mainthread-work-breakdown": {
+          "title": "Minimizes main-thread work",
+          "headings": [
+            "groupLabel",
+            "duration"
+          ],
+          "items": [
+            {
+              "groupLabel": "Script Evaluation",
+              "duration": 430.4603999999905
+            },
+            {
+              "groupLabel": "Other",
+              "duration": 310.2875999999951
+            },
+            {
+              "groupLabel": "Style & Layout",
+              "duration": 164.30160000000004
+            },
+            {
+              "groupLabel": "Script Parsing & Compilation",
+              "duration": 163.90679999999995
+            },
+            {
+              "groupLabel": "Rendering",
+              "duration": 128.81160000000287
+            }
+          ],
+          "total_items": 7
+        }
+      },
+      "analysis_timestamp": "2026-12-15T08:13:48.629Z",
+      "error": null
+    },
+    "desktop": {
+      "url": "https://mecivietnam.com/",
+      "strategy": "desktop",
+      "lighthouse_version": "13.8.0",
+      "lighthouse_scores": {
+        "performance": 89,
+        "accessibility": 98,
+        "best-practices": 73,
+        "seo": 100
+      },
+      "lab_metrics": {
+        "first-contentful-paint": {
+          "value": 485.5097940562222,
+          "display": "0.5\u00a0s",
+          "score": 1
+        },
+        "largest-contentful-paint": {
+          "value": 899.5097940562223,
+          "display": "0.9\u00a0s",
+          "score": 0.96
+        },
+        "total-blocking-time": {
+          "value": 249,
+          "display": "250\u00a0ms",
+          "score": 0.69
+        },
+        "cumulative-layout-shift": {
+          "value": 0.008137498564086116,
+          "display": "0.008",
+          "score": 1
+        },
+        "speed-index": {
+          "value": 1087.2060210061952,
+          "display": "1.1\u00a0s",
+          "score": 0.95
+        },
+        "interactive": {
+          "value": 3194.2741899758835,
+          "display": "3.2\u00a0s",
+          "score": 0.76
+        }
+      },
+      "field_metrics": {},
+      "opportunities": [
+        {
+          "id": "server-response-time",
+          "title": "Initial server response time was short",
+          "savings_ms": 51,
+          "description": "Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/)."
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "total-byte-weight",
+          "title": "Avoids enormous network payloads",
+          "display": "Total size was 2,123\u00a0KiB",
+          "score": 1,
+          "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/)."
+        },
+        {
+          "id": "mainthread-work-breakdown",
+          "title": "Minimizes main-thread work",
+          "display": "1.5\u00a0s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)"
+        },
+        {
+          "id": "bootup-time",
+          "title": "JavaScript execution time",
+          "display": "0.7\u00a0s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/)."
+        },
+        {
+          "id": "layout-shifts",
+          "title": "Avoid large layout shifts",
+          "display": "1 layout shift found",
+          "score": 1,
+          "description": "These are the largest layout shifts observed on the page. Each table item represents a single layout shift, and shows the element that shifted the most. Below each item are possible root causes that led to the layout shift. Some of these layout shifts may not be included in the CLS metric value due to [windowing](https://web.dev/articles/cls#what_is_cls). [Learn how to improve CLS](https://web.dev/articles/optimize-cls)"
+        },
+        {
+          "id": "long-tasks",
+          "title": "Avoid long main-thread tasks",
+          "display": "5 long tasks found",
+          "score": 1,
+          "description": "Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. [Learn how to avoid long main-thread tasks](https://web.dev/articles/optimize-long-tasks)"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "display": "Est savings of 526\u00a0KiB",
+          "score": 0.5,
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/)."
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 97\u00a0KiB",
+          "score": 0,
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        }
+      ],
+      "failed_audits": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "score": 0,
+          "display": "",
+          "description": "Source maps translate minified code to the original source code. This helps developers debug in production. In addition, Lighthouse is able to provide further insights. Consider deploying source maps to take advantage of these benefits. [Learn more about source maps](https://developer.chrome.com/docs/devtools/javascript/source-maps/)."
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "score": 0,
+          "display": "Est savings of 14\u00a0KiB",
+          "description": "Minifying CSS files can reduce network payload sizes. [Learn how to minify CSS](https://developer.chrome.com/docs/lighthouse/performance/unminified-css/)."
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "score": 0,
+          "display": "Est savings of 97\u00a0KiB",
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "score": 0,
+          "display": "",
+          "description": "Properly ordered headings that do not skip levels convey the semantic structure of the page, making it easier to navigate and understand when using assistive technologies. [Learn more about heading order](https://dequeuniversity.com/rules/axe/4.14/heading-order)."
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "score": 0,
+          "display": "",
+          "description": "Errors logged to the console indicate unresolved problems. They can come from network request failures and other browser concerns. [Learn more about this errors in console diagnostic audit](https://developer.chrome.com/docs/lighthouse/best-practices/errors-in-console/)"
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "score": 0,
+          "display": "4 cookies found",
+          "description": "Third-party cookies may be blocked in some contexts. [Learn more about preparing for third-party cookie restrictions](https://privacysandbox.google.com/cookies/prepare/overview)."
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "score": 0,
+          "display": "",
+          "description": "Issues logged to the `Issues` panel in Chrome Devtools indicate unresolved problems. They can come from network request failures, insufficient security controls, and other browser concerns. Open up the Issues panel in Chrome DevTools for more details on each issue."
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "display": "",
+          "description": "[Avoid chaining critical requests](https://developer.chrome.com/docs/performance/insights/network-dependency-tree) by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "display": "Est savings of 220\u00a0ms",
+          "description": "Requests are blocking the page\u2019s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path."
+        },
+        {
+          "id": "font-display-insight",
+          "title": "Font display",
+          "score": 0,
+          "display": "Est savings of 150\u00a0ms",
+          "description": "Consider setting [`font-display`](https://developer.chrome.com/docs/performance/insights/font-display) to `swap` or `optional` to ensure text is consistently visible. `swap` can be further optimized to mitigate layout shifts with [font metric overrides](https://developer.chrome.com/blog/font-fallbacks)."
+        },
+        {
+          "id": "unminified-javascript",
+          "title": "Minify JavaScript",
+          "score": 0.5,
+          "display": "Est savings of 2\u00a0KiB",
+          "description": "Minifying JavaScript files can reduce payload sizes and script parse time. [Learn how to minify JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unminified-javascript/)."
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "display": "Est savings of 86\u00a0KiB",
+          "description": "Reducing the download time of images can improve the perceived load time of the page and LCP. [Learn more about optimizing image size](https://developer.chrome.com/docs/performance/insights/image-delivery)."
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "score": 0.5,
+          "display": "Est savings of 526\u00a0KiB",
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/)."
+        },
+        {
+          "id": "legacy-javascript-insight",
+          "title": "Legacy JavaScript",
+          "score": 0.5,
+          "display": "Est savings of 10\u00a0KiB",
+          "description": "Polyfills and transforms enable older browsers to use new JavaScript features. However, many aren\u2019t necessary for modern browsers. Consider modifying your JavaScript build process to not transpile [Baseline](https://web.dev/articles/baseline-and-polyfills) features, unless you know you must support older browsers. [Learn why most sites can deploy ES6+ code without transpiling](https://developer.chrome.com/docs/performance/insights/legacy-javascript)."
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "display": "Est savings of 28\u00a0KiB",
+          "description": "A long cache lifetime can speed up repeat visits to your page. [Learn more about caching](https://developer.chrome.com/docs/performance/insights/cache)."
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.57,
+          "display": "230\u00a0ms",
+          "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task. [Learn more about the Maximum Potential First Input Delay metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-max-potential-fid/)."
+        },
+        {
+          "id": "total-blocking-time",
+          "title": "Total Blocking Time",
+          "score": 0.69,
+          "display": "250\u00a0ms",
+          "description": "Sum of all time periods between FCP and Time to Interactive, when task length exceeded 50ms, expressed in milliseconds. [Learn more about the Total Blocking Time metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-total-blocking-time/)."
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.76,
+          "display": "3.2\u00a0s",
+          "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/)."
+        }
+      ],
+      "passed_audits_count": 81,
+      "seo_audits": [
+        {
+          "id": "is-crawlable",
+          "title": "Page isn\u2019t blocked from indexing",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "document-title",
+          "title": "Document has a `<title>` element",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "meta-description",
+          "title": "Document has a meta description",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has successful HTTP status code",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "link-text",
+          "title": "Links have descriptive text",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are crawlable",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is valid",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements have `[alt]` attributes",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "hreflang",
+          "title": "Document has a valid `hreflang`",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "canonical",
+          "title": "Document has a valid `rel=canonical`",
+          "score": 1,
+          "pass": true
+        }
+      ],
+      "accessibility_audits": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "score": 0,
+          "display": ""
+        }
+      ],
+      "audit_details": {
+        "unminified-javascript": {
+          "title": "Minify JavaScript",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/main.js?v=2037",
+              "totalBytes": 10162,
+              "wastedBytes": 2184
+            }
+          ],
+          "total_items": 1
+        },
+        "image-delivery-insight": {
+          "title": "Improve image delivery",
+          "headings": [
+            "node",
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "node": "{'boundingRect': {'bottom': 3763, 'left': 15, 'width': 1305, 'height': 680, 'right': 1320, 'top': 3083}, 'path': '1,HTML,1,BODY,3,MAIN,4,SECTION,0,DIV,1,A,0,DIV,0,PICTURE,2,IMG', 'lhId': 'page-10-IMG'",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_bbi2_desktop.png?v=2037",
+              "totalBytes": 81914,
+              "wastedBytes": 44072
+            },
+            {
+              "node": "{'type': 'node', 'selector': 'a.home-bigbanner-item-link > div.home-bigbanner-item-image > picture > img.w-100', 'snippet': '<img class=\"w-100 w-full\" src=\"https://cdn.hstatic.net/themes/200001017411/",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_bbi_desktop_1.png?v=2037",
+              "totalBytes": 74616,
+              "wastedBytes": 38542
+            },
+            {
+              "node": "{'type': 'node', 'nodeLabel': 'MECI Vi\u1ec7t Nam', 'selector': 'div.headers2-wrap > div.headers2-left > a > img.w-100', 'boundingRect': {'bottom': 62, 'left': 15, 'width': 74, 'height': 55, 'right': 89, '",
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/shop_logo_image.png?v=2037",
+              "totalBytes": 6198,
+              "wastedBytes": 5517
+            }
+          ],
+          "total_items": 3
+        },
+        "origin-isolation": {
+          "title": "Ensure proper origin isolation with COOP",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No COOP header found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "csp-xss": {
+          "title": "Ensure CSP is effective against XSS attacks",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "`script-src` directive is missing. This can allow the execution of unsafe scripts.",
+              "directive": "script-src",
+              "severity": "High"
+            },
+            {
+              "description": "Missing `object-src` allows the injection of plugins that execute unsafe scripts. Consider setting `object-src` to `'none'` if you can.",
+              "directive": "object-src",
+              "severity": "High"
+            }
+          ],
+          "total_items": 2
+        },
+        "main-thread-tasks": {
+          "title": "Tasks",
+          "headings": [
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "startTime": 818.794,
+              "duration": 14.54
+            },
+            {
+              "startTime": 867.617,
+              "duration": 10.62
+            },
+            {
+              "startTime": 885.941,
+              "duration": 27.61
+            },
+            {
+              "startTime": 915.186,
+              "duration": 9.893
+            },
+            {
+              "startTime": 931.184,
+              "duration": 10.048
+            }
+          ],
+          "total_items": 31
+        },
+        "dom-size-insight": {
+          "title": "Optimize DOM size",
+          "headings": [
+            "statistic",
+            "node",
+            "value"
+          ],
+          "items": [
+            {
+              "statistic": "Total elements",
+              "value": "{'type': 'numeric', 'granularity': 1, 'value': 761}"
+            },
+            {
+              "statistic": "DOM depth",
+              "node": "{'nodeLabel': 'form.js-submit-meciform > div.form-pricing-wrapper > div.form-pricing-item > input', 'boundingRect': {'top': 0, 'right': 0, 'left': 0, 'bottom': 0, 'width': 0, 'height': 0}, 'type': 'no",
+              "value": "{'value': 16, 'granularity': 1, 'type': 'numeric'}"
+            },
+            {
+              "statistic": "Most children",
+              "node": "{'selector': 'body.page_index', 'snippet': '<body class=\"page_index \" style=\"--spacing-2ben: 22.5px;\">', 'type': 'node', 'nodeLabel': 'body.page_index', 'boundingRect': {'top': 0, 'left': 0, 'height':",
+              "value": "{'granularity': 1, 'type': 'numeric', 'value': 17}"
+            }
+          ],
+          "total_items": 3
+        },
+        "valid-source-maps": {
+          "title": "Missing source maps for large first-party JavaScript",
+          "headings": [
+            "scriptUrl",
+            "sourceMapUrl"
+          ],
+          "items": [
+            {
+              "scriptUrl": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5JyoLiI"
+            },
+            {
+              "scriptUrl": "https://mecivietnam.com/zogz/fKXB8AlSYUwTCOy96i5Zs_Rc_Qnrdjmbk_B3YUFvGEEwti4i"
+            },
+            {
+              "scriptUrl": "https://mecivietnam.com/zogz/"
+            },
+            {
+              "scriptUrl": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825",
+              "sourceMapUrl": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.js.map"
+            },
+            {
+              "scriptUrl": "https://cdn.jsdelivr.net/npm/swiper@11/swiper.min.js",
+              "sourceMapUrl": "https://cdn.jsdelivr.net/npm/swiper@11/swiper.min.js.map"
+            }
+          ],
+          "total_items": 5
+        },
+        "non-composited-animations": {
+          "title": "Avoid non-composited animations",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'path': '1,HTML,1,BODY,4,I,0,I,0,FONT,0,FONT,8,DIV,0,DIV,2,DIV,0,DIV,0,DIV', 'lhId': 'page-6-DIV', 'selector': 'div#gom-all-in-one > div#zalo-vr > div.phone-vr > div.phone-vr-circle-fill', 'type': 'n"
+            },
+            {
+              "node": "{'type': 'node', 'snippet': '<div class=\"phone-vr-circle-fill\">', 'boundingRect': {'height': 59, 'width': 59, 'left': 15, 'bottom': 909, 'top': 850, 'right': 74}, 'nodeLabel': 'div#gom-all-in-one > di"
+            }
+          ],
+          "total_items": 2
+        },
+        "third-parties-insight": {
+          "title": "3rd parties",
+          "headings": [
+            "entity",
+            "transferSize",
+            "mainThreadTime"
+          ],
+          "items": [
+            {
+              "entity": "hstatic.net",
+              "transferSize": 713796,
+              "mainThreadTime": 103.665
+            },
+            {
+              "entity": "Google Tag Manager",
+              "transferSize": 202827,
+              "mainThreadTime": 63.578
+            },
+            {
+              "entity": "JSDelivr CDN",
+              "transferSize": 53041,
+              "mainThreadTime": 33.419
+            },
+            {
+              "entity": "Crowd Control",
+              "transferSize": 32219,
+              "mainThreadTime": 21.958
+            },
+            {
+              "entity": "TikTok",
+              "transferSize": 0,
+              "mainThreadTime": 12.142
+            }
+          ],
+          "total_items": 22
+        },
+        "total-byte-weight": {
+          "title": "Avoids enormous network payloads",
+          "headings": [
+            "url",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSYUwTCOy96i5Zs_Rc_Qnrdjmbk_B3YUFvGEEwti4i",
+              "totalBytes": 212054
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "totalBytes": 202299
+            },
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/webfonts/fa-light-300.woff2",
+              "totalBytes": 186362
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "totalBytes": 184339
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5JyoLiI",
+              "totalBytes": 181593
+            }
+          ],
+          "total_items": 10
+        },
+        "mainthread-work-breakdown": {
+          "title": "Minimizes main-thread work",
+          "headings": [
+            "groupLabel",
+            "duration"
+          ],
+          "items": [
+            {
+              "groupLabel": "Script Evaluation",
+              "duration": 596.179999999993
+            },
+            {
+              "groupLabel": "Script Parsing & Compilation",
+              "duration": 305.523
+            },
+            {
+              "groupLabel": "Other",
+              "duration": 298.629999999997
+            },
+            {
+              "groupLabel": "Style & Layout",
+              "duration": 159.01199999999986
+            },
+            {
+              "groupLabel": "Rendering",
+              "duration": 95.85600000000146
+            }
+          ],
+          "total_items": 7
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "totalBytes": 201610,
+              "wastedBytes": 137847
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtm.js?id=GTM-5T594XC5",
+              "totalBytes": 169705,
+              "wastedBytes": 122032
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSYUwTCOy96i5Zs_Rc_Qnrdjmbk_B3YUFvGEEwti4i",
+              "totalBytes": 211166,
+              "wastedBytes": 87196
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "totalBytes": 183412,
+              "wastedBytes": 79490
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5JyoLiI",
+              "totalBytes": 180711,
+              "wastedBytes": 74056
+            }
+          ],
+          "total_items": 6
+        },
+        "unminified-css": {
+          "title": "Minify CSS",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/main.scss.css?v=2037",
+              "totalBytes": 29155,
+              "wastedBytes": 7799
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/cus.scss.css?v=2037",
+              "totalBytes": 16784,
+              "wastedBytes": 4028
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/index.scss.css?v=2037",
+              "totalBytes": 10004,
+              "wastedBytes": 2094
+            }
+          ],
+          "total_items": 3
+        },
+        "network-server-latency": {
+          "title": "Server Backend Latencies",
+          "headings": [
+            "origin",
+            "serverResponseTime"
+          ],
+          "items": [
+            {
+              "origin": "https://pro.fontawesome.com",
+              "serverResponseTime": 6
+            },
+            {
+              "origin": "https://mecivietnam.com",
+              "serverResponseTime": 4.5
+            },
+            {
+              "origin": "https://www.googletagmanager.com",
+              "serverResponseTime": 3
+            },
+            {
+              "origin": "https://cdn.jsdelivr.net",
+              "serverResponseTime": 2
+            },
+            {
+              "origin": "https://p.mrktmtrcs.net",
+              "serverResponseTime": 2
+            }
+          ],
+          "total_items": 45
+        },
+        "layout-shifts": {
+          "title": "Avoid large layout shifts",
+          "headings": [
+            "node",
+            "score"
+          ],
+          "items": [
+            {
+              "node": "{'snippet': '<div class=\"row\">', 'lhId': 'page-1-DIV', 'path': '1,HTML,1,BODY,3,MAIN,2,SECTION,0,DIV,1,DIV', 'boundingRect': {'bottom': 1829, 'width': 1335, 'left': 0, 'right': 1335, 'height': 1003, '",
+              "score": 0.008137498564086116
+            }
+          ],
+          "total_items": 1
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/css/all.css",
+              "totalBytes": 32084,
+              "wastedBytes": 32004
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/main.scss.css?v=2037",
+              "totalBytes": 28638,
+              "wastedBytes": 27159
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/plugin.css?v=2037",
+              "totalBytes": 27256,
+              "wastedBytes": 26419
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/cus.scss.css?v=2037",
+              "totalBytes": 16266,
+              "wastedBytes": 13871
+            }
+          ],
+          "total_items": 4
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "headings": [
+            "url",
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSYUwTCOy96i5Zs_Rc_Qnrdjmbk_B3YUFvGEEwti4i",
+              "startTime": 3161.580800963833,
+              "duration": 228
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5JyoLiI",
+              "startTime": 2953.580800963833,
+              "duration": 208
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "startTime": 1707.5097940562223,
+              "duration": 86
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "startTime": 1184.5661098794997,
+              "duration": 82
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "startTime": 1793.5097940562223,
+              "duration": 63
+            }
+          ],
+          "total_items": 5
+        },
+        "heading-order": {
+          "title": "Heading elements are not in a sequentially-descending order",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'nodeLabel': 'C\u1eecA CU\u1ed0N NHANH PVC', 'type': 'node', 'snippet': '<h3 class=\"product-item-detail-title fontTitle\">', 'boundingRect': {'height': 45, 'left': 28, 'right': 239, 'width': 211, 'bottom': 1115"
+            }
+          ],
+          "total_items": 1
+        },
+        "network-requests": {
+          "title": "Network Requests",
+          "headings": [
+            "url",
+            "protocol",
+            "networkRequestTime",
+            "networkEndTime",
+            "transferSize",
+            "resourceSize",
+            "statusCode",
+            "mimeType",
+            "resourceType"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/",
+              "protocol": "h2",
+              "networkRequestTime": 1.171999990940094,
+              "networkEndTime": 815.7260000109673,
+              "transferSize": 23999,
+              "resourceSize": 104805,
+              "statusCode": 200,
+              "mimeType": "text/html",
+              "resourceType": "Document"
+            },
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/home_bbi_desktop_1.png?v=2037",
+              "protocol": "h2",
+              "networkRequestTime": 824.0749999880791,
+              "networkEndTime": 975.4239999651909,
+              "transferSize": 75128,
+              "resourceSize": 74616,
+              "statusCode": 200,
+              "mimeType": "image/png",
+              "resourceType": "Image"
+            },
+            {
+              "url": "https://stats.hstatic.net/beacon.min.js",
+              "protocol": "h2",
+              "networkRequestTime": 824.1759999990463,
+              "networkEndTime": 843.7010000348091,
+              "transferSize": 14249,
+              "resourceSize": 42325,
+              "statusCode": 200,
+              "mimeType": "text/javascript",
+              "resourceType": "Script"
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-94BSES7NCZ",
+              "protocol": "h2",
+              "networkRequestTime": 878.8610000014305,
+              "networkEndTime": 899.75,
+              "transferSize": 202299,
+              "resourceSize": 613890,
+              "statusCode": 200,
+              "mimeType": "application/javascript",
+              "resourceType": "Script"
+            },
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/css/all.css",
+              "protocol": "h2",
+              "networkRequestTime": 824.2599999904633,
+              "networkEndTime": 865.1409999728203,
+              "transferSize": 32596,
+              "resourceSize": 171080,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            }
+          ],
+          "total_items": 133
+        },
+        "errors-in-console": {
+          "title": "Browser errors were logged to the console",
+          "headings": [
+            "sourceLocation",
+            "description"
+          ],
+          "items": [
+            {
+              "sourceLocation": "https://c.cintnetworks.com/identity?a=5461&gdpr=0&id=Lotame:706ce6003eec33d32e97c44e35874020",
+              "description": "Failed to load resource: net::ERR_CONNECTION_FAILED"
+            },
+            {
+              "sourceLocation": "https://ssum-sec.casalemedia.com/ium?sourceid=11&uid=706ce6003eec33d32e97c44e35874020&gdpr=0",
+              "description": "Failed to load resource: the server responded with a status of 400 (Bad Request)"
+            },
+            {
+              "sourceLocation": "https://dmp.truoptik.com/f2d2e39fc16bc9cc/sync.gif?cbp=tpid&cbk=https%3A%2F%2Fsync.crwdcntrl.net%2Fmap%2Fc%3D10832%2Ftp%3DTRUP",
+              "description": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+            },
+            {
+              "sourceLocation": "https://mecivietnam.com/",
+              "description": "ReferenceError: $ is not defined\n    at https://mecivietnam.com/:1517:11"
+            },
+            {
+              "sourceLocation": "https://mecivietnam.com/",
+              "description": "ReferenceError: $ is not defined\n    at https://mecivietnam.com/:1689:3"
+            }
+          ],
+          "total_items": 7
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "headings": [
+            "url",
+            "responseTime"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/",
+              "responseTime": 151
+            }
+          ],
+          "total_items": 1
+        },
+        "trusted-types-xss": {
+          "title": "Mitigate DOM-based XSS with Trusted Types",
+          "headings": [
+            "description",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No `Content-Security-Policy` header with Trusted Types directive found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "third-party-cookies": {
+          "title": "Uses third-party cookies",
+          "headings": [
+            "name",
+            "url"
+          ],
+          "items": [
+            {
+              "name": "_cc_dc",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            },
+            {
+              "name": "_cc_id",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            },
+            {
+              "name": "_cc_cc",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            },
+            {
+              "name": "_cc_aud",
+              "url": "https://tags.crwdcntrl.net/lt/shared/2/lt.iframe.html?c=3825"
+            }
+          ],
+          "total_items": 4
+        },
+        "legacy-javascript-insight": {
+          "title": "Legacy JavaScript",
+          "headings": [
+            "url",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+              "wastedBytes": 10616
+            }
+          ],
+          "total_items": 1
+        },
+        "resource-summary": {
+          "title": "Resources Summary",
+          "headings": [
+            "label",
+            "requestCount",
+            "transferSize"
+          ],
+          "items": [
+            {
+              "label": "Total",
+              "requestCount": 133,
+              "transferSize": 2173592
+            },
+            {
+              "label": "Script",
+              "requestCount": 24,
+              "transferSize": 1004474
+            },
+            {
+              "label": "Font",
+              "requestCount": 8,
+              "transferSize": 625889
+            },
+            {
+              "label": "Image",
+              "requestCount": 52,
+              "transferSize": 348497
+            },
+            {
+              "label": "Stylesheet",
+              "requestCount": 9,
+              "transferSize": 127114
+            }
+          ],
+          "total_items": 9
+        },
+        "inspector-issues": {
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "headings": [
+            "issueType"
+          ],
+          "items": [
+            {
+              "issueType": "Cookie"
+            }
+          ],
+          "total_items": 1
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "headings": [
+            "url",
+            "total",
+            "scripting",
+            "scriptParseCompile"
+          ],
+          "items": [
+            {
+              "url": "https://mecivietnam.com/",
+              "total": 417.90300000000127,
+              "scripting": 18.919000000000008,
+              "scriptParseCompile": 3.9929999999999994
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSYUwTCOy96i5Zs_Rc_Qnrdjmbk_B3YUFvGEEwti4i",
+              "total": 231.37899999999928,
+              "scripting": 135.6269999999993,
+              "scriptParseCompile": 74.37299999999999
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/fKXB8AlSZzYHDZnWmk5bzIU27V-1KCKAl6J9KBg3Gkdk5JyoLiI",
+              "total": 209.35300000000018,
+              "scripting": 145.54200000000017,
+              "scriptParseCompile": 61.434000000000005
+            },
+            {
+              "url": "https://mecivietnam.com/zogz/",
+              "total": 179.06999999999994,
+              "scripting": 127.94599999999994,
+              "scriptParseCompile": 49.34
+            },
+            {
+              "url": "Unattributable",
+              "total": 124.90200000000047,
+              "scripting": 2.2529999999999983,
+              "scriptParseCompile": 0
+            }
+          ],
+          "total_items": 6
+        },
+        "cache-insight": {
+          "title": "Use efficient cache lifetimes",
+          "headings": [
+            "url",
+            "cacheLifetimeMs",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://p.mrktmtrcs.net/mm.js",
+              "cacheLifetimeMs": 14400000,
+              "totalBytes": 14990
+            },
+            {
+              "url": "https://tags.crwdcntrl.net/lt/c/3825/lt.min.js",
+              "cacheLifetimeMs": 86400000,
+              "totalBytes": 21096
+            },
+            {
+              "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+              "cacheLifetimeMs": 86400000,
+              "totalBytes": 10611
+            },
+            {
+              "url": "https://s10.histats.com/js15_as.js",
+              "cacheLifetimeMs": 28800000,
+              "totalBytes": 4900
+            },
+            {
+              "url": "https://cdn.jsdelivr.net/npm/swiper@11/swiper.min.js",
+              "cacheLifetimeMs": 604800000,
+              "totalBytes": 19213
+            }
+          ],
+          "total_items": 7
+        },
+        "image-redundant-alt": {
+          "title": "Image elements do not have `[alt]` attributes that are redundant text.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'boundingRect': {'height': 196, 'top': 4412, 'width': 294, 'left': 544, 'bottom': 4608, 'right': 839}, 'type': 'node', 'snippet': '<img loading=\"lazy\" decoding=\"async\" src=\"\" alt=\"NUTIFOOD\" width=\"60"
+            },
+            {
+              "node": "{'boundingRect': {'top': 4412, 'width': 294, 'right': 1373, 'height': 196, 'bottom': 4608, 'left': 1078}, 'nodeLabel': 'THU\u1eacN L\u1ee2I', 'type': 'node', 'selector': 'div.swiper-wrapper > div.swiper-slide >"
+            },
+            {
+              "node": "{'type': 'node', 'selector': 'div.swiper-wrapper > div.swiper-slide > a > img', 'path': '1,HTML,1,BODY,3,MAIN,6,SECTION,0,DIV,0,DIV,1,I,0,I,0,DIV,0,DIV,0,DIV,2,DIV,0,A,0,IMG', 'lhId': '2-4-IMG', 'expl"
+            },
+            {
+              "node": "{'selector': 'div.swiper-wrapper > div.swiper-slide > a > img', 'path': '1,HTML,1,BODY,3,MAIN,6,SECTION,0,DIV,0,DIV,1,I,0,I,0,DIV,0,DIV,0,DIV,3,DIV,0,A,0,IMG', 'lhId': '2-5-IMG', 'snippet': '<img load"
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,3,MAIN,6,SECTION,0,DIV,0,DIV,1,I,0,I,0,DIV,0,DIV,0,DIV,4,DIV,0,A,0,IMG', 'lhId': '2-6-IMG', 'nodeLabel': 'OLAM GROUP', 'snippet': '<img loading=\"lazy\" decoding=\"async\" src=\"\" a"
+            }
+          ],
+          "total_items": 5
+        },
+        "js-libraries": {
+          "title": "Detected JavaScript libraries",
+          "headings": [
+            "name",
+            "version"
+          ],
+          "items": [
+            {
+              "name": "Bootstrap",
+              "version": "4.5.3"
+            },
+            {
+              "name": "jQuery",
+              "version": "3.7.1"
+            },
+            {
+              "name": "Moment.js",
+              "version": "2.29.4"
+            },
+            {
+              "name": "core-js",
+              "version": "core-js-global@2.5.7"
+            }
+          ],
+          "total_items": 4
+        },
+        "baseline": {
+          "title": "Baseline Features",
+          "headings": [
+            "featureId",
+            "displayStatus",
+            "source"
+          ],
+          "items": [
+            {
+              "featureId": "https://webstatus.dev/features/marker",
+              "displayStatus": "{'status': 'limited', 'displayString': 'Limited Availability', 'type': 'baseline-status'}",
+              "source": "https://mecivietnam.com/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/background-clip-text",
+              "displayStatus": "{'displayString': 'Limited Availability', 'status': 'limited', 'type': 'baseline-status'}",
+              "source": "https://mecivietnam.com/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/speculation-rules",
+              "displayStatus": "{'displayString': 'Limited Availability', 'status': 'limited', 'type': 'baseline-status'}",
+              "source": "https://mecivietnam.com/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/requestidlecallback",
+              "displayStatus": "{'type': 'baseline-status', 'status': 'limited', 'displayString': 'Limited Availability'}",
+              "source": "_lighthouse-eval.js"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/ua-client-hints",
+              "displayStatus": "{'type': 'baseline-status', 'displayString': 'Limited Availability', 'status': 'limited'}",
+              "source": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+            }
+          ],
+          "total_items": 32
+        },
+        "render-blocking-insight": {
+          "title": "Render-blocking requests",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://cdn.hstatic.net/themes/200001017411/1001401203/14/cus.scss.css?v=2037",
+              "totalBytes": 16784,
+              "wastedMs": 241
+            }
+          ],
+          "total_items": 1
+        },
+        "network-rtt": {
+          "title": "Network Round Trip Times",
+          "headings": [
+            "origin",
+            "rtt"
+          ],
+          "items": [
+            {
+              "origin": "https://s4.histats.com",
+              "rtt": 56.956815
+            },
+            {
+              "origin": "https://e.dtscout.com",
+              "rtt": 25.570575
+            },
+            {
+              "origin": "https://loadus.exelator.com",
+              "rtt": 24.893279999999997
+            },
+            {
+              "origin": "https://t.dtscout.com",
+              "rtt": 11.75363999999999
+            },
+            {
+              "origin": "https://t.dtscdn.com",
+              "rtt": 10.816605
+            }
+          ],
+          "total_items": 45
+        },
+        "identical-links-same-purpose": {
+          "title": "Identical links have the same purpose.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'explanation': 'Fix all of the following:\\n  Check that links have the same purpose, or are intentionally ambiguous.', 'lhId': '2-8-A', 'path': '1,HTML,1,BODY,3,MAIN,6,SECTION,0,DIV,0,DIV,0,DIV,1,I,0"
+            }
+          ],
+          "total_items": 1
+        },
+        "font-display-insight": {
+          "title": "Font display",
+          "headings": [
+            "url",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/webfonts/fa-light-300.woff2",
+              "wastedMs": 145
+            },
+            {
+              "url": "https://pro.fontawesome.com/releases/v5.12.1/webfonts/fa-solid-900.woff2",
+              "wastedMs": 30
+            }
+          ],
+          "total_items": 2
+        },
+        "has-hsts": {
+          "title": "Use a strong HSTS policy",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "`max-age` is too low",
+              "directive": "max-age",
+              "severity": "High"
+            },
+            {
+              "description": "No `includeSubDomains` directive found",
+              "directive": "includeSubDomains",
+              "severity": "Medium"
+            },
+            {
+              "description": "No `preload` directive found",
+              "directive": "preload",
+              "severity": "Medium"
+            }
+          ],
+          "total_items": 3
+        },
+        "viewport-insight": {
+          "title": "Optimize viewport for mobile",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'nodeLabel': 'head > meta', 'path': '1,HTML,0,HEAD,9,META', 'lhId': 'page-12-META', 'boundingRect': {'width': 0, 'bottom': 0, 'right': 0, 'top': 0, 'left': 0, 'height': 0}, 'snippet': '<meta name=\"vi"
+            }
+          ],
+          "total_items": 1
+        }
+      },
+      "analysis_timestamp": "2026-12-15T08:14:04.282Z",
+      "error": null
+    }
+  },
+  "crux": {
+    "target": "https://mecivietnam.com/",
+    "metrics": {
+      "experimental_time_to_first_byte": {
+        "p75": 1449,
+        "rating": "needs-improvement",
+        "label": "TTFB",
+        "unit": "ms",
+        "good_threshold": 800,
+        "poor_threshold": 1800,
+        "distribution": {
+          "good": 39.8,
+          "needs_improvement": 44.4,
+          "poor": 15.9
+        }
+      },
+      "largest_contentful_paint": {
+        "p75": 3833,
+        "rating": "needs-improvement",
+        "label": "LCP",
+        "unit": "ms",
+        "good_threshold": 2500,
+        "poor_threshold": 4000,
+        "distribution": {
+          "good": 49.1,
+          "needs_improvement": 27.7,
+          "poor": 23.2
+        }
+      },
+      "largest_contentful_paint_image_element_render_delay": {
+        "p75": 1028,
+        "rating": "unknown",
+        "label": "largest_contentful_paint_image_element_render_delay",
+        "unit": "",
+        "good_threshold": null,
+        "poor_threshold": null
+      },
+      "largest_contentful_paint_image_resource_load_duration": {
+        "p75": 317,
+        "rating": "unknown",
+        "label": "largest_contentful_paint_image_resource_load_duration",
+        "unit": "",
+        "good_threshold": null,
+        "poor_threshold": null
+      },
+      "round_trip_time": {
+        "p75": 135,
+        "rating": "unknown",
+        "label": "round_trip_time",
+        "unit": "",
+        "good_threshold": null,
+        "poor_threshold": null,
+        "distribution": {
+          "good": 23.1,
+          "needs_improvement": 72.5,
+          "poor": 4.4
+        }
+      },
+      "cumulative_layout_shift": {
+        "p75": 0.0,
+        "rating": "good",
+        "label": "CLS",
+        "unit": "",
+        "good_threshold": 0.1,
+        "poor_threshold": 0.25,
+        "distribution": {
+          "good": 98.2,
+          "needs_improvement": 1.2,
+          "poor": 0.5
+        }
+      },
+      "experimental_first_contentful_paint_with_softnavs": {
+        "p75": 2855,
+        "rating": "unknown",
+        "label": "experimental_first_contentful_paint_with_softnavs",
+        "unit": "",
+        "good_threshold": null,
+        "poor_threshold": null,
+        "distribution": {
+          "good": 46.7,
+          "needs_improvement": 30.8,
+          "poor": 22.5
+        }
+      },
+      "interaction_to_next_paint": {
+        "p75": 353,
+        "rating": "needs-improvement",
+        "label": "INP",
+        "unit": "ms",
+        "good_threshold": 200,
+        "poor_threshold": 500,
+        "distribution": {
+          "good": 54.8,
+          "needs_improvement": 29.6,
+          "poor": 15.6
+        }
+      },
+      "largest_contentful_paint_image_time_to_first_byte": {
+        "p75": 1450,
+        "rating": "unknown",
+        "label": "largest_contentful_paint_image_time_to_first_byte",
+        "unit": "",
+        "good_threshold": null,
+        "poor_threshold": null
+      },
+      "experimental_cumulative_layout_shift_with_softnavs": {
+        "p75": 0.0,
+        "rating": "unknown",
+        "label": "experimental_cumulative_layout_shift_with_softnavs",
+        "unit": "",
+        "good_threshold": null,
+        "poor_threshold": null,
+        "distribution": {
+          "good": 98.2,
+          "needs_improvement": 1.3,
+          "poor": 0.5
+        }
+      },
+      "experimental_interaction_to_next_paint_with_softnavs": {
+        "p75": 352,
+        "rating": "unknown",
+        "label": "experimental_interaction_to_next_paint_with_softnavs",
+        "unit": "",
+        "good_threshold": null,
+        "poor_threshold": null,
+        "distribution": {
+          "good": 54.8,
+          "needs_improvement": 29.5,
+          "poor": 15.6
+        }
+      },
+      "experimental_largest_contentful_paint_with_softnavs": {
+        "p75": 3834,
+        "rating": "unknown",
+        "label": "experimental_largest_contentful_paint_with_softnavs",
+        "unit": "",
+        "good_threshold": null,
+        "poor_threshold": null,
+        "distribution": {
+          "good": 49.2,
+          "needs_improvement": 27.7,
+          "poor": 23.1
+        }
+      },
+      "first_contentful_paint": {
+        "p75": 2855,
+        "rating": "needs-improvement",
+        "label": "FCP",
+        "unit": "ms",
+        "good_threshold": 1800,
+        "poor_threshold": 3000,
+        "distribution": {
+          "good": 46.7,
+          "needs_improvement": 30.8,
+          "poor": 22.5
+        }
+      },
+      "largest_contentful_paint_image_resource_load_delay": {
+        "p75": 1316,
+        "rating": "unknown",
+        "label": "largest_contentful_paint_image_resource_load_delay",
+        "unit": "",
+        "good_threshold": null,
+        "poor_threshold": null
+      }
+    },
+    "collection_period": {
+      "first": "2026-11-16",
+      "last": "2026-12-13"
+    },
+    "form_factor": "ALL",
+    "error": null
+  },
+  "error": null
+}

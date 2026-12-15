@@ -10,7 +10,7 @@
     "robots_error": null,
     "crawl_blocked_reason": null,
     "errors_count": 0,
-    "sitemap_urls_count": 237,
+    "sitemap_urls_count": 255,
     "depth_limited": false,
     "rate_limited": false,
     "truncated": true,
@@ -57,14 +57,14 @@
     ],
     "missing_titles": [],
     "missing_descriptions": [],
-    "thin_pages_under_300w": [
-      "https://mecivietnam.com/blogs/blog-new/dich-vu"
-    ],
+    "thin_pages_under_300w": [],
     "redirect_chains": [],
     "broken_internal_links": [],
     "orphan_urls": [],
     "orphans_verified": false,
     "unverified_orphan_candidates": [
+      "https://mecivietnam.com/blogs/blog-new",
+      "https://mecivietnam.com/blogs/chinh-sach",
       "https://mecivietnam.com/blogs/chinh-sach/chinh-sach-bao-hanh",
       "https://mecivietnam.com/blogs/chinh-sach/chinh-sach-doi-tra",
       "https://mecivietnam.com/blogs/chinh-sach/chinh-sach-thanh-toan",
@@ -83,6 +83,7 @@
       "https://mecivietnam.com/blogs/du-an-khac/du-an-nutifood-rem-nhua-pvc",
       "https://mecivietnam.com/blogs/du-an-khac/du-an-nutrinest",
       "https://mecivietnam.com/blogs/du-an-khac/du-an-nutrinest-vach-ngan-nhua-va-cua-he-lua",
+      "https://mecivietnam.com/blogs/du-an-khac/du-an-ojitex-bao-tri-bao-duong-dinh-ky",
       "https://mecivietnam.com/blogs/du-an-khac/du-an-ojitex-ve-sinh-nha-may",
       "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai",
       "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-global-agri-long-an",
@@ -95,6 +96,7 @@
       "https://mecivietnam.com/blogs/du-an-khac/du-an-vedan",
       "https://mecivietnam.com/blogs/du-an-khac/hanh-trinh-meci-phuc-vu-va-dong-hanh-cung-nha-may-dau-tien",
       "https://mecivietnam.com/blogs/du-an-khac/lap-dat-combo-4-giai-phap-ngan-con-trung-tai-nha-may-cj-vung-tau",
+      "https://mecivietnam.com/blogs/landingpage",
       "https://mecivietnam.com/blogs/landingpage/cam-on-quy-khach-gpnx",
       "https://mecivietnam.com/blogs/tu-van/4-su-khac-biet-khi-so-sanh-cua-truot-tran-dung-va-ngang",
       "https://mecivietnam.com/blogs/tu-van/5-loai-con-trung-gay-hai-trong-nha-may-thuc-pham",
@@ -103,8 +105,8 @@
       "https://mecivietnam.com/blogs/tu-van/7-cach-chong-con-trung-vao-nha-hieu-qua",
       "https://mecivietnam.com/blogs/tu-van/7-luu-y-khi-lap-dat-den-diet-con-trung",
       "https://mecivietnam.com/blogs/tu-van/bang-gia-rem-nhua-pvc-meci",
-      "https://mecivietnam.com/blogs/tu-van/bao-gia-cua-truot-tran-panel-moi-nhat",
       "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong",
+      "https://mecivietnam.com/blogs/tu-van/bao-gia-rem-nhua-nam-cham-meci",
       "https://mecivietnam.com/blogs/tu-van/bao-gia-sua-chua-cua-truot-tran",
       "https://mecivietnam.com/blogs/tu-van/bao-lau-thi-nen-bao-duong-bao-tri-cua-cuon-nhanh-pvc",
       "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi",
@@ -133,11 +135,12 @@
       "https://mecivietnam.com/blogs/tu-van/khi-nao-nen-dung-van-hanh-cua-cuon-nhanh-de-tranh-hong-lan-rong",
       "https://mecivietnam.com/blogs/tu-van/khi-nao-nen-sua-khi-nao-nen-thay-moi-cua-cuon-nhanh",
       "https://mecivietnam.com/blogs/tu-van/kich-thuoc-quat-cat-gio-pho-bien-va-cach-lua-chon-phu-hop",
+      "https://mecivietnam.com/blogs/tu-van/ky-thuat-tao-vung-dem-khong-khi-giup-giam-con-trung-xam-nhap",
       "https://mecivietnam.com/blogs/tu-van/lap-rem-nhua-sai-cach-co-the-lam-that-thoat-hoi-lanh-gap-doi",
       "https://mecivietnam.com/blogs/tu-van/loi-cua-cuon-nhanh-khong-dong-kin-va-cach-khac-phuc",
-      "https://mecivietnam.com/blogs/tu-van/loi-ich-uu-nhuoc-diem-cua-cuon-nhanh-pvc",
       "https://mecivietnam.com/blogs/tu-van/luu-y-khi-chon-cua-truot-tran-phu-hop",
       "https://mecivietnam.com/blogs/tu-van/luu-y-su-dung-quat-cat-gio",
+      "https://mecivietnam.com/blogs/tu-van/meci-huong-dan-cach-chon-rem-nhua-pvc-dung-chuan",
       "https://mecivietnam.com/blogs/tu-van/meo-bao-tri-cua-cuon-nhanh-nha-xuong",
       "https://mecivietnam.com/blogs/tu-van/nang-cap-cua-cuon-nhanh-nha-xuong-de-toi-uu-van-hanh",
       "https://mecivietnam.com/blogs/tu-van/nen-lap-rem-nhua-pvc-he-co-dinh-hay-he-keo-xep-cho-cua-kho",
@@ -151,6 +154,7 @@
       "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-hoat-dong-24-24-duoc-khong",
       "https://mecivietnam.com/blogs/tu-van/quy-dinh-tieu-chuan-ve-cua-cuon-nhanh-nha-xuong",
       "https://mecivietnam.com/blogs/tu-van/quy-trinh-bao-tri-cua-truot-tran-voi-11-buoc-chi-tiet",
+      "https://mecivietnam.com/blogs/tu-van/quy-trinh-lap-dat-cua-cuon-nhanh",
       "https://mecivietnam.com/blogs/tu-van/quy-trinh-lap-dat-cua-cuon-nhanh-pvc",
       "https://mecivietnam.com/blogs/tu-van/sai-lam-khien-cua-cuon-nhanh-nhanh-hong",
       "https://mecivietnam.com/blogs/tu-van/san-nang-thuy-luc-co-the-chiu-tai-bao-nhieu-nen-chon-loai-nao",
@@ -171,8 +175,8 @@
       "https://mecivietnam.com/blogs/tu-van/tieu-chuan-brcgs-va-yeu-cau-ve-kiem-soat-sinh-vat-gay-hai",
       "https://mecivietnam.com/blogs/tu-van/tieu-chuan-kiem-soat-con-trung-trong-nha-may-xuat-khau-my-nhat",
       "https://mecivietnam.com/blogs/tu-van/top-5-cach-diet-con-trung-hieu-qua-cho-nha-xuong",
+      "https://mecivietnam.com/blogs/tu-van/top-5-loi-thiet-ke-loading-dock-gay-anh-huong-cho-nha-xuong",
       "https://mecivietnam.com/blogs/tu-van/top-5-nganh-cong-nghiep-su-dung-rem-nhua-nhieu-nhat",
-      "https://mecivietnam.com/blogs/tu-van/ung-dung-cua-cua-cuon-nhanh-pvc",
       "https://mecivietnam.com/blogs/tu-van/ung-dung-cua-cuon-truot-tran",
       "https://mecivietnam.com/blogs/tu-van/van-de-pho-bien-voi-cua-cuon-nhanh-nha-xuong",
       "https://mecivietnam.com/blogs/tu-van/vi-sao-doanh-nghiep-f-b-nen-su-dung-cua-tu-dong-dong-nhanh",
@@ -188,6 +192,8 @@
       "https://mecivietnam.com/pages/nutifood"
     ],
     "uncrawled_sitemap_urls": [
+      "https://mecivietnam.com/blogs/blog-new",
+      "https://mecivietnam.com/blogs/chinh-sach",
       "https://mecivietnam.com/blogs/chinh-sach/chinh-sach-bao-hanh",
       "https://mecivietnam.com/blogs/chinh-sach/chinh-sach-doi-tra",
       "https://mecivietnam.com/blogs/chinh-sach/chinh-sach-thanh-toan",
@@ -229,9 +235,11 @@
       "https://mecivietnam.com/blogs/du-an-khac/lap-dat-combo-4-giai-phap-ngan-con-trung-tai-nha-may-cj-vung-tau",
       "https://mecivietnam.com/blogs/du-an-khac/meci-sua-cua-cuon-nhanh-pvc-tai-mega-market-dong-nai",
       "https://mecivietnam.com/blogs/du-an-khac/sua-chua-dock-tui-khi-cho-nha-may-asia-dragon-1",
+      "https://mecivietnam.com/blogs/landingpage",
       "https://mecivietnam.com/blogs/landingpage/cam-on-quy-khach-gpnx",
       "https://mecivietnam.com/blogs/tu-van/3-sai-lam-pho-bien-khien-nha-xuong-diet-con-trung-khong-hieu-qua",
       "https://mecivietnam.com/blogs/tu-van/4-su-khac-biet-khi-so-sanh-cua-truot-tran-dung-va-ngang",
+      "https://mecivietnam.com/blogs/tu-van/5-giai-phap-ngan-that-thoat-hoi-lanh-cho-nha-xuong",
       "https://mecivietnam.com/blogs/tu-van/5-loai-con-trung-gay-hai-trong-nha-may-thuc-pham",
       "https://mecivietnam.com/blogs/tu-van/6-diem-so-sanh-quat-cat-gio-meci-va-quat-khac",
       "https://mecivietnam.com/blogs/tu-van/6-meo-su-dung-den-diet-con-trung-hieu-qua-nhat",
@@ -266,7 +274,6 @@
       "https://mecivietnam.com/blogs/tu-van/don-vi-thiet-ke-va-thi-cong-loading-dock-uy-tin",
       "https://mecivietnam.com/blogs/tu-van/giai-phap-bao-ve-moi-truong-nha-xuong-cong-nghiep-2026",
       "https://mecivietnam.com/blogs/tu-van/giai-phap-ngan-con-trung-cho-nha-xuong",
-      "https://mecivietnam.com/blogs/tu-van/giai-phap-ngan-that-thoat-hoi-lanh-cho-nha-xuong-1",
       "https://mecivietnam.com/blogs/tu-van/he-thong-kiem-soat-con-trung-nha-may",
       "https://mecivietnam.com/blogs/tu-van/hieu-dung-ve-do-day-rem-nhua-day-hon-chua-chac-tot-hon",
       "https://mecivietnam.com/blogs/tu-van/huong-dan-sua-chua-cua-cuon-nhanh-nha-xuong",
@@ -301,11 +308,13 @@
       "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-hoat-dong-24-24-duoc-khong",
       "https://mecivietnam.com/blogs/tu-van/quy-dinh-tieu-chuan-ve-cua-cuon-nhanh-nha-xuong",
       "https://mecivietnam.com/blogs/tu-van/quy-tac-kiem-soat-bui-cong-nghiep",
+      "https://mecivietnam.com/blogs/tu-van/quy-trinh-5-buoc-dat-hang-rem-nhua-nam-cham-tai-meci-viet-nam",
       "https://mecivietnam.com/blogs/tu-van/quy-trinh-bao-duong-cua-cuon-nhanh-pvc",
       "https://mecivietnam.com/blogs/tu-van/quy-trinh-bao-tri-cua-truot-tran-voi-11-buoc-chi-tiet",
       "https://mecivietnam.com/blogs/tu-van/quy-trinh-lap-dat-cua-cuon-nhanh",
       "https://mecivietnam.com/blogs/tu-van/quy-trinh-lap-dat-cua-cuon-nhanh-pvc",
       "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-co-giup-tiet-kiem-hoa-don-dien-lanh",
+      "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-la-gi-cong-dung-phan-loai-va-cach-chon-cho-nha-xuong",
       "https://mecivietnam.com/blogs/tu-van/sai-lam-khien-cua-cuon-nhanh-nhanh-hong",
       "https://mecivietnam.com/blogs/tu-van/san-nang-thuy-luc-co-the-chiu-tai-bao-nhieu-nen-chon-loai-nao",
       "https://mecivietnam.com/blogs/tu-van/so-sanh-bo-trum-tui-khi-voi-dock-bat-che",
@@ -332,6 +341,7 @@
       "https://mecivietnam.com/blogs/tu-van/ung-dung-cua-cua-cuon-nhanh-pvc",
       "https://mecivietnam.com/blogs/tu-van/ung-dung-cua-cuon-truot-tran",
       "https://mecivietnam.com/blogs/tu-van/van-de-pho-bien-voi-cua-cuon-nhanh-nha-xuong",
+      "https://mecivietnam.com/blogs/tu-van/ve-sinh-quat-cat-gio-bao-nhieu-tien-bang-gia-tham-khao-2026-tai-meci",
       "https://mecivietnam.com/blogs/tu-van/vi-sao-doanh-nghiep-f-b-nen-su-dung-cua-tu-dong-dong-nhanh",
       "https://mecivietnam.com/blogs/tu-van/vi-sao-ket-hop-cua-cuon-nhanh-pvc-va-quat-cat-gio-dat-hieu-qua-hon-khi",
       "https://mecivietnam.com/blogs/tu-van/vi-sao-khong-the-bao-gia-sua-cua-cuon-nhanh-chinh-xac-tu-xa",
@@ -355,40 +365,40 @@
         "inlinks": 97
       },
       {
-        "url": "https://mecivietnam.com/pages/giai-phap-nha-xuong",
+        "url": "https://mecivietnam.com/blogs/blog-new/dich-vu",
         "inlinks": 97
       },
       {
-        "url": "https://mecivietnam.com/blogs/blog-new/dich-vu",
-        "inlinks": 96
-      },
-      {
         "url": "https://mecivietnam.com/blogs/du-an-tieu-bieu",
-        "inlinks": 96
+        "inlinks": 97
       },
       {
         "url": "https://mecivietnam.com/blogs/su-kien",
-        "inlinks": 96
+        "inlinks": 97
       },
       {
         "url": "https://mecivietnam.com/blogs/tin-tuc",
-        "inlinks": 96
+        "inlinks": 97
       },
       {
         "url": "https://mecivietnam.com/blogs/truyen-thong",
-        "inlinks": 96
+        "inlinks": 97
       },
       {
         "url": "https://mecivietnam.com/blogs/tu-van",
-        "inlinks": 96
+        "inlinks": 97
       },
       {
         "url": "https://mecivietnam.com/blogs/tuyen-dung",
-        "inlinks": 96
+        "inlinks": 97
       },
       {
         "url": "https://mecivietnam.com/collections/all",
-        "inlinks": 96
+        "inlinks": 97
+      },
+      {
+        "url": "https://mecivietnam.com/collections/cua-cong-nghiep-meci-viet-nam",
+        "inlinks": 97
       }
     ],
     "least_linked_pages": [
@@ -425,11 +435,11 @@
         "inlinks": 1
       },
       {
-        "url": "https://mecivietnam.com/blogs/tu-van/quy-trinh-5-buoc-dat-hang-rem-nhua-nam-cham-tai-meci-viet-nam",
+        "url": "https://mecivietnam.com/blogs/tu-van/doi-trong-trong-rem-nhua-nam-cham-la-gi-vai-tro-va-tieu-chuan-ky-thuat",
         "inlinks": 1
       },
       {
-        "url": "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-la-gi-cong-dung-phan-loai-va-cach-chon-cho-nha-xuong",
+        "url": "https://mecivietnam.com/blogs/tu-van/rem-nhua-tu-tinh-cong-dung-va-ung-dung",
         "inlinks": 1
       }
     ]
@@ -474,9 +484,9 @@
       "desc_len": 155,
       "h1": [],
       "h1_count": 0,
-      "word_count": 293,
+      "word_count": 965,
       "canonical": "https://mecivietnam.com/blogs/blog-new/dich-vu",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 17,
       "images_total": 11,
       "images_missing_alt": 0,
@@ -531,7 +541,7 @@
       "h1_count": 0,
       "word_count": 677,
       "canonical": "https://mecivietnam.com/blogs/du-an-tieu-bieu",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 33,
       "images_total": 20,
       "images_missing_alt": 0,
@@ -969,7 +979,7 @@
       "h1_count": 1,
       "word_count": 301,
       "canonical": "https://mecivietnam.com/blogs/su-kien",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 17,
       "images_total": 11,
       "images_missing_alt": 0,
@@ -997,7 +1007,7 @@
       "h1_count": 1,
       "word_count": 455,
       "canonical": "https://mecivietnam.com/blogs/tin-tuc",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 20,
       "images_total": 17,
       "images_missing_alt": 0,
@@ -1028,7 +1038,7 @@
       "canonical": "https://mecivietnam.com/blogs/tin-tuc/5-buoc-xay-dung-nha-xuong-dat-chuan",
       "inlinks": 3,
       "outlinks": 21,
-      "images_total": 15,
+      "images_total": 21,
       "images_missing_alt": 0,
       "schema_types": [
         "Article",
@@ -1058,7 +1068,7 @@
       "canonical": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
       "inlinks": 3,
       "outlinks": 22,
-      "images_total": 15,
+      "images_total": 16,
       "images_missing_alt": 0,
       "schema_types": [
         "Article",
@@ -1090,7 +1100,7 @@
       "canonical": "https://mecivietnam.com/blogs/tin-tuc/hoc-duoc-gi-tu-su-co-mot-con-ruoi-xuat-hien-trong-chai-nuoc",
       "inlinks": 3,
       "outlinks": 22,
-      "images_total": 15,
+      "images_total": 16,
       "images_missing_alt": 0,
       "schema_types": [
         "Article",
@@ -1117,7 +1127,7 @@
       "h1_count": 1,
       "word_count": 301,
       "canonical": "https://mecivietnam.com/blogs/truyen-thong",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 17,
       "images_total": 11,
       "images_missing_alt": 0,
@@ -1143,13 +1153,72 @@
         "T\u01b0 v\u1ea5n"
       ],
       "h1_count": 1,
-      "word_count": 609,
+      "word_count": 613,
       "canonical": "https://mecivietnam.com/blogs/tu-van",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 29,
       "images_total": 26,
       "images_missing_alt": 0,
       "schema_types": [
+        "BreadcrumbList",
+        "LocalBusiness",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://mecivietnam.com/blogs/tu-van/3-ly-do-nen-lap-dat-cua-truot-tran-cong-nghiep",
+      "final_url": "https://mecivietnam.com/blogs/tu-van/3-ly-do-nen-lap-dat-cua-truot-tran-cong-nghiep",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "3 l\u00fd do n\u00ean l\u1eafp \u0111\u1eb7t c\u1eeda tr\u01b0\u1ee3t tr\u1ea7n c\u00f4ng nghi\u1ec7p cho nh\u00e0 x\u01b0\u1edfng \u2013 MECI Vi\u1ec7t Nam",
+      "title_len": 76,
+      "meta_description": "C\u1eeda tr\u01b0\u1ee3t tr\u1ea7n c\u00f4ng nghi\u1ec7p gi\u1ea3i ph\u00e1p t\u1ed1i \u01b0u di\u1ec7n t\u00edch v\u00e0 an to\u00e0n cho nh\u00e0 x\u01b0\u1edfng, kho l\u1ea1nh. T\u00ecm hi\u1ec3u ngay 3 \u01b0u \u0111i\u1ec3m n\u1ed5i b\u1eadt c\u00f9ng MECI Vi\u1ec7t Nam.",
+      "desc_len": 141,
+      "h1": [
+        "3 l\u00fd do n\u00ean l\u1eafp \u0111\u1eb7t c\u1eeda tr\u01b0\u1ee3t tr\u1ea7n c\u00f4ng nghi\u1ec7p cho nh\u00e0 x\u01b0\u1edfng",
+        "3 l\u00fd do n\u00ean l\u1eafp \u0111\u1eb7t c\u1eeda tr\u01b0\u1ee3t tr\u1ea7n c\u00f4ng nghi\u1ec7p cho nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "h1_count": 2,
+      "word_count": 1320,
+      "canonical": "https://mecivietnam.com/blogs/tu-van/3-ly-do-nen-lap-dat-cua-truot-tran-cong-nghiep",
+      "inlinks": 17,
+      "outlinks": 22,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "LocalBusiness",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://mecivietnam.com/blogs/tu-van/7-luu-y-khi-chon-don-vi-sua-chua-nha-xuong-tranh-doi-von-gian-doan-san-xuat",
+      "final_url": "https://mecivietnam.com/blogs/tu-van/7-luu-y-khi-chon-don-vi-sua-chua-nha-xuong-tranh-doi-von-gian-doan-san-xuat",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "7 Ti\u00eau Ch\u00ed Ch\u1ecdn \u0110\u01a1n V\u1ecb S\u1eeda Ch\u1eefa Nh\u00e0 X\u01b0\u1edfng Chu\u1ea9n KCN | MECI \u2013 MECI Vi\u1ec7t Nam",
+      "title_len": 74,
+      "meta_description": "7 ti\u00eau ch\u00ed th\u1ea9m \u0111\u1ecbnh khi ch\u1ecdn \u0111\u01a1n v\u1ecb s\u1eeda ch\u1eefa nh\u00e0 x\u01b0\u1edfng chu\u1ea9n KCN: ph\u00e1p l\u00fd, \u0111o \u1ea9m Epoxy, c\u00e1ch ly b\u1ee5i PVC, PCCC v\u00e0 BOQ minh b\u1ea1ch. T\u01b0 v\u1ea5n b\u1edfi MECI Vi\u1ec7t Nam.",
+      "desc_len": 154,
+      "h1": [
+        "7 L\u01b0u \u00dd Khi Ch\u1ecdn \u0110\u01a1n V\u1ecb S\u1eeda Ch\u1eefa Nh\u00e0 X\u01b0\u1edfng Tr\u00e1nh \u0110\u1ed9i V\u1ed1n & Gi\u00e1n \u0110o\u1ea1n S\u1ea3n Xu\u1ea5t"
+      ],
+      "h1_count": 1,
+      "word_count": 2699,
+      "canonical": "https://mecivietnam.com/blogs/tu-van/7-luu-y-khi-chon-don-vi-sua-chua-nha-xuong-tranh-doi-von-gian-doan-san-xuat",
+      "inlinks": 17,
+      "outlinks": 25,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
         "BreadcrumbList",
         "LocalBusiness",
         "Organization",
@@ -1172,11 +1241,11 @@
         "B\u00e1o gi\u00e1 c\u1eeda cu\u1ed1n nhanh PVC m\u1edbi nh\u1ea5t n\u0103m 2026"
       ],
       "h1_count": 2,
-      "word_count": 1999,
+      "word_count": 2002,
       "canonical": "https://mecivietnam.com/blogs/tu-van/bao-gia-cua-cuon-nhanh-pvc",
       "inlinks": 2,
       "outlinks": 27,
-      "images_total": 17,
+      "images_total": 23,
       "images_missing_alt": 0,
       "schema_types": [
         "Article",
@@ -1202,11 +1271,11 @@
         "B\u00e1o gi\u00e1 \u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng c\u00f4ng nghi\u1ec7p MECI m\u1edbi nh\u1ea5t"
       ],
       "h1_count": 2,
-      "word_count": 1221,
+      "word_count": 1224,
       "canonical": "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat",
       "inlinks": 1,
       "outlinks": 22,
-      "images_total": 17,
+      "images_total": 20,
       "images_missing_alt": 0,
       "schema_types": [
         "Article",
@@ -1232,11 +1301,11 @@
         "C\u1ea5u t\u1ea1o r\u00e8m nh\u1ef1a nam ch\u00e2m MECI g\u1ed3m nh\u1eefng b\u1ed9 ph\u1eadn n\u00e0o?"
       ],
       "h1_count": 2,
-      "word_count": 2888,
+      "word_count": 2903,
       "canonical": "https://mecivietnam.com/blogs/tu-van/cau-tao-rem-nhua-nam-cham-meci",
-      "inlinks": 17,
-      "outlinks": 24,
-      "images_total": 16,
+      "inlinks": 4,
+      "outlinks": 25,
+      "images_total": 18,
       "images_missing_alt": 0,
       "schema_types": [
         "Article",
@@ -1262,11 +1331,11 @@
         "6 S\u1ef1 kh\u00e1c bi\u1ec7t gi\u1eefa c\u1eeda cu\u1ed1n nh\u00e0 x\u01b0\u1edfng v\u1edbi gia d\u1ee5ng"
       ],
       "h1_count": 2,
-      "word_count": 1747,
+      "word_count": 1750,
       "canonical": "https://mecivietnam.com/blogs/tu-van/cua-cuon-nha-xuong-va-cua-cuon-gia-dung",
       "inlinks": 1,
       "outlinks": 23,
-      "images_total": 17,
+      "images_total": 19,
       "images_missing_alt": 0,
       "schema_types": [
         "Article",
@@ -1291,11 +1360,11 @@
         "\u0110\u1ed1i tr\u1ecdng trong r\u00e8m nh\u1ef1a nam ch\u00e2m l\u00e0 g\u00ec? Vai tr\u00f2 v\u00e0 ti\u00eau chu\u1ea9n k\u1ef9 thu\u1eadt"
       ],
       "h1_count": 1,
-      "word_count": 3265,
+      "word_count": 3284,
       "canonical": "https://mecivietnam.com/blogs/tu-van/doi-trong-trong-rem-nhua-nam-cham-la-gi-vai-tro-va-tieu-chuan-ky-thuat",
-      "inlinks": 17,
-      "outlinks": 26,
-      "images_total": 16,
+      "inlinks": 1,
+      "outlinks": 27,
+      "images_total": 18,
       "images_missing_alt": 0,
       "schema_types": [
         "Article",
@@ -1320,11 +1389,11 @@
         "K\u1ebft h\u1ee3p r\u00e8m nh\u1ef1a PVC v\u00e0 qu\u1ea1t c\u1eaft gi\u00f3: Gi\u1ea3i ph\u00e1p ng\u0103n l\u1ea1nh 2 l\u1edbp"
       ],
       "h1_count": 1,
-      "word_count": 2740,
+      "word_count": 2758,
       "canonical": "https://mecivietnam.com/blogs/tu-van/ket-hop-rem-nhua-pvc-va-quat-cat-gio-giai-phap-ngan-lanh-2-lop",
-      "inlinks": 17,
-      "outlinks": 26,
-      "images_total": 16,
+      "inlinks": 5,
+      "outlinks": 27,
+      "images_total": 18,
       "images_missing_alt": 0,
       "schema_types": [
         "Article",
@@ -1350,11 +1419,11 @@
         "6 L\u00fd do n\u00ean mua c\u1eeda cu\u1ed1n nhanh MECI Vi\u1ec7t Nam"
       ],
       "h1_count": 2,
-      "word_count": 2196,
+      "word_count": 2199,
       "canonical": "https://mecivietnam.com/blogs/tu-van/ly-do-nen-chon-cua-cuon-nhanh-pvc-viet-nam",
       "inlinks": 2,
       "outlinks": 28,
-      "images_total": 17,
+      "images_total": 20,
       "images_missing_alt": 0,
       "schema_types": [
         "Article",
@@ -1380,11 +1449,11 @@
         "MECI thi c\u00f4ng loading bay"
       ],
       "h1_count": 2,
-      "word_count": 2547,
+      "word_count": 2550,
       "canonical": "https://mecivietnam.com/blogs/tu-van/meci-thi-cong-loading-bay",
       "inlinks": 17,
       "outlinks": 29,
-      "images_total": 16,
+      "images_total": 18,
       "images_missing_alt": 0,
       "schema_types": [
         "Article",
@@ -1396,54 +1465,23 @@
       "ai_directives_count": 0
     },
     {
-      "url": "https://mecivietnam.com/blogs/tu-van/quy-trinh-5-buoc-dat-hang-rem-nhua-nam-cham-tai-meci-viet-nam",
-      "final_url": "https://mecivietnam.com/blogs/tu-van/quy-trinh-5-buoc-dat-hang-rem-nhua-nam-cham-tai-meci-viet-nam",
+      "url": "https://mecivietnam.com/blogs/tu-van/quy-trinh-lap-dat-vach-ngan-nhua-pvc-chuan-ky-thuat-trong-nha-xuong",
+      "final_url": "https://mecivietnam.com/blogs/tu-van/quy-trinh-lap-dat-vach-ngan-nhua-pvc-chuan-ky-thuat-trong-nha-xuong",
       "status": 200,
       "depth": 2,
       "redirect_hops": 0,
-      "title": "Quy tr\u00ecnh 5 b\u01b0\u1edbc \u0111\u1eb7t h\u00e0ng r\u00e8m nh\u1ef1a nam ch\u00e2m t\u1ea1i MECI Vi\u1ec7t Nam",
-      "title_len": 61,
-      "meta_description": "\u0110\u1eb7t h\u00e0ng r\u00e8m nh\u1ef1a nam ch\u00e2m t\u1ea1i MECI Vi\u1ec7t Nam d\u1ec5 d\u00e0ng ch\u1ec9 v\u1edbi 5 b\u01b0\u1edbc t\u1eeb t\u01b0 v\u1ea5n b\u00e1o gi\u00e1, kh\u1ea3o s\u00e1t v\u1ecb tr\u00ed \u0111\u1ebfn thi c\u00f4ng ho\u00e0n thi\u1ec7n. T\u00ecm hi\u1ec3u chi ti\u1ebft!",
-      "desc_len": 146,
+      "title": "Quy Tr\u00ecnh L\u1eafp \u0110\u1eb7t V\u00e1ch Ng\u0103n Nh\u1ef1a PVC Nh\u00e0 X\u01b0\u1edfng | MECI \u2013 MECI Vi\u1ec7t Nam",
+      "title_len": 69,
+      "meta_description": "Chi ti\u1ebft 5 b\u01b0\u1edbc thi c\u00f4ng v\u00e1ch ng\u0103n nh\u1ef1a PVC nh\u00e0 x\u01b0\u1edfng ph\u1eb3ng \u0111\u1eb9p, ng\u0103n l\u1ea1nh, ch\u1eb7n b\u1ee5i hi\u1ec7u qu\u1ea3, ho\u00e0n thi\u1ec7n trong 1 ng\u00e0y. Kh\u1ea3o s\u00e1t t\u1eadn n\u01a1i t\u1ea1i MECI Vi\u1ec7t Nam.",
+      "desc_len": 155,
       "h1": [
-        "Quy tr\u00ecnh 5 b\u01b0\u1edbc \u0111\u1eb7t h\u00e0ng r\u00e8m nh\u1ef1a nam ch\u00e2m t\u1ea1i MECI Vi\u1ec7t Nam",
-        "Quy tr\u00ecnh 5 b\u01b0\u1edbc \u0111\u1eb7t h\u00e0ng r\u00e8m nh\u1ef1a nam ch\u00e2m t\u1ea1i MECI Vi\u1ec7t Nam"
+        "Quy tr\u00ecnh l\u1eafp \u0111\u1eb7t v\u00e1ch ng\u0103n nh\u1ef1a PVC chu\u1ea9n k\u1ef9 thu\u1eadt trong nh\u00e0 x\u01b0\u1edfng"
       ],
-      "h1_count": 2,
-      "word_count": 2645,
-      "canonical": "https://mecivietnam.com/blogs/tu-van/quy-trinh-5-buoc-dat-hang-rem-nhua-nam-cham-tai-meci-viet-nam",
-      "inlinks": 1,
-      "outlinks": 24,
-      "images_total": 17,
-      "images_missing_alt": 0,
-      "schema_types": [
-        "Article",
-        "BreadcrumbList",
-        "LocalBusiness",
-        "Organization",
-        "WebSite"
-      ],
-      "ai_directives_count": 0
-    },
-    {
-      "url": "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-la-gi-cong-dung-phan-loai-va-cach-chon-cho-nha-xuong",
-      "final_url": "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-la-gi-cong-dung-phan-loai-va-cach-chon-cho-nha-xuong",
-      "status": 200,
-      "depth": 2,
-      "redirect_hops": 0,
-      "title": "R\u00e8m nh\u1ef1a PVC l\u00e0 g\u00ec? C\u00f4ng d\u1ee5ng, ph\u00e2n lo\u1ea1i v\u00e0 c\u00e1ch ch\u1ecdn cho nh\u00e0 x\u01b0\u1edfng \u2013 MECI Vi\u1ec7t Nam",
-      "title_len": 83,
-      "meta_description": "R\u00e8m nh\u1ef1a PVC l\u00e0 g\u00ec? T\u00ecm hi\u1ec3u c\u1ea5u t\u1ea1o, 5 c\u00f4ng d\u1ee5ng, 4 h\u1ea1n ch\u1ebf c\u1ea7n bi\u1ebft v\u00e0 b\u1ea3ng ch\u1ecdn \u0111\u1ed9 d\u00e0y, b\u1ea3n r\u1ed9ng chu\u1ea9n x\u00e1c cho nh\u00e0 x\u01b0\u1edfng, kho l\u1ea1nh t\u1ea1i MECI.",
-      "desc_len": 143,
-      "h1": [
-        "R\u00e8m nh\u1ef1a PVC l\u00e0 g\u00ec? C\u00f4ng d\u1ee5ng, ph\u00e2n lo\u1ea1i v\u00e0 c\u00e1ch ch\u1ecdn cho nh\u00e0 x\u01b0\u1edfng",
-        "R\u00e8m nh\u1ef1a PVC l\u00e0 g\u00ec? C\u00f4ng d\u1ee5ng, ph\u00e2n lo\u1ea1i v\u00e0 c\u00e1ch ch\u1ecdn cho nh\u00e0 x\u01b0\u1edfng"
-      ],
-      "h1_count": 2,
-      "word_count": 3427,
-      "canonical": "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-la-gi-cong-dung-phan-loai-va-cach-chon-cho-nha-xuong",
-      "inlinks": 1,
-      "outlinks": 32,
+      "h1_count": 1,
+      "word_count": 2827,
+      "canonical": "https://mecivietnam.com/blogs/tu-van/quy-trinh-lap-dat-vach-ngan-nhua-pvc-chuan-ky-thuat-trong-nha-xuong",
+      "inlinks": 17,
+      "outlinks": 22,
       "images_total": 17,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1470,11 +1508,11 @@
         "R\u00e8m nh\u1ef1a t\u1eeb t\u00ednh - c\u00f4ng d\u1ee5ng v\u00e0 v\u1ecb tr\u00ed \u1ee9ng d\u1ee5ng th\u1ef1c t\u1ebf"
       ],
       "h1_count": 2,
-      "word_count": 1847,
+      "word_count": 1850,
       "canonical": "https://mecivietnam.com/blogs/tu-van/rem-nhua-tu-tinh-cong-dung-va-ung-dung",
-      "inlinks": 4,
+      "inlinks": 1,
       "outlinks": 23,
-      "images_total": 17,
+      "images_total": 25,
       "images_missing_alt": 0,
       "schema_types": [
         "Article",
@@ -1500,41 +1538,11 @@
         "Tu\u1ed5i th\u1ecd c\u1ee7a \u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng k\u00e9o d\u00e0i bao l\u00e2u?"
       ],
       "h1_count": 2,
-      "word_count": 1675,
+      "word_count": 1678,
       "canonical": "https://mecivietnam.com/blogs/tu-van/tuoi-tho-cua-den-diet-con-trung-keo-dai-bao-lau",
       "inlinks": 1,
       "outlinks": 22,
-      "images_total": 17,
-      "images_missing_alt": 0,
-      "schema_types": [
-        "Article",
-        "BreadcrumbList",
-        "LocalBusiness",
-        "Organization",
-        "WebSite"
-      ],
-      "ai_directives_count": 0
-    },
-    {
-      "url": "https://mecivietnam.com/blogs/tu-van/ve-sinh-quat-cat-gio-bao-nhieu-tien-bang-gia-tham-khao-2026-tai-meci",
-      "final_url": "https://mecivietnam.com/blogs/tu-van/ve-sinh-quat-cat-gio-bao-nhieu-tien-bang-gia-tham-khao-2026-tai-meci",
-      "status": 200,
-      "depth": 2,
-      "redirect_hops": 0,
-      "title": "V\u1ec7 sinh qu\u1ea1t c\u1eaft gi\u00f3 bao nhi\u00eau ti\u1ec1n? B\u1ea3ng gi\u00e1 tham kh\u1ea3o 2026 t\u1ea1i MECI \u2013 MECI Vi\u1ec7t Nam",
-      "title_len": 85,
-      "meta_description": "V\u1ec7 sinh qu\u1ea1t c\u1eaft gi\u00f3 bao nhi\u00eau ti\u1ec1n? Gi\u00e1 tham kh\u1ea3o 2026 t\u1eeb 300.000\u0111/b\u1ed9 cho qu\u1ea1t h\u00e3ng kh\u00e1c 0,9\u20131,2m; qu\u1ea1t mua t\u1ea1i MECI mi\u1ec5n ph\u00ed l\u1ea7n \u0111\u1ea7u trong b\u1ea3o h\u00e0nh 18...",
-      "desc_len": 155,
-      "h1": [
-        "V\u1ec7 sinh qu\u1ea1t c\u1eaft gi\u00f3 bao nhi\u00eau ti\u1ec1n? B\u1ea3ng gi\u00e1 tham kh\u1ea3o 2026 t\u1ea1i MECI",
-        "V\u1ec7 sinh qu\u1ea1t c\u1eaft gi\u00f3 bao nhi\u00eau ti\u1ec1n? B\u1ea3ng gi\u00e1 tham kh\u1ea3o 2026 t\u1ea1i MECI"
-      ],
-      "h1_count": 2,
-      "word_count": 4294,
-      "canonical": "https://mecivietnam.com/blogs/tu-van/ve-sinh-quat-cat-gio-bao-nhieu-tien-bang-gia-tham-khao-2026-tai-meci",
-      "inlinks": 1,
-      "outlinks": 24,
-      "images_total": 17,
+      "images_total": 21,
       "images_missing_alt": 0,
       "schema_types": [
         "Article",
@@ -1560,11 +1568,11 @@
         "V\u00ec sao c\u1ea7n b\u1ea3o tr\u00ec \u0111\u1ecbnh k\u1ef3 c\u1eeda cu\u1ed1n nhanh trong m\u00f4i tr\u01b0\u1eddng nh\u00e0 x\u01b0\u1edfng?"
       ],
       "h1_count": 2,
-      "word_count": 2430,
+      "word_count": 2433,
       "canonical": "https://mecivietnam.com/blogs/tu-van/vi-sao-can-bao-tri-dinh-ky-cua-cuon-nhanh-trong-moi-truong-nha-xuong",
-      "inlinks": 4,
+      "inlinks": 1,
       "outlinks": 24,
-      "images_total": 17,
+      "images_total": 18,
       "images_missing_alt": 0,
       "schema_types": [
         "Article",
@@ -1589,11 +1597,11 @@
         "T\u01b0 v\u1ea5n"
       ],
       "h1_count": 1,
-      "word_count": 511,
+      "word_count": 560,
       "canonical": "https://mecivietnam.com/blogs/tu-van",
       "inlinks": 3,
-      "outlinks": 28,
-      "images_total": 21,
+      "outlinks": 31,
+      "images_total": 24,
       "images_missing_alt": 0,
       "schema_types": [
         "BreadcrumbList",
@@ -1617,7 +1625,7 @@
         "T\u01b0 v\u1ea5n"
       ],
       "h1_count": 1,
-      "word_count": 613,
+      "word_count": 621,
       "canonical": "https://mecivietnam.com/blogs/tu-van",
       "inlinks": 2,
       "outlinks": 37,
@@ -1645,7 +1653,7 @@
         "T\u01b0 v\u1ea5n"
       ],
       "h1_count": 1,
-      "word_count": 601,
+      "word_count": 608,
       "canonical": "https://mecivietnam.com/blogs/tu-van",
       "inlinks": 2,
       "outlinks": 38,
@@ -1675,7 +1683,7 @@
       "h1_count": 1,
       "word_count": 561,
       "canonical": "https://mecivietnam.com/blogs/tuyen-dung",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 27,
       "images_total": 26,
       "images_missing_alt": 0,
@@ -2004,7 +2012,7 @@
       "h1_count": 1,
       "word_count": 463,
       "canonical": "https://mecivietnam.com/collections/all",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 38,
       "images_total": 41,
       "images_missing_alt": 0,
@@ -2089,7 +2097,7 @@
       "h1_count": 2,
       "word_count": 1687,
       "canonical": "https://mecivietnam.com/collections/cua-cong-nghiep-meci-viet-nam",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 31,
       "images_total": 36,
       "images_missing_alt": 0,
@@ -2173,7 +2181,7 @@
       "h1_count": 1,
       "word_count": 2302,
       "canonical": "https://mecivietnam.com/collections/den-diet-con-trung",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 31,
       "images_total": 46,
       "images_missing_alt": 0,
@@ -2201,7 +2209,7 @@
       "h1_count": 1,
       "word_count": 2455,
       "canonical": "https://mecivietnam.com/collections/he-nhua-pvc",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 40,
       "images_total": 49,
       "images_missing_alt": 0,
@@ -2257,7 +2265,7 @@
       "h1_count": 1,
       "word_count": 1911,
       "canonical": "https://mecivietnam.com/collections/rem-nhua-pvc",
-      "inlinks": 18,
+      "inlinks": 19,
       "outlinks": 40,
       "images_total": 41,
       "images_missing_alt": 0,
@@ -2371,7 +2379,7 @@
       "h1_count": 1,
       "word_count": 2274,
       "canonical": "https://mecivietnam.com/collections/thiet-bi-loading-dock",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 29,
       "images_total": 26,
       "images_missing_alt": 0,
@@ -2389,7 +2397,7 @@
       "status": 200,
       "depth": 1,
       "redirect_hops": 0,
-      "title": "Gi\u1ea3i Ph\u00e1p Nh\u00e0 X\u01b0\u1edfng - MECI Vi\u1ec7t Nam",
+      "title": "Gi\u1ea3i Ph\u00e1p Nh\u00e0 X\u01b0\u1edfng \u2013 MECI Vi\u1ec7t Nam",
       "title_len": 35,
       "meta_description": "T\u1ed5ng h\u1ee3p gi\u1ea3i ph\u00e1p nh\u00e0 x\u01b0\u1edfng to\u00e0n di\u1ec7n t\u1eeb MECI: r\u00e8m nh\u1ef1a PVC, c\u1eeda cu\u1ed1n nhanh, qu\u1ea1t c\u1eaft gi\u00f3, s\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c gi\u00fap t\u1ed1i \u01b0u v\u1eadn h\u00e0nh v\u00e0 ti\u1ebft ki\u1ec7m n\u0103ng l\u01b0\u1ee3ng.",
       "desc_len": 155,
@@ -2405,14 +2413,19 @@
         "?",
         "H\u1eacU QU\u1ea2"
       ],
-      "h1_count": 47,
-      "word_count": 1736,
+      "h1_count": 40,
+      "word_count": 1727,
       "canonical": "https://mecivietnam.com/pages/giai-phap-nha-xuong",
       "inlinks": 97,
-      "outlinks": 1,
-      "images_total": 4,
-      "images_missing_alt": 2,
-      "schema_types": [],
+      "outlinks": 17,
+      "images_total": 12,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "LocalBusiness",
+        "Organization",
+        "WebSite"
+      ],
       "ai_directives_count": 0,
       "truncated_fields": [
         "h1"
@@ -2434,7 +2447,7 @@
       "h1_count": 1,
       "word_count": 305,
       "canonical": "https://mecivietnam.com/pages/lien-he",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 17,
       "images_total": 11,
       "images_missing_alt": 0,
@@ -2460,7 +2473,7 @@
       "h1_count": 0,
       "word_count": 671,
       "canonical": "https://mecivietnam.com/pages/ve-chung-toi",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 17,
       "images_total": 21,
       "images_missing_alt": 1,
@@ -2577,7 +2590,7 @@
       "canonical": "https://mecivietnam.com/products/cua-cuon-nhanh-kho-lanh",
       "inlinks": 20,
       "outlinks": 22,
-      "images_total": 49,
+      "images_total": 43,
       "images_missing_alt": 0,
       "schema_types": [
         "BreadcrumbList",
@@ -2599,11 +2612,9 @@
       "meta_description": "C\u1eeda cu\u1ed1n nhanh nan nh\u00f4m l\u00e0 m\u1ed9t lo\u1ea1i c\u1eeda cu\u1ed1n kim lo\u1ea1i c\u00f4ng nghi\u1ec7p. C\u1eeda cu\u1ed1n nhanh nan nh\u00f4m gi\u00fap ti\u1ebft ki\u1ec7m th\u1eddi gian v\u1eadn h\u00e0nh, nh\u00e2n s\u1ef1 \u0111\u00f3ng m\u1edf c\u1eeda v\u1edbi c\u00f4...",
       "desc_len": 155,
       "h1": [
-        "C\u1eeda Cu\u1ed1n Nhanh Nan Nh\u00f4m",
-        "Th\u00f4ng tin chi ti\u1ebft v\u1ec1 s\u1ea3n ph\u1ea9m",
-        "Th\u00f4ng tin chi ti\u1ebft v\u1ec1 s\u1ea3n ph\u1ea9m"
+        "C\u1eeda Cu\u1ed1n Nhanh Nan Nh\u00f4m"
       ],
-      "h1_count": 3,
+      "h1_count": 1,
       "word_count": 3700,
       "canonical": "https://mecivietnam.com/products/cua-cuon-nhanh-nan-nhom",
       "inlinks": 31,
@@ -2635,7 +2646,7 @@
       "h1_count": 1,
       "word_count": 4849,
       "canonical": "https://mecivietnam.com/products/cua-cuon-nhanh-tieu-chuan-meci",
-      "inlinks": 29,
+      "inlinks": 28,
       "outlinks": 23,
       "images_total": 77,
       "images_missing_alt": 0,
@@ -2659,11 +2670,9 @@
       "meta_description": "C\u1eeda cu\u1ed1n nhanh t\u1ef1 ph\u1ee5c h\u1ed3i l\u00e0 lo\u1ea1i c\u1eeda c\u00f3 kh\u1ea3 n\u0103ng t\u1ef1 ph\u1ee5c h\u1ed3i l\u1ea1i tr\u1ea1ng th\u00e1i ban \u0111\u1ea7u khi x\u1ea3y ra va ch\u1ea1m, gi\u00fap h\u1ea1n ch\u1ebf x\u1ea3y ra h\u01b0 h\u1ecfng, ph\u00f9 h\u1ee3p \u0111\u1ec3 l\u1eafp t\u1ea1...",
       "desc_len": 155,
       "h1": [
-        "C\u1eeda Cu\u1ed1n Nhanh T\u1ef1 Ph\u1ee5c H\u1ed3i",
-        "C\u1eeda Cu\u1ed1n Nhanh T\u1ef1 Ph\u1ee5c H\u1ed3i MECI Vi\u1ec7t Nam",
-        "C\u1eeda Cu\u1ed1n Nhanh T\u1ef1 Ph\u1ee5c H\u1ed3i MECI Vi\u1ec7t Nam"
+        "C\u1eeda Cu\u1ed1n Nhanh T\u1ef1 Ph\u1ee5c H\u1ed3i"
       ],
-      "h1_count": 3,
+      "h1_count": 1,
       "word_count": 4060,
       "canonical": "https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi",
       "inlinks": 27,
@@ -2695,7 +2704,7 @@
       "h1_count": 1,
       "word_count": 5760,
       "canonical": "https://mecivietnam.com/products/cua-truot-tran-panel",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 21,
       "images_total": 73,
       "images_missing_alt": 0,
@@ -2927,7 +2936,7 @@
       "h1_count": 1,
       "word_count": 4936,
       "canonical": "https://mecivietnam.com/products/quat-cat-gio",
-      "inlinks": 96,
+      "inlinks": 97,
       "outlinks": 24,
       "images_total": 77,
       "images_missing_alt": 0,
@@ -2956,7 +2965,7 @@
       "h1_count": 1,
       "word_count": 3357,
       "canonical": "https://mecivietnam.com/products/rem-nhua-chong-tinh-dien",
-      "inlinks": 6,
+      "inlinks": 5,
       "outlinks": 21,
       "images_total": 75,
       "images_missing_alt": 0,
@@ -3038,11 +3047,9 @@
       "meta_description": "R\u00e8m nh\u1ef1a h\u1ec7 l\u00f9a c\u00f3 h\u00ecnh d\u1ea1ng t\u01b0\u01a1ng t\u1ef1 r\u00e8m nh\u1ef1a c\u1ed1 \u0111\u1ecbnh, gi\u00fap ng\u0103n ch\u1eb7n c\u00f4n tr\u00f9ng - b\u1ee5i b\u1ea9n, h\u1ea1n ch\u1ebf tho\u00e1t h\u01a1i l\u1ea1nh, thu\u1eadn ti\u1ec7n di chuy\u1ec3n qua l\u1ea1i. R\u00e8m nh...",
       "desc_len": 155,
       "h1": [
-        "R\u00e8m Nh\u1ef1a H\u1ec7 L\u00f9a",
-        "4. C\u00e1c lo\u1ea1i r\u00e8m nh\u1ef1a h\u1ec7 l\u00f9a",
-        "4. C\u00e1c lo\u1ea1i r\u00e8m nh\u1ef1a h\u1ec7 l\u00f9a"
+        "R\u00e8m Nh\u1ef1a H\u1ec7 L\u00f9a"
       ],
-      "h1_count": 3,
+      "h1_count": 1,
       "word_count": 2721,
       "canonical": "https://mecivietnam.com/products/rem-nhua-he-lua",
       "inlinks": 13,
@@ -3074,7 +3081,7 @@
       "h1_count": 1,
       "word_count": 2341,
       "canonical": "https://mecivietnam.com/products/rem-nhua-he-xep-xoay",
-      "inlinks": 11,
+      "inlinks": 10,
       "outlinks": 23,
       "images_total": 93,
       "images_missing_alt": 0,
@@ -3103,7 +3110,7 @@
       "h1_count": 1,
       "word_count": 2721,
       "canonical": "https://mecivietnam.com/products/rem-nhua-keo-xep",
-      "inlinks": 5,
+      "inlinks": 4,
       "outlinks": 23,
       "images_total": 53,
       "images_missing_alt": 0,
@@ -3161,7 +3168,7 @@
       "h1_count": 1,
       "word_count": 4564,
       "canonical": "https://mecivietnam.com/products/rem-nhua-ngan-tia-lua-han",
-      "inlinks": 4,
+      "inlinks": 3,
       "outlinks": 22,
       "images_total": 61,
       "images_missing_alt": 0,
@@ -3219,7 +3226,7 @@
       "h1_count": 1,
       "word_count": 3871,
       "canonical": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-con-trung",
-      "inlinks": 8,
+      "inlinks": 7,
       "outlinks": 23,
       "images_total": 93,
       "images_missing_alt": 0,
@@ -3248,7 +3255,7 @@
       "h1_count": 1,
       "word_count": 3548,
       "canonical": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh",
-      "inlinks": 5,
+      "inlinks": 4,
       "outlinks": 24,
       "images_total": 97,
       "images_missing_alt": 0,
@@ -3306,7 +3313,7 @@
       "h1_count": 1,
       "word_count": 4779,
       "canonical": "https://mecivietnam.com/products/vach-ngan-nhua-pvc",
-      "inlinks": 8,
+      "inlinks": 7,
       "outlinks": 23,
       "images_total": 85,
       "images_missing_alt": 0,
