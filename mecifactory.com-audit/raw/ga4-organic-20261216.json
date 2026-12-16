@@ -1,0 +1,677 @@
+﻿{
+  "property": "336521861",
+  "report": "organic_traffic",
+  "date_range": {
+    "start": "2026-11-18",
+    "end": "2026-12-15"
+  },
+  "totals": {
+    "sessions": 747,
+    "users": 483,
+    "pageviews": 1265,
+    "avg_daily_sessions": 26.7
+  },
+  "daily_data": [
+    {
+      "date": "20261118",
+      "sessions": 42,
+      "users": 31,
+      "pageviews": 72,
+      "bounce_rate": 31.0,
+      "avg_session_duration": 277.8,
+      "engagement_rate": 69.0
+    },
+    {
+      "date": "20261119",
+      "sessions": 53,
+      "users": 36,
+      "pageviews": 110,
+      "bounce_rate": 35.8,
+      "avg_session_duration": 493.5,
+      "engagement_rate": 64.2
+    },
+    {
+      "date": "20261120",
+      "sessions": 26,
+      "users": 20,
+      "pageviews": 33,
+      "bounce_rate": 30.8,
+      "avg_session_duration": 349.0,
+      "engagement_rate": 69.2
+    },
+    {
+      "date": "20261121",
+      "sessions": 16,
+      "users": 14,
+      "pageviews": 16,
+      "bounce_rate": 18.8,
+      "avg_session_duration": 127.0,
+      "engagement_rate": 81.2
+    },
+    {
+      "date": "20261122",
+      "sessions": 11,
+      "users": 11,
+      "pageviews": 12,
+      "bounce_rate": 27.3,
+      "avg_session_duration": 275.0,
+      "engagement_rate": 72.7
+    },
+    {
+      "date": "20261123",
+      "sessions": 20,
+      "users": 14,
+      "pageviews": 22,
+      "bounce_rate": 30.0,
+      "avg_session_duration": 344.9,
+      "engagement_rate": 70.0
+    },
+    {
+      "date": "20261124",
+      "sessions": 8,
+      "users": 7,
+      "pageviews": 11,
+      "bounce_rate": 50.0,
+      "avg_session_duration": 113.7,
+      "engagement_rate": 50.0
+    },
+    {
+      "date": "20261125",
+      "sessions": 44,
+      "users": 30,
+      "pageviews": 44,
+      "bounce_rate": 40.9,
+      "avg_session_duration": 193.6,
+      "engagement_rate": 59.1
+    },
+    {
+      "date": "20261126",
+      "sessions": 26,
+      "users": 21,
+      "pageviews": 27,
+      "bounce_rate": 26.9,
+      "avg_session_duration": 392.2,
+      "engagement_rate": 73.1
+    },
+    {
+      "date": "20261127",
+      "sessions": 34,
+      "users": 28,
+      "pageviews": 45,
+      "bounce_rate": 20.6,
+      "avg_session_duration": 338.6,
+      "engagement_rate": 79.4
+    },
+    {
+      "date": "20261128",
+      "sessions": 33,
+      "users": 21,
+      "pageviews": 111,
+      "bounce_rate": 30.3,
+      "avg_session_duration": 405.9,
+      "engagement_rate": 69.7
+    },
+    {
+      "date": "20261129",
+      "sessions": 18,
+      "users": 14,
+      "pageviews": 18,
+      "bounce_rate": 27.8,
+      "avg_session_duration": 128.6,
+      "engagement_rate": 72.2
+    },
+    {
+      "date": "20261130",
+      "sessions": 29,
+      "users": 25,
+      "pageviews": 37,
+      "bounce_rate": 37.9,
+      "avg_session_duration": 228.4,
+      "engagement_rate": 62.1
+    },
+    {
+      "date": "20261201",
+      "sessions": 35,
+      "users": 32,
+      "pageviews": 79,
+      "bounce_rate": 25.7,
+      "avg_session_duration": 167.3,
+      "engagement_rate": 74.3
+    },
+    {
+      "date": "20261202",
+      "sessions": 32,
+      "users": 27,
+      "pageviews": 67,
+      "bounce_rate": 28.1,
+      "avg_session_duration": 188.1,
+      "engagement_rate": 71.9
+    },
+    {
+      "date": "20261203",
+      "sessions": 35,
+      "users": 28,
+      "pageviews": 80,
+      "bounce_rate": 22.9,
+      "avg_session_duration": 280.9,
+      "engagement_rate": 77.1
+    },
+    {
+      "date": "20261204",
+      "sessions": 35,
+      "users": 27,
+      "pageviews": 33,
+      "bounce_rate": 28.6,
+      "avg_session_duration": 177.7,
+      "engagement_rate": 71.4
+    },
+    {
+      "date": "20261205",
+      "sessions": 25,
+      "users": 22,
+      "pageviews": 57,
+      "bounce_rate": 40.0,
+      "avg_session_duration": 189.2,
+      "engagement_rate": 60.0
+    },
+    {
+      "date": "20261206",
+      "sessions": 8,
+      "users": 8,
+      "pageviews": 10,
+      "bounce_rate": 25.0,
+      "avg_session_duration": 249.8,
+      "engagement_rate": 75.0
+    },
+    {
+      "date": "20261207",
+      "sessions": 21,
+      "users": 20,
+      "pageviews": 54,
+      "bounce_rate": 42.9,
+      "avg_session_duration": 263.0,
+      "engagement_rate": 57.1
+    },
+    {
+      "date": "20261208",
+      "sessions": 29,
+      "users": 22,
+      "pageviews": 74,
+      "bounce_rate": 27.6,
+      "avg_session_duration": 405.7,
+      "engagement_rate": 72.4
+    },
+    {
+      "date": "20261209",
+      "sessions": 30,
+      "users": 25,
+      "pageviews": 37,
+      "bounce_rate": 16.7,
+      "avg_session_duration": 223.9,
+      "engagement_rate": 83.3
+    },
+    {
+      "date": "20261210",
+      "sessions": 17,
+      "users": 14,
+      "pageviews": 19,
+      "bounce_rate": 23.5,
+      "avg_session_duration": 370.9,
+      "engagement_rate": 76.5
+    },
+    {
+      "date": "20261211",
+      "sessions": 22,
+      "users": 22,
+      "pageviews": 31,
+      "bounce_rate": 31.8,
+      "avg_session_duration": 203.8,
+      "engagement_rate": 68.2
+    },
+    {
+      "date": "20261212",
+      "sessions": 22,
+      "users": 18,
+      "pageviews": 66,
+      "bounce_rate": 13.6,
+      "avg_session_duration": 257.5,
+      "engagement_rate": 86.4
+    },
+    {
+      "date": "20261213",
+      "sessions": 11,
+      "users": 9,
+      "pageviews": 10,
+      "bounce_rate": 45.5,
+      "avg_session_duration": 79.5,
+      "engagement_rate": 54.5
+    },
+    {
+      "date": "20261214",
+      "sessions": 35,
+      "users": 31,
+      "pageviews": 56,
+      "bounce_rate": 20.0,
+      "avg_session_duration": 93.5,
+      "engagement_rate": 80.0
+    },
+    {
+      "date": "20261215",
+      "sessions": 30,
+      "users": 25,
+      "pageviews": 34,
+      "bounce_rate": 30.0,
+      "avg_session_duration": 187.7,
+      "engagement_rate": 70.0
+    }
+  ],
+  "top_pages": [
+    {
+      "landing_page": "/",
+      "sessions": 116,
+      "users": 64,
+      "pageviews": 313,
+      "bounce_rate": 30.2,
+      "engagement_rate": 69.8
+    },
+    {
+      "landing_page": "(not set)",
+      "sessions": 85,
+      "users": 54,
+      "pageviews": 0,
+      "bounce_rate": 87.1,
+      "engagement_rate": 12.9
+    },
+    {
+      "landing_page": "/quan-he-san-xuat-va-luc-luong-san-xuat",
+      "sessions": 46,
+      "users": 42,
+      "pageviews": 51,
+      "bounce_rate": 28.3,
+      "engagement_rate": 71.7
+    },
+    {
+      "landing_page": "/nhuoc-diem-cua-thu-dien-tu",
+      "sessions": 20,
+      "users": 20,
+      "pageviews": 32,
+      "bounce_rate": 20.0,
+      "engagement_rate": 80.0
+    },
+    {
+      "landing_page": "/quy-trinh-to-chuc-chua-chay",
+      "sessions": 20,
+      "users": 20,
+      "pageviews": 22,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/mail",
+      "sessions": 18,
+      "users": 7,
+      "pageviews": 261,
+      "bounce_rate": 11.1,
+      "engagement_rate": 88.9
+    },
+    {
+      "landing_page": "/xuat-hoa-don-dien-tu-vnpt",
+      "sessions": 18,
+      "users": 7,
+      "pageviews": 18,
+      "bounce_rate": 16.7,
+      "engagement_rate": 83.3
+    },
+    {
+      "landing_page": "/noi-quy-cong-ty-san-xuat",
+      "sessions": 16,
+      "users": 16,
+      "pageviews": 18,
+      "bounce_rate": 25.0,
+      "engagement_rate": 75.0
+    },
+    {
+      "landing_page": "/thiet-ke-trung-tam-thuong-mai",
+      "sessions": 13,
+      "users": 12,
+      "pageviews": 13,
+      "bounce_rate": 7.7,
+      "engagement_rate": 92.3
+    },
+    {
+      "landing_page": "/cong-ty-gia-cong-co-khi-chinh-xac",
+      "sessions": 12,
+      "users": 11,
+      "pageviews": 12,
+      "bounce_rate": 25.0,
+      "engagement_rate": 75.0
+    },
+    {
+      "landing_page": "/van-hoa-doanh-nghiep-cua-vinamilk",
+      "sessions": 12,
+      "users": 12,
+      "pageviews": 15,
+      "bounce_rate": 25.0,
+      "engagement_rate": 75.0
+    },
+    {
+      "landing_page": "/bien-phap-phong-chong-bui",
+      "sessions": 10,
+      "users": 10,
+      "pageviews": 10,
+      "bounce_rate": 20.0,
+      "engagement_rate": 80.0
+    },
+    {
+      "landing_page": "/cong-ty-xay-dung-nha-xuong-tai-tphcm",
+      "sessions": 10,
+      "users": 7,
+      "pageviews": 12,
+      "bounce_rate": 40.0,
+      "engagement_rate": 60.0
+    },
+    {
+      "landing_page": "/tim-hieu-noi-quy-pccc",
+      "sessions": 10,
+      "users": 9,
+      "pageviews": 10,
+      "bounce_rate": 20.0,
+      "engagement_rate": 80.0
+    },
+    {
+      "landing_page": "/so-do-nha-thuoc-dat-chuan-gpp",
+      "sessions": 8,
+      "users": 7,
+      "pageviews": 9,
+      "bounce_rate": 25.0,
+      "engagement_rate": 75.0
+    },
+    {
+      "landing_page": "/ve-chung-toi",
+      "sessions": 8,
+      "users": 4,
+      "pageviews": 14,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/bao-gia-cua-cuon-nhanh-pvc",
+      "sessions": 7,
+      "users": 7,
+      "pageviews": 7,
+      "bounce_rate": 28.6,
+      "engagement_rate": 71.4
+    },
+    {
+      "landing_page": "/loading-dock-la-gi",
+      "sessions": 7,
+      "users": 6,
+      "pageviews": 7,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/so-do-chuoi-gia-tri-vsm",
+      "sessions": 7,
+      "users": 6,
+      "pageviews": 7,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/tuyen-dung",
+      "sessions": 7,
+      "users": 6,
+      "pageviews": 13,
+      "bounce_rate": 14.3,
+      "engagement_rate": 85.7
+    },
+    {
+      "landing_page": "/cong-nghe-che-tao-may",
+      "sessions": 6,
+      "users": 6,
+      "pageviews": 7,
+      "bounce_rate": 16.7,
+      "engagement_rate": 83.3
+    },
+    {
+      "landing_page": "/quy-trinh-mua-rem-nhua-nam-cham-meci",
+      "sessions": 6,
+      "users": 2,
+      "pageviews": 7,
+      "bounce_rate": 50.0,
+      "engagement_rate": 50.0
+    },
+    {
+      "landing_page": "/cac-chu-the-trong-nen-kinh-te-thi-truong",
+      "sessions": 5,
+      "users": 4,
+      "pageviews": 5,
+      "bounce_rate": 20.0,
+      "engagement_rate": 80.0
+    },
+    {
+      "landing_page": "/chien-luoc-kinh-doanh-cua-vinamilk",
+      "sessions": 5,
+      "users": 5,
+      "pageviews": 7,
+      "bounce_rate": 20.0,
+      "engagement_rate": 80.0
+    },
+    {
+      "landing_page": "/den-diet-con-trung-loai-nao-tot",
+      "sessions": 5,
+      "users": 5,
+      "pageviews": 5,
+      "bounce_rate": 20.0,
+      "engagement_rate": 80.0
+    },
+    {
+      "landing_page": "/nguyen-ly-quat-cat-gio",
+      "sessions": 5,
+      "users": 3,
+      "pageviews": 7,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/tieu-chuan-aql-la-gi",
+      "sessions": 5,
+      "users": 5,
+      "pageviews": 6,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/tong-quan-ve-luc-luong-san-xuat",
+      "sessions": 5,
+      "users": 3,
+      "pageviews": 7,
+      "bounce_rate": 20.0,
+      "engagement_rate": 80.0
+    },
+    {
+      "landing_page": "/van-hoa-doanh-nghiep-fpt",
+      "sessions": 5,
+      "users": 5,
+      "pageviews": 6,
+      "bounce_rate": 60.0,
+      "engagement_rate": 40.0
+    },
+    {
+      "landing_page": "/5-tieu-chi-danh-gia-chat-luong-san-pham",
+      "sessions": 4,
+      "users": 4,
+      "pageviews": 4,
+      "bounce_rate": 50.0,
+      "engagement_rate": 50.0
+    },
+    {
+      "landing_page": "/cach-hut-chan-khong-may-lanh",
+      "sessions": 4,
+      "users": 4,
+      "pageviews": 4,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/chieu-cao-lavabo-tieu-chuan",
+      "sessions": 4,
+      "users": 3,
+      "pageviews": 5,
+      "bounce_rate": 25.0,
+      "engagement_rate": 75.0
+    },
+    {
+      "landing_page": "/cua-chop-thong-gio",
+      "sessions": 4,
+      "users": 4,
+      "pageviews": 6,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/cua-truot-tran-hieu-meci-vn",
+      "sessions": 4,
+      "users": 2,
+      "pageviews": 6,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/phan-mem-cnc",
+      "sessions": 4,
+      "users": 4,
+      "pageviews": 5,
+      "bounce_rate": 25.0,
+      "engagement_rate": 75.0
+    },
+    {
+      "landing_page": "/quy-trinh-thanh-ly-nha-xuong",
+      "sessions": 4,
+      "users": 3,
+      "pageviews": 4,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/tac-dung-cua-quat-cat-gio",
+      "sessions": 4,
+      "users": 1,
+      "pageviews": 4,
+      "bounce_rate": 25.0,
+      "engagement_rate": 75.0
+    },
+    {
+      "landing_page": "/thi-truong-hang-hoa-gom-nhung-loai-nao",
+      "sessions": 4,
+      "users": 1,
+      "pageviews": 4,
+      "bounce_rate": 25.0,
+      "engagement_rate": 75.0
+    },
+    {
+      "landing_page": "/tinh-huong-vi-pham-dao-duc-kinh-doanh",
+      "sessions": 4,
+      "users": 3,
+      "pageviews": 4,
+      "bounce_rate": 50.0,
+      "engagement_rate": 50.0
+    },
+    {
+      "landing_page": "/tong-quan-ve-thi-truong-canh-tranh-hoan-hao",
+      "sessions": 4,
+      "users": 3,
+      "pageviews": 6,
+      "bounce_rate": 25.0,
+      "engagement_rate": 75.0
+    },
+    {
+      "landing_page": "/cac-bien-canh-bao-nguy-hiem-trong-san-xuat",
+      "sessions": 3,
+      "users": 3,
+      "pageviews": 3,
+      "bounce_rate": 33.3,
+      "engagement_rate": 66.7
+    },
+    {
+      "landing_page": "/cau-tao-rem-nhua-nam-cham",
+      "sessions": 3,
+      "users": 3,
+      "pageviews": 5,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/co-che-thi-truong-la-gi-nguyen-tac-hoat-dong",
+      "sessions": 3,
+      "users": 3,
+      "pageviews": 3,
+      "bounce_rate": 33.3,
+      "engagement_rate": 66.7
+    },
+    {
+      "landing_page": "/cong-nghiep-san-xuat-hang-tieu-dung",
+      "sessions": 3,
+      "users": 3,
+      "pageviews": 3,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/cua-cuon-nhanh-uy-tin-tai-tphcm",
+      "sessions": 3,
+      "users": 3,
+      "pageviews": 3,
+      "bounce_rate": 66.7,
+      "engagement_rate": 33.3
+    },
+    {
+      "landing_page": "/doi-trong-trong-rem-nhua-nam-cham-la-gi",
+      "sessions": 3,
+      "users": 2,
+      "pageviews": 8,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/luu-y-khi-lap-dat-den-diet-con-trung",
+      "sessions": 3,
+      "users": 3,
+      "pageviews": 3,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/mail/skins/elastic/watermark.html",
+      "sessions": 3,
+      "users": 2,
+      "pageviews": 48,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    },
+    {
+      "landing_page": "/meci-thi-cong-loading-bay-case-study-thuc-te",
+      "sessions": 3,
+      "users": 2,
+      "pageviews": 7,
+      "bounce_rate": 33.3,
+      "engagement_rate": 66.7
+    },
+    {
+      "landing_page": "/mo-hinh-san-pham-cho-thi-truong-ngach",
+      "sessions": 3,
+      "users": 3,
+      "pageviews": 3,
+      "bounce_rate": 0.0,
+      "engagement_rate": 100.0
+    }
+  ],
+  "quota_tokens_used": {
+    "daily_consumed": 1,
+    "daily_remaining": 199999,
+    "hourly_consumed": 1,
+    "hourly_remaining": 39999
+  },
+  "error": null
+}

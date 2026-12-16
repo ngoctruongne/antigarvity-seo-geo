@@ -1,0 +1,139 @@
+﻿{
+  "source": "psi-mobile",
+  "requested_url": "https://mecifactory.com/",
+  "final_url": "https://mecifactory.com/",
+  "lighthouse_version": "13.8.0",
+  "fetch_time": "2026-12-16T09:16:39.543Z",
+  "form_factor": "mobile",
+  "host_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.107 Safari/537.36",
+  "fraction": {
+    "available": true,
+    "passed": 2,
+    "counted": 4,
+    "informative": 0,
+    "display": "2/4",
+    "category_score": 0.5
+  },
+  "error": null,
+  "audits": [
+    {
+      "id": "agent-accessibility-tree",
+      "group": "agent-accessibility",
+      "title": "Accessibility tree is not well-formed",
+      "mode": "binary",
+      "score": 0,
+      "status": "fail",
+      "counted": true,
+      "display_value": null,
+      "explanation": null,
+      "note": "Binary. Fails when any of 33 axe rules fails (names and labels, ARIA validity, tree structure, tabindex, autocomplete). Fix the listed rules.",
+      "failed_rules": [
+        {
+          "rule": "ARIA role should be appropriate for the element",
+          "selector": "div#bdt-thumb-gallery-39a7e02e > div.bdt-position-relative > ul.bdt-slideshow-items > li.bdt-slideshow-item",
+          "snippet": "<li class=\"bdt-slideshow-item bdt-active bdt-slide-active bdt-transition-active\" role=\"group\" aria-label=\"1 of 1\" aria-roledescription=\"slide\" tabindex=\"-1\" style=\"transform: translate3d(0px, 0px, 0px"
+        },
+        {
+          "rule": "Links must have discernible text",
+          "selector": "div.elementor-element > div.elementor-widget-container > div.bdt-offcanvas-button-wrapper > a.bdt-offcanvas-button",
+          "snippet": "<a class=\"bdt-offcanvas-button elementor-button elementor-size-sm\" data-bdt-toggle=\"target: #bdt-offcanvas-8cbd4b6\" href=\"#\" role=\"button\">"
+        },
+        {
+          "rule": "Elements marked as presentational should be consistently ignored",
+          "selector": "div.elementor-widget-container > div#bdt-thumb-gallery-39a7e02e > div.bdt-position-relative > ul.bdt-slideshow-items",
+          "snippet": "<ul class=\"bdt-slideshow-items\" aria-live=\"off\" role=\"presentation\" style=\"aspect-ratio: 16 / 9; min-width: 100%; max-width: 100%;\">"
+        }
+      ]
+    },
+    {
+      "id": "webmcp-form-coverage",
+      "group": "webmcp",
+      "title": "WebMCP form coverage",
+      "mode": "notApplicable",
+      "score": null,
+      "status": "not-applicable",
+      "counted": false,
+      "display_value": null,
+      "explanation": null,
+      "note": "Informative while any form lacks both toolname and tooldescription; counts as a binary pass once every form has one. N/A with no forms or no WebMCP support in the testing browser.",
+      "forms_missing_annotations": []
+    },
+    {
+      "id": "webmcp-registered-tools",
+      "group": "webmcp",
+      "title": "WebMCP tools registered",
+      "mode": "notApplicable",
+      "score": null,
+      "status": "not-applicable",
+      "counted": false,
+      "display_value": null,
+      "explanation": null,
+      "note": "Always informative. Lists declarative and imperative tools seen during the page load. Never changes the fraction.",
+      "tools": []
+    },
+    {
+      "id": "webmcp-schema-validity",
+      "group": "webmcp",
+      "title": "WebMCP schemas are valid",
+      "mode": "notApplicable",
+      "score": null,
+      "status": "not-applicable",
+      "counted": false,
+      "display_value": null,
+      "explanation": null,
+      "note": "Scores 0 on errors (missing tool name or description, a required parameter without a name) and 0.5 on warnings, so both count as a failure. N/A when no tools and no issues exist.",
+      "issues": []
+    },
+    {
+      "id": "cumulative-layout-shift",
+      "group": null,
+      "title": "Cumulative Layout Shift",
+      "mode": "numeric",
+      "score": 1,
+      "status": "pass",
+      "counted": true,
+      "display_value": "0.001",
+      "explanation": null,
+      "note": "Numeric lab CLS. Passes at score 0.9 or higher (about CLS 0.1 or less)."
+    },
+    {
+      "id": "llms-txt",
+      "group": "agent-discoverability",
+      "title": "llms.txt follows recommendations",
+      "mode": "binary",
+      "score": 1,
+      "status": "pass",
+      "counted": true,
+      "display_value": null,
+      "explanation": null,
+      "note": "Binary. /llms.txt needs an H1, one Markdown link, and 50+ characters. A 4xx makes it N/A; a 5xx or fetch error fails it.",
+      "issues": []
+    },
+    {
+      "id": "ard-schema",
+      "group": "agent-discoverability",
+      "title": "ARD manifest is invalid",
+      "mode": "binary",
+      "score": 0,
+      "status": "fail",
+      "counted": true,
+      "display_value": null,
+      "explanation": "ARD manifest could not be loaded for schema validation.",
+      "note": "Validates ai-catalog.json (Agentic Resource Discovery). N/A unless a catalog is signalled or /.well-known/ai-catalog.json returns 200.",
+      "issues": []
+    }
+  ],
+  "paths": [
+    {
+      "audit": "agent-accessibility-tree",
+      "change": "fail -> pass",
+      "how": "Binary. Fails when any of 33 axe rules fails (names and labels, ARIA validity, tree structure, tabindex, autocomplete). Fix the listed rules."
+    },
+    {
+      "audit": "ard-schema",
+      "change": "fail -> pass",
+      "how": "Validates ai-catalog.json (Agentic Resource Discovery). N/A unless a catalog is signalled or /.well-known/ai-catalog.json returns 200."
+    }
+  ],
+  "version_note": "Audit notes were verified against Lighthouse 13.5.0; this result is 13.8.0. The fraction is still read from auditRefs."
+}
