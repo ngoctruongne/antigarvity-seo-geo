@@ -1,0 +1,2004 @@
+﻿{
+  "url": "https://saigonnamphat.vn/",
+  "psi": {
+    "mobile": {
+      "url": "https://saigonnamphat.vn/",
+      "strategy": "mobile",
+      "lighthouse_version": "13.8.0",
+      "lighthouse_scores": {
+        "performance": 96,
+        "accessibility": 91,
+        "best-practices": 92,
+        "seo": 100
+      },
+      "lab_metrics": {
+        "first-contentful-paint": {
+          "value": 1515,
+          "display": "1.5\u00a0s",
+          "score": 0.95
+        },
+        "largest-contentful-paint": {
+          "value": 2551,
+          "display": "2.6\u00a0s",
+          "score": 0.88
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "display": "0\u00a0ms",
+          "score": 1
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "display": "0",
+          "score": 1
+        },
+        "speed-index": {
+          "value": 2597.914469960213,
+          "display": "2.6\u00a0s",
+          "score": 0.97
+        },
+        "interactive": {
+          "value": 2581,
+          "display": "2.6\u00a0s",
+          "score": 0.98
+        }
+      },
+      "field_metrics": {
+        "url_largest_contentful_paint": {
+          "p75": 1518,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_cumulative_layout_shift": {
+          "p75": 0.0,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_first_contentful_paint": {
+          "p75": 1129,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_experimental_time_to_first_byte": {
+          "p75": 556,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "origin_largest_contentful_paint": {
+          "p75": 1518,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        },
+        "origin_cumulative_layout_shift": {
+          "p75": 0.0,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        },
+        "origin_first_contentful_paint": {
+          "p75": 1129,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        },
+        "origin_experimental_time_to_first_byte": {
+          "p75": 556,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        }
+      },
+      "opportunities": [],
+      "diagnostics": [
+        {
+          "id": "total-byte-weight",
+          "title": "Avoids enormous network payloads",
+          "display": "Total size was 520\u00a0KiB",
+          "score": 1,
+          "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/)."
+        },
+        {
+          "id": "mainthread-work-breakdown",
+          "title": "Minimizes main-thread work",
+          "display": "0.5\u00a0s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)"
+        },
+        {
+          "id": "bootup-time",
+          "title": "JavaScript execution time",
+          "display": "0.1\u00a0s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/)."
+        },
+        {
+          "id": "layout-shifts",
+          "title": "Avoid large layout shifts",
+          "display": "",
+          "score": null,
+          "description": "These are the largest layout shifts observed on the page. Each table item represents a single layout shift, and shows the element that shifted the most. Below each item are possible root causes that led to the layout shift. Some of these layout shifts may not be included in the CLS metric value due to [windowing](https://web.dev/articles/cls#what_is_cls). [Learn how to improve CLS](https://web.dev/articles/optimize-cls)"
+        },
+        {
+          "id": "long-tasks",
+          "title": "Avoid long main-thread tasks",
+          "display": "1 long task found",
+          "score": 1,
+          "description": "Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. [Learn how to avoid long main-thread tasks](https://web.dev/articles/optimize-long-tasks)"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "display": "",
+          "score": 1,
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/)."
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 25\u00a0KiB",
+          "score": 0,
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        }
+      ],
+      "failed_audits": [
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "display": "Est savings of 29\u00a0KiB",
+          "description": "A long cache lifetime can speed up repeat visits to your page. [Learn more about caching](https://developer.chrome.com/docs/performance/insights/cache)."
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "score": 0,
+          "display": "Est savings of 25\u00a0KiB",
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0,
+          "display": "",
+          "description": "[Optimize LCP](https://developer.chrome.com/docs/performance/insights/lcp-discovery) by making the LCP image discoverable from the HTML immediately, and avoiding lazy-loading"
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "score": 0,
+          "display": "",
+          "description": "Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users. [Learn how to make links accessible](https://dequeuniversity.com/rules/axe/4.14/link-name)."
+        },
+        {
+          "id": "font-display-insight",
+          "title": "Font display",
+          "score": 0,
+          "display": "Est savings of 220\u00a0ms",
+          "description": "Consider setting [`font-display`](https://developer.chrome.com/docs/performance/insights/font-display) to `swap` or `optional` to ensure text is consistently visible. `swap` can be further optimized to mitigate layout shifts with [font metric overrides](https://developer.chrome.com/blog/font-fallbacks)."
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "display": "",
+          "description": "[Avoid chaining critical requests](https://developer.chrome.com/docs/performance/insights/network-dependency-tree) by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "display": "Est savings of 122\u00a0KiB",
+          "description": "Reducing the download time of images can improve the perceived load time of the page and LCP. [Learn more about optimizing image size](https://developer.chrome.com/docs/performance/insights/image-delivery)."
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "score": 0,
+          "display": "",
+          "description": "Errors logged to the console indicate unresolved problems. They can come from network request failures and other browser concerns. [Learn more about this errors in console diagnostic audit](https://developer.chrome.com/docs/lighthouse/best-practices/errors-in-console/)"
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0,
+          "display": "",
+          "description": "Low-contrast text is difficult or impossible for many users to read. [Learn how to provide sufficient color contrast](https://dequeuniversity.com/rules/axe/4.14/color-contrast)."
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "score": 0,
+          "display": "",
+          "description": "Image display dimensions should match natural aspect ratio. [Learn more about image aspect ratio](https://developer.chrome.com/docs/lighthouse/best-practices/image-aspect-ratio/)."
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "display": "Est savings of 360\u00a0ms",
+          "description": "Requests are blocking the page\u2019s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path."
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "score": 0,
+          "display": "",
+          "description": "Properly ordered headings that do not skip levels convey the semantic structure of the page, making it easier to navigate and understand when using assistive technologies. [Learn more about heading order](https://dequeuniversity.com/rules/axe/4.14/heading-order)."
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.88,
+          "display": "2.6\u00a0s",
+          "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)"
+        }
+      ],
+      "passed_audits_count": 82,
+      "seo_audits": [
+        {
+          "id": "is-crawlable",
+          "title": "Page isn\u2019t blocked from indexing",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "document-title",
+          "title": "Document has a `<title>` element",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "meta-description",
+          "title": "Document has a meta description",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has successful HTTP status code",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "link-text",
+          "title": "Links have descriptive text",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are crawlable",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is valid",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements have `[alt]` attributes",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "hreflang",
+          "title": "Document has a valid `hreflang`",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "canonical",
+          "title": "Document has a valid `rel=canonical`",
+          "score": 1,
+          "pass": true
+        }
+      ],
+      "accessibility_audits": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "score": 0,
+          "display": ""
+        }
+      ],
+      "audit_details": {
+        "cache-insight": {
+          "title": "Use efficient cache lifetimes",
+          "headings": [
+            "url",
+            "cacheLifetimeMs",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/wp-content/themes/sgnp/aos/aos.js",
+              "cacheLifetimeMs": 0,
+              "totalBytes": 5018
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/SVN-GilroyBold.woff",
+              "cacheLifetimeMs": 604800000,
+              "totalBytes": 44389
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/SVN-GilroySemiBold.woff",
+              "cacheLifetimeMs": 604800000,
+              "totalBytes": 44341
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/SVN-Gilroy.woff",
+              "cacheLifetimeMs": 604800000,
+              "totalBytes": 42885
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js",
+              "cacheLifetimeMs": 0,
+              "totalBytes": 3622
+            }
+          ],
+          "total_items": 29
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/min/1/wp-content/plugins/3d-flipbook-dflip-lite/assets/css/dflip.min.css?ver=1797408172",
+              "totalBytes": 13575,
+              "wastedBytes": 13575
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/background-css/saigonnamphat.vn/wp-content/cache/min/1/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=1797408172&wpr_t=1797433419",
+              "totalBytes": 12279,
+              "wastedBytes": 12222
+            }
+          ],
+          "total_items": 2
+        },
+        "link-name": {
+          "title": "Links do not have a discernible name",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'explanation': 'Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does not have text that is visible to screen readers\\n  "
+            },
+            {
+              "node": "{'selector': 'div.elementor-widget-container > ul.elementor-icon-list-items > li.elementor-icon-list-item > a', 'explanation': 'Fix all of the following:\\n  Element is in tab order and does not have a"
+            },
+            {
+              "node": "{'lhId': '2-13-A', 'explanation': 'Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does not have text that is visible to "
+            }
+          ],
+          "total_items": 3
+        },
+        "font-display-insight": {
+          "title": "Font display",
+          "headings": [
+            "url",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/SVN-Gilroy.woff",
+              "wastedMs": 215
+            }
+          ],
+          "total_items": 1
+        },
+        "image-delivery-insight": {
+          "title": "Improve image delivery",
+          "headings": [
+            "node",
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "node": "{'type': 'node', 'selector': 'div.elementor-element > div.elementor-widget-container > div.elementor-shortcode > img.entered', 'lhId': 'page-0-IMG', 'boundingRect': {'right': 412, 'bottom': 312, 'widt",
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2025/04/Banner-Intro.webp",
+              "totalBytes": 131662,
+              "wastedBytes": 114202
+            },
+            {
+              "node": "{'type': 'node', 'snippet': '<div class=\"elementor-element elementor-element-6985935 e-con-full gioithieu e-flex e-\u2026\" data-id=\"6985935\" data-element_type=\"container\" data-e-type=\"container\" data-setti",
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/Gioi-Thieu-Profile-1.jpg",
+              "totalBytes": 61728,
+              "wastedBytes": 10318
+            }
+          ],
+          "total_items": 2
+        },
+        "dom-size-insight": {
+          "title": "Optimize DOM size",
+          "headings": [
+            "statistic",
+            "node",
+            "value"
+          ],
+          "items": [
+            {
+              "statistic": "Total elements",
+              "value": "{'granularity': 1, 'type': 'numeric', 'value': 1261}"
+            },
+            {
+              "statistic": "DOM depth",
+              "node": "{'snippet': '<path id=\"Fill-170\" d=\"m4.1465 20.85325c.098.098.226.146.354.146.127 0 .255-.048.353-.146l9-9c.19\u2026\">', 'boundingRect': {'height': 0, 'width': 0, 'right': 0, 'left': 0, 'bottom': 0, 'top':",
+              "value": "{'type': 'numeric', 'granularity': 1, 'value': 22}"
+            },
+            {
+              "statistic": "Most children",
+              "node": "{'boundingRect': {'height': 11894, 'width': 412, 'left': 0, 'right': 412, 'bottom': 11894, 'top': 0}, 'path': '1,HTML,1,BODY', 'selector': 'body.home', 'nodeLabel': 'body.home', 'type': 'node', 'lhId'",
+              "value": "{'value': 47, 'granularity': 1, 'type': 'numeric'}"
+            }
+          ],
+          "total_items": 3
+        },
+        "network-server-latency": {
+          "title": "Server Backend Latencies",
+          "headings": [
+            "origin",
+            "serverResponseTime"
+          ],
+          "items": [
+            {
+              "origin": "https://saigonnamphat.vn",
+              "serverResponseTime": 1
+            }
+          ],
+          "total_items": 1
+        },
+        "resource-summary": {
+          "title": "Resources Summary",
+          "headings": [
+            "label",
+            "requestCount",
+            "transferSize"
+          ],
+          "items": [
+            {
+              "label": "Total",
+              "requestCount": 36,
+              "transferSize": 532799
+            },
+            {
+              "label": "Image",
+              "requestCount": 6,
+              "transferSize": 222183
+            },
+            {
+              "label": "Font",
+              "requestCount": 4,
+              "transferSize": 164603
+            },
+            {
+              "label": "Stylesheet",
+              "requestCount": 23,
+              "transferSize": 81692
+            },
+            {
+              "label": "Document",
+              "requestCount": 1,
+              "transferSize": 55681
+            }
+          ],
+          "total_items": 9
+        },
+        "errors-in-console": {
+          "title": "Browser errors were logged to the console",
+          "headings": [
+            "sourceLocation",
+            "description"
+          ],
+          "items": [
+            {
+              "sourceLocation": "https://saigonnamphat.vn/uploads/2024/06/SVN-Gilroy.woff",
+              "description": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+            }
+          ],
+          "total_items": 1
+        },
+        "total-byte-weight": {
+          "title": "Avoids enormous network payloads",
+          "headings": [
+            "url",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2025/04/Banner-Intro.webp",
+              "totalBytes": 132289
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/Gioi-Thieu-Profile-1.jpg",
+              "totalBytes": 62354
+            },
+            {
+              "url": "https://saigonnamphat.vn/",
+              "totalBytes": 55681
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/SVN-GilroyBold.woff",
+              "totalBytes": 44389
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/SVN-GilroySemiBold.woff",
+              "totalBytes": 44341
+            }
+          ],
+          "total_items": 10
+        },
+        "color-contrast": {
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'snippet': '<span class=\"elementor-counter-title\">', 'boundingRect': {'left': 10, 'width': 136, 'height': 40, 'right': 146, 'bottom': 1658, 'top': 1618}, 'path': '1,HTML,1,BODY,1,MAIN,0,ARTICLE,2,DIV"
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,1,MAIN,0,ARTICLE,2,DIV,0,DIV,2,DIV,0,DIV,0,DIV,1,DIV,0,DIV,1,DIV,0,DIV,0,DIV,0,SPAN', 'selector': 'div.elementor-element > div.elementor-widget-container > div.elementor-counte"
+            },
+            {
+              "node": "{'explanation': 'Fix any of the following:\\n  Element has insufficient color contrast of 1.13 (foreground color: #ffffff, background color: #e8f2ff, font size: 12.0pt (16px), font weight: normal). Exp"
+            },
+            {
+              "node": "{'boundingRect': {'width': 136, 'left': 211, 'right': 347, 'bottom': 1748, 'height': 40, 'top': 1708}, 'snippet': '<span class=\"elementor-counter-title\">', 'selector': 'div.elementor-element > div.ele"
+            }
+          ],
+          "total_items": 4
+        },
+        "image-aspect-ratio": {
+          "title": "Displays images with incorrect aspect ratio",
+          "headings": [
+            "node",
+            "url",
+            "displayedAspectRatio",
+            "actualAspectRatio"
+          ],
+          "items": [
+            {
+              "node": "{'boundingRect': {'height': 247, 'left': 0, 'width': 412, 'bottom': 312, 'top': 65, 'right': 412}, 'nodeLabel': 'Hero', 'snippet': '<img width=\"2048\" height=\"1147\" decoding=\"async\" src=\"https://saigon",
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2025/04/Banner-Intro.webp",
+              "displayedAspectRatio": "412 x 247\n        (1.67)",
+              "actualAspectRatio": "2048 x 1147\n        (1.79)"
+            }
+          ],
+          "total_items": 1
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "headings": [
+            "url",
+            "responseTime"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/",
+              "responseTime": 72
+            }
+          ],
+          "total_items": 1
+        },
+        "render-blocking-insight": {
+          "title": "Render-blocking requests",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.3",
+              "totalBytes": 8125
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/background-css/saigonnamphat.vn/wp-content/cache/min/1/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=1797408172&wpr_t=1797433419",
+              "totalBytes": 13080
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-grow.min.css?ver=4.4.3",
+              "totalBytes": 842
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min.css?ver=4.4.3",
+              "totalBytes": 720
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/elementor/css/post-32978.css?ver=1797408171",
+              "totalBytes": 1562
+            }
+          ],
+          "total_items": 24
+        },
+        "heading-order": {
+          "title": "Heading elements are not in a sequentially-descending order",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'boundingRect': {'bottom': 2272, 'top': 2248, 'right': 402, 'width': 392, 'height': 24, 'left': 10}, 'nodeLabel': 'NGHI\u00caN C\u1ee8U R & D', 'selector': 'div.elementor-element > div.elementor-widget-contain"
+            },
+            {
+              "node": "{'nodeLabel': 'B\u00c1N H\u00c0NG', 'type': 'node', 'lhId': '2-7-H4', 'snippet': '<h4 class=\"services__content-name\">', 'selector': 'div.elementor-widget-container > div.services > div.services__content > h4.se"
+            },
+            {
+              "node": "{'snippet': '<h4>', 'explanation': 'Fix any of the following:\\n  Heading order invalid', 'boundingRect': {'top': 10650, 'height': 29, 'bottom': 10679, 'right': 402, 'left': 10, 'width': 392}, 'path': "
+            }
+          ],
+          "total_items": 3
+        },
+        "network-rtt": {
+          "title": "Network Round Trip Times",
+          "headings": [
+            "origin",
+            "rtt"
+          ],
+          "items": [
+            {
+              "origin": "https://saigonnamphat.vn",
+              "rtt": 0.0012259977409362253
+            }
+          ],
+          "total_items": 1
+        },
+        "origin-isolation": {
+          "title": "Ensure proper origin isolation with COOP",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No COOP header found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "network-requests": {
+          "title": "Network Requests",
+          "headings": [
+            "url",
+            "protocol",
+            "networkRequestTime",
+            "networkEndTime",
+            "transferSize",
+            "resourceSize",
+            "statusCode",
+            "mimeType",
+            "resourceType"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/",
+              "protocol": "h2",
+              "networkRequestTime": 1.1640000343322754,
+              "networkEndTime": 453.7389998435974,
+              "transferSize": 55681,
+              "resourceSize": 278209,
+              "statusCode": 200,
+              "mimeType": "text/html",
+              "resourceType": "Document"
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/min/1/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=1797408172",
+              "protocol": "h2",
+              "networkRequestTime": 470.1940002441406,
+              "networkEndTime": 771.7909998893738,
+              "transferSize": 4170,
+              "resourceSize": 20154,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/min/1/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=1797408172",
+              "protocol": "h2",
+              "networkRequestTime": 470.28700017929077,
+              "networkEndTime": 803.3280000686646,
+              "transferSize": 2076,
+              "resourceSize": 8655,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/background-css/saigonnamphat.vn/wp-content/cache/min/1/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=1797408172&wpr_t=1797433419",
+              "protocol": "h2",
+              "networkRequestTime": 470.375,
+              "networkEndTime": 834.3319997787476,
+              "transferSize": 13080,
+              "resourceSize": 93844,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/min/1/wp-content/themes/sgnp/style.css?ver=1797408172",
+              "protocol": "h2",
+              "networkRequestTime": 470.4739999771118,
+              "networkEndTime": 800.3359999656677,
+              "transferSize": 3312,
+              "resourceSize": 8183,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            }
+          ],
+          "total_items": 59
+        },
+        "csp-xss": {
+          "title": "Ensure CSP is effective against XSS attacks",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "`script-src` directive is missing. This can allow the execution of unsafe scripts.",
+              "directive": "script-src",
+              "severity": "High"
+            },
+            {
+              "description": "Missing `object-src` allows the injection of plugins that execute unsafe scripts. Consider setting `object-src` to `'none'` if you can.",
+              "directive": "object-src",
+              "severity": "High"
+            }
+          ],
+          "total_items": 2
+        },
+        "baseline": {
+          "title": "Baseline Features",
+          "headings": [
+            "featureId",
+            "displayStatus",
+            "source"
+          ],
+          "items": [
+            {
+              "featureId": "https://webstatus.dev/features/speculation-rules",
+              "displayStatus": "{'status': 'limited', 'displayString': 'Limited Availability', 'type': 'baseline-status'}",
+              "source": "https://saigonnamphat.vn/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/fetch-priority",
+              "displayStatus": "{'displayString': 'Newly Available (2024-10-29)', 'status': 'low', 'type': 'baseline-status'}",
+              "source": "https://saigonnamphat.vn/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/has",
+              "displayStatus": "{'status': 'high', 'type': 'baseline-status', 'displayString': 'Widely Available (2023-12-19)'}",
+              "source": "https://saigonnamphat.vn/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/masks",
+              "displayStatus": "{'status': 'high', 'displayString': 'Widely Available (2023-12-07)', 'type': 'baseline-status'}",
+              "source": "https://saigonnamphat.vn/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/contain-intrinsic-size",
+              "displayStatus": "{'displayString': 'Widely Available (2023-09-18)', 'status': 'high', 'type': 'baseline-status'}",
+              "source": "https://saigonnamphat.vn/"
+            }
+          ],
+          "total_items": 23
+        },
+        "viewport-insight": {
+          "title": "Optimize viewport for mobile",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'type': 'node', 'boundingRect': {'bottom': 0, 'right': 0, 'width': 0, 'top': 0, 'height': 0, 'left': 0}, 'lhId': 'page-3-META', 'nodeLabel': 'head > meta', 'snippet': '<meta name=\"viewport\" content=\""
+            }
+          ],
+          "total_items": 1
+        },
+        "mainthread-work-breakdown": {
+          "title": "Minimizes main-thread work",
+          "headings": [
+            "groupLabel",
+            "duration"
+          ],
+          "items": [
+            {
+              "groupLabel": "Style & Layout",
+              "duration": 170.74800000000005
+            },
+            {
+              "groupLabel": "Other",
+              "duration": 116.25360000000076
+            },
+            {
+              "groupLabel": "Script Evaluation",
+              "duration": 91.14239999999998
+            },
+            {
+              "groupLabel": "Rendering",
+              "duration": 41.47320000000007
+            },
+            {
+              "groupLabel": "Parse HTML & CSS",
+              "duration": 35.09279999999997
+            }
+          ],
+          "total_items": 6
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "headings": [
+            "url",
+            "total",
+            "scripting",
+            "scriptParseCompile"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/",
+              "total": 350.2464,
+              "scripting": 70.8503999999999,
+              "scriptParseCompile": 4.213199999999997
+            },
+            {
+              "url": "Unattributable",
+              "total": 61.27320000000009,
+              "scripting": 0.6384000000000004,
+              "scriptParseCompile": 0
+            }
+          ],
+          "total_items": 2
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "headings": [
+            "url",
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/",
+              "startTime": 1103,
+              "duration": 51
+            }
+          ],
+          "total_items": 1
+        },
+        "main-thread-tasks": {
+          "title": "Tasks",
+          "headings": [
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "startTime": 456.478,
+              "duration": 18.236
+            },
+            {
+              "startTime": 961.844,
+              "duration": 41.981
+            },
+            {
+              "startTime": 1004.366,
+              "duration": 85.568
+            },
+            {
+              "startTime": 1096.699,
+              "duration": 11.261
+            },
+            {
+              "startTime": 1112.201,
+              "duration": 12.194
+            }
+          ],
+          "total_items": 12
+        },
+        "js-libraries": {
+          "title": "Detected JavaScript libraries",
+          "headings": [
+            "name",
+            "version"
+          ],
+          "items": [
+            {
+              "name": "WordPress",
+              "version": "7.1.5"
+            },
+            {
+              "name": "WP Rocket"
+            }
+          ],
+          "total_items": 2
+        },
+        "trusted-types-xss": {
+          "title": "Mitigate DOM-based XSS with Trusted Types",
+          "headings": [
+            "description",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No `Content-Security-Policy` header with Trusted Types directive found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        }
+      },
+      "analysis_timestamp": "2026-12-16T09:09:38.423Z",
+      "error": null
+    },
+    "desktop": {
+      "url": "https://saigonnamphat.vn/",
+      "strategy": "desktop",
+      "lighthouse_version": "13.8.0",
+      "lighthouse_scores": {
+        "performance": 97,
+        "accessibility": 91,
+        "best-practices": 92,
+        "seo": 100
+      },
+      "lab_metrics": {
+        "first-contentful-paint": {
+          "value": 382,
+          "display": "0.4\u00a0s",
+          "score": 1
+        },
+        "largest-contentful-paint": {
+          "value": 382,
+          "display": "0.4\u00a0s",
+          "score": 1
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "display": "0\u00a0ms",
+          "score": 1
+        },
+        "cumulative-layout-shift": {
+          "value": 1.086242530433256e-05,
+          "display": "0",
+          "score": 1
+        },
+        "speed-index": {
+          "value": 1880.843112634009,
+          "display": "1.9\u00a0s",
+          "score": 0.67
+        },
+        "interactive": {
+          "value": 382,
+          "display": "0.4\u00a0s",
+          "score": 1
+        }
+      },
+      "field_metrics": {
+        "url_largest_contentful_paint": {
+          "p75": 907,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_cumulative_layout_shift": {
+          "p75": 0.0,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_first_contentful_paint": {
+          "p75": 652,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_experimental_time_to_first_byte": {
+          "p75": 442,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "origin_largest_contentful_paint": {
+          "p75": 907,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        },
+        "origin_cumulative_layout_shift": {
+          "p75": 0.0,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        },
+        "origin_first_contentful_paint": {
+          "p75": 652,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        },
+        "origin_experimental_time_to_first_byte": {
+          "p75": 442,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        }
+      },
+      "opportunities": [
+        {
+          "id": "server-response-time",
+          "title": "Initial server response time was short",
+          "savings_ms": 94,
+          "description": "Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/)."
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "total-byte-weight",
+          "title": "Avoids enormous network payloads",
+          "display": "Total size was 519\u00a0KiB",
+          "score": 1,
+          "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/)."
+        },
+        {
+          "id": "mainthread-work-breakdown",
+          "title": "Minimizes main-thread work",
+          "display": "0.4\u00a0s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)"
+        },
+        {
+          "id": "bootup-time",
+          "title": "JavaScript execution time",
+          "display": "0.1\u00a0s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/)."
+        },
+        {
+          "id": "layout-shifts",
+          "title": "Avoid large layout shifts",
+          "display": "1 layout shift found",
+          "score": 1,
+          "description": "These are the largest layout shifts observed on the page. Each table item represents a single layout shift, and shows the element that shifted the most. Below each item are possible root causes that led to the layout shift. Some of these layout shifts may not be included in the CLS metric value due to [windowing](https://web.dev/articles/cls#what_is_cls). [Learn how to improve CLS](https://web.dev/articles/optimize-cls)"
+        },
+        {
+          "id": "long-tasks",
+          "title": "Avoid long main-thread tasks",
+          "display": "",
+          "score": null,
+          "description": "Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. [Learn how to avoid long main-thread tasks](https://web.dev/articles/optimize-long-tasks)"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "display": "",
+          "score": 1,
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/)."
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 25\u00a0KiB",
+          "score": 0.5,
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        }
+      ],
+      "failed_audits": [
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "display": "",
+          "description": "[Avoid chaining critical requests](https://developer.chrome.com/docs/performance/insights/network-dependency-tree) by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load"
+        },
+        {
+          "id": "font-display-insight",
+          "title": "Font display",
+          "score": 0,
+          "display": "Est savings of 200\u00a0ms",
+          "description": "Consider setting [`font-display`](https://developer.chrome.com/docs/performance/insights/font-display) to `swap` or `optional` to ensure text is consistently visible. `swap` can be further optimized to mitigate layout shifts with [font metric overrides](https://developer.chrome.com/blog/font-fallbacks)."
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "score": 0,
+          "display": "",
+          "description": "Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users. [Learn how to make links accessible](https://dequeuniversity.com/rules/axe/4.14/link-name)."
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "score": 0,
+          "display": "",
+          "description": "Image display dimensions should match natural aspect ratio. [Learn more about image aspect ratio](https://developer.chrome.com/docs/lighthouse/best-practices/image-aspect-ratio/)."
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0,
+          "display": "",
+          "description": "Low-contrast text is difficult or impossible for many users to read. [Learn how to provide sufficient color contrast](https://dequeuniversity.com/rules/axe/4.14/color-contrast)."
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "score": 0,
+          "display": "",
+          "description": "Properly ordered headings that do not skip levels convey the semantic structure of the page, making it easier to navigate and understand when using assistive technologies. [Learn more about heading order](https://dequeuniversity.com/rules/axe/4.14/heading-order)."
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "score": 0,
+          "display": "",
+          "description": "Errors logged to the console indicate unresolved problems. They can come from network request failures and other browser concerns. [Learn more about this errors in console diagnostic audit](https://developer.chrome.com/docs/lighthouse/best-practices/errors-in-console/)"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "display": "Est savings of 69\u00a0KiB",
+          "description": "Reducing the download time of images can improve the perceived load time of the page and LCP. [Learn more about optimizing image size](https://developer.chrome.com/docs/performance/insights/image-delivery)."
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5,
+          "display": "",
+          "description": "Requests are blocking the page\u2019s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path."
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "score": 0.5,
+          "display": "Est savings of 25\u00a0KiB",
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "display": "Est savings of 29\u00a0KiB",
+          "description": "A long cache lifetime can speed up repeat visits to your page. [Learn more about caching](https://developer.chrome.com/docs/performance/insights/cache)."
+        },
+        {
+          "id": "speed-index",
+          "title": "Speed Index",
+          "score": 0.67,
+          "display": "1.9\u00a0s",
+          "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/)."
+        }
+      ],
+      "passed_audits_count": 83,
+      "seo_audits": [
+        {
+          "id": "is-crawlable",
+          "title": "Page isn\u2019t blocked from indexing",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "document-title",
+          "title": "Document has a `<title>` element",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "meta-description",
+          "title": "Document has a meta description",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has successful HTTP status code",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "link-text",
+          "title": "Links have descriptive text",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are crawlable",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is valid",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements have `[alt]` attributes",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "hreflang",
+          "title": "Document has a valid `hreflang`",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "canonical",
+          "title": "Document has a valid `rel=canonical`",
+          "score": 1,
+          "pass": true
+        }
+      ],
+      "accessibility_audits": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "score": 0,
+          "display": ""
+        }
+      ],
+      "audit_details": {
+        "mainthread-work-breakdown": {
+          "title": "Minimizes main-thread work",
+          "headings": [
+            "groupLabel",
+            "duration"
+          ],
+          "items": [
+            {
+              "groupLabel": "Style & Layout",
+              "duration": 145.928
+            },
+            {
+              "groupLabel": "Other",
+              "duration": 90.73400000000039
+            },
+            {
+              "groupLabel": "Script Evaluation",
+              "duration": 81.09999999999998
+            },
+            {
+              "groupLabel": "Rendering",
+              "duration": 36.25
+            },
+            {
+              "groupLabel": "Parse HTML & CSS",
+              "duration": 33.878
+            }
+          ],
+          "total_items": 6
+        },
+        "trusted-types-xss": {
+          "title": "Mitigate DOM-based XSS with Trusted Types",
+          "headings": [
+            "description",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No `Content-Security-Policy` header with Trusted Types directive found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "image-delivery-insight": {
+          "title": "Improve image delivery",
+          "headings": [
+            "node",
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'div.elementor-element > div.elementor-widget-container > div.elementor-shortcode > img.entered', 'type': 'node', 'path': '1,HTML,1,BODY,1,MAIN,0,ARTICLE,2,DIV,0,DIV,0,DIV,0,DIV,0,DIV,0,D",
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2025/04/Banner-Intro.webp",
+              "totalBytes": 131662,
+              "wastedBytes": 60799
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,1,MAIN,0,ARTICLE,2,DIV,0,DIV,1,DIV,2,DIV', 'lhId': 'page-4-DIV', 'boundingRect': {'top': 940, 'width': 336, 'bottom': 1880, 'left': 1009, 'height': 940, 'right': 1345}, 'snippe",
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/Gioi-Thieu-Profile-1.jpg",
+              "totalBytes": 61728,
+              "wastedBytes": 10318
+            }
+          ],
+          "total_items": 2
+        },
+        "layout-shifts": {
+          "title": "Avoid large layout shifts",
+          "headings": [
+            "node",
+            "score"
+          ],
+          "items": [
+            {
+              "node": "{'nodeLabel': 'S\u1ea2N PH\u1ea8M\\nOpen S\u1ea2N PH\u1ea8M', 'path': '1,HTML,1,BODY,0,HEADER,0,HEADER,2,DIV,0,DIV,0,NAV,1,DIV,0,UL,0,LI,0,DIV', 'lhId': 'page-1-DIV', 'snippet': '<div id=\"e-n-menu-title-1811\" class=\"e-n-m",
+              "score": 1.086242530433256e-05
+            }
+          ],
+          "total_items": 1
+        },
+        "network-requests": {
+          "title": "Network Requests",
+          "headings": [
+            "url",
+            "protocol",
+            "networkRequestTime",
+            "networkEndTime",
+            "transferSize",
+            "resourceSize",
+            "statusCode",
+            "mimeType",
+            "resourceType"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/",
+              "protocol": "h2",
+              "networkRequestTime": 1.1309999227523804,
+              "networkEndTime": 1218.039999961853,
+              "transferSize": 55750,
+              "resourceSize": 278209,
+              "statusCode": 200,
+              "mimeType": "text/html",
+              "resourceType": "Document"
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/min/1/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=1797408172",
+              "protocol": "h2",
+              "networkRequestTime": 1229.6729998588562,
+              "networkEndTime": 1609.8939999341965,
+              "transferSize": 4112,
+              "resourceSize": 20154,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/background-css/saigonnamphat.vn/wp-content/cache/min/1/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=1797408172&wpr_t=1797433419",
+              "protocol": "h2",
+              "networkRequestTime": 1229.7589999437332,
+              "networkEndTime": 2003.3269999027252,
+              "transferSize": 13080,
+              "resourceSize": 93844,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/min/1/wp-content/themes/sgnp/style.css?ver=1797408172",
+              "protocol": "h2",
+              "networkRequestTime": 1229.8370000123978,
+              "networkEndTime": 2189.6699999570847,
+              "transferSize": 3312,
+              "resourceSize": 8183,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/min/1/npm/slick-carousel@1.8.1/slick/slick.css?ver=1797408172",
+              "protocol": "h2",
+              "networkRequestTime": 1230.0349999666214,
+              "networkEndTime": 1810.6749999523163,
+              "transferSize": 1114,
+              "resourceSize": 1332,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            }
+          ],
+          "total_items": 58
+        },
+        "csp-xss": {
+          "title": "Ensure CSP is effective against XSS attacks",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "`script-src` directive is missing. This can allow the execution of unsafe scripts.",
+              "directive": "script-src",
+              "severity": "High"
+            },
+            {
+              "description": "Missing `object-src` allows the injection of plugins that execute unsafe scripts. Consider setting `object-src` to `'none'` if you can.",
+              "directive": "object-src",
+              "severity": "High"
+            }
+          ],
+          "total_items": 2
+        },
+        "render-blocking-insight": {
+          "title": "Render-blocking requests",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/background-css/saigonnamphat.vn/wp-content/uploads/elementor/css/post-2.css?ver=1797408218&wpr_t=1797433421",
+              "totalBytes": 7591
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/themes/sgnp/aos/aos.css?ver=7.1.5",
+              "totalBytes": 2298
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/elementor/css/post-32980.css?ver=1797408171",
+              "totalBytes": 4191
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/min/1/wp-content/themes/sgnp/style.css?ver=1797408172",
+              "totalBytes": 3312
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/background-css/saigonnamphat.vn/wp-content/uploads/elementor/css/post-36570.css?ver=1797408171&wpr_t=1797433421",
+              "totalBytes": 2363
+            }
+          ],
+          "total_items": 23
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "headings": [
+            "url",
+            "responseTime"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/",
+              "responseTime": 194
+            }
+          ],
+          "total_items": 1
+        },
+        "font-display-insight": {
+          "title": "Font display",
+          "headings": [
+            "url",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/SVN-Gilroy.woff",
+              "wastedMs": 195
+            }
+          ],
+          "total_items": 1
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/min/1/wp-content/plugins/3d-flipbook-dflip-lite/assets/css/dflip.min.css?ver=1797408172",
+              "totalBytes": 13573,
+              "wastedBytes": 13573
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/cache/background-css/saigonnamphat.vn/wp-content/cache/min/1/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=1797408172&wpr_t=1797433419",
+              "totalBytes": 12289,
+              "wastedBytes": 12232
+            }
+          ],
+          "total_items": 2
+        },
+        "network-rtt": {
+          "title": "Network Round Trip Times",
+          "headings": [
+            "origin",
+            "rtt"
+          ],
+          "items": [
+            {
+              "origin": "https://saigonnamphat.vn",
+              "rtt": 0.0009186877186066202
+            }
+          ],
+          "total_items": 1
+        },
+        "total-byte-weight": {
+          "title": "Avoids enormous network payloads",
+          "headings": [
+            "url",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2025/04/Banner-Intro.webp",
+              "totalBytes": 132289
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/Gioi-Thieu-Profile-1.jpg",
+              "totalBytes": 62354
+            },
+            {
+              "url": "https://saigonnamphat.vn/",
+              "totalBytes": 55750
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/SVN-GilroyBold.woff",
+              "totalBytes": 44389
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/SVN-GilroySemiBold.woff",
+              "totalBytes": 44341
+            }
+          ],
+          "total_items": 10
+        },
+        "cache-insight": {
+          "title": "Use efficient cache lifetimes",
+          "headings": [
+            "url",
+            "cacheLifetimeMs",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/wp-content/themes/sgnp/aos/aos.js",
+              "cacheLifetimeMs": 0,
+              "totalBytes": 5018
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/SVN-GilroyBold.woff",
+              "cacheLifetimeMs": 604800000,
+              "totalBytes": 44389
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/SVN-GilroySemiBold.woff",
+              "cacheLifetimeMs": 604800000,
+              "totalBytes": 44341
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2024/06/SVN-Gilroy.woff",
+              "cacheLifetimeMs": 604800000,
+              "totalBytes": 42885
+            },
+            {
+              "url": "https://saigonnamphat.vn/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js",
+              "cacheLifetimeMs": 0,
+              "totalBytes": 3622
+            }
+          ],
+          "total_items": 29
+        },
+        "link-name": {
+          "title": "Links do not have a discernible name",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'explanation': 'Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does not have text that is visible to screen readers\\n  "
+            },
+            {
+              "node": "{'selector': 'div.elementor-widget-container > ul.elementor-icon-list-items > li.elementor-icon-list-item > a', 'snippet': '<a href=\"https://www.facebook.com/saigonnamphat.vn\" target=\"_blank\">', 'path"
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,4,FOOTER,0,FOOTER,0,DIV,0,DIV,3,DIV,0,DIV,0,UL,1,LI,0,A', 'lhId': '2-13-A', 'explanation': 'Fix all of the following:\\n  Element is in tab order and does not have accessible te"
+            }
+          ],
+          "total_items": 3
+        },
+        "baseline": {
+          "title": "Baseline Features",
+          "headings": [
+            "featureId",
+            "displayStatus",
+            "source"
+          ],
+          "items": [
+            {
+              "featureId": "https://webstatus.dev/features/speculation-rules",
+              "displayStatus": "{'displayString': 'Limited Availability', 'status': 'limited', 'type': 'baseline-status'}",
+              "source": "https://saigonnamphat.vn/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/scrollbar-width",
+              "displayStatus": "{'displayString': 'Newly Available (2024-12-11)', 'type': 'baseline-status', 'status': 'low'}",
+              "source": "https://saigonnamphat.vn/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/fetch-priority",
+              "displayStatus": "{'displayString': 'Newly Available (2024-10-29)', 'status': 'low', 'type': 'baseline-status'}",
+              "source": "https://saigonnamphat.vn/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/has",
+              "displayStatus": "{'displayString': 'Widely Available (2023-12-19)', 'status': 'high', 'type': 'baseline-status'}",
+              "source": "https://saigonnamphat.vn/"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/masks",
+              "displayStatus": "{'displayString': 'Widely Available (2023-12-07)', 'type': 'baseline-status', 'status': 'high'}",
+              "source": "https://saigonnamphat.vn/"
+            }
+          ],
+          "total_items": 24
+        },
+        "origin-isolation": {
+          "title": "Ensure proper origin isolation with COOP",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No COOP header found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "headings": [
+            "url",
+            "total",
+            "scripting",
+            "scriptParseCompile"
+          ],
+          "items": [
+            {
+              "url": "https://saigonnamphat.vn/",
+              "total": 303.88599999999997,
+              "scripting": 64.25099999999998,
+              "scriptParseCompile": 3.5739999999999994
+            }
+          ],
+          "total_items": 1
+        },
+        "js-libraries": {
+          "title": "Detected JavaScript libraries",
+          "headings": [
+            "name",
+            "version"
+          ],
+          "items": [
+            {
+              "name": "WordPress",
+              "version": "7.1.5"
+            },
+            {
+              "name": "WP Rocket"
+            }
+          ],
+          "total_items": 2
+        },
+        "dom-size-insight": {
+          "title": "Optimize DOM size",
+          "headings": [
+            "statistic",
+            "node",
+            "value"
+          ],
+          "items": [
+            {
+              "statistic": "Total elements",
+              "value": "{'value': 1261, 'granularity': 1, 'type': 'numeric'}"
+            },
+            {
+              "statistic": "DOM depth",
+              "node": "{'selector': 'span.elementor-icon-list-icon > svg > g#chevron/double-chevron-right > path#Fill-170', 'boundingRect': {'width': 0, 'left': 0, 'bottom': 0, 'height': 0, 'right': 0, 'top': 0}, 'path': '1",
+              "value": "{'value': 22, 'type': 'numeric', 'granularity': 1}"
+            },
+            {
+              "statistic": "Most children",
+              "node": "{'nodeLabel': 'body.home', 'type': 'node', 'snippet': '<body class=\"home wp-singular page-template-default page page-id-2 wp-custom-logo wp-th\u2026\">', 'selector': 'body.home', 'path': '1,HTML,1,BODY', 'l",
+              "value": "{'granularity': 1, 'type': 'numeric', 'value': 47}"
+            }
+          ],
+          "total_items": 3
+        },
+        "main-thread-tasks": {
+          "title": "Tasks",
+          "headings": [
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "startTime": 1221.389,
+              "duration": 18.893
+            },
+            {
+              "startTime": 1240.889,
+              "duration": 6.055
+            },
+            {
+              "startTime": 2195.775,
+              "duration": 50.583
+            },
+            {
+              "startTime": 2246.79,
+              "duration": 80.657
+            },
+            {
+              "startTime": 2331.586,
+              "duration": 10.934
+            }
+          ],
+          "total_items": 15
+        },
+        "image-aspect-ratio": {
+          "title": "Displays images with incorrect aspect ratio",
+          "headings": [
+            "node",
+            "url",
+            "displayedAspectRatio",
+            "actualAspectRatio"
+          ],
+          "items": [
+            {
+              "node": "{'snippet': '<img width=\"2048\" height=\"1147\" decoding=\"async\" src=\"https://saigonnamphat.vn/wp-content/uploads/2025/04/Banner-Intro.webp\" fetchpriority=\"high\" alt=\"Hero\" title=\"Trang Ch\u1ee7 1\" data-lazy-",
+              "url": "https://saigonnamphat.vn/wp-content/uploads/2025/04/Banner-Intro.webp",
+              "displayedAspectRatio": "1345 x 940\n        (1.43)",
+              "actualAspectRatio": "2048 x 1147\n        (1.79)"
+            }
+          ],
+          "total_items": 1
+        },
+        "color-contrast": {
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'explanation': 'Fix any of the following:\\n  Element has insufficient color contrast of 1.13 (foreground color: #ffffff, background color: #e8f2ff, font size: 13.5pt (18px), font weight: normal). Exp"
+            },
+            {
+              "node": "{'type': 'node', 'selector': 'div.elementor-element > div.elementor-widget-container > div.elementor-counter > span.elementor-counter-title', 'nodeLabel': 'NH\u00c2N VI\u00caN', 'snippet': '<span class=\"element"
+            },
+            {
+              "node": "{'lhId': '2-3-SPAN', 'path': '1,HTML,1,BODY,1,MAIN,0,ARTICLE,2,DIV,0,DIV,2,DIV,0,DIV,0,DIV,1,DIV,0,DIV,2,DIV,0,DIV,0,DIV,0,SPAN', 'nodeLabel': 'D\u1ef0 \u00c1N', 'type': 'node', 'selector': 'div.elementor-eleme"
+            },
+            {
+              "node": "{'lhId': '2-4-SPAN', 'path': '1,HTML,1,BODY,1,MAIN,0,ARTICLE,2,DIV,0,DIV,2,DIV,0,DIV,0,DIV,1,DIV,0,DIV,3,DIV,0,DIV,0,DIV,0,SPAN', 'snippet': '<span class=\"elementor-counter-title\">', 'selector': 'div."
+            }
+          ],
+          "total_items": 4
+        },
+        "heading-order": {
+          "title": "Heading elements are not in a sequentially-descending order",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'div.elementor-element > div.elementor-widget-container > a.inner > h4.name', 'type': 'node', 'nodeLabel': 'NGHI\u00caN C\u1ee8U R & D', 'boundingRect': {'left': 587, 'top': 2530, 'height': 24, 'wi"
+            },
+            {
+              "node": "{'nodeLabel': 'B\u00c1N H\u00c0NG', 'type': 'node', 'snippet': '<h4 class=\"services__content-name\">', 'path': '1,HTML,1,BODY,1,MAIN,0,ARTICLE,2,DIV,0,DIV,3,DIV,0,DIV,0,DIV,1,DIV,0,DIV,0,DIV,0,DIV,0,DIV,2,DIV,0,"
+            },
+            {
+              "node": "{'boundingRect': {'width': 425, 'bottom': 8371, 'left': 113, 'top': 8342, 'height': 29, 'right': 538}, 'snippet': '<h4>', 'path': '1,HTML,1,BODY,4,FOOTER,0,FOOTER,0,DIV,0,DIV,0,DIV,0,DIV,0,DIV,0,H4', "
+            }
+          ],
+          "total_items": 3
+        },
+        "errors-in-console": {
+          "title": "Browser errors were logged to the console",
+          "headings": [
+            "sourceLocation",
+            "description"
+          ],
+          "items": [
+            {
+              "sourceLocation": "https://saigonnamphat.vn/uploads/2024/06/SVN-Gilroy.woff",
+              "description": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+            }
+          ],
+          "total_items": 1
+        },
+        "viewport-insight": {
+          "title": "Optimize viewport for mobile",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'head > meta', 'nodeLabel': 'head > meta', 'path': '1,HTML,0,HEAD,3,META', 'lhId': 'page-5-META', 'boundingRect': {'bottom': 0, 'width': 0, 'left': 0, 'right': 0, 'height': 0, 'top': 0}, "
+            }
+          ],
+          "total_items": 1
+        },
+        "network-server-latency": {
+          "title": "Server Backend Latencies",
+          "headings": [
+            "origin",
+            "serverResponseTime"
+          ],
+          "items": [
+            {
+              "origin": "https://saigonnamphat.vn",
+              "serverResponseTime": 1
+            }
+          ],
+          "total_items": 1
+        },
+        "resource-summary": {
+          "title": "Resources Summary",
+          "headings": [
+            "label",
+            "requestCount",
+            "transferSize"
+          ],
+          "items": [
+            {
+              "label": "Total",
+              "requestCount": 35,
+              "transferSize": 531418
+            },
+            {
+              "label": "Image",
+              "requestCount": 5,
+              "transferSize": 221242
+            },
+            {
+              "label": "Font",
+              "requestCount": 4,
+              "transferSize": 164616
+            },
+            {
+              "label": "Stylesheet",
+              "requestCount": 23,
+              "transferSize": 81170
+            },
+            {
+              "label": "Document",
+              "requestCount": 1,
+              "transferSize": 55750
+            }
+          ],
+          "total_items": 9
+        }
+      },
+      "analysis_timestamp": "2026-12-16T09:09:52.521Z",
+      "error": null
+    }
+  },
+  "crux": {
+    "target": "https://saigonnamphat.vn/",
+    "metrics": {
+      "experimental_time_to_first_byte": {
+        "p75": 510,
+        "rating": "good",
+        "label": "TTFB",
+        "unit": "ms",
+        "good_threshold": 800,
+        "poor_threshold": 1800,
+        "distribution": {
+          "good": 81.6,
+          "needs_improvement": 6.5,
+          "poor": 11.8
+        }
+      },
+      "first_contentful_paint": {
+        "p75": 785,
+        "rating": "good",
+        "label": "FCP",
+        "unit": "ms",
+        "good_threshold": 1800,
+        "poor_threshold": 3000,
+        "distribution": {
+          "good": 88.2,
+          "needs_improvement": 2.8,
+          "poor": 9.0
+        }
+      },
+      "largest_contentful_paint": {
+        "p75": 1071,
+        "rating": "good",
+        "label": "LCP",
+        "unit": "ms",
+        "good_threshold": 2500,
+        "poor_threshold": 4000,
+        "distribution": {
+          "good": 88.2,
+          "needs_improvement": 4.1,
+          "poor": 7.7
+        }
+      },
+      "cumulative_layout_shift": {
+        "p75": 0.0,
+        "rating": "good",
+        "label": "CLS",
+        "unit": "",
+        "good_threshold": 0.1,
+        "poor_threshold": 0.25,
+        "distribution": {
+          "good": 95.8,
+          "needs_improvement": 3.0,
+          "poor": 1.1
+        }
+      },
+      "experimental_cumulative_layout_shift_with_softnavs": {
+        "p75": 0.0,
+        "rating": "unknown",
+        "label": "experimental_cumulative_layout_shift_with_softnavs",
+        "unit": "",
+        "good_threshold": null,
+        "poor_threshold": null,
+        "distribution": {
+          "good": 95.9,
+          "needs_improvement": 3.0,
+          "poor": 1.1
+        }
+      },
+      "experimental_first_contentful_paint_with_softnavs": {
+        "p75": 770,
+        "rating": "unknown",
+        "label": "experimental_first_contentful_paint_with_softnavs",
+        "unit": "",
+        "good_threshold": null,
+        "poor_threshold": null,
+        "distribution": {
+          "good": 88.4,
+          "needs_improvement": 2.8,
+          "poor": 8.8
+        }
+      },
+      "experimental_largest_contentful_paint_with_softnavs": {
+        "p75": 1073,
+        "rating": "unknown",
+        "label": "experimental_largest_contentful_paint_with_softnavs",
+        "unit": "",
+        "good_threshold": null,
+        "poor_threshold": null,
+        "distribution": {
+          "good": 88.5,
+          "needs_improvement": 4.0,
+          "poor": 7.5
+        }
+      }
+    },
+    "collection_period": {
+      "first": "2026-11-17",
+      "last": "2026-12-14"
+    },
+    "form_factor": "ALL",
+    "error": null
+  },
+  "error": null
+}

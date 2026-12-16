@@ -1,0 +1,83 @@
+﻿{
+  "url": "https://saigonnamphat.vn/",
+  "host": "saigonnamphat.vn",
+  "tls": {
+    "host": "saigonnamphat.vn",
+    "port": 443,
+    "connected_ip": "45.252.248.52",
+    "verified": false,
+    "verify_error": null,
+    "verify_code": null,
+    "certificate_read": false,
+    "subject": null,
+    "issuer": null,
+    "not_before": null,
+    "not_after": null,
+    "days_until_expiry": null,
+    "expired": null,
+    "not_yet_valid": null,
+    "san": [],
+    "san_count": 0,
+    "covers_host": null,
+    "sibling_host": "www.saigonnamphat.vn",
+    "covers_sibling": null,
+    "protocol": null,
+    "cipher": null,
+    "cipher_bits": null,
+    "error": "TimeoutError: timed out"
+  },
+  "headers": {
+    "url": "https://saigonnamphat.vn/",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='saigonnamphat.vn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='saigonnamphat.vn', port=443) at 0x1aa0db53510>, 'Connection to saigonnamphat.vn timed out. (connect timeout=10.0)'))"
+  },
+  "redirects": {
+    "http_to_https": {
+      "checked_url": "http://saigonnamphat.vn/",
+      "redirects_to_https": false,
+      "one_hop": false,
+      "first_hop_status": null,
+      "first_hop_target": null,
+      "first_hop_same_host": null,
+      "permanent": null,
+      "hops": 0,
+      "final_url": null,
+      "error": "ConnectTimeout: HTTPConnectionPool(host='saigonnamphat.vn', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='saigonnamphat.vn', port=80) at 0x1aa0db69210>, 'Connection to saigonnamphat.vn timed out. (connect timeout=10.0)'))"
+    },
+    "www": {
+      "host": "saigonnamphat.vn",
+      "sibling_host": "www.saigonnamphat.vn",
+      "host_final_url": null,
+      "sibling_final_url": null,
+      "sibling_resolves": true,
+      "sibling_tls_error": false,
+      "same_final_url": null,
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='saigonnamphat.vn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='saigonnamphat.vn', port=443) at 0x1aa0db53510>, 'Connection to saigonnamphat.vn timed out. (connect timeout=10.0)'))"
+    }
+  },
+  "findings": [
+    {
+      "id": "tls-handshake-failed",
+      "severity": "High",
+      "message": "The TLS handshake with the site did not complete.",
+      "evidence": {
+        "error": "TimeoutError: timed out"
+      }
+    },
+    {
+      "id": "headers-not-checked",
+      "severity": "Info",
+      "message": "The page could not be fetched, so its response headers were not graded.",
+      "evidence": {
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='saigonnamphat.vn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='saigonnamphat.vn', port=443) at 0x1aa0db53510>, 'Connection to saigonnamphat.vn timed out. (connect timeout=10.0)'))"
+      }
+    }
+  ],
+  "summary": {
+    "Critical": 0,
+    "High": 1,
+    "Medium": 0,
+    "Low": 0,
+    "Info": 1,
+    "total": 2
+  }
+}

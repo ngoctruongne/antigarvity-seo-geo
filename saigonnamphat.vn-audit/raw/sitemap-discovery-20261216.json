@@ -1,0 +1,48 @@
+﻿{
+  "target": "https://saigonnamphat.vn",
+  "robots_url": "https://saigonnamphat.vn/robots.txt",
+  "declared": [],
+  "found": [],
+  "checked": [
+    {
+      "url": "https://saigonnamphat.vn/sitemap.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 415,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 415"
+    },
+    {
+      "url": "https://saigonnamphat.vn/sitemap_index.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 415,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 415"
+    },
+    {
+      "url": "https://saigonnamphat.vn/sitemap-index.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 415,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 415"
+    },
+    {
+      "url": "https://saigonnamphat.vn/wp-sitemap.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 415,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 415"
+    }
+  ],
+  "warnings": [
+    "robots.txt returned HTTP 415"
+  ],
+  "error": null
+}
