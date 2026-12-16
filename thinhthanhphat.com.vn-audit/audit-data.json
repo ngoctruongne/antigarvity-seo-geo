@@ -2,190 +2,188 @@
   "meta": {
     "domain": "thinhthanhphat.com.vn",
     "url": "https://thinhthanhphat.com.vn/",
-    "audit_date": "2026-12-02",
+    "audit_date": "2026-12-16",
     "pages_crawled": 50,
     "html_pages": 50,
-    "sitemap_urls": 674,
+    "sitemap_urls": 683,
     "data_sources": [
-      "crawl_site",
+      "render_page",
+      "crawl_site (50/683 URL sitemap, 0 lỗi)",
       "transport_check",
-      "page_checks",
       "sitemap_discovery",
-      "agentic_check",
-      "agent_ux_check",
-      "preload_check",
-      "content_quality"
+      "page_checks",
+      "parse_html",
+      "content_quality",
+      "PageSpeed Insights v5",
+      "CrUX",
+      "CrUX History (25 weeks)",
+      "Lighthouse 13.8.0 Agentic"
     ],
     "unavailable": [
-      "GSC",
-      "GA4",
-      "CrUX",
-      "PSI",
+      "GSC (domain đối thủ)",
+      "GA4 (domain đối thủ)",
+      "Bing Webmaster (domain đối thủ)",
       "DataForSEO",
-      "Moz",
-      "Bing Webmaster"
+      "Moz"
     ]
   },
   "summary": {
-    "health_score": 64,
-    "business_type": "B2B Industrial & Mechanical Equipment (Dock Leveler, Yard Ramp, Lift Table)",
+    "health_score": 63,
+    "business_type": "Cơ khí, Thiết bị Kho vận & Màn nhựa PVC Công nghiệp B2B (PHP/Custom CMS)",
     "top_findings": [
-      "Performance & bfcache blocked: preload_check scored 25/100 (Cache-Control: no-store, no LCP preload, 142/142 homepage images missing width/height)",
-      "29 of 50 crawled pages (58%) have multiple <h1> tags; homepage <title> is 23 chars and meta description is 233 chars keyword-stuffed",
-      "Homepage has 0 JSON-LD blocks (though 44/50 inner pages have schema)",
-      "Missing all security headers (HSTS, CSP, X-Content-Type-Options, X-Frame-Options) and Sitemap not declared in robots.txt",
-      "Low homepage information_density (0.385) with 308 links and 8 unnamed interactive nodes"
+      "KHÔNG CÓ BẤT KỲ KHỐI SCHEMA JSON-LD NÀO (20/100 — CRITICAL): Trang chủ có 0 khối JSON-LD (không có Organization, LocalBusiness, WebSite hay Product), khiến Google và hệ thống AI không có dữ liệu thực thể có cấu trúc.",
+      "YẾU KÉM TOÀN DIỆN VỀ AI SEARCH & ACCESSIBILITY (45/100): Không có /llms.txt (not-applicable), RỚT agent-accessibility-tree trên Lighthouse 13.8.0 (Agentic 1/2 — 50%), Accessibility thấp nhất cả 4 site (75 Mobile / 69 Desktop so với 98 của mecivietnam.com).",
+      "142/142 ẢNH TRANG CHỦ (100%) THIẾU WIDTH/HEIGHT & LAB LCP MOBILE 23,6s: Toàn bộ 142 thẻ <img> trang chủ không khai báo kích thước; Mobile Lab LCP lên tới 23,6 giây (Mobile Perf 64, Desktop Perf 70), dù CrUX Origin LCP thực tế khá ổn ở 1,82s (89,4% Tốt).",
+      "ON-PAGE YẾU (62/100 — LIGHTHOUSE SEO CHỈ 85/100): Title và <h1> trang chủ chỉ ghi ngắn gọn 'Cơ khí thịnh thành phát' (0 từ khóa sản phẩm), 29/50 trang (58%) bị lặp nhiều thẻ <h1>, 4 lỗi Medium trên page_checks.py.",
+      "HẠ TẦNG BẢO MẬT CŨ: Vẫn dùng TLSv1.2 (còn 35 ngày hết hạn), thiếu hoàn toàn HSTS và CSP; mật độ thông tin nội dung thấp (content_quality 78/100, density 0,384)."
     ],
     "quick_wins": [
-      "Remove Cache-Control: no-store on public pages to enable bfcache and add fetchpriority='high' on hero image",
-      "Rewrite homepage <title> (30-60 chars) and meta description (<=155 chars, remove unaccented keyword stuffing)",
-      "Add Organization/LocalBusiness JSON-LD to homepage",
-      "Add Sitemap: https://thinhthanhphat.com.vn/sitemap.xml to robots.txt",
-      "Add explicit width/height attributes to homepage images to prevent CLS"
+      "Triển khai ngay @graph JSON-LD (WebSite + Organization + LocalBusiness + Product) cho toàn site.",
+      "Đổi Title & <h1> trang chủ chứa từ khóa sản phẩm chính và sửa 29/50 trang đang lặp nhiều thẻ <h1>.",
+      "Bổ sung thuộc tính width/height cho 142 ảnh trang chủ và tối ưu ảnh Hero để hạ Mobile Lab LCP từ 23,6s xuống < 3s.",
+      "Xuất bản /llms.txt và sửa lỗi Accessibility (từ 69–75 lên > 90) để không bị bỏ lại trên AI Search.",
+      "Nâng cấp TLSv1.3 và bật HSTS + CSP."
     ]
   },
   "categories": [
     {
       "name": "Technical SEO",
-      "score": 72,
+      "score": 78,
       "weight": 22,
       "what_works": [
-        "/sitemap.xml live at HTTP 200 with 674 URLs",
-        "HTTPS enforced via single-hop 301; www consolidated to https://thinhthanhphat.com.vn/",
-        "50 of 50 crawled pages returned HTTP 200"
+        "50/50 trang quét trả HTTP 200 với 0 link nội bộ lỗi và 0 chuỗi redirect; Sitemap (/sitemap.xml) có 683 URL.",
+        "Lighthouse Best Practices đạt 100 (Mobile) / 96 (Desktop)."
       ],
       "findings": [
         {
-          "title": "Missing HSTS, CSP, X-Content-Type-Options, X-Frame-Options, and Sitemap in robots.txt",
+          "title": "Dùng giao thức TLSv1.2 cũ (còn 35 ngày hết hạn), thiếu hoàn toàn HSTS và CSP",
           "severity": "Medium",
-          "description": "robots.txt does not declare Sitemap: https://thinhthanhphat.com.vn/sitemap.xml. HTTPS responses omit HSTS, CSP, nosniff, framing, Referrer-Policy, and PHPSESSID lacks Secure/HttpOnly/SameSite.",
-          "recommendation": "Declare Sitemap in robots.txt and add standard security headers + Secure/HttpOnly cookie flags.",
+          "description": "transport_check.py ghi nhận TLSv1.2 (chưa lên TLSv1.3), chứng chỉ còn 35 ngày, không có Strict-Transport-Security và không có Content-Security-Policy.",
+          "recommendation": "Nâng cấp lên TLSv1.3, gia hạn tự động chứng chỉ SSL và bổ sung HSTS + CSP.",
           "effort": "Low",
           "surface": "Hosting/DNS",
-          "verify_check": "transport_check.py reports HSTS and nosniff present; sitemap_discovery shows declared sitemap."
+          "verify_check": "transport_check.py xác nhận TLSv1.3, HSTS và CSP."
         }
       ]
     },
     {
       "name": "Content Quality",
-      "score": 68,
+      "score": 72,
       "weight": 23,
       "what_works": [
-        "0 of 50 crawled pages are thin (<300 words); homepage has 1,536 words",
-        "0 AI-pattern or filler flags"
+        "0 trang mỏng < 300 từ trong 50 trang quét; trang chủ có 1.553 từ và 0 từ sáo rỗng AI."
       ],
       "findings": [
         {
-          "title": "Low homepage information density (0.385) and keyword-stuffed meta description",
+          "title": "Mật độ thông tin thấp (0,384 — content_quality 78/100) do lặp lại cấu trúc liệt kê sản phẩm",
           "severity": "Medium",
-          "description": "content_quality.py flagged 'repetitive' (repetition_score: 46, information_density: 0.385) and homepage meta description repeats accented/unaccented keyword lists ('Cầu xe nâng, Cau xe nang...').",
-          "recommendation": "Replace keyword-stuffed meta description with natural Vietnamese copy and reduce repetitive boilerplate.",
-          "effort": "Low",
+          "description": "content_quality.py chấm 78/100 với information_density chỉ 0,384 (thấp hơn nhiều mức 1,00 của mecivietnam.com), kèm 1 nhóm trùng Meta Description.",
+          "recommendation": "Bổ sung bảng thông số kỹ thuật, ứng dụng công nghiệp và nội dung tư vấn chuyên sâu thay vì lặp khối danh mục.",
+          "effort": "Medium",
           "surface": "Codebase/CMS",
-          "verify_check": "page_checks.py meta_description_length <= 160 and natural copy."
+          "verify_check": "content_quality.py đạt >= 90 và information_density > 0,70."
         }
       ]
     },
     {
       "name": "On-Page SEO",
-      "score": 58,
+      "score": 62,
       "weight": 20,
       "what_works": [
-        "0 of 50 crawled pages are missing an <h1> tag",
-        "Self-referencing canonical tags and lang='vi' present"
+        "0 trang thiếu Title, 0 trang thiếu Meta Description và 0 trang thiếu <h1>."
       ],
       "findings": [
         {
-          "title": "29 of 50 pages (58%) have multiple <h1> tags; homepage title is 23 chars",
+          "title": "Lighthouse SEO chỉ 85/100; Title/H1 trang chủ thiếu từ khóa sản phẩm & 29/50 trang (58%) lặp nhiều <h1>",
           "severity": "High",
-          "description": "Over half of crawled pages output >1 <h1> tag. Homepage title is 'Cơ khí thịnh thành phát' (23 chars) with 308 links and 233-char meta description.",
-          "recommendation": "Restrict each template to 1 <h1>, expand homepage <title> to 45-58 chars with core products, and trim meta description.",
-          "effort": "Medium",
+          "description": "Title và <h1> trang chủ đều chỉ là 'Cơ khí thịnh thành phát' (quá ngắn, không có từ khóa sản phẩm), 29/50 trang có >1 thẻ <h1>, 4 lỗi Medium trên page_checks.py.",
+          "recommendation": "Viết lại Title & <h1> trang chủ có từ khóa thương mại chủ lực và chuẩn hóa đúng 1 thẻ <h1> cho 29 trang bị lặp.",
+          "effort": "Low",
           "surface": "Codebase/CMS",
-          "verify_check": "crawl_site.py multi-h1 == 0 and page_checks.py passes title_length."
+          "verify_check": "Lighthouse SEO đạt 100/100 và 100% trang có h1_count == 1."
         }
       ]
     },
     {
       "name": "Schema / Structured Data",
-      "score": 68,
+      "score": 20,
       "weight": 10,
       "what_works": [
-        "44 of 50 crawled inner pages include JSON-LD structured data"
+        "Có thẻ meta Open Graph cơ bản."
       ],
       "findings": [
         {
-          "title": "Homepage has 0 JSON-LD structured data blocks",
-          "severity": "Medium",
-          "description": "While 44/50 inner pages have schema, the homepage lacks Organization and LocalBusiness JSON-LD.",
-          "recommendation": "Add Organization & LocalBusiness JSON-LD to the homepage template.",
+          "title": "Không có bất kỳ khối JSON-LD Schema nào trên trang chủ (0 blocks)",
+          "severity": "Critical",
+          "description": "HTML trang chủ hoàn toàn vắng mặt dữ liệu có cấu trúc JSON-LD (Organization, LocalBusiness, WebSite, Product), gây bất lợi rất lớn về thực thể và Rich Results.",
+          "recommendation": "Bổ sung ngay khối @graph JSON-LD gồm WebSite, Organization/LocalBusiness và Product/Offer.",
           "effort": "Low",
           "surface": "Codebase/CMS",
-          "verify_check": "page_checks.py reports jsonld_blocks >= 1 on homepage."
+          "verify_check": "Rich Results Test nhận diện hợp lệ Organization, WebSite và Product."
         }
       ]
     },
     {
       "name": "Performance (CWV)",
-      "score": 40,
+      "score": 72,
       "weight": 10,
       "what_works": [
-        "No unload event listener blocking bfcache"
+        "CrUX người dùng thực tế đạt Origin LCP 1,82s (89,4% Tốt), FCP 1,02s (91,7% Tốt) và CLS 0,06 (81,4% Tốt)."
       ],
       "findings": [
         {
-          "title": "Cache-Control: no-store blocks bfcache; no LCP preload; 142/142 images lack dimensions",
+          "title": "Lighthouse Mobile Performance 64 (Lab LCP 23,6s!) và Desktop Performance 70 (Lab LCP 4,8s)",
           "severity": "High",
-          "description": "preload_check scored 25/100 due to Cache-Control: no-store, missing fetchpriority='high' on LCP image, and 100% of homepage images (142/142) missing width/height.",
-          "recommendation": "Remove Cache-Control: no-store on public pages, add width/height to images, and preload LCP hero image.",
+          "description": "Trang chủ tải tới 142 ảnh không khai báo width/height khiến phòng lab Mobile LCP kéo dài tới 23,6 giây và Mobile Field LCP ở mức 2,09s.",
+          "recommendation": "Bật lazy-loading cho ảnh dưới màn hình đầu, nén ảnh WebP và preload ảnh Hero kèm fetchpriority='high'.",
           "effort": "Medium",
           "surface": "Codebase/CMS",
-          "verify_check": "preload_check.py score >= 75 and images_missing_dimensions < 10%."
+          "verify_check": "Lighthouse Mobile Performance >= 80 và Lab LCP < 3,0s."
         }
       ]
     },
     {
       "name": "AI Search Readiness",
-      "score": 62,
+      "score": 45,
       "weight": 10,
       "what_works": [
-        "Server-rendered HTML (1,536 words) with no AI crawler blocks in robots.txt"
+        "CLS đạt PASS trong bộ kiểm định Lighthouse 13.8.0 Agentic."
       ],
       "findings": [
         {
-          "title": "Missing /llms.txt, 8 unnamed interactive nodes, and 1 unlabeled input",
-          "severity": "Medium",
-          "description": "agent_ux_check scored 76/100 (8 unnamed links/buttons, 1 unlabeled input, 0 <button> elements); /llms.txt returns 404.",
-          "recommendation": "Add aria-label to icon links/inputs and publish /llms.txt.",
-          "effort": "Low",
+          "title": "Không có /llms.txt, rớt agent-accessibility-tree (Agentic 1/2) và Accessibility rất thấp (69–75)",
+          "severity": "High",
+          "description": "thinhthanhphat.com.vn chưa triển khai /llms.txt, thất bại ở agent-accessibility-tree và có điểm Accessibility thấp nhất cả 4 website (75 Mobile / 69 Desktop).",
+          "recommendation": "Xuất bản /llms.txt chuẩn Markdown và sửa toàn bộ lỗi ARIA/nhãn nút bấm để nâng Accessibility lên > 90.",
+          "effort": "Medium",
           "surface": "Codebase/CMS",
-          "verify_check": "agent_ux_check.py score >= 95 and /llms.txt returns 200."
+          "verify_check": "lighthouse_agentic.py đạt 3/3 và Accessibility >= 90."
         }
       ]
     },
     {
       "name": "Images",
-      "score": 70,
+      "score": 60,
       "weight": 5,
       "what_works": [
-        "Strong alt coverage: 0/142 missing alt on homepage and only 32/2,630 (1.2%) missing alt across 50 pages"
+        "142/142 ảnh trang chủ đều có thuộc tính alt; toàn site 50 trang chỉ có 32/2.630 ảnh (1,2%) thiếu alt."
       ],
       "findings": [
         {
-          "title": "142 of 142 homepage images missing width and height attributes",
+          "title": "100% ảnh trang chủ (142/142) thiếu thuộc tính width và height",
           "severity": "Medium",
-          "description": "Every image on the homepage omits width and height attributes, increasing CLS risk.",
-          "recommendation": "Add explicit width and height attributes in HTML templates.",
+          "description": "Toàn bộ 142 thẻ <img> trên trang chủ đều thiếu width/height tường minh, làm tăng rủi ro trượt bố cục CLS và làm nặng trình duyệt di động.",
+          "recommendation": "Bổ sung width/height tường minh và loading='lazy' cho các ảnh dưới màn hình đầu.",
           "effort": "Low",
           "surface": "Codebase/CMS",
-          "verify_check": "page_checks.py images_missing_dimensions drops below 10."
+          "verify_check": "0 ảnh trang chủ thiếu width/height."
         }
       ]
     }
   ],
   "limitations": [
-    "Crawl capped at 50 pages of 674 sitemap URLs (truncated: true).",
-    "No Google API or paid SEO tool credentials configured (GSC, GA4, CrUX, PSI, DataForSEO unavailable)."
+    "Đây là tên miền đối thủ nên không có quyền truy cập GSC, GA4 và Bing Webmaster Tools nội bộ.",
+    "crawl_site.py lấy mẫu 50 / 683 URL sitemap (0 lỗi, truncated: true) — số liệu toàn site là cận dưới."
   ],
   "action_plan": {
     "phases": [
@@ -209,6 +207,3609 @@
         ]
       }
     ]
+  },
+  "ai_readiness": {
+    "summary": "Thịnh Thành Phát hiện yếu nhất về AI Search & Schema trong 4 website: 0 khối JSON-LD, không có /llms.txt, rớt agent-accessibility-tree và Accessibility chỉ 69–75.",
+    "score": 45,
+    "citability_score": 42,
+    "agentic_fraction": "1/2 (50%)",
+    "llms_txt": "Không có (not-applicable trên Lighthouse 13.8.0)",
+    "crawlers": {}
+  },
+  "psi": {
+    "mobile": {
+      "url": "https://thinhthanhphat.com.vn/",
+      "strategy": "mobile",
+      "lighthouse_version": "13.8.0",
+      "lighthouse_scores": {
+        "performance": 64,
+        "accessibility": 75,
+        "best-practices": 100,
+        "seo": 85
+      },
+      "lab_metrics": {
+        "first-contentful-paint": {
+          "value": 2598.0758729539293,
+          "display": "2.6 s",
+          "score": 0.64
+        },
+        "largest-contentful-paint": {
+          "value": 23555.8047952613,
+          "display": "23.6 s",
+          "score": 0
+        },
+        "total-blocking-time": {
+          "value": 33.5,
+          "display": "30 ms",
+          "score": 1
+        },
+        "cumulative-layout-shift": {
+          "value": 0.0001059169098919346,
+          "display": "0",
+          "score": 1
+        },
+        "speed-index": {
+          "value": 7798.949886188746,
+          "display": "7.8 s",
+          "score": 0.24
+        },
+        "interactive": {
+          "value": 27488.318075852305,
+          "display": "27.5 s",
+          "score": 0
+        }
+      },
+      "field_metrics": {
+        "url_largest_contentful_paint": {
+          "p75": 2088,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_cumulative_layout_shift": {
+          "p75": 0.15,
+          "rating": "average",
+          "source": "PSI url-level"
+        },
+        "url_first_contentful_paint": {
+          "p75": 1092,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "origin_largest_contentful_paint": {
+          "p75": 2088,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        },
+        "origin_cumulative_layout_shift": {
+          "p75": 0.15,
+          "rating": "average",
+          "source": "PSI origin-level"
+        },
+        "origin_first_contentful_paint": {
+          "p75": 1092,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        }
+      },
+      "opportunities": [
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "savings_ms": 110,
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "display": "Total size was 9,073 KiB",
+          "score": 0.5,
+          "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/)."
+        },
+        {
+          "id": "mainthread-work-breakdown",
+          "title": "Minimizes main-thread work",
+          "display": "1.5 s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)"
+        },
+        {
+          "id": "bootup-time",
+          "title": "JavaScript execution time",
+          "display": "0.4 s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/)."
+        },
+        {
+          "id": "layout-shifts",
+          "title": "Avoid large layout shifts",
+          "display": "1 layout shift found",
+          "score": 1,
+          "description": "These are the largest layout shifts observed on the page. Each table item represents a single layout shift, and shows the element that shifted the most. Below each item are possible root causes that led to the layout shift. Some of these layout shifts may not be included in the CLS metric value due to [windowing](https://web.dev/articles/cls#what_is_cls). [Learn how to improve CLS](https://web.dev/articles/optimize-cls)"
+        },
+        {
+          "id": "long-tasks",
+          "title": "Avoid long main-thread tasks",
+          "display": "2 long tasks found",
+          "score": 1,
+          "description": "Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. [Learn how to avoid long main-thread tasks](https://web.dev/articles/optimize-long-tasks)"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "display": "Est savings of 408 KiB",
+          "score": 0.5,
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/)."
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 19 KiB",
+          "score": 0,
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        }
+      ],
+      "failed_audits": [
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "display": "Est savings of 8,127 KiB",
+          "description": "A long cache lifetime can speed up repeat visits to your page. [Learn more about caching](https://developer.chrome.com/docs/performance/insights/cache)."
+        },
+        {
+          "id": "font-display-insight",
+          "title": "Font display",
+          "score": 0,
+          "display": "Est savings of 1,520 ms",
+          "description": "Consider setting [`font-display`](https://developer.chrome.com/docs/performance/insights/font-display) to `swap` or `optional` to ensure text is consistently visible. `swap` can be further optimized to mitigate layout shifts with [font metric overrides](https://developer.chrome.com/blog/font-fallbacks)."
+        },
+        {
+          "id": "aria-command-name",
+          "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+          "score": 0,
+          "display": "",
+          "description": "When an element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. [Learn how to make command elements more accessible](https://dequeuniversity.com/rules/axe/4.14/aria-command-name)."
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0,
+          "display": "",
+          "description": "Low-contrast text is difficult or impossible for many users to read. [Learn how to provide sufficient color contrast](https://dequeuniversity.com/rules/axe/4.14/color-contrast)."
+        },
+        {
+          "id": "modern-http-insight",
+          "title": "Modern HTTP",
+          "score": 0,
+          "display": "Est savings of 1,060 ms",
+          "description": "HTTP/2 and HTTP/3 offer many benefits over HTTP/1.1, such as multiplexing. [Learn more about using modern HTTP](https://developer.chrome.com/docs/performance/insights/modern-http)."
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0,
+          "display": "23.6 s",
+          "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)"
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "score": 0,
+          "display": "",
+          "description": "Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users. [Learn how to make links accessible](https://dequeuniversity.com/rules/axe/4.14/link-name)."
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "display": "",
+          "description": "[Avoid chaining critical requests](https://developer.chrome.com/docs/performance/insights/network-dependency-tree) by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0,
+          "display": "27.5 s",
+          "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/)."
+        },
+        {
+          "id": "frame-title",
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "score": 0,
+          "display": "",
+          "description": "Screen reader users rely on frame titles to describe the contents of frames. [Learn more about frame titles](https://dequeuniversity.com/rules/axe/4.14/frame-title)."
+        },
+        {
+          "id": "lcp-breakdown-insight",
+          "title": "LCP breakdown",
+          "score": 0,
+          "display": "",
+          "description": "Each [subpart has specific improvement strategies](https://developer.chrome.com/docs/performance/insights/lcp-breakdown). Ideally, most of the LCP time should be spent on loading the resources, not within delays."
+        },
+        {
+          "id": "forced-reflow-insight",
+          "title": "Forced reflow",
+          "score": 0,
+          "display": "",
+          "description": "A forced reflow occurs when JavaScript queries geometric properties (such as `offsetWidth`) after styles have been invalidated by a change to the DOM state. This can result in poor performance. Learn more about [forced reflows](https://developer.chrome.com/docs/performance/insights/forced-reflow) and possible mitigations."
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "score": 0,
+          "display": "",
+          "description": "Informative elements should aim for short, descriptive alternate text. Decorative elements can be ignored with an empty alt attribute. [Learn more about the `alt` attribute](https://dequeuniversity.com/rules/axe/4.14/image-alt)."
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "display": "Est savings of 2,604 KiB",
+          "description": "Reducing the download time of images can improve the perceived load time of the page and LCP. [Learn more about optimizing image size](https://developer.chrome.com/docs/performance/insights/image-delivery)."
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0,
+          "display": "",
+          "description": "[Optimize LCP](https://developer.chrome.com/docs/performance/insights/lcp-discovery) by making the LCP image discoverable from the HTML immediately, and avoiding lazy-loading"
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "score": 0,
+          "display": "",
+          "description": "One main landmark helps screen reader users navigate a web page. [Learn more about landmarks](https://dequeuniversity.com/rules/axe/4.14/landmark-one-main)."
+        },
+        {
+          "id": "label",
+          "title": "Form elements do not have associated labels",
+          "score": 0,
+          "display": "",
+          "description": "Labels ensure that form controls are announced properly by assistive technologies, like screen readers. [Learn more about form element labels](https://dequeuniversity.com/rules/axe/4.14/label)."
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "display": "Est savings of 2,080 ms",
+          "description": "Requests are blocking the page’s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path."
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "score": 0,
+          "display": "",
+          "description": "Search engines may use `href` attributes on links to crawl websites. Ensure that the `href` attribute of anchor elements links to an appropriate destination, so more pages of the site can be discovered. [Learn how to make links crawlable](https://support.google.com/webmasters/answer/9112205)"
+        },
+        {
+          "id": "speed-index",
+          "title": "Speed Index",
+          "score": 0.24,
+          "display": "7.8 s",
+          "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/)."
+        },
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5,
+          "display": "",
+          "description": "Set an explicit width and height on image elements to reduce layout shifts and improve CLS. [Learn how to set image dimensions](https://web.dev/articles/optimize-cls#images_without_dimensions)"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "score": 0.5,
+          "display": "Est savings of 408 KiB",
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/)."
+        },
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "score": 0.5,
+          "display": "Total size was 9,073 KiB",
+          "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/)."
+        },
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.64,
+          "display": "2.6 s",
+          "description": "First Contentful Paint marks the time at which the first text or image is painted. [Learn more about the First Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/first-contentful-paint/)."
+        }
+      ],
+      "passed_audits_count": 78,
+      "seo_audits": [
+        {
+          "id": "is-crawlable",
+          "title": "Page isn’t blocked from indexing",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "document-title",
+          "title": "Document has a `<title>` element",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "meta-description",
+          "title": "Document has a meta description",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has successful HTTP status code",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "link-text",
+          "title": "Links have descriptive text",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "score": 0,
+          "pass": false
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is valid",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "score": 0,
+          "pass": false
+        },
+        {
+          "id": "hreflang",
+          "title": "Document has a valid `hreflang`",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "canonical",
+          "title": "Document has a valid `rel=canonical`",
+          "score": 1,
+          "pass": true
+        }
+      ],
+      "accessibility_audits": [
+        {
+          "id": "aria-command-name",
+          "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "frame-title",
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "label",
+          "title": "Form elements do not have associated labels",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "score": 0,
+          "display": ""
+        }
+      ],
+      "audit_details": {
+        "cache-insight": {
+          "title": "Use efficient cache lifetimes",
+          "headings": [
+            "url",
+            "cacheLifetimeMs",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/449290167189.png",
+              "cacheLifetimeMs": 0,
+              "totalBytes": 847172
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/323773612526.jpg",
+              "cacheLifetimeMs": 0,
+              "totalBytes": 435927
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/449290167189_380x280.png",
+              "cacheLifetimeMs": 0,
+              "totalBytes": 426922
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/732317202147.jpg",
+              "cacheLifetimeMs": 0,
+              "totalBytes": 381138
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/129408949330920.png",
+              "cacheLifetimeMs": 0,
+              "totalBytes": 199142
+            }
+          ],
+          "total_items": 171
+        },
+        "font-display-insight": {
+          "title": "Font display",
+          "headings": [
+            "url",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/font-awesome-4.3.0/fonts/fontawesome-webfont.woff2?v=4.3.0",
+              "wastedMs": 1520
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/fonts/UTMAvo.woff2",
+              "wastedMs": 405
+            }
+          ],
+          "total_items": 2
+        },
+        "aria-command-name": {
+          "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'div.fotorama > div.fotorama__wrap > div.fotorama__stage > div.fotorama__arr', 'boundingRect': {'width': 32, 'height': 32, 'right': 63, 'top': 16567, 'bottom': 16599, 'left': 31}, 'type':"
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,14,DIV,0,DIV,1,DIV,0,DIV,1,DIV,2,DIV,0,DIV,0,DIV,2,DIV', 'nodeLabel': 'div.fotorama > div.fotorama__wrap > div.fotorama__stage > div.fotorama__arr', 'bounding"
+            },
+            {
+              "node": "{'nodeLabel': 'div.fotorama__nav-wrap > div.fotorama__nav > div.fotorama__nav__shaft > div.fotorama__nav__frame', 'selector': 'div.fotorama__nav-wrap > div.fotorama__nav > div.fotorama__nav__shaft > d"
+            },
+            {
+              "node": "{'type': 'node', 'selector': 'div.fotorama__nav-wrap > div.fotorama__nav > div.fotorama__nav__shaft > div.fotorama__nav__frame', 'boundingRect': {'height': 52, 'top': 16682, 'right': 240, 'left': 174,"
+            },
+            {
+              "node": "{'boundingRect': {'right': 304, 'left': 240, 'height': 52, 'width': 64, 'bottom': 16734, 'top': 16682}, 'explanation': 'Fix any of the following:\\n  Element does not have text that is visible to scree"
+            }
+          ],
+          "total_items": 5
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "headings": [
+            "url",
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=UA-78508702-1",
+              "startTime": 17336.547923987302,
+              "duration": 97
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-79GWGY5Q77&cx=c&gtm=4e6ce1",
+              "startTime": 17246.547923987302,
+              "duration": 70
+            }
+          ],
+          "total_items": 2
+        },
+        "non-composited-animations": {
+          "title": "Avoid non-composited animations",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'nodeLabel': 'div.maxwidth > div.ft_center > a.nav-hotline > span.nav-hotline-ico', 'type': 'node', 'snippet': '<span class=\"nav-hotline-ico\">', 'boundingRect': {'height': 34, 'right': 162, 'width': "
+            },
+            {
+              "node": "{'nodeLabel': 'div#container > div.menu_rp_bar > a.nav-hotline > span.nav-hotline-ico', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,2,DIV,2,A,0,SPAN', 'lhId': 'page-18-SPAN', 'boundingRect': {'top': 180,"
+            }
+          ],
+          "total_items": 2
+        },
+        "color-contrast": {
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'boundingRect': {'bottom': 1186, 'width': 151, 'right': 204, 'left': 53, 'height': 12, 'top': 1174}, 'snippet': '<span>', 'lhId': '2-5-SPAN', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,10,DIV,0,DIV,0,D"
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,10,DIV,0,DIV,0,DIV,2,SECTION,0,DIV,0,DIV,1,DIV,3,DIV,2,P,0,SPAN,2,SPAN,0,STRONG', 'nodeLabel': '0917 951 917', 'lhId': '2-8-STRONG', 'boundingRect': {'top': 1"
+            },
+            {
+              "node": "{'explanation': 'Fix any of the following:\\n  Element has insufficient color contrast of 3 (foreground color: #c88800, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected "
+            },
+            {
+              "node": "{'lhId': '2-11-H3', 'snippet': '<h3>', 'boundingRect': {'left': 33, 'bottom': 16287, 'top': 16274, 'right': 379, 'height': 13, 'width': 346}, 'nodeLabel': 'PHÒNG KỸ THUẬT', 'path': '1,HTML,1,BODY,1,DI"
+            },
+            {
+              "node": "{'boundingRect': {'bottom': 18258, 'width': 130, 'top': 18221, 'right': 321, 'left': 191, 'height': 37}, 'snippet': '<a class=\"site-fb\" href=\"https://facebook.com/pages/category/Company/C%C3%B4ng-ty-T"
+            }
+          ],
+          "total_items": 5
+        },
+        "origin-isolation": {
+          "title": "Ensure proper origin isolation with COOP",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No COOP header found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "baseline": {
+          "title": "Baseline Features",
+          "headings": [
+            "featureId",
+            "displayStatus",
+            "source"
+          ],
+          "items": [
+            {
+              "featureId": "https://webstatus.dev/features/background-clip-text",
+              "displayStatus": "{'type': 'baseline-status', 'displayString': 'Limited Availability', 'status': 'limited'}",
+              "source": "https://thinhthanhphat.com.vn/js/jquery-1.9.1.min.js"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/ua-client-hints",
+              "displayStatus": "{'displayString': 'Limited Availability', 'status': 'limited', 'type': 'baseline-status'}",
+              "source": "https://www.googletagmanager.com/gtag/js?id=G-79GWGY5Q77&cx=c&gtm=4e6ce1"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/referencetarget",
+              "displayStatus": "{'status': 'limited', 'displayString': 'Limited Availability', 'type': 'baseline-status'}",
+              "source": "https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/intl/vi_ALL/init_embed.js"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/color-mix",
+              "displayStatus": "{'status': 'high', 'displayString': 'Widely Available (2023-05-09)', 'type': 'baseline-status'}",
+              "source": "https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/intl/vi_ALL/init_embed.js"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/outline",
+              "displayStatus": "{'type': 'baseline-status', 'status': 'high', 'displayString': 'Widely Available (2023-03-27)'}",
+              "source": "https://thinhthanhphat.com.vn/"
+            }
+          ],
+          "total_items": 22
+        },
+        "unsized-images": {
+          "title": "Image elements do not have explicit `width` and `height`",
+          "headings": [
+            "node",
+            "url"
+          ],
+          "items": [
+            {
+              "node": "{'snippet': '<img src=\"upload/hinhanh/026.png\" alt=\"CƠ KHÍ THỊNH THÀNH PHÁT\">', 'nodeLabel': 'CƠ KHÍ THỊNH THÀNH PHÁT', 'lhId': '2-458-IMG', 'boundingRect': {'width': 380, 'height': 50, 'right': 396, ",
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/026.png"
+            },
+            {
+              "node": "{'lhId': '2-467-IMG', 'nodeLabel': 'CƠ KHÍ THỊNH THÀNH PHÁT', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,2,DIV,1,A,0,IMG', 'snippet': '<img src=\"upload/hinhanh/052.jpg\" alt=\"CƠ KHÍ THỊNH THÀNH PHÁT\">', ",
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/052.jpg"
+            },
+            {
+              "node": "{'nodeLabel': 'Doi-tac', 'type': 'node', 'selector': 'li > div.doitac_item > a > img', 'boundingRect': {'bottom': 15976, 'left': 63, 'right': 151, 'top': 15924, 'height': 52, 'width': 87}, 'path': '1,",
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/673798818219447_135x77.574626865672.png"
+            },
+            {
+              "node": "{'selector': 'li > div.doitac_item > a > img', 'snippet': '<img src=\"upload/hinhanh/454934313826072_135x77.574626865672.png\" alt=\"Doi-tac\" draggable=\"false\">', 'type': 'node', 'boundingRect': {'width'",
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/454934313826072_135x77.574626865672.png"
+            },
+            {
+              "node": "{'type': 'node', 'boundingRect': {'height': 52, 'top': 15924, 'right': 547, 'width': 87, 'bottom': 15976, 'left': 459}, 'selector': 'li > div.doitac_item > a > img', 'path': '1,HTML,1,BODY,1,DIV,1,DIV",
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/766023456416227_135x78.157894736842.png"
+            }
+          ],
+          "total_items": 9
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "headings": [
+            "url",
+            "total",
+            "scripting",
+            "scriptParseCompile"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/",
+              "total": 612.4452000000016,
+              "scripting": 5.2379999999999916,
+              "scriptParseCompile": 1.7591999999999997
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/js/jquery-1.9.1.min.js",
+              "total": 252.37560000000013,
+              "scripting": 142.29720000000017,
+              "scriptParseCompile": 5.8908000000000005
+            },
+            {
+              "url": "Unattributable",
+              "total": 197.96999999998988,
+              "scripting": 20.269200000000072,
+              "scriptParseCompile": 0
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-79GWGY5Q77&cx=c&gtm=4e6ce1",
+              "total": 71.8667999999998,
+              "scripting": 44.901599999999796,
+              "scriptParseCompile": 26.718
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=UA-78508702-1",
+              "total": 65.86440000000006,
+              "scripting": 42.199200000000054,
+              "scriptParseCompile": 21.9288
+            }
+          ],
+          "total_items": 7
+        },
+        "network-server-latency": {
+          "title": "Server Backend Latencies",
+          "headings": [
+            "origin",
+            "serverResponseTime"
+          ],
+          "items": [
+            {
+              "origin": "https://thinhthanhphat.com.vn",
+              "serverResponseTime": 56
+            },
+            {
+              "origin": "https://www.googletagmanager.com",
+              "serverResponseTime": 7.5
+            },
+            {
+              "origin": "https://www.google.com",
+              "serverResponseTime": 2
+            },
+            {
+              "origin": "https://maps.gstatic.com",
+              "serverResponseTime": 2
+            },
+            {
+              "origin": "https://maps.googleapis.com",
+              "serverResponseTime": 1.5
+            }
+          ],
+          "total_items": 9
+        },
+        "viewport-insight": {
+          "title": "Optimize viewport for mobile",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'path': '1,HTML,0,HEAD,26,META', 'selector': 'head > meta', 'nodeLabel': 'head > meta', 'lhId': 'page-25-META', 'type': 'node', 'boundingRect': {'width': 0, 'top': 0, 'bottom': 0, 'right': 0, 'height"
+            }
+          ],
+          "total_items": 1
+        },
+        "main-thread-tasks": {
+          "title": "Tasks",
+          "headings": [
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "startTime": 705.771,
+              "duration": 20.42
+            },
+            {
+              "startTime": 1426.35,
+              "duration": 11.948
+            },
+            {
+              "startTime": 1438.344,
+              "duration": 13.07
+            },
+            {
+              "startTime": 1452.699,
+              "duration": 18.954
+            },
+            {
+              "startTime": 1495.463,
+              "duration": 33.097
+            }
+          ],
+          "total_items": 23
+        },
+        "modern-http-insight": {
+          "title": "Modern HTTP",
+          "headings": [
+            "url",
+            "protocol"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/",
+              "protocol": "http/1.1"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/font-awesome-4.3.0/css/font-awesome.min.css",
+              "protocol": "http/1.1"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/js/boostrap/css/bootstrap.css",
+              "protocol": "http/1.1"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/css/style.css?v=1.1",
+              "protocol": "http/1.1"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/css/media.css?v=1.4",
+              "protocol": "http/1.1"
+            }
+          ],
+          "total_items": 167
+        },
+        "link-name": {
+          "title": "Links do not have a discernible name",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'snippet': '<a href=\"#\" class=\"url fn\">', 'type': 'node', 'path': '1,HTML,1,BODY,1,DIV,0,DIV,0,A', 'lhId': '2-38-A', 'nodeLabel': 'body > div#mm-0 > div.vcard > a.url', 'selector': 'body > div#mm-0 >"
+            },
+            {
+              "node": "{'explanation': 'Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does not have text that is visible to screen readers\\n  "
+            },
+            {
+              "node": "{'selector': 'div#container-page > div#container > div.menu_rp_bar > a.nav-hotline', 'snippet': '<a class=\"nav-hotline nav-hotline--mobile\" href=\"tel:0917951917\">', 'type': 'node', 'explanation': 'Fix"
+            },
+            {
+              "node": "{'snippet': '<a title=\"\" href=\"tel:0917951917\" data-toggle=\"tooltip\" data-original-title=\"Call\">', 'nodeLabel': '\\n', 'boundingRect': {'height': 19, 'left': 195, 'width': 0, 'top': 1534, 'right': 195,"
+            },
+            {
+              "node": "{'explanation': 'Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does not have text that is visible to screen readers\\n  "
+            }
+          ],
+          "total_items": 6
+        },
+        "image-redundant-alt": {
+          "title": "Image elements do not have `[alt]` attributes that are redundant text.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'boundingRect': {'left': 37, 'height': 64, 'right': 123, 'top': 16907, 'width': 86, 'bottom': 16971}, 'snippet': '<img src=\"upload/news/19583704_350x300.png\" alt=\"BÀN NÂNG THỦY LỰC MINI \">', 'path': "
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,14,DIV,0,DIV,2,DIV,0,DIV,1,DIV,0,DIV,0,DIV,0,DIV,0,UL,3,LI,0,A,0,SPAN,0,IMG', 'selector': 'li > a.end-news-item > span.end-news-thumb > img', 'snippet': '<img"
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,14,DIV,0,DIV,2,DIV,0,DIV,1,DIV,0,DIV,0,DIV,0,DIV,0,UL,4,LI,0,A,0,SPAN,0,IMG', 'nodeLabel': 'Bơm thủy lực Dock leveler', 'lhId': '2-25-IMG', 'type': 'node', 's"
+            },
+            {
+              "node": "{'nodeLabel': 'Cầu container - Giải pháp nâng dỡ hàng container an toàn, hiệu quả', 'type': 'node', 'snippet': '<img src=\"upload/news/62155497_350x300.png\" alt=\"Cầu container - Giải pháp nâng dỡ hàng "
+            },
+            {
+              "node": "{'lhId': '2-27-IMG', 'snippet': '<img src=\"upload/news/31279997_350x300.png\" alt=\"ƯU ĐIỂM CỦA SÀN NÂNG THỦY LỰC NHỎ - MINI DOCK LEVELLER\">', 'nodeLabel': 'ƯU ĐIỂM CỦA SÀN NÂNG THỦY LỰC NHỎ - MINI DOCK"
+            }
+          ],
+          "total_items": 13
+        },
+        "frame-title": {
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'lhId': '2-13-IFRAME', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,18,DIV,3,DIV,0,IFRAME', 'snippet': '<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2989.8754569960124!2…\" width=\"10"
+            }
+          ],
+          "total_items": 1
+        },
+        "trusted-types-xss": {
+          "title": "Mitigate DOM-based XSS with Trusted Types",
+          "headings": [
+            "description",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No `Content-Security-Policy` header with Trusted Types directive found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "image-alt": {
+          "title": "Image elements do not have `[alt]` attributes",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'explanation': 'Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements"
+            },
+            {
+              "node": "{'nodeLabel': 'div.amazingslider-img-slice-wrapper-1 > div.amazingslider-img-slice-1 > img.amazingslider-img-elem-1', 'boundingRect': {'left': 0, 'bottom': 0, 'top': 0, 'width': 0, 'height': 0, 'right"
+            },
+            {
+              "node": "{'lhId': '2-16-IMG', 'selector': 'div.amazingslider-img-slice-wrapper-1 > div.amazingslider-img-slice-1 > img.amazingslider-img-elem-1', 'nodeLabel': 'div.amazingslider-img-slice-wrapper-1 > div.amazi"
+            },
+            {
+              "node": "{'explanation': 'Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements"
+            },
+            {
+              "node": "{'explanation': 'Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements"
+            }
+          ],
+          "total_items": 9
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/js/boostrap/css/bootstrap.css",
+              "totalBytes": 19669,
+              "wastedBytes": 19326
+            }
+          ],
+          "total_items": 1
+        },
+        "image-delivery-insight": {
+          "title": "Improve image delivery",
+          "headings": [
+            "node",
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "node": "{'type': 'node', 'selector': 'div.ind-cat-grid > a.ind-cat > span.ind-cat-img > img', 'nodeLabel': 'BÀN NÂNG CONTAINER', 'boundingRect': {'width': 187, 'bottom': 2637, 'right': 398, 'top': 2465, 'left",
+              "url": "https://thinhthanhphat.com.vn/upload/product/449290167189.png",
+              "totalBytes": 846870,
+              "wastedBytes": 825640
+            },
+            {
+              "node": "{'type': 'node', 'snippet': '<img src=\"upload/product/323773612526.jpg\" alt=\"BĂNG TẢI - BĂNG CHUYỀN\">', 'selector': 'div.ind-cat-grid > a.ind-cat > span.ind-cat-img > img', 'boundingRect': {'bottom': ",
+              "url": "https://thinhthanhphat.com.vn/upload/product/323773612526.jpg",
+              "totalBytes": 435624,
+              "wastedBytes": 414394
+            },
+            {
+              "node": "{'type': 'node', 'snippet': '<img src=\"upload/product/732317202147.jpg\" alt=\"SÀN NÂNG TỰ ĐỘNG\">', 'selector': 'div.ind-cat-grid > a.ind-cat > span.ind-cat-img > img', 'lhId': 'page-2-IMG', 'path': '1,",
+              "url": "https://thinhthanhphat.com.vn/upload/product/732317202147.jpg",
+              "totalBytes": 380835,
+              "wastedBytes": 359605
+            },
+            {
+              "node": "{'path': '0,IMG', 'lhId': 'page-3-IMG', 'boundingRect': {'bottom': 0, 'width': 0, 'right': 0, 'left': 0, 'top': 0, 'height': 0}, 'nodeLabel': 'div.amazingslider-img-1 > img.amazingslider-img-elem-1', ",
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/317841521369732.png",
+              "totalBytes": 169436,
+              "wastedBytes": 137347
+            },
+            {
+              "node": "{'boundingRect': {'bottom': 3001, 'width': 187, 'top': 2829, 'left': 14, 'right': 201, 'height': 171}, 'type': 'node', 'lhId': 'page-4-IMG', 'snippet': '<img src=\"upload/product/225615806310.png\" alt=",
+              "url": "https://thinhthanhphat.com.vn/upload/product/225615806310.png",
+              "totalBytes": 148160,
+              "wastedBytes": 126930
+            }
+          ],
+          "total_items": 17
+        },
+        "layout-shifts": {
+          "title": "Avoid large layout shifts",
+          "headings": [
+            "node",
+            "score"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'div.hero-overlay > div.maxwidth > div.hero-actions > a.hero-btn', 'lhId': 'page-17-A', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,7,DIV,1,DIV,0,DIV,3,DIV,1,A', 'nodeLabel': '0917 95 19 17'",
+              "score": 0.0001059169098919346
+            }
+          ],
+          "total_items": 1
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=UA-78508702-1",
+              "totalBytes": 134599,
+              "wastedBytes": 74010
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-79GWGY5Q77&cx=c&gtm=4e6ce1",
+              "totalBytes": 163367,
+              "wastedBytes": 73384
+            },
+            {
+              "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/places.js",
+              "totalBytes": 104862,
+              "wastedBytes": 56191
+            },
+            {
+              "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/main.js",
+              "totalBytes": 87737,
+              "wastedBytes": 47354
+            },
+            {
+              "url": "https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/intl/vi_ALL/init_embed.js",
+              "totalBytes": 75947,
+              "wastedBytes": 37042
+            }
+          ],
+          "total_items": 10
+        },
+        "mainthread-work-breakdown": {
+          "title": "Minimizes main-thread work",
+          "headings": [
+            "groupLabel",
+            "duration"
+          ],
+          "items": [
+            {
+              "groupLabel": "Other",
+              "duration": 476.85479999999046
+            },
+            {
+              "groupLabel": "Script Evaluation",
+              "duration": 378.0048000000003
+            },
+            {
+              "groupLabel": "Style & Layout",
+              "duration": 239.02920000000006
+            },
+            {
+              "groupLabel": "Rendering",
+              "duration": 161.1588000000012
+            },
+            {
+              "groupLabel": "Script Parsing & Compilation",
+              "duration": 160.91279999999995
+            }
+          ],
+          "total_items": 7
+        },
+        "total-byte-weight": {
+          "title": "Avoid enormous network payloads",
+          "headings": [
+            "url",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/449290167189.png",
+              "totalBytes": 847172
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/323773612526.jpg",
+              "totalBytes": 435927
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/449290167189_380x280.png",
+              "totalBytes": 426922
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/732317202147.jpg",
+              "totalBytes": 381138
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/129408949330920.png",
+              "totalBytes": 199142
+            }
+          ],
+          "total_items": 10
+        },
+        "js-libraries": {
+          "title": "Detected JavaScript libraries",
+          "headings": [
+            "name",
+            "version"
+          ],
+          "items": [
+            {
+              "name": "jQuery",
+              "version": "1.9.1"
+            },
+            {
+              "name": "FlexSlider"
+            }
+          ],
+          "total_items": 2
+        },
+        "resource-summary": {
+          "title": "Resources Summary",
+          "headings": [
+            "label",
+            "requestCount",
+            "transferSize"
+          ],
+          "items": [
+            {
+              "label": "Total",
+              "requestCount": 204,
+              "transferSize": 9291173
+            },
+            {
+              "label": "Image",
+              "requestCount": 143,
+              "transferSize": 8104994
+            },
+            {
+              "label": "Script",
+              "requestCount": 26,
+              "transferSize": 888766
+            },
+            {
+              "label": "Font",
+              "requestCount": 16,
+              "transferSize": 201859
+            },
+            {
+              "label": "Stylesheet",
+              "requestCount": 15,
+              "transferSize": 74201
+            }
+          ],
+          "total_items": 9
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "headings": [
+            "url",
+            "responseTime"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/",
+              "responseTime": 56
+            }
+          ],
+          "total_items": 1
+        },
+        "csp-xss": {
+          "title": "Ensure CSP is effective against XSS attacks",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No CSP found in enforcement mode",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "clickjacking-mitigation": {
+          "title": "Mitigate clickjacking with XFO or CSP",
+          "headings": [
+            "description",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No frame control policy found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "landmark-one-main": {
+          "title": "Document does not have a main landmark.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'nodeLabel': 'html', 'snippet': '<html xmlns=\"https://www.w3.org/1999/xhtml\" lang=\"vi\" class=\"\">', 'type': 'node', 'explanation': 'Fix all of the following:\\n  Document does not have a main landmark'"
+            }
+          ],
+          "total_items": 1
+        },
+        "third-parties-insight": {
+          "title": "3rd parties",
+          "headings": [
+            "entity",
+            "transferSize",
+            "mainThreadTime"
+          ],
+          "items": [
+            {
+              "entity": "Google Maps",
+              "transferSize": 502538,
+              "mainThreadTime": 155.762
+            },
+            {
+              "entity": "Google Tag Manager",
+              "transferSize": 299384,
+              "mainThreadTime": 111.235
+            },
+            {
+              "entity": "Other Google APIs/SDKs",
+              "transferSize": 2059,
+              "mainThreadTime": 0.982
+            },
+            {
+              "entity": "Google Fonts",
+              "transferSize": 132670,
+              "mainThreadTime": 0.203
+            },
+            {
+              "entity": "YouTube",
+              "transferSize": 123743,
+              "mainThreadTime": 0
+            }
+          ],
+          "total_items": 6
+        },
+        "network-rtt": {
+          "title": "Network Round Trip Times",
+          "headings": [
+            "origin",
+            "rtt"
+          ],
+          "items": [
+            {
+              "origin": "https://fonts.googleapis.com",
+              "rtt": 1.1877299999999997
+            },
+            {
+              "origin": "https://fonts.gstatic.com",
+              "rtt": 0.8999999999999999
+            },
+            {
+              "origin": "https://www.google-analytics.com",
+              "rtt": 0.8999999999999999
+            },
+            {
+              "origin": "https://www.google.com",
+              "rtt": 0.8999999999999999
+            },
+            {
+              "origin": "https://maps.googleapis.com",
+              "rtt": 0.8999999999999999
+            }
+          ],
+          "total_items": 9
+        },
+        "label": {
+          "title": "Form elements do not have associated labels",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'snippet': '<input type=\"text\" id=\"search_input\" name=\"keyword\" onkeypress=\"doEnter(event)\" value=\"Nhập từ khóa...\" onblur=\"if(this.value==\\'\\') this.value=\\'Nhập từ khóa...\\'\" onfocus=\"if(this.value"
+            }
+          ],
+          "total_items": 1
+        },
+        "network-requests": {
+          "title": "Network Requests",
+          "headings": [
+            "url",
+            "protocol",
+            "networkRequestTime",
+            "networkEndTime",
+            "transferSize",
+            "resourceSize",
+            "statusCode",
+            "mimeType",
+            "resourceType"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/",
+              "protocol": "http/1.1",
+              "networkRequestTime": 0.8029999732971191,
+              "networkEndTime": 702.9639999866486,
+              "transferSize": 17889,
+              "resourceSize": 109001,
+              "statusCode": 200,
+              "mimeType": "text/html",
+              "resourceType": "Document"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/font-awesome-4.3.0/css/font-awesome.min.css",
+              "protocol": "http/1.1",
+              "networkRequestTime": 714.6590000391006,
+              "networkEndTime": 1062.305999994278,
+              "transferSize": 5804,
+              "resourceSize": 23739,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/js/boostrap/css/bootstrap.css",
+              "protocol": "http/1.1",
+              "networkRequestTime": 714.7430000305176,
+              "networkEndTime": 1301.9640001058578,
+              "transferSize": 20145,
+              "resourceSize": 122417,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/css/style.css?v=1.1",
+              "protocol": "http/1.1",
+              "networkRequestTime": 714.8090000152588,
+              "networkEndTime": 1424.25100004673,
+              "transferSize": 10960,
+              "resourceSize": 46884,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/css/media.css?v=1.4",
+              "protocol": "http/1.1",
+              "networkRequestTime": 714.8740000724792,
+              "networkEndTime": 1147.4229999780655,
+              "transferSize": 1454,
+              "resourceSize": 3153,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            }
+          ],
+          "total_items": 206
+        },
+        "dom-size-insight": {
+          "title": "Optimize DOM size",
+          "headings": [
+            "statistic",
+            "node",
+            "value"
+          ],
+          "items": [
+            {
+              "statistic": "Total elements",
+              "value": "{'granularity': 1, 'value': 1895, 'type': 'numeric'}"
+            },
+            {
+              "statistic": "DOM depth",
+              "node": "{'lhId': 'page-27-BR', 'boundingRect': {'bottom': 1553, 'left': 195, 'right': 195, 'top': 1534, 'width': 0, 'height': 19}, 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,10,DIV,0,DIV,0,DIV,2,SECTION,0,DIV,0",
+              "value": "{'granularity': 1, 'type': 'numeric', 'value': 18}"
+            },
+            {
+              "statistic": "Most children",
+              "node": "{'lhId': 'page-26-DIV', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV', 'boundingRect': {'bottom': 18660, 'left': 0, 'right': 412, 'top': 0, 'width': 412, 'height': 18660}, 'nodeLabel': 'THIẾT BỊ NÂNG HẠ C",
+              "value": "{'type': 'numeric', 'value': 22, 'granularity': 1}"
+            }
+          ],
+          "total_items": 3
+        },
+        "render-blocking-insight": {
+          "title": "Render-blocking requests",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/css/style.css?v=1.1",
+              "totalBytes": 10960,
+              "wastedMs": 1023
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/js/boostrap/css/bootstrap.css",
+              "totalBytes": 20145,
+              "wastedMs": 1265
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/css/theme.css?v=20260917a",
+              "totalBytes": 13010,
+              "wastedMs": 540
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/css/fotorama.css",
+              "totalBytes": 3209,
+              "wastedMs": 299
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/js/jquery-1.9.1.min.js",
+              "totalBytes": 33079,
+              "wastedMs": 1023
+            }
+          ],
+          "total_items": 21
+        },
+        "crawlable-anchors": {
+          "title": "Links are not crawlable",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'type': 'node', 'snippet': '<a href=\"javascript:void(0)\">', 'boundingRect': {'width': 148, 'right': 181, 'height': 64, 'bottom': 15982, 'top': 15918, 'left': 33}, 'nodeLabel': 'Doi-tac', 'path': '1,H"
+            },
+            {
+              "node": "{'boundingRect': {'left': 231, 'height': 64, 'width': 148, 'right': 379, 'bottom': 15982, 'top': 15918}, 'selector': 'ul.slides > li > div.doitac_item > a', 'snippet': '<a href=\"javascript:void(0)\">',"
+            },
+            {
+              "node": "{'nodeLabel': 'Doi-tac', 'selector': 'ul.slides > li > div.doitac_item > a', 'boundingRect': {'left': 429, 'bottom': 15982, 'top': 15918, 'right': 577, 'height': 64, 'width': 148}, 'type': 'node', 'lh"
+            },
+            {
+              "node": "{'type': 'node', 'snippet': '<a href=\"javascript:void(0)\">', 'selector': 'ul.slides > li > div.doitac_item > a', 'boundingRect': {'left': 627, 'height': 64, 'top': 15918, 'bottom': 15982, 'right': 775"
+            },
+            {
+              "node": "{'type': 'node', 'boundingRect': {'height': 64, 'left': 825, 'right': 973, 'top': 15918, 'bottom': 15982, 'width': 148}, 'nodeLabel': 'Doi-tac', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,11,DIV,0,DIV,1"
+            }
+          ],
+          "total_items": 8
+        },
+        "identical-links-same-purpose": {
+          "title": "Identical links have the same purpose.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'nodeLabel': 'www.thinhthanhphat.com.vn', 'explanation': 'Fix all of the following:\\n  Check that links have the same purpose, or are intentionally ambiguous.', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,D"
+            }
+          ],
+          "total_items": 1
+        },
+        "has-hsts": {
+          "title": "Use a strong HSTS policy",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No HSTS header found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        }
+      },
+      "analysis_timestamp": "2026-12-16T09:23:49.437Z",
+      "error": null
+    },
+    "desktop": {
+      "url": "https://thinhthanhphat.com.vn/",
+      "strategy": "desktop",
+      "lighthouse_version": "13.8.0",
+      "lighthouse_scores": {
+        "performance": 70,
+        "accessibility": 69,
+        "best-practices": 96,
+        "seo": 85
+      },
+      "lab_metrics": {
+        "first-contentful-paint": {
+          "value": 805.0698312623235,
+          "display": "0.8 s",
+          "score": 0.95
+        },
+        "largest-contentful-paint": {
+          "value": 4795.080869136602,
+          "display": "4.8 s",
+          "score": 0.1
+        },
+        "total-blocking-time": {
+          "value": 40.5,
+          "display": "40 ms",
+          "score": 1
+        },
+        "cumulative-layout-shift": {
+          "value": 0.0005178715166882897,
+          "display": "0.001",
+          "score": 1
+        },
+        "speed-index": {
+          "value": 3006.7873507760587,
+          "display": "3.0 s",
+          "score": 0.27
+        },
+        "interactive": {
+          "value": 5568.081911144847,
+          "display": "5.6 s",
+          "score": 0.32
+        }
+      },
+      "field_metrics": {
+        "url_largest_contentful_paint": {
+          "p75": 1740,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_cumulative_layout_shift": {
+          "p75": 0.06,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "url_first_contentful_paint": {
+          "p75": 992,
+          "rating": "fast",
+          "source": "PSI url-level"
+        },
+        "origin_largest_contentful_paint": {
+          "p75": 1740,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        },
+        "origin_cumulative_layout_shift": {
+          "p75": 0.06,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        },
+        "origin_first_contentful_paint": {
+          "p75": 992,
+          "rating": "fast",
+          "source": "PSI origin-level"
+        }
+      },
+      "opportunities": [
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "savings_ms": 20,
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "display": "Total size was 8,974 KiB",
+          "score": 0.5,
+          "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/)."
+        },
+        {
+          "id": "mainthread-work-breakdown",
+          "title": "Minimizes main-thread work",
+          "display": "1.1 s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)"
+        },
+        {
+          "id": "bootup-time",
+          "title": "JavaScript execution time",
+          "display": "0.3 s",
+          "score": 1,
+          "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/)."
+        },
+        {
+          "id": "layout-shifts",
+          "title": "Avoid large layout shifts",
+          "display": "1 layout shift found",
+          "score": 1,
+          "description": "These are the largest layout shifts observed on the page. Each table item represents a single layout shift, and shows the element that shifted the most. Below each item are possible root causes that led to the layout shift. Some of these layout shifts may not be included in the CLS metric value due to [windowing](https://web.dev/articles/cls#what_is_cls). [Learn how to improve CLS](https://web.dev/articles/optimize-cls)"
+        },
+        {
+          "id": "long-tasks",
+          "title": "Avoid long main-thread tasks",
+          "display": "2 long tasks found",
+          "score": 1,
+          "description": "Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. [Learn how to avoid long main-thread tasks](https://web.dev/articles/optimize-long-tasks)"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "display": "Est savings of 403 KiB",
+          "score": 0.5,
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/)."
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "display": "Est savings of 19 KiB",
+          "score": 0.5,
+          "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/)."
+        }
+      ],
+      "failed_audits": [
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "display": "",
+          "description": "[Avoid chaining critical requests](https://developer.chrome.com/docs/performance/insights/network-dependency-tree) by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load"
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "score": 0,
+          "display": "",
+          "description": "Informative elements should aim for short, descriptive alternate text. Decorative elements can be ignored with an empty alt attribute. [Learn more about the `alt` attribute](https://dequeuniversity.com/rules/axe/4.14/image-alt)."
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0,
+          "display": "",
+          "description": "Low-contrast text is difficult or impossible for many users to read. [Learn how to provide sufficient color contrast](https://dequeuniversity.com/rules/axe/4.14/color-contrast)."
+        },
+        {
+          "id": "lcp-breakdown-insight",
+          "title": "LCP breakdown",
+          "score": 0,
+          "display": "",
+          "description": "Each [subpart has specific improvement strategies](https://developer.chrome.com/docs/performance/insights/lcp-breakdown). Ideally, most of the LCP time should be spent on loading the resources, not within delays."
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0,
+          "display": "",
+          "description": "[Optimize LCP](https://developer.chrome.com/docs/performance/insights/lcp-discovery) by making the LCP image discoverable from the HTML immediately, and avoiding lazy-loading"
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "score": 0,
+          "display": "",
+          "description": "One main landmark helps screen reader users navigate a web page. [Learn more about landmarks](https://dequeuniversity.com/rules/axe/4.14/landmark-one-main)."
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "score": 0,
+          "display": "",
+          "description": "Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users. [Learn how to make links accessible](https://dequeuniversity.com/rules/axe/4.14/link-name)."
+        },
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "score": 0,
+          "display": "",
+          "description": "Image natural dimensions should be proportional to the display size and the pixel ratio to maximize image clarity. [Learn how to provide responsive images](https://web.dev/articles/serve-responsive-images)."
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "display": "Est savings of 3,233 KiB",
+          "description": "Reducing the download time of images can improve the perceived load time of the page and LCP. [Learn more about optimizing image size](https://developer.chrome.com/docs/performance/insights/image-delivery)."
+        },
+        {
+          "id": "font-display-insight",
+          "title": "Font display",
+          "score": 0,
+          "display": "Est savings of 1,820 ms",
+          "description": "Consider setting [`font-display`](https://developer.chrome.com/docs/performance/insights/font-display) to `swap` or `optional` to ensure text is consistently visible. `swap` can be further optimized to mitigate layout shifts with [font metric overrides](https://developer.chrome.com/blog/font-fallbacks)."
+        },
+        {
+          "id": "frame-title",
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "score": 0,
+          "display": "",
+          "description": "Screen reader users rely on frame titles to describe the contents of frames. [Learn more about frame titles](https://dequeuniversity.com/rules/axe/4.14/frame-title)."
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "score": 0,
+          "display": "",
+          "description": "Search engines may use `href` attributes on links to crawl websites. Ensure that the `href` attribute of anchor elements links to an appropriate destination, so more pages of the site can be discovered. [Learn how to make links crawlable](https://support.google.com/webmasters/answer/9112205)"
+        },
+        {
+          "id": "label",
+          "title": "Form elements do not have associated labels",
+          "score": 0,
+          "display": "",
+          "description": "Labels ensure that form controls are announced properly by assistive technologies, like screen readers. [Learn more about form element labels](https://dequeuniversity.com/rules/axe/4.14/label)."
+        },
+        {
+          "id": "forced-reflow-insight",
+          "title": "Forced reflow",
+          "score": 0,
+          "display": "",
+          "description": "A forced reflow occurs when JavaScript queries geometric properties (such as `offsetWidth`) after styles have been invalidated by a change to the DOM state. This can result in poor performance. Learn more about [forced reflows](https://developer.chrome.com/docs/performance/insights/forced-reflow) and possible mitigations."
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "display": "Est savings of 1,160 ms",
+          "description": "Requests are blocking the page’s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path."
+        },
+        {
+          "id": "aria-command-name",
+          "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+          "score": 0,
+          "display": "",
+          "description": "When an element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. [Learn how to make command elements more accessible](https://dequeuniversity.com/rules/axe/4.14/aria-command-name)."
+        },
+        {
+          "id": "modern-http-insight",
+          "title": "Modern HTTP",
+          "score": 0,
+          "display": "Est savings of 1,050 ms",
+          "description": "HTTP/2 and HTTP/3 offer many benefits over HTTP/1.1, such as multiplexing. [Learn more about using modern HTTP](https://developer.chrome.com/docs/performance/insights/modern-http)."
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "display": "Est savings of 8,044 KiB",
+          "description": "A long cache lifetime can speed up repeat visits to your page. [Learn more about caching](https://developer.chrome.com/docs/performance/insights/cache)."
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.1,
+          "display": "4.8 s",
+          "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)"
+        },
+        {
+          "id": "speed-index",
+          "title": "Speed Index",
+          "score": 0.27,
+          "display": "3.0 s",
+          "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/)."
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.32,
+          "display": "5.6 s",
+          "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/)."
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "score": 0.5,
+          "display": "Est savings of 403 KiB",
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/)."
+        },
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5,
+          "display": "",
+          "description": "Set an explicit width and height on image elements to reduce layout shifts and improve CLS. [Learn how to set image dimensions](https://web.dev/articles/optimize-cls#images_without_dimensions)"
+        },
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "score": 0.5,
+          "display": "Total size was 8,974 KiB",
+          "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/)."
+        }
+      ],
+      "passed_audits_count": 73,
+      "seo_audits": [
+        {
+          "id": "is-crawlable",
+          "title": "Page isn’t blocked from indexing",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "document-title",
+          "title": "Document has a `<title>` element",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "meta-description",
+          "title": "Document has a meta description",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has successful HTTP status code",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "link-text",
+          "title": "Links have descriptive text",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "score": 0,
+          "pass": false
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is valid",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "score": 0,
+          "pass": false
+        },
+        {
+          "id": "hreflang",
+          "title": "Document has a valid `hreflang`",
+          "score": 1,
+          "pass": true
+        },
+        {
+          "id": "canonical",
+          "title": "Document has a valid `rel=canonical`",
+          "score": 1,
+          "pass": true
+        }
+      ],
+      "accessibility_audits": [
+        {
+          "id": "aria-command-name",
+          "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "frame-title",
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "label",
+          "title": "Form elements do not have associated labels",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "score": 0,
+          "display": ""
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "score": 0,
+          "display": ""
+        }
+      ],
+      "audit_details": {
+        "image-alt": {
+          "title": "Image elements do not have `[alt]` attributes",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'type': 'node', 'nodeLabel': 'div.amazingslider-swipe-box-1 > div.amazingslider-img-box-1 > div.amazingslider-img-1 > img.amazingslider-img-elem-1', 'selector': 'div.amazingslider-swipe-box-1 > div.a"
+            },
+            {
+              "node": "{'selector': 'div.fotorama__stage > div.fotorama__stage__shaft > div.fotorama__stage__frame > img.fotorama__img', 'explanation': 'Fix any of the following:\\n  Element does not have an alt attribute\\n "
+            },
+            {
+              "node": "{'explanation': 'Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements"
+            },
+            {
+              "node": "{'type': 'node', 'selector': 'div.fotorama__nav__shaft > div.fotorama__nav__frame > div.fotorama__thumb > img.fotorama__img', 'explanation': 'Fix any of the following:\\n  Element does not have an alt "
+            },
+            {
+              "node": "{'explanation': 'Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements"
+            }
+          ],
+          "total_items": 6
+        },
+        "clickjacking-mitigation": {
+          "title": "Mitigate clickjacking with XFO or CSP",
+          "headings": [
+            "description",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No frame control policy found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "color-contrast": {
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'div#myslidemenu > ul#nav > li > a.menu_active', 'type': 'node', 'snippet': '<a href=\"\" class=\"menu_active\">', 'nodeLabel': 'TRANG CHỦ', 'explanation': 'Fix any of the following:\\n  Eleme"
+            },
+            {
+              "node": "{'selector': 'div.gt-panel > div.gt-copy > p.gt-kicker > span', 'lhId': '2-6-SPAN', 'nodeLabel': 'GIỚI THIỆU CÔNG TY', 'snippet': '<span>', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,10,DIV,0,DIV,0,DIV,"
+            },
+            {
+              "node": "{'lhId': '2-9-STRONG', 'nodeLabel': '0917 951 917', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,10,DIV,0,DIV,0,DIV,2,SECTION,0,DIV,0,DIV,1,DIV,3,DIV,2,P,0,SPAN,2,SPAN,0,STRONG', 'boundingRect': {'left': "
+            },
+            {
+              "node": "{'boundingRect': {'right': 441, 'width': 341, 'height': 13, 'bottom': 12215, 'top': 12202, 'left': 101}, 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,14,DIV,0,DIV,0,DIV,0,DIV,1,DIV,0,DIV,0,DIV,0,H3', 'lhI"
+            },
+            {
+              "node": "{'boundingRect': {'bottom': 12358, 'top': 12345, 'right': 441, 'left': 101, 'width': 341, 'height': 13}, 'nodeLabel': 'PHÒNG KỸ THUẬT', 'type': 'node', 'lhId': '2-12-H3', 'snippet': '<h3>', 'selector'"
+            }
+          ],
+          "total_items": 6
+        },
+        "network-server-latency": {
+          "title": "Server Backend Latencies",
+          "headings": [
+            "origin",
+            "serverResponseTime"
+          ],
+          "items": [
+            {
+              "origin": "https://thinhthanhphat.com.vn",
+              "serverResponseTime": 57
+            },
+            {
+              "origin": "https://www.googletagmanager.com",
+              "serverResponseTime": 8.5
+            },
+            {
+              "origin": "https://maps.gstatic.com",
+              "serverResponseTime": 4
+            },
+            {
+              "origin": "https://www.google.com",
+              "serverResponseTime": 2
+            },
+            {
+              "origin": "https://maps.googleapis.com",
+              "serverResponseTime": 2
+            }
+          ],
+          "total_items": 9
+        },
+        "resource-summary": {
+          "title": "Resources Summary",
+          "headings": [
+            "label",
+            "requestCount",
+            "transferSize"
+          ],
+          "items": [
+            {
+              "label": "Total",
+              "requestCount": 205,
+              "transferSize": 9189491
+            },
+            {
+              "label": "Image",
+              "requestCount": 142,
+              "transferSize": 7997486
+            },
+            {
+              "label": "Script",
+              "requestCount": 26,
+              "transferSize": 888714
+            },
+            {
+              "label": "Font",
+              "requestCount": 16,
+              "transferSize": 201858
+            },
+            {
+              "label": "Stylesheet",
+              "requestCount": 17,
+              "transferSize": 79999
+            }
+          ],
+          "total_items": 9
+        },
+        "landmark-one-main": {
+          "title": "Document does not have a main landmark.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'type': 'node', 'explanation': 'Fix all of the following:\\n  Document does not have a main landmark', 'boundingRect': {'width': 1335, 'right': 1335, 'height': 13732, 'bottom': 13732, 'left': 0, 'top'"
+            }
+          ],
+          "total_items": 1
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=UA-78508702-1",
+              "totalBytes": 134599,
+              "wastedBytes": 73976
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-79GWGY5Q77&cx=c&gtm=4e6ce1",
+              "totalBytes": 163368,
+              "wastedBytes": 73385
+            },
+            {
+              "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/places.js",
+              "totalBytes": 104861,
+              "wastedBytes": 53374
+            },
+            {
+              "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/main.js",
+              "totalBytes": 87737,
+              "wastedBytes": 45426
+            },
+            {
+              "url": "https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/intl/vi_ALL/init_embed.js",
+              "totalBytes": 75937,
+              "wastedBytes": 36662
+            }
+          ],
+          "total_items": 10
+        },
+        "baseline": {
+          "title": "Baseline Features",
+          "headings": [
+            "featureId",
+            "displayStatus",
+            "source"
+          ],
+          "items": [
+            {
+              "featureId": "https://webstatus.dev/features/background-clip-text",
+              "displayStatus": "{'status': 'limited', 'type': 'baseline-status', 'displayString': 'Limited Availability'}",
+              "source": "https://thinhthanhphat.com.vn/js/jquery-1.9.1.min.js"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/ua-client-hints",
+              "displayStatus": "{'displayString': 'Limited Availability', 'type': 'baseline-status', 'status': 'limited'}",
+              "source": "https://www.googletagmanager.com/gtag/js?id=G-79GWGY5Q77&cx=c&gtm=4e6ce1"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/referencetarget",
+              "displayStatus": "{'displayString': 'Limited Availability', 'status': 'limited', 'type': 'baseline-status'}",
+              "source": "https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/intl/vi_ALL/init_embed.js"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/has",
+              "displayStatus": "{'status': 'high', 'displayString': 'Widely Available (2023-12-19)', 'type': 'baseline-status'}",
+              "source": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/main.js"
+            },
+            {
+              "featureId": "https://webstatus.dev/features/color-mix",
+              "displayStatus": "{'status': 'high', 'displayString': 'Widely Available (2023-05-09)', 'type': 'baseline-status'}",
+              "source": "https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/intl/vi_ALL/init_embed.js"
+            }
+          ],
+          "total_items": 28
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "headings": [
+            "url",
+            "total",
+            "scripting",
+            "scriptParseCompile"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/",
+              "total": 326.584,
+              "scripting": 3.1719999999999953,
+              "scriptParseCompile": 1.3929999999999998
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/js/jquery-1.9.1.min.js",
+              "total": 271.2620000000002,
+              "scripting": 120.6690000000003,
+              "scriptParseCompile": 4.418000000000001
+            },
+            {
+              "url": "Unattributable",
+              "total": 167.21599999999728,
+              "scripting": 18.850000000000072,
+              "scriptParseCompile": 0
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-79GWGY5Q77&cx=c&gtm=4e6ce1",
+              "total": 67.39299999999983,
+              "scripting": 42.034999999999826,
+              "scriptParseCompile": 25.137
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=UA-78508702-1",
+              "total": 59.55700000000009,
+              "scripting": 39.28800000000008,
+              "scriptParseCompile": 18.69
+            }
+          ],
+          "total_items": 5
+        },
+        "third-parties-insight": {
+          "title": "3rd parties",
+          "headings": [
+            "entity",
+            "transferSize",
+            "mainThreadTime"
+          ],
+          "items": [
+            {
+              "entity": "Google Maps",
+              "transferSize": 466068,
+              "mainThreadTime": 148.033
+            },
+            {
+              "entity": "Google Tag Manager",
+              "transferSize": 299384,
+              "mainThreadTime": 121.327
+            },
+            {
+              "entity": "Other Google APIs/SDKs",
+              "transferSize": 2153,
+              "mainThreadTime": 1.423
+            },
+            {
+              "entity": "Google Fonts",
+              "transferSize": 138467,
+              "mainThreadTime": 1.073
+            },
+            {
+              "entity": "YouTube",
+              "transferSize": 123761,
+              "mainThreadTime": 0
+            }
+          ],
+          "total_items": 6
+        },
+        "link-name": {
+          "title": "Links do not have a discernible name",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'body > div#mm-0 > div.vcard > a.url', 'explanation': 'Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does "
+            },
+            {
+              "node": "{'lhId': '2-36-A', 'explanation': 'Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does not have text that is visible to "
+            },
+            {
+              "node": "{'type': 'node', 'boundingRect': {'right': 124, 'width': 40, 'left': 84, 'height': 40, 'bottom': 12001, 'top': 11961}, 'selector': 'div.slide_doitac > ul.flex-direction-nav > li > a.flex-prev', 'expla"
+            },
+            {
+              "node": "{'type': 'node', 'boundingRect': {'left': 1212, 'top': 11961, 'bottom': 12001, 'height': 40, 'width': 40, 'right': 1252}, 'selector': 'div.slide_doitac > ul.flex-direction-nav > li > a.flex-next', 'sn"
+            }
+          ],
+          "total_items": 4
+        },
+        "image-size-responsive": {
+          "title": "Serves images with low resolution",
+          "headings": [
+            "node",
+            "url",
+            "displayedSize",
+            "actualSize",
+            "expectedSize"
+          ],
+          "items": [
+            {
+              "node": "{'boundingRect': {'height': 494, 'left': -1335, 'top': 170, 'right': 0, 'bottom': 664, 'width': 1335}, 'type': 'node', 'snippet': '<img class=\"amazingslider-img-elem-1\" data-originalwidth=\"980\" data-o",
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/317841521369732.png",
+              "displayedSize": "1335 x 494",
+              "actualSize": "980 x 363",
+              "expectedSize": "1335 x 494"
+            },
+            {
+              "node": "{'snippet': '<img class=\"amazingslider-img-elem-1\" data-originalwidth=\"980\" data-originalheight=\"363\" style=\"position: absolute; max-width: 100%; width: 100%; height: auto; left: 0%; top: 0%;\" src=\"up",
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/498503947387674.png",
+              "displayedSize": "1335 x 494",
+              "actualSize": "980 x 363",
+              "expectedSize": "1335 x 494"
+            }
+          ],
+          "total_items": 2
+        },
+        "image-delivery-insight": {
+          "title": "Improve image delivery",
+          "headings": [
+            "node",
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "node": "{'selector': 'div.ind-cat-grid > a.ind-cat > span.ind-cat-img > img', 'lhId': 'page-0-IMG', 'snippet': '<img src=\"upload/product/449290167189.png\" alt=\"BÀN NÂNG CONTAINER\">', 'nodeLabel': 'BÀN NÂNG CO",
+              "url": "https://thinhthanhphat.com.vn/upload/product/449290167189.png",
+              "totalBytes": 846870,
+              "wastedBytes": 830540
+            },
+            {
+              "node": "{'snippet': '<img src=\"upload/product/769668258162.jpg\" alt=\"CẦU XE NÂNG\">', 'lhId': 'page-1-IMG', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,10,DIV,0,DIV,0,DIV,4,SECTION,0,DIV,1,DIV,2,A,0,SPAN,0,IMG', ",
+              "url": "https://thinhthanhphat.com.vn/upload/product/769668258162.jpg",
+              "totalBytes": 482378,
+              "wastedBytes": 466048
+            },
+            {
+              "node": "{'lhId': 'page-2-IMG', 'snippet': '<img src=\"upload/product/323773612526.jpg\" alt=\"BĂNG TẢI - BĂNG CHUYỀN\">', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,10,DIV,0,DIV,0,DIV,4,SECTION,0,DIV,1,DIV,7,A,0,SP",
+              "url": "https://thinhthanhphat.com.vn/upload/product/323773612526.jpg",
+              "totalBytes": 435624,
+              "wastedBytes": 419294
+            },
+            {
+              "node": "{'nodeLabel': 'MÀN NHỰA PVC', 'lhId': 'page-3-IMG', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,10,DIV,0,DIV,0,DIV,4,SECTION,0,DIV,1,DIV,8,A,0,SPAN,0,IMG', 'boundingRect': {'height': 171, 'right': 1255, ",
+              "url": "https://thinhthanhphat.com.vn/upload/product/860631522089.png",
+              "totalBytes": 138554,
+              "wastedBytes": 122224
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,10,DIV,0,DIV,0,DIV,4,SECTION,0,DIV,1,DIV,6,A,0,SPAN,0,IMG', 'snippet': '<img src=\"upload/product/180768555601.png\" alt=\"CẦU KÊ THÙNG CONTAINER\">', 'lhId': 'pa",
+              "url": "https://thinhthanhphat.com.vn/upload/product/180768555601.png",
+              "totalBytes": 130418,
+              "wastedBytes": 114088
+            }
+          ],
+          "total_items": 44
+        },
+        "font-display-insight": {
+          "title": "Font display",
+          "headings": [
+            "url",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/font-awesome-4.3.0/fonts/fontawesome-webfont.woff2?v=4.3.0",
+              "wastedMs": 1815
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/fonts/UTMAvo.woff2",
+              "wastedMs": 190
+            }
+          ],
+          "total_items": 2
+        },
+        "layout-shifts": {
+          "title": "Avoid large layout shifts",
+          "headings": [
+            "node",
+            "score"
+          ],
+          "items": [
+            {
+              "node": "{'type': 'node', 'boundingRect': {'height': 46, 'right': 1252, 'width': 169, 'left': 1083, 'top': 145, 'bottom': 191}, 'nodeLabel': 'HOTLINE 24/7\\n0917 95 19 17', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,",
+              "score": 0.0005178715166882897
+            }
+          ],
+          "total_items": 1
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "headings": [
+            "url",
+            "responseTime"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/",
+              "responseTime": 63
+            }
+          ],
+          "total_items": 1
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "headings": [
+            "url",
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=UA-78508702-1",
+              "startTime": 3057.550640060059,
+              "duration": 115
+            },
+            {
+              "url": "https://www.googletagmanager.com/gtag/js?id=G-79GWGY5Q77&cx=c&gtm=4e6ce1",
+              "startTime": 2973.550640060059,
+              "duration": 66
+            }
+          ],
+          "total_items": 2
+        },
+        "image-redundant-alt": {
+          "title": "Image elements do not have `[alt]` attributes that are redundant text.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'nodeLabel': 'BÀN NÂNG THỦY LỰC MINI ', 'snippet': '<img src=\"upload/news/19583704_350x300.png\" alt=\"BÀN NÂNG THỦY LỰC MINI \">', 'type': 'node', 'explanation': 'Fix all of the following:\\n  Element c"
+            },
+            {
+              "node": "{'selector': 'li > a.end-news-item > span.end-news-thumb > img', 'snippet': '<img src=\"upload/news/75613885_350x300.png\" alt=\"Cách lựa chọn Sàn Nâng Thủy Lực phù hợp\">', 'type': 'node', 'boundingRect'"
+            },
+            {
+              "node": "{'nodeLabel': 'Bơm thủy lực Dock leveler', 'type': 'node', 'boundingRect': {'left': 898, 'height': 64, 'bottom': 12546, 'top': 12482, 'right': 984, 'width': 86}, 'snippet': '<img src=\"upload/news/5462"
+            },
+            {
+              "node": "{'lhId': '2-24-IMG', 'snippet': '<img src=\"upload/news/62155497_350x300.png\" alt=\"Cầu container - Giải pháp nâng dỡ hàng container an toàn, hiệu quả\">', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,14,DIV"
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,14,DIV,0,DIV,2,DIV,0,DIV,1,DIV,0,DIV,0,DIV,0,DIV,0,UL,7,LI,0,A,0,SPAN,0,IMG', 'explanation': 'Fix all of the following:\\n  Element contains <img> element with"
+            }
+          ],
+          "total_items": 12
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedBytes"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/js/boostrap/css/bootstrap.css",
+              "totalBytes": 19669,
+              "wastedBytes": 19263
+            }
+          ],
+          "total_items": 1
+        },
+        "dom-size-insight": {
+          "title": "Optimize DOM size",
+          "headings": [
+            "statistic",
+            "node",
+            "value"
+          ],
+          "items": [
+            {
+              "statistic": "Total elements",
+              "value": "{'value': 1895, 'type': 'numeric', 'granularity': 1}"
+            },
+            {
+              "statistic": "DOM depth",
+              "node": "{'selector': 'span > a > span > br', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,10,DIV,0,DIV,0,DIV,2,SECTION,0,DIV,0,DIV,1,DIV,3,DIV,2,P,0,SPAN,3,SPAN,0,A,0,SPAN,0,BR', 'snippet': '<br>', 'lhId': 'page-",
+              "value": "{'type': 'numeric', 'granularity': 1, 'value': 18}"
+            },
+            {
+              "statistic": "Most children",
+              "node": "{'type': 'node', 'selector': 'body > div#mm-0 > div#container-page > div#container', 'nodeLabel': 'thinhthanhphat68@gmail.com\\nTRANG CHỦ\\nGIỚI THIỆU\\nSẢN PHẨM\\nDỊCH VỤ\\nTIN TỨC\\nLIÊN H…', 'snippet': '",
+              "value": "{'value': 22, 'granularity': 1, 'type': 'numeric'}"
+            }
+          ],
+          "total_items": 3
+        },
+        "frame-title": {
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'lhId': '2-14-IFRAME', 'boundingRect': {'bottom': 13732, 'top': 13252, 'width': 1335, 'left': 0, 'right': 1335, 'height': 481}, 'nodeLabel': 'div#container > div#footer > div#map_home > iframe', 'pat"
+            }
+          ],
+          "total_items": 1
+        },
+        "network-rtt": {
+          "title": "Network Round Trip Times",
+          "headings": [
+            "origin",
+            "rtt"
+          ],
+          "items": [
+            {
+              "origin": "https://fonts.googleapis.com",
+              "rtt": 0.8999999999999999
+            },
+            {
+              "origin": "https://fonts.gstatic.com",
+              "rtt": 0.8999999999999999
+            },
+            {
+              "origin": "https://www.google-analytics.com",
+              "rtt": 0.8999999999999999
+            },
+            {
+              "origin": "https://www.google.com",
+              "rtt": 0.8999999999999999
+            },
+            {
+              "origin": "https://maps.googleapis.com",
+              "rtt": 0.8999999999999999
+            }
+          ],
+          "total_items": 9
+        },
+        "js-libraries": {
+          "title": "Detected JavaScript libraries",
+          "headings": [
+            "name",
+            "version"
+          ],
+          "items": [
+            {
+              "name": "jQuery",
+              "version": "1.9.1"
+            },
+            {
+              "name": "FlexSlider"
+            }
+          ],
+          "total_items": 2
+        },
+        "main-thread-tasks": {
+          "title": "Tasks",
+          "headings": [
+            "startTime",
+            "duration"
+          ],
+          "items": [
+            {
+              "startTime": 691.436,
+              "duration": 20.496
+            },
+            {
+              "startTime": 1318.91,
+              "duration": 10.953
+            },
+            {
+              "startTime": 1329.941,
+              "duration": 5.348
+            },
+            {
+              "startTime": 1659.615,
+              "duration": 9.645
+            },
+            {
+              "startTime": 1669.27,
+              "duration": 29.721
+            }
+          ],
+          "total_items": 23
+        },
+        "crawlable-anchors": {
+          "title": "Links are not crawlable",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'nodeLabel': 'Doi-tac', 'boundingRect': {'left': 101, 'height': 64, 'width': 187, 'right': 287, 'top': 11949, 'bottom': 12013}, 'snippet': '<a href=\"javascript:void(0)\">', 'type': 'node', 'selector':"
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,11,DIV,0,DIV,1,DIV,1,DIV,0,UL,1,LI,0,DIV,0,A', 'boundingRect': {'bottom': 12013, 'left': 337, 'right': 524, 'width': 187, 'height': 64, 'top': 11949}, 'select"
+            },
+            {
+              "node": "{'nodeLabel': 'Doi-tac', 'boundingRect': {'bottom': 12013, 'left': 574, 'top': 11949, 'width': 187, 'height': 64, 'right': 761}, 'snippet': '<a href=\"javascript:void(0)\">', 'type': 'node', 'selector':"
+            },
+            {
+              "node": "{'type': 'node', 'selector': 'ul.slides > li > div.doitac_item > a', 'snippet': '<a href=\"javascript:void(0)\">', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,11,DIV,0,DIV,1,DIV,1,DIV,0,UL,3,LI,0,DIV,0,A',"
+            },
+            {
+              "node": "{'type': 'node', 'nodeLabel': 'Doi-tac', 'boundingRect': {'bottom': 12013, 'top': 11949, 'width': 187, 'left': 1048, 'right': 1234, 'height': 64}, 'selector': 'ul.slides > li > div.doitac_item > a', '"
+            }
+          ],
+          "total_items": 8
+        },
+        "label": {
+          "title": "Form elements do not have associated labels",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'type': 'node', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,0,DIV,1,DIV,0,DIV,2,DIV,0,DIV,0,FORM,0,INPUT', 'boundingRect': {'left': 1009, 'bottom': 109, 'width': 204, 'right': 1213, 'height': 42, 'top':"
+            }
+          ],
+          "total_items": 1
+        },
+        "unsized-images": {
+          "title": "Image elements do not have explicit `width` and `height`",
+          "headings": [
+            "node",
+            "url"
+          ],
+          "items": [
+            {
+              "node": "{'snippet': '<img src=\"upload/hinhanh/026.png\" alt=\"CƠ KHÍ THỊNH THÀNH PHÁT\">', 'nodeLabel': 'CƠ KHÍ THỊNH THÀNH PHÁT', 'lhId': '2-454-IMG', 'boundingRect': {'bottom': 126, 'right': 816, 'width': 594,",
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/026.png"
+            },
+            {
+              "node": "{'type': 'node', 'nodeLabel': 'CƠ KHÍ THỊNH THÀNH PHÁT', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,0,DIV,1,DIV,0,DIV,0,DIV,0,A,0,IMG', 'boundingRect': {'width': 119, 'bottom': 122, 'right': 203, 'left'",
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/052.jpg"
+            },
+            {
+              "node": "{'nodeLabel': 'Doi-tac', 'type': 'node', 'selector': 'li > div.doitac_item > a > img', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,11,DIV,0,DIV,1,DIV,1,DIV,0,UL,0,LI,0,DIV,0,A,0,IMG', 'lhId': '2-573-IMG'",
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/673798818219447_135x77.574626865672.png"
+            },
+            {
+              "node": "{'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,11,DIV,0,DIV,1,DIV,1,DIV,0,UL,1,LI,0,DIV,0,A,0,IMG', 'boundingRect': {'bottom': 12007, 'width': 87, 'top': 11955, 'right': 474, 'left': 387, 'height': 52}, 's",
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/454934313826072_135x77.574626865672.png"
+            },
+            {
+              "node": "{'boundingRect': {'top': 11955, 'height': 52, 'width': 87, 'left': 624, 'right': 711, 'bottom': 12007}, 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,11,DIV,0,DIV,1,DIV,1,DIV,0,UL,2,LI,0,DIV,0,A,0,IMG', 's",
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/766023456416227_135x78.157894736842.png"
+            }
+          ],
+          "total_items": 9
+        },
+        "origin-isolation": {
+          "title": "Ensure proper origin isolation with COOP",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No COOP header found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "render-blocking-insight": {
+          "title": "Render-blocking requests",
+          "headings": [
+            "url",
+            "totalBytes",
+            "wastedMs"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/js/fotorama.js",
+              "totalBytes": 16627,
+              "wastedMs": 332
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/js/jquery.mmenu.min.all.js",
+              "totalBytes": 10208,
+              "wastedMs": 195
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/js/jquery-1.9.1.min.js",
+              "totalBytes": 33079,
+              "wastedMs": 332
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/css/theme.css?v=20260917a",
+              "totalBytes": 13010,
+              "wastedMs": 195
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/js/boostrap/css/bootstrap.css",
+              "totalBytes": 20145,
+              "wastedMs": 606
+            }
+          ],
+          "total_items": 21
+        },
+        "non-composited-animations": {
+          "title": "Avoid non-composited animations",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'lhId': 'page-155-SPAN', 'snippet': '<span class=\"site-dock-ring\">', 'nodeLabel': 'div#container > div.site-dock > a.site-dock-btn > span.site-dock-ring', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,21,"
+            },
+            {
+              "node": "{'type': 'node', 'boundingRect': {'width': 34, 'height': 34, 'right': 124, 'top': 13121, 'left': 90, 'bottom': 13155}, 'selector': 'div.maxwidth > div.ft_center > a.nav-hotline > span.nav-hotline-ico'"
+            },
+            {
+              "node": "{'lhId': 'page-49-SPAN', 'nodeLabel': 'div#menu_top > div#myslidemenu > a.nav-hotline > span.nav-hotline-ico', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,1,DIV,0,DIV,1,A,0,SPAN', 'snippet': '<span class"
+            }
+          ],
+          "total_items": 3
+        },
+        "aria-command-name": {
+          "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'lhId': '2-0-DIV', 'snippet': '<div class=\"fotorama__arr fotorama__arr--prev fotorama__arr--disabled\" tabindex=\"-1\" role=\"button\" disabled=\"disabled\">', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,14,DI"
+            },
+            {
+              "node": "{'nodeLabel': 'div.fotorama > div.fotorama__wrap > div.fotorama__stage > div.fotorama__arr', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,14,DIV,0,DIV,1,DIV,0,DIV,1,DIV,2,DIV,0,DIV,0,DIV,2,DIV', 'lhId': '"
+            },
+            {
+              "node": "{'type': 'node', 'selector': 'div.fotorama__nav-wrap > div.fotorama__nav > div.fotorama__nav__shaft > div.fotorama__nav__frame', 'nodeLabel': 'div.fotorama__nav-wrap > div.fotorama__nav > div.fotorama"
+            },
+            {
+              "node": "{'snippet': '<div class=\"fotorama__nav__frame fotorama__nav__frame--thumb\" tabindex=\"0\" role=\"button\" style=\"width: 64px;\">', 'selector': 'div.fotorama__nav-wrap > div.fotorama__nav > div.fotorama__na"
+            },
+            {
+              "node": "{'explanation': 'Fix any of the following:\\n  Element does not have text that is visible to screen readers\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exis"
+            }
+          ],
+          "total_items": 5
+        },
+        "csp-xss": {
+          "title": "Ensure CSP is effective against XSS attacks",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No CSP found in enforcement mode",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "mainthread-work-breakdown": {
+          "title": "Minimizes main-thread work",
+          "headings": [
+            "groupLabel",
+            "duration"
+          ],
+          "items": [
+            {
+              "groupLabel": "Script Evaluation",
+              "duration": 330.3779999999988
+            },
+            {
+              "groupLabel": "Other",
+              "duration": 293.5839999999936
+            },
+            {
+              "groupLabel": "Style & Layout",
+              "duration": 214.80800000000008
+            },
+            {
+              "groupLabel": "Script Parsing & Compilation",
+              "duration": 132.28700000000003
+            },
+            {
+              "groupLabel": "Rendering",
+              "duration": 92.32300000000022
+            }
+          ],
+          "total_items": 7
+        },
+        "viewport-insight": {
+          "title": "Optimize viewport for mobile",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'type': 'node', 'selector': 'head > meta', 'path': '1,HTML,0,HEAD,26,META', 'boundingRect': {'bottom': 0, 'left': 0, 'width': 0, 'right': 0, 'height': 0, 'top': 0}, 'lhId': 'page-57-META', 'snippet':"
+            }
+          ],
+          "total_items": 1
+        },
+        "modern-http-insight": {
+          "title": "Modern HTTP",
+          "headings": [
+            "url",
+            "protocol"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/",
+              "protocol": "http/1.1"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/font-awesome-4.3.0/css/font-awesome.min.css",
+              "protocol": "http/1.1"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/js/boostrap/css/bootstrap.css",
+              "protocol": "http/1.1"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/css/style.css?v=1.1",
+              "protocol": "http/1.1"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/css/media.css?v=1.4",
+              "protocol": "http/1.1"
+            }
+          ],
+          "total_items": 167
+        },
+        "has-hsts": {
+          "title": "Use a strong HSTS policy",
+          "headings": [
+            "description",
+            "directive",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No HSTS header found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "identical-links-same-purpose": {
+          "title": "Identical links have the same purpose.",
+          "headings": [
+            "node"
+          ],
+          "items": [
+            {
+              "node": "{'lhId': '2-40-A', 'selector': 'div.site-top > div.maxwidth > div.site-top-left > a.site-top-item', 'path': '1,HTML,1,BODY,1,DIV,1,DIV,0,DIV,0,DIV,0,DIV,0,DIV,0,DIV,0,A', 'nodeLabel': 'thinhthanhphat6"
+            }
+          ],
+          "total_items": 1
+        },
+        "trusted-types-xss": {
+          "title": "Mitigate DOM-based XSS with Trusted Types",
+          "headings": [
+            "description",
+            "severity"
+          ],
+          "items": [
+            {
+              "description": "No `Content-Security-Policy` header with Trusted Types directive found",
+              "severity": "High"
+            }
+          ],
+          "total_items": 1
+        },
+        "total-byte-weight": {
+          "title": "Avoid enormous network payloads",
+          "headings": [
+            "url",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/449290167189.png",
+              "totalBytes": 847172
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/769668258162.jpg",
+              "totalBytes": 482681
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/323773612526.jpg",
+              "totalBytes": 435927
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/449290167189_380x280.png",
+              "totalBytes": 426895
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/129408949330920.png",
+              "totalBytes": 199142
+            }
+          ],
+          "total_items": 10
+        },
+        "network-requests": {
+          "title": "Network Requests",
+          "headings": [
+            "url",
+            "protocol",
+            "networkRequestTime",
+            "networkEndTime",
+            "transferSize",
+            "resourceSize",
+            "statusCode",
+            "mimeType",
+            "resourceType"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/",
+              "protocol": "http/1.1",
+              "networkRequestTime": 0.8309999704360962,
+              "networkEndTime": 688.6160000562668,
+              "transferSize": 17876,
+              "resourceSize": 109001,
+              "statusCode": 200,
+              "mimeType": "text/html",
+              "resourceType": "Document"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/font-awesome-4.3.0/css/font-awesome.min.css",
+              "protocol": "http/1.1",
+              "networkRequestTime": 695.738000035286,
+              "networkEndTime": 1074.222000002861,
+              "transferSize": 5804,
+              "resourceSize": 23739,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/js/boostrap/css/bootstrap.css",
+              "protocol": "http/1.1",
+              "networkRequestTime": 695.8090000152588,
+              "networkEndTime": 1248.3379999399185,
+              "transferSize": 20145,
+              "resourceSize": 122417,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/css/style.css?v=1.1",
+              "protocol": "http/1.1",
+              "networkRequestTime": 695.8839999437332,
+              "networkEndTime": 1161.5040000677109,
+              "transferSize": 10960,
+              "resourceSize": 46884,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/css/media.css?v=1.4",
+              "protocol": "http/1.1",
+              "networkRequestTime": 695.9520000219345,
+              "networkEndTime": 1014.4700000286102,
+              "transferSize": 1454,
+              "resourceSize": 3153,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet"
+            }
+          ],
+          "total_items": 207
+        },
+        "cache-insight": {
+          "title": "Use efficient cache lifetimes",
+          "headings": [
+            "url",
+            "cacheLifetimeMs",
+            "totalBytes"
+          ],
+          "items": [
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/449290167189.png",
+              "cacheLifetimeMs": 0,
+              "totalBytes": 847172
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/769668258162.jpg",
+              "cacheLifetimeMs": 0,
+              "totalBytes": 482681
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/323773612526.jpg",
+              "cacheLifetimeMs": 0,
+              "totalBytes": 435927
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/product/449290167189_380x280.png",
+              "cacheLifetimeMs": 0,
+              "totalBytes": 426895
+            },
+            {
+              "url": "https://thinhthanhphat.com.vn/upload/hinhanh/129408949330920.png",
+              "cacheLifetimeMs": 0,
+              "totalBytes": 199142
+            }
+          ],
+          "total_items": 170
+        }
+      },
+      "analysis_timestamp": "2026-12-16T09:24:12.344Z",
+      "error": null
+    }
+  },
+  "crux": {
+    "target": "https://thinhthanhphat.com.vn/",
+    "origin_p75": {
+      "lcp_ms": 1823,
+      "inp_ms": null,
+      "cls": 0.06,
+      "fcp_ms": 1017,
+      "ttfb_ms": null
+    },
+    "good_percentages": {
+      "lcp": 89.4,
+      "inp": null,
+      "cls": 81.4,
+      "fcp": 91.7,
+      "ttfb": null
+    }
+  },
+  "crux_history": {
+    "target": "https://thinhthanhphat.com.vn/",
+    "form_factor": "ALL",
+    "metrics": {
+      "cumulative_layout_shift": {
+        "label": "CLS",
+        "unit": "",
+        "p75_values": [
+          0.03,
+          0.03,
+          0.03,
+          0.03,
+          0.04,
+          0.04,
+          0.04,
+          0.04,
+          0.04,
+          0.04,
+          0.04,
+          0.03,
+          0.04,
+          0.04,
+          0.04,
+          0.06,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.06,
+          0.06,
+          0.06
+        ],
+        "good_percentages": [
+          85.1,
+          86.4,
+          86.9,
+          83.8,
+          82.1,
+          80.9,
+          80.3,
+          82.3,
+          82.4,
+          83.1,
+          84.1,
+          84.1,
+          84.3,
+          83.7,
+          84.0,
+          83.1,
+          84.4,
+          87.1,
+          87.0,
+          88.0,
+          86.5,
+          84.9,
+          84.6,
+          82.4,
+          81.4
+        ],
+        "needs_improvement_percentages": [
+          5.4,
+          5.0,
+          5.9,
+          7.1,
+          9.0,
+          9.0,
+          9.0,
+          8.1,
+          7.1,
+          5.9,
+          6.2,
+          7.0,
+          6.0,
+          6.4,
+          5.1,
+          4.4,
+          5.9,
+          4.8,
+          4.6,
+          4.7,
+          3.6,
+          5.0,
+          5.0,
+          6.0,
+          7.6
+        ],
+        "poor_percentages": [
+          9.5,
+          8.5,
+          7.2,
+          9.0,
+          8.9,
+          10.1,
+          10.6,
+          9.6,
+          10.5,
+          11.0,
+          9.8,
+          8.9,
+          9.7,
+          9.8,
+          10.9,
+          12.5,
+          9.7,
+          8.1,
+          8.4,
+          7.4,
+          9.8,
+          10.1,
+          10.4,
+          11.6,
+          11.0
+        ],
+        "latest_p75": 0.06,
+        "good_threshold": 0.1,
+        "poor_threshold": 0.25
+      },
+      "first_contentful_paint": {
+        "label": "FCP",
+        "unit": "ms",
+        "p75_values": [
+          924,
+          939,
+          946,
+          878,
+          918,
+          979,
+          936,
+          1002,
+          988,
+          919,
+          906,
+          906,
+          956,
+          1041,
+          1097,
+          1332,
+          1354,
+          1197,
+          1108,
+          955,
+          869,
+          922,
+          943,
+          958,
+          1017
+        ],
+        "good_percentages": [
+          94.0,
+          93.2,
+          92.8,
+          93.8,
+          93.0,
+          91.6,
+          93.0,
+          91.5,
+          91.5,
+          93.6,
+          93.7,
+          92.2,
+          92.4,
+          91.0,
+          89.0,
+          87.1,
+          86.3,
+          88.2,
+          90.0,
+          91.5,
+          92.9,
+          91.2,
+          90.2,
+          91.1,
+          91.7
+        ],
+        "needs_improvement_percentages": [
+          2.7,
+          3.7,
+          4.5,
+          4.1,
+          5.1,
+          6.2,
+          5.4,
+          6.1,
+          5.9,
+          4.5,
+          3.5,
+          5.5,
+          5.0,
+          5.8,
+          7.8,
+          9.4,
+          10.3,
+          9.3,
+          7.7,
+          6.1,
+          5.2,
+          6.0,
+          6.5,
+          6.4,
+          5.9
+        ],
+        "poor_percentages": [
+          3.3,
+          3.1,
+          2.6,
+          2.0,
+          1.8,
+          2.1,
+          1.6,
+          2.4,
+          2.6,
+          1.9,
+          2.8,
+          2.3,
+          2.6,
+          3.2,
+          3.1,
+          3.5,
+          3.4,
+          2.5,
+          2.3,
+          2.4,
+          1.9,
+          2.8,
+          3.3,
+          2.5,
+          2.3
+        ],
+        "latest_p75": 1017,
+        "good_threshold": 1800,
+        "poor_threshold": 3000
+      },
+      "experimental_time_to_first_byte": {
+        "label": "TTFB",
+        "unit": "ms",
+        "p75_values": [
+          445,
+          431,
+          438,
+          407,
+          395,
+          422,
+          412,
+          430,
+          418,
+          403,
+          403,
+          403,
+          428,
+          453,
+          456,
+          698,
+          644,
+          617,
+          517,
+          427,
+          360,
+          362,
+          384,
+          404,
+          null
+        ],
+        "good_percentages": [
+          90.1,
+          90.3,
+          89.1,
+          90.2,
+          90.9,
+          89.0,
+          89.0,
+          87.8,
+          86.7,
+          86.7,
+          86.6,
+          84.6,
+          84.3,
+          85.2,
+          84.1,
+          76.0,
+          76.8,
+          78.0,
+          81.8,
+          88.4,
+          91.9,
+          90.1,
+          90.0,
+          90.5,
+          null
+        ],
+        "needs_improvement_percentages": [
+          6.9,
+          6.4,
+          8.5,
+          7.7,
+          7.1,
+          9.0,
+          8.9,
+          9.4,
+          10.6,
+          10.8,
+          10.0,
+          12.5,
+          13.2,
+          12.4,
+          14.2,
+          20.4,
+          19.1,
+          18.3,
+          14.4,
+          8.4,
+          4.9,
+          5.9,
+          5.7,
+          6.4,
+          null
+        ],
+        "poor_percentages": [
+          2.9,
+          3.3,
+          2.4,
+          2.1,
+          2.0,
+          2.0,
+          2.1,
+          2.8,
+          2.7,
+          2.5,
+          3.5,
+          2.9,
+          2.4,
+          2.4,
+          1.7,
+          3.6,
+          4.1,
+          3.7,
+          3.7,
+          3.2,
+          3.3,
+          4.0,
+          4.3,
+          3.1,
+          null
+        ],
+        "latest_p75": null,
+        "good_threshold": 800,
+        "poor_threshold": 1800
+      },
+      "interaction_to_next_paint": {
+        "label": "INP",
+        "unit": "ms",
+        "p75_values": [
+          66,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          65,
+          64,
+          null,
+          null,
+          null,
+          null,
+          null,
+          73,
+          null
+        ],
+        "good_percentages": [
+          99.4,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          99.0,
+          99.5,
+          null,
+          null,
+          null,
+          null,
+          null,
+          98.3,
+          null
+        ],
+        "needs_improvement_percentages": [
+          0.6,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          0.5,
+          0.5,
+          null,
+          null,
+          null,
+          null,
+          null,
+          1.1,
+          null
+        ],
+        "poor_percentages": [
+          0.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          0.5,
+          0.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          0.6,
+          null
+        ],
+        "latest_p75": null,
+        "good_threshold": 200,
+        "poor_threshold": 500
+      },
+      "largest_contentful_paint": {
+        "label": "LCP",
+        "unit": "ms",
+        "p75_values": [
+          1612,
+          1612,
+          1726,
+          1580,
+          1780,
+          1983,
+          1815,
+          1916,
+          1802,
+          1643,
+          1610,
+          1664,
+          1721,
+          1745,
+          1852,
+          1973,
+          1884,
+          1862,
+          1715,
+          1578,
+          1512,
+          1573,
+          1687,
+          1736,
+          1823
+        ],
+        "good_percentages": [
+          90.4,
+          90.8,
+          90.3,
+          90.5,
+          89.5,
+          87.1,
+          88.0,
+          86.8,
+          87.2,
+          90.2,
+          89.8,
+          89.1,
+          88.5,
+          87.2,
+          86.9,
+          86.4,
+          87.0,
+          88.8,
+          90.2,
+          91.3,
+          92.9,
+          92.0,
+          91.1,
+          91.3,
+          89.4
+        ],
+        "needs_improvement_percentages": [
+          6.5,
+          5.3,
+          6.9,
+          7.1,
+          8.3,
+          10.4,
+          9.6,
+          10.0,
+          8.7,
+          6.8,
+          7.0,
+          7.6,
+          8.7,
+          10.1,
+          10.3,
+          10.4,
+          9.8,
+          8.3,
+          7.2,
+          6.1,
+          4.6,
+          4.9,
+          5.5,
+          5.8,
+          7.7
+        ],
+        "poor_percentages": [
+          3.1,
+          3.9,
+          2.8,
+          2.4,
+          2.2,
+          2.5,
+          2.5,
+          3.2,
+          4.1,
+          3.0,
+          3.2,
+          3.3,
+          2.7,
+          2.7,
+          2.8,
+          3.2,
+          3.2,
+          3.0,
+          2.6,
+          2.5,
+          2.5,
+          3.1,
+          3.4,
+          2.9,
+          2.9
+        ],
+        "latest_p75": 1823,
+        "good_threshold": 2500,
+        "poor_threshold": 4000
+      }
+    },
+    "collection_periods": [
+      {
+        "first": "2026-05-31",
+        "last": "2026-06-27"
+      },
+      {
+        "first": "2026-06-07",
+        "last": "2026-07-04"
+      },
+      {
+        "first": "2026-06-14",
+        "last": "2026-07-11"
+      },
+      {
+        "first": "2026-06-21",
+        "last": "2026-07-18"
+      },
+      {
+        "first": "2026-06-28",
+        "last": "2026-07-25"
+      },
+      {
+        "first": "2026-07-05",
+        "last": "2026-08-01"
+      },
+      {
+        "first": "2026-07-12",
+        "last": "2026-08-08"
+      },
+      {
+        "first": "2026-07-19",
+        "last": "2026-08-15"
+      },
+      {
+        "first": "2026-07-26",
+        "last": "2026-08-22"
+      },
+      {
+        "first": "2026-08-02",
+        "last": "2026-08-29"
+      },
+      {
+        "first": "2026-08-09",
+        "last": "2026-09-05"
+      },
+      {
+        "first": "2026-08-16",
+        "last": "2026-09-12"
+      },
+      {
+        "first": "2026-08-23",
+        "last": "2026-09-19"
+      },
+      {
+        "first": "2026-08-30",
+        "last": "2026-09-26"
+      },
+      {
+        "first": "2026-09-06",
+        "last": "2026-10-03"
+      },
+      {
+        "first": "2026-09-13",
+        "last": "2026-10-10"
+      },
+      {
+        "first": "2026-09-20",
+        "last": "2026-10-17"
+      },
+      {
+        "first": "2026-09-27",
+        "last": "2026-10-24"
+      },
+      {
+        "first": "2026-10-04",
+        "last": "2026-10-31"
+      },
+      {
+        "first": "2026-10-11",
+        "last": "2026-11-07"
+      },
+      {
+        "first": "2026-10-18",
+        "last": "2026-11-14"
+      },
+      {
+        "first": "2026-10-25",
+        "last": "2026-11-21"
+      },
+      {
+        "first": "2026-11-01",
+        "last": "2026-11-28"
+      },
+      {
+        "first": "2026-11-08",
+        "last": "2026-12-05"
+      },
+      {
+        "first": "2026-11-15",
+        "last": "2026-12-12"
+      }
+    ],
+    "trends": {
+      "cumulative_layout_shift": {
+        "direction": "degrading",
+        "change_pct": 91.7,
+        "earliest_avg": 0.03,
+        "latest_avg": 0.057,
+        "label": "CLS",
+        "data_points": 25
+      },
+      "first_contentful_paint": {
+        "direction": "stable",
+        "change_pct": 4.1,
+        "earliest_avg": 922,
+        "latest_avg": 960,
+        "label": "FCP",
+        "data_points": 25
+      },
+      "experimental_time_to_first_byte": {
+        "direction": "improving",
+        "change_pct": -10.9,
+        "earliest_avg": 430,
+        "latest_avg": 383,
+        "label": "TTFB",
+        "data_points": 24
+      },
+      "interaction_to_next_paint": {
+        "direction": "insufficient_data",
+        "label": "INP"
+      },
+      "largest_contentful_paint": {
+        "direction": "stable",
+        "change_pct": 4.4,
+        "earliest_avg": 1632,
+        "latest_avg": 1705,
+        "label": "LCP",
+        "data_points": 25
+      }
+    },
+    "error": null
   }
 }
-

@@ -10,7 +10,7 @@
     "robots_error": null,
     "crawl_blocked_reason": null,
     "errors_count": 0,
-    "sitemap_urls_count": 674,
+    "sitemap_urls_count": 683,
     "depth_limited": false,
     "rate_limited": false,
     "truncated": true,
@@ -93,24 +93,27 @@
     "unverified_orphan_candidates": [
       "https://thinhthanhphat.com.vn/ban-giao-thang-nang-thuy-luc-tai-long-an-347.html",
       "https://thinhthanhphat.com.vn/ban-nang-hang-co-dinh-183.html",
-      "https://thinhthanhphat.com.vn/ban-nang-san-khau-thuy-luc-167.html",
+      "https://thinhthanhphat.com.vn/ban-nang-hang-mini-di-dong-374.html",
       "https://thinhthanhphat.com.vn/ban-nang-thuy-luc-33.html",
       "https://thinhthanhphat.com.vn/ban-nang-thuy-luc-hydraulic-dock-leveler-37.html",
       "https://thinhthanhphat.com.vn/bao-gia-cua-cuon-toc-do-cao--high-speed-door-moi-nhat-hien-nay-367.html",
       "https://thinhthanhphat.com.vn/cang-nang-ong-cang-noi-dai-xe-nang-99.html",
-      "https://thinhthanhphat.com.vn/cao-su-giam-chan-129.html",
-      "https://thinhthanhphat.com.vn/cao-su-giam-chan-cao-su-phan-quang-213.html",
+      "https://thinhthanhphat.com.vn/cang-phu-xe-nang-gan-moc-bao-treo-bao-jumbo-100.html",
+      "https://thinhthanhphat.com.vn/cao-su-chu-d-cao-su-giam-chan-211.html",
+      "https://thinhthanhphat.com.vn/cao-su-giam-chan-ha-noi-209.html",
+      "https://thinhthanhphat.com.vn/cao-su-giam-chan-nhieu-lop-ha-noi-217.html",
+      "https://thinhthanhphat.com.vn/cao-su-giam-chan-rubber-dock-bumper-210.html",
       "https://thinhthanhphat.com.vn/cao-su-nguyen-khoi-ky-thuat-tphcm-214.html",
       "https://thinhthanhphat.com.vn/cao-su-nhieu-lop-cao-su-chong-va-dap-134.html",
+      "https://thinhthanhphat.com.vn/cao-su-op-tuong-cao-su-giam-chan-133.html",
       "https://thinhthanhphat.com.vn/cau-cho-xe-nang-dong-rut-hang-tu-container-6.html",
-      "https://thinhthanhphat.com.vn/cau-container-ban-tu-dong-273.html",
-      "https://thinhthanhphat.com.vn/cau-container-luoi-thep-grating-86.html",
-      "https://thinhthanhphat.com.vn/cau-container-tai-trong-6-12-tan-283.html",
+      "https://thinhthanhphat.com.vn/cau-container-ha-noi-80.html",
+      "https://thinhthanhphat.com.vn/cau-dan-len-container-grating-222.html",
       "https://thinhthanhphat.com.vn/cau-dan-xe-nang-ttp01-131.html",
-      "https://thinhthanhphat.com.vn/cau-xe-nang-3-khuc-12.html",
-      "https://thinhthanhphat.com.vn/cau-xe-nang-container-thinh-thanh-phat-101.html",
-      "https://thinhthanhphat.com.vn/cau-xe-nang-thep-luoi-grating-156.html",
-      "https://thinhthanhphat.com.vn/cau-xe-nang-toan-quoc-125.html",
+      "https://thinhthanhphat.com.vn/cau-len-container-87.html",
+      "https://thinhthanhphat.com.vn/cau-xe-nang-chong-truot-sat-gan-phi-10-408.html",
+      "https://thinhthanhphat.com.vn/cau-xe-nang-dong-rut-hang-tu-container-dai-125m-411.html",
+      "https://thinhthanhphat.com.vn/cau-xe-nang-thinh-thanh-phat-79.html",
       "https://thinhthanhphat.com.vn/cua-ban-le-kho-lanh-001-345.html",
       "https://thinhthanhphat.com.vn/cua-cuon-cach-nhiet-panel-252.html",
       "https://thinhthanhphat.com.vn/cua-cuon-dong-mo-nhanh-cua-cuon-pvc-cho-nha-xuong-2024-365.html",
@@ -179,7 +182,6 @@
       "https://thinhthanhphat.com.vn/cua-truot-tran-la-gi-bao-gia-cua-truot-tran-353.html",
       "https://thinhthanhphat.com.vn/cua-truot-tran-nhap-khau-tai-tphcm-348.html",
       "https://thinhthanhphat.com.vn/cua-truot-tran-sectional-overhead-door-415.html",
-      "https://thinhthanhphat.com.vn/den-diet-con-trung-den-bat-muoi-bang-anh-sang-371.html",
       "https://thinhthanhphat.com.vn/dich-vu/ban-giao-ban-nang-thuy-luc-di-ha-noi-107.html",
       "https://thinhthanhphat.com.vn/dich-vu/ban-giao-ban-nang-thuy-luc-sieu-trong-tai-kcn-vinh-tien-116.html",
       "https://thinhthanhphat.com.vn/dich-vu/ban-giao-bo-6-san-nang-thuy-luc-tai-kcn-xuyen-a-long-an-118.html",
@@ -200,22 +202,31 @@
       "https://thinhthanhphat.com.vn/dich-vu/chuyen-sua-chua-bao-tri-san-nang-thuy-luc-san-nang-co-khi-71.html",
       "https://thinhthanhphat.com.vn/dich-vu/cong-trinh-san-nang-thuy-luc-tai-dong-nai-122.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-ngan-tieng-on-giam-bui-con-trung-dong-mo-nhanh-149.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-bat-nhua-pvc-danh-rieng-cho-nha-xuong-158.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-chuyen-dung-cho-kho-lanh-153.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-cua-cuon-thong-minh-146.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-cua-cuon-tu-dong-toc-do-cao-160.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-cua-cuon-tu-dong-toc-do-cao-161.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-cung-cap-lap-dat-cua-cuon-nhanh-132.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-dac-diem-cau-tao-tinh-nang-noi-bac-144.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-ho-tro-van-chuyen-nguyen-vat-lieu-hieu-qua-152.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-kho-lanh-kho-dong-154.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-pvc-cong-nghiep-danh-cho-nha-may-nha-xuong-157.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-pvc-cua-cuon-cong-nghiep-toc-do-cao-134.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-pvc-san-xuat-cua-cuon-nhanh-141.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-pvc-toc-do-cao-138.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-uu-diem-va-ung-dung-thuc-te-150.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-va-nhung-uu-diem-cua-cua-145.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-voi-nguyen-lieu-chat-luong-148.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhua-pvc-toc-do-cao-162.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-phong-sach-khai-niem-cau-tao-tieu-chuan-151.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-phong-sach-nha-may-dat-chuan-156.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-phong-sach-pvc-155.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-pvc-cua-cuon-thong-minh-137.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-sieu-toc-pvc-tu-dong-133.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-toc-do-cao-bat-nhua-pvc-high-speed-door-136.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-toc-do-cao-dong-mo-nhanh-tu-dong-an-toan-135.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-toc-do-cao-giai-phap-dong-mo-nhanh-cho-phong-sach-phong-thi-nghiem-159.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-toc-do-cao-pvc-cua-cuon-phong-sach-kho-mat-147.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-toc-do-cao-san-pham-tien-ich-cho-nha-xuong-hien-dai-143.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-toc-do-cao-su-dung-dong-co-servo-142.html",
@@ -261,9 +272,8 @@
       "https://thinhthanhphat.com.vn/dock-hang-san-nang-ha-thuy-luc-315.html",
       "https://thinhthanhphat.com.vn/dock-leveler-thuy-luc-hydraulic-dock-leveler-38.html",
       "https://thinhthanhphat.com.vn/gioi-thieu/gioi-thieu-2.html",
-      "https://thinhthanhphat.com.vn/go-giam-toc-bang-cao-su-104.html",
-      "https://thinhthanhphat.com.vn/go-giam-toc-go-cao-su-97.html",
       "https://thinhthanhphat.com.vn/lap-dat-cua-cho-nha-xuong-360.html",
+      "https://thinhthanhphat.com.vn/quat-cat-gio-quat-chan-gio-ttp-373.html",
       "https://thinhthanhphat.com.vn/san-nang-co-khi-ttp-128.html",
       "https://thinhthanhphat.com.vn/san-nang-container-co-khi-54.html",
       "https://thinhthanhphat.com.vn/san-nang-delta-nhap-khau-188.html",
@@ -271,30 +281,31 @@
       "https://thinhthanhphat.com.vn/san-nang-dock-leveler-52.html",
       "https://thinhthanhphat.com.vn/san-nang-dock-leveler-san-nang-thuy-luc-69.html",
       "https://thinhthanhphat.com.vn/san-nang-doorhan-nhap-khau-178.html",
+      "https://thinhthanhphat.com.vn/san-nang-ha-thuy-luc-loai-nho-mini-dock-82.html",
       "https://thinhthanhphat.com.vn/san-nang-mhe-blue-giant-nhap-khau-226.html",
       "https://thinhthanhphat.com.vn/san-nang-nhap-khau-dock-leveler-nhap-khau-142.html",
       "https://thinhthanhphat.com.vn/san-nang-nhap-khau-doorhan-dock-leveler-140.html",
       "https://thinhthanhphat.com.vn/san-nang-nhap-khau-hormann-dock-leveler-139.html",
-      "https://thinhthanhphat.com.vn/san-nang-nhap-khau-mhe-blue-giant-dock-leveler-141.html",
-      "https://thinhthanhphat.com.vn/san-nang-thuong-hieu-doorhan-269.html",
       "https://thinhthanhphat.com.vn/san-nang-thuy-luc-41.html",
       "https://thinhthanhphat.com.vn/san-nang-thuy-luc-78.html",
-      "https://thinhthanhphat.com.vn/san-nang-thuy-luc-delta-us-brand-138.html",
+      "https://thinhthanhphat.com.vn/san-nang-thuy-luc-di-dong-170.html",
       "https://thinhthanhphat.com.vn/san-nang-thuy-luc-hydraulic-dock-leveler-57.html",
-      "https://thinhthanhphat.com.vn/san-nang-thuy-luc-khong-can-ho-dock-77.html",
       "https://thinhthanhphat.com.vn/san-nang-thuy-luc-khong-ho-am-284.html",
       "https://thinhthanhphat.com.vn/san-nang-thuy-luc-khong-ho-dock-free-standing-dock-leveler-407.html",
       "https://thinhthanhphat.com.vn/san-nang-thuy-luc-ngoai-troi-109.html",
       "https://thinhthanhphat.com.vn/san-nang-thuy-luc-ngoai-troi-400.html",
       "https://thinhthanhphat.com.vn/san-nang-thuy-luc-ngoai-troi-ttp01-189.html",
+      "https://thinhthanhphat.com.vn/san-nang-thuy-luc-ngoai-troi-ttp02-195.html",
+      "https://thinhthanhphat.com.vn/san-nang-thuy-luc-noi-122.html",
       "https://thinhthanhphat.com.vn/san-nang-thuy-luc-noi-ttp02-215.html",
       "https://thinhthanhphat.com.vn/san-nang-thuy-luc-san-nang-noi-kho-221.html",
       "https://thinhthanhphat.com.vn/san-nang-thuy-luc-san-xuat-va-lap-dat-363.html",
+      "https://thinhthanhphat.com.vn/san-nang-thuy-luc-toan-quoc-328.html",
       "https://thinhthanhphat.com.vn/san-nang-thuy-luc-ttp-326.html",
       "https://thinhthanhphat.com.vn/san-nang-thuy-luc-ttp01-39.html",
       "https://thinhthanhphat.com.vn/san-nang-thuy-luc-ttp02-40.html",
-      "https://thinhthanhphat.com.vn/san-nang-tu-dong-dock-leveler-34.html",
       "https://thinhthanhphat.com.vn/san-nang-tu-dong-dock-leveler-binh-duong-220.html",
+      "https://thinhthanhphat.com.vn/san-nang-tu-dong-mini-dock-84.html",
       "https://thinhthanhphat.com.vn/thang-long-nang-hang-thuy-luc-177.html",
       "https://thinhthanhphat.com.vn/thang-may-nang-hang-thuy-luc-161.html",
       "https://thinhthanhphat.com.vn/thang-may-tai-hang-172.html",
@@ -428,7 +439,8 @@
       "https://thinhthanhphat.com.vn/toi-nang-hang-van-thang-nang-hang-166.html",
       "https://thinhthanhphat.com.vn/trang-chu.html",
       "https://thinhthanhphat.com.vn/van-thang-nang-hang-van-thang-thuy-luc-266.html",
-      "https://thinhthanhphat.com.vn/xe-nang-mat-ban-500kg-thuy-luc-433.html"
+      "https://thinhthanhphat.com.vn/xe-keo-hang-cho-xe-nang-413.html",
+      "https://thinhthanhphat.com.vn/xe-keo-hang-noi-bo-thinh-thanh-phat-301.html"
     ],
     "uncrawled_sitemap_urls": [
       "https://thinhthanhphat.com.vn/ban-giao-thang-nang-thuy-luc-tai-long-an-347.html",
@@ -737,22 +749,31 @@
       "https://thinhthanhphat.com.vn/dich-vu/chuyen-sua-chua-bao-tri-san-nang-thuy-luc-san-nang-co-khi-71.html",
       "https://thinhthanhphat.com.vn/dich-vu/cong-trinh-san-nang-thuy-luc-tai-dong-nai-122.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-ngan-tieng-on-giam-bui-con-trung-dong-mo-nhanh-149.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-bat-nhua-pvc-danh-rieng-cho-nha-xuong-158.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-chuyen-dung-cho-kho-lanh-153.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-cua-cuon-thong-minh-146.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-cua-cuon-tu-dong-toc-do-cao-160.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-cua-cuon-tu-dong-toc-do-cao-161.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-cung-cap-lap-dat-cua-cuon-nhanh-132.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-dac-diem-cau-tao-tinh-nang-noi-bac-144.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-ho-tro-van-chuyen-nguyen-vat-lieu-hieu-qua-152.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-kho-lanh-kho-dong-154.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-pvc-cong-nghiep-danh-cho-nha-may-nha-xuong-157.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-pvc-cua-cuon-cong-nghiep-toc-do-cao-134.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-pvc-san-xuat-cua-cuon-nhanh-141.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-pvc-toc-do-cao-138.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-uu-diem-va-ung-dung-thuc-te-150.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-va-nhung-uu-diem-cua-cua-145.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhanh-voi-nguyen-lieu-chat-luong-148.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-nhua-pvc-toc-do-cao-162.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-phong-sach-khai-niem-cau-tao-tieu-chuan-151.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-phong-sach-nha-may-dat-chuan-156.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-phong-sach-pvc-155.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-pvc-cua-cuon-thong-minh-137.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-sieu-toc-pvc-tu-dong-133.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-toc-do-cao-bat-nhua-pvc-high-speed-door-136.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-toc-do-cao-dong-mo-nhanh-tu-dong-an-toan-135.html",
+      "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-toc-do-cao-giai-phap-dong-mo-nhanh-cho-phong-sach-phong-thi-nghiem-159.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-toc-do-cao-pvc-cua-cuon-phong-sach-kho-mat-147.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-toc-do-cao-san-pham-tien-ich-cho-nha-xuong-hien-dai-143.html",
       "https://thinhthanhphat.com.vn/dich-vu/cua-cuon-toc-do-cao-su-dung-dong-co-servo-142.html",
@@ -1092,12 +1113,12 @@
         "inlinks": 8
       },
       {
-        "url": "https://thinhthanhphat.com.vn/bang-chuyen-tai-cong-nghiep-107.html",
+        "url": "https://thinhthanhphat.com.vn/bang-tai-pvc-112.html",
         "inlinks": 8
       },
       {
         "url": "https://thinhthanhphat.com.vn/bang-tai-canh-buom-bang-tai-thuy-luc-325.html",
-        "inlinks": 8
+        "inlinks": 7
       }
     ],
     "least_linked_pages": [
@@ -1110,19 +1131,19 @@
         "inlinks": 1
       },
       {
-        "url": "https://thinhthanhphat.com.vn/cao-su-giam-chan-nguyen-khoi-44.html",
+        "url": "https://thinhthanhphat.com.vn/cao-su-chong-va-dap-42.html",
         "inlinks": 1
       },
       {
-        "url": "https://thinhthanhphat.com.vn/cao-su-giam-chan-nhieu-lop-45.html",
+        "url": "https://thinhthanhphat.com.vn/cau-container-ttp01-10.html",
         "inlinks": 1
       },
       {
-        "url": "https://thinhthanhphat.com.vn/cau-cho-xe-nang-rut-hang-tu-container-18.html",
+        "url": "https://thinhthanhphat.com.vn/cau-dong-rut-hang-tu-container-14.html",
         "inlinks": 1
       },
       {
-        "url": "https://thinhthanhphat.com.vn/cau-container-cau-len-container-11.html",
+        "url": "https://thinhthanhphat.com.vn/cau-len-container-19.html",
         "inlinks": 1
       },
       {
@@ -1130,15 +1151,15 @@
         "inlinks": 2
       },
       {
-        "url": "https://thinhthanhphat.com.vn/bung-nang-thung-xe-tai-70.html",
+        "url": "https://thinhthanhphat.com.vn/cao-su-giam-chan-cao-su-thanh-chu-i-96.html",
         "inlinks": 2
       },
       {
-        "url": "https://thinhthanhphat.com.vn/cau-dong-rut-hang-tu-container-14.html",
+        "url": "https://thinhthanhphat.com.vn/cao-su-giam-chan-nguyen-khoi-44.html",
         "inlinks": 2
       },
       {
-        "url": "https://thinhthanhphat.com.vn/cau-ke-thung-container-ttp01-286.html",
+        "url": "https://thinhthanhphat.com.vn/cao-su-giam-chan-nhieu-lop-45.html",
         "inlinks": 2
       }
     ]
@@ -1158,10 +1179,10 @@
         "C\u01a1 kh\u00ed th\u1ecbnh th\u00e0nh ph\u00e1t"
       ],
       "h1_count": 1,
-      "word_count": 1548,
+      "word_count": 1553,
       "canonical": "https://thinhthanhphat.com.vn/",
       "inlinks": 49,
-      "outlinks": 142,
+      "outlinks": 143,
       "images_total": 142,
       "images_missing_alt": 0,
       "schema_types": [],
@@ -1181,10 +1202,10 @@
         "B\u00c0N CH\u00c2N CH\u1ed0NG (CH\u1ed0NG L\u1eacT ROMOOC)"
       ],
       "h1_count": 1,
-      "word_count": 1035,
+      "word_count": 1040,
       "canonical": "https://thinhthanhphat.com.vn/ban-chan-chong-chong-lat-romooc-22.html",
       "inlinks": 3,
-      "outlinks": 78,
+      "outlinks": 79,
       "images_total": 47,
       "images_missing_alt": 1,
       "schema_types": [
@@ -1207,10 +1228,10 @@
         "B\u00c0N CH\u00c2N CH\u1ed0NG L\u1eacT ROMOOC"
       ],
       "h1_count": 2,
-      "word_count": 1206,
+      "word_count": 1211,
       "canonical": "https://thinhthanhphat.com.vn/ban-chan-chong-lat-romooc-289.html",
       "inlinks": 3,
-      "outlinks": 70,
+      "outlinks": 71,
       "images_total": 53,
       "images_missing_alt": 1,
       "schema_types": [
@@ -1233,10 +1254,10 @@
         "B\u00c0N CH\u00c2N CH\u1ed0NG - THI\u1ebeT B\u1eca H\u1ed6 TR\u1ee2 CH\u1ed0NG L\u1eacT ROMOOC"
       ],
       "h1_count": 2,
-      "word_count": 1156,
+      "word_count": 1161,
       "canonical": "https://thinhthanhphat.com.vn/ban-chan-chong-thiet-bi-ho-tro-chong-lat-romooc-307.html",
       "inlinks": 3,
-      "outlinks": 64,
+      "outlinks": 65,
       "images_total": 51,
       "images_missing_alt": 3,
       "schema_types": [
@@ -1258,10 +1279,10 @@
         "B\u00c0N N\u00c2NG C\u01a0 KH\u00cd - DOCK LEVELER C\u01a0 KH\u00cd"
       ],
       "h1_count": 1,
-      "word_count": 1228,
+      "word_count": 1238,
       "canonical": "https://thinhthanhphat.com.vn/ban-nang-co-khi-dock-leveler-co-khi-28.html",
       "inlinks": 1,
-      "outlinks": 78,
+      "outlinks": 79,
       "images_total": 52,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1283,10 +1304,10 @@
         "C\u01a1 kh\u00ed th\u1ecbnh th\u00e0nh ph\u00e1t"
       ],
       "h1_count": 1,
-      "word_count": 697,
+      "word_count": 702,
       "canonical": "https://thinhthanhphat.com.vn/ban-nang-container/",
       "inlinks": 49,
-      "outlinks": 55,
+      "outlinks": 56,
       "images_total": 35,
       "images_missing_alt": 0,
       "schema_types": [],
@@ -1307,10 +1328,10 @@
         "B\u00c0N N\u00c2NG CONTAINER - B\u00c0N N\u00c2NG \u0110\u1ed4 LI\u1ec6U"
       ],
       "h1_count": 2,
-      "word_count": 1258,
+      "word_count": 1263,
       "canonical": "https://thinhthanhphat.com.vn/ban-nang-container-ban-nang-do-lieu-314.html",
       "inlinks": 2,
-      "outlinks": 67,
+      "outlinks": 68,
       "images_total": 42,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1332,10 +1353,10 @@
         "C\u01a1 kh\u00ed th\u1ecbnh th\u00e0nh ph\u00e1t"
       ],
       "h1_count": 1,
-      "word_count": 819,
+      "word_count": 824,
       "canonical": "https://thinhthanhphat.com.vn/ban-nang-hang/",
       "inlinks": 49,
-      "outlinks": 74,
+      "outlinks": 75,
       "images_total": 50,
       "images_missing_alt": 0,
       "schema_types": [],
@@ -1355,10 +1376,10 @@
         "C\u01a1 kh\u00ed th\u1ecbnh th\u00e0nh ph\u00e1t"
       ],
       "h1_count": 1,
-      "word_count": 1658,
+      "word_count": 1663,
       "canonical": "https://thinhthanhphat.com.vn/ban-nang-hang/ban-nang-thuy-luc/",
       "inlinks": 49,
-      "outlinks": 187,
+      "outlinks": 188,
       "images_total": 163,
       "images_missing_alt": 0,
       "schema_types": [],
@@ -1378,10 +1399,10 @@
         "B\u00c0N N\u00c2NG TH\u1ee6Y L\u1ef0C - B\u00c0N N\u00c2NG H\u1ea0 T\u1ef0 \u0110\u1ed8NG"
       ],
       "h1_count": 1,
-      "word_count": 1450,
+      "word_count": 1447,
       "canonical": "https://thinhthanhphat.com.vn/ban-nang-thuy-luc-ban-nang-ha-tu-dong-89.html",
-      "inlinks": 3,
-      "outlinks": 87,
+      "inlinks": 4,
+      "outlinks": 88,
       "images_total": 48,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1404,10 +1425,10 @@
         "B\u00c0N N\u00c2NG TH\u1ee6Y L\u1ef0C - B\u00c0N N\u00c2NG T\u1ef0 \u0110\u1ed8NG"
       ],
       "h1_count": 2,
-      "word_count": 1414,
+      "word_count": 1412,
       "canonical": "https://thinhthanhphat.com.vn/ban-nang-thuy-luc-ban-nang-tu-dong-59.html",
       "inlinks": 8,
-      "outlinks": 76,
+      "outlinks": 77,
       "images_total": 52,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1430,10 +1451,10 @@
         "B\u00c0N N\u00c2NG TH\u1ee6Y L\u1ef0C - HYDRAULIC SCISSOR LIFT TABLE"
       ],
       "h1_count": 2,
-      "word_count": 1127,
+      "word_count": 1131,
       "canonical": "https://thinhthanhphat.com.vn/ban-nang-thuy-luc-hydraulic-scissor-lift-table-64.html",
       "inlinks": 3,
-      "outlinks": 77,
+      "outlinks": 78,
       "images_total": 47,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1455,10 +1476,10 @@
         "B\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c l\u00ean container"
       ],
       "h1_count": 1,
-      "word_count": 1248,
+      "word_count": 1253,
       "canonical": "https://thinhthanhphat.com.vn/ban-nang-thuy-luc-len-container-66.html",
       "inlinks": 4,
-      "outlinks": 75,
+      "outlinks": 76,
       "images_total": 50,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1481,10 +1502,10 @@
         "B\u00c0N N\u00c2NG TH\u1ee6Y L\u1ef0C TH\u1eb2NG \u0110\u1ee8NG"
       ],
       "h1_count": 2,
-      "word_count": 1274,
+      "word_count": 1273,
       "canonical": "https://thinhthanhphat.com.vn/ban-nang-thuy-luc-thang-dung-58.html",
       "inlinks": 3,
-      "outlinks": 75,
+      "outlinks": 76,
       "images_total": 48,
       "images_missing_alt": 3,
       "schema_types": [
@@ -1507,10 +1528,10 @@
         "B\u00c0N N\u00c2NG TH\u1ee6Y L\u1ef0C TH\u1eb2NG \u0110\u1ee8NG"
       ],
       "h1_count": 2,
-      "word_count": 1212,
+      "word_count": 1216,
       "canonical": "https://thinhthanhphat.com.vn/ban-nang-thuy-luc-thang-dung-61.html",
-      "inlinks": 3,
-      "outlinks": 74,
+      "inlinks": 4,
+      "outlinks": 76,
       "images_total": 48,
       "images_missing_alt": 2,
       "schema_types": [
@@ -1533,10 +1554,10 @@
         "B\u00c0N N\u00c2NG TH\u1ee6Y L\u1ef0C TTP"
       ],
       "h1_count": 2,
-      "word_count": 1276,
+      "word_count": 1293,
       "canonical": "https://thinhthanhphat.com.vn/ban-nang-thuy-luc-ttp-62.html",
       "inlinks": 3,
-      "outlinks": 79,
+      "outlinks": 80,
       "images_total": 48,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1559,10 +1580,10 @@
         "B\u0102NG CHUY\u1ec0N T\u1ea2I C\u00d4NG NGHI\u1ec6P"
       ],
       "h1_count": 2,
-      "word_count": 1398,
+      "word_count": 1406,
       "canonical": "https://thinhthanhphat.com.vn/bang-chuyen-tai-cong-nghiep-107.html",
-      "inlinks": 8,
-      "outlinks": 77,
+      "inlinks": 6,
+      "outlinks": 78,
       "images_total": 49,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1584,10 +1605,10 @@
         "C\u01a1 kh\u00ed th\u1ecbnh th\u00e0nh ph\u00e1t"
       ],
       "h1_count": 1,
-      "word_count": 755,
+      "word_count": 760,
       "canonical": "https://thinhthanhphat.com.vn/bang-tai-bang-chuyen/",
       "inlinks": 49,
-      "outlinks": 66,
+      "outlinks": 67,
       "images_total": 46,
       "images_missing_alt": 0,
       "schema_types": [],
@@ -1608,10 +1629,10 @@
         "B\u0102NG T\u1ea2I C\u00c1NH B\u01af\u1edaM - B\u0102NG T\u1ea2I TH\u1ee6Y L\u1ef0C"
       ],
       "h1_count": 2,
-      "word_count": 1477,
+      "word_count": 1481,
       "canonical": "https://thinhthanhphat.com.vn/bang-tai-canh-buom-bang-tai-thuy-luc-325.html",
-      "inlinks": 8,
-      "outlinks": 71,
+      "inlinks": 7,
+      "outlinks": 73,
       "images_total": 50,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1634,10 +1655,10 @@
         "B\u0102NG T\u1ea2I C\u00c1NH B\u01af\u1edaM N\u00c2NG H\u1ea0"
       ],
       "h1_count": 2,
-      "word_count": 1586,
+      "word_count": 1587,
       "canonical": "https://thinhthanhphat.com.vn/bang-tai-canh-buom-nang-ha-334.html",
       "inlinks": 9,
-      "outlinks": 71,
+      "outlinks": 73,
       "images_total": 48,
       "images_missing_alt": 3,
       "schema_types": [
@@ -1660,10 +1681,10 @@
         "B\u0102NG T\u1ea2I CON L\u0102N C\u00d4NG NGHI\u1ec6P"
       ],
       "h1_count": 2,
-      "word_count": 1582,
+      "word_count": 1586,
       "canonical": "https://thinhthanhphat.com.vn/bang-tai-con-lan-cong-nghiep-108.html",
-      "inlinks": 8,
-      "outlinks": 78,
+      "inlinks": 7,
+      "outlinks": 79,
       "images_total": 51,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1686,10 +1707,10 @@
         "B\u0102NG T\u1ea2I H\u00c0NG TH\u1ecaNH TH\u00c0NH PH\u00c1T"
       ],
       "h1_count": 2,
-      "word_count": 1382,
+      "word_count": 1383,
       "canonical": "https://thinhthanhphat.com.vn/bang-tai-hang-thinh-thanh-phat-335.html",
-      "inlinks": 8,
-      "outlinks": 73,
+      "inlinks": 5,
+      "outlinks": 75,
       "images_total": 48,
       "images_missing_alt": 3,
       "schema_types": [
@@ -1712,10 +1733,10 @@
         "B\u0102NG T\u1ea2I NGHI\u00caNG DI \u0110\u1ed8NG"
       ],
       "h1_count": 2,
-      "word_count": 1586,
+      "word_count": 1594,
       "canonical": "https://thinhthanhphat.com.vn/bang-tai-nghieng-di-dong-111.html",
       "inlinks": 7,
-      "outlinks": 88,
+      "outlinks": 89,
       "images_total": 48,
       "images_missing_alt": 1,
       "schema_types": [
@@ -1738,10 +1759,10 @@
         "B\u0102NG T\u1ea2I PVC"
       ],
       "h1_count": 2,
-      "word_count": 1476,
+      "word_count": 1487,
       "canonical": "https://thinhthanhphat.com.vn/bang-tai-pvc-112.html",
-      "inlinks": 7,
-      "outlinks": 85,
+      "inlinks": 8,
+      "outlinks": 86,
       "images_total": 51,
       "images_missing_alt": 1,
       "schema_types": [
@@ -1764,10 +1785,10 @@
         "B\u0102NG T\u1ea2I XU\u1ea4T NH\u1eacP H\u00c0NG"
       ],
       "h1_count": 2,
-      "word_count": 1474,
+      "word_count": 1473,
       "canonical": "https://thinhthanhphat.com.vn/bang-tai-xuat-nhap-hang-316.html",
-      "inlinks": 6,
-      "outlinks": 68,
+      "inlinks": 7,
+      "outlinks": 69,
       "images_total": 50,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1790,10 +1811,10 @@
         "B\u1ea0T CHE DOCK SEALS"
       ],
       "h1_count": 2,
-      "word_count": 1581,
+      "word_count": 1585,
       "canonical": "https://thinhthanhphat.com.vn/bat-che-dock-seals-153.html",
-      "inlinks": 6,
-      "outlinks": 71,
+      "inlinks": 5,
+      "outlinks": 72,
       "images_total": 49,
       "images_missing_alt": 2,
       "schema_types": [
@@ -1818,8 +1839,8 @@
       "h1_count": 2,
       "word_count": 1666,
       "canonical": "https://thinhthanhphat.com.vn/bat-trum-container-dock-seal-203.html",
-      "inlinks": 6,
-      "outlinks": 73,
+      "inlinks": 5,
+      "outlinks": 74,
       "images_total": 50,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1842,10 +1863,10 @@
         "B\u1ea0T TR\u00d9M T\u00daI KH\u00cd - DOCK SHELTER"
       ],
       "h1_count": 2,
-      "word_count": 1552,
+      "word_count": 1556,
       "canonical": "https://thinhthanhphat.com.vn/bat-trum-tui-khi-dock-shelter-204.html",
-      "inlinks": 7,
-      "outlinks": 73,
+      "inlinks": 5,
+      "outlinks": 74,
       "images_total": 52,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1868,7 +1889,7 @@
         "B\u1ed8 TR\u00d9M CONTAINER T\u00daI KH\u00cd (INFLATABLE DOCK SHELTER)"
       ],
       "h1_count": 2,
-      "word_count": 1514,
+      "word_count": 1520,
       "canonical": "https://thinhthanhphat.com.vn/bo-trum-container-tui-khi-inflatable-dock-shelter-278.html",
       "inlinks": 4,
       "outlinks": 73,
@@ -1894,10 +1915,10 @@
         "B\u1ed8 TR\u00d9M T\u00daI KH\u00cd - DOCK SHELTER DOORHAN"
       ],
       "h1_count": 2,
-      "word_count": 1518,
+      "word_count": 1522,
       "canonical": "https://thinhthanhphat.com.vn/bo-trum-tui-khi-dock-shelter-doorhan-260.html",
       "inlinks": 5,
-      "outlinks": 77,
+      "outlinks": 78,
       "images_total": 52,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1920,9 +1941,9 @@
         "B\u1ed8 TR\u00d9M T\u00daI KH\u00cd - DOCK SHELTER TP.HCM"
       ],
       "h1_count": 2,
-      "word_count": 1583,
+      "word_count": 1586,
       "canonical": "https://thinhthanhphat.com.vn/bo-trum-tui-khi-dock-shelter-tphcm-223.html",
-      "inlinks": 7,
+      "inlinks": 5,
       "outlinks": 77,
       "images_total": 50,
       "images_missing_alt": 0,
@@ -1946,10 +1967,10 @@
         "B\u1ed8 TR\u00d9M T\u00daI KH\u00cd DOCK SHELTERS"
       ],
       "h1_count": 2,
-      "word_count": 1643,
+      "word_count": 1647,
       "canonical": "https://thinhthanhphat.com.vn/bo-trum-tui-khi-dock-shelters-152.html",
-      "inlinks": 7,
-      "outlinks": 73,
+      "inlinks": 6,
+      "outlinks": 74,
       "images_total": 49,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1971,10 +1992,10 @@
         "B\u1eedng N\u00e2ng Th\u00f9ng Xe T\u1ea3i"
       ],
       "h1_count": 1,
-      "word_count": 1307,
+      "word_count": 1308,
       "canonical": "https://thinhthanhphat.com.vn/bung-nang-thung-xe-tai-70.html",
-      "inlinks": 2,
-      "outlinks": 75,
+      "inlinks": 3,
+      "outlinks": 76,
       "images_total": 48,
       "images_missing_alt": 0,
       "schema_types": [
@@ -1997,10 +2018,10 @@
         "C\u00c1C LO\u1ea0I M\u00c0N NH\u1ef0A TH\u00d4NG D\u1ee4NG HI\u1ec6N NAY"
       ],
       "h1_count": 2,
-      "word_count": 1940,
+      "word_count": 1945,
       "canonical": "https://thinhthanhphat.com.vn/cac-loai-man-nhua-thong-dung-hien-nay-331.html",
       "inlinks": 1,
-      "outlinks": 69,
+      "outlinks": 70,
       "images_total": 48,
       "images_missing_alt": 3,
       "schema_types": [
@@ -2022,10 +2043,10 @@
         "CAO SU CH\u1ed0NG VA \u0110\u1eacP"
       ],
       "h1_count": 1,
-      "word_count": 979,
+      "word_count": 981,
       "canonical": "https://thinhthanhphat.com.vn/cao-su-chong-va-dap-42.html",
-      "inlinks": 3,
-      "outlinks": 75,
+      "inlinks": 1,
+      "outlinks": 76,
       "images_total": 47,
       "images_missing_alt": 1,
       "schema_types": [
@@ -2048,10 +2069,10 @@
         "CAO SU GI\u1ea2M CH\u1ea4N - CAO SU THANH CH\u1eee I"
       ],
       "h1_count": 2,
-      "word_count": 1344,
+      "word_count": 1354,
       "canonical": "https://thinhthanhphat.com.vn/cao-su-giam-chan-cao-su-thanh-chu-i-96.html",
-      "inlinks": 3,
-      "outlinks": 75,
+      "inlinks": 2,
+      "outlinks": 76,
       "images_total": 52,
       "images_missing_alt": 0,
       "schema_types": [
@@ -2073,10 +2094,10 @@
         "CAO SU GI\u1ea2M CH\u1ea4N NGUY\u00caN KH\u1ed0I"
       ],
       "h1_count": 1,
-      "word_count": 1014,
+      "word_count": 1027,
       "canonical": "https://thinhthanhphat.com.vn/cao-su-giam-chan-nguyen-khoi-44.html",
-      "inlinks": 1,
-      "outlinks": 75,
+      "inlinks": 2,
+      "outlinks": 76,
       "images_total": 47,
       "images_missing_alt": 0,
       "schema_types": [
@@ -2099,10 +2120,10 @@
         "CAO SU GI\u1ea2M CH\u1ea4N NHI\u1ec0U L\u1edaP CHO DOCK LEVELER"
       ],
       "h1_count": 2,
-      "word_count": 1012,
+      "word_count": 1008,
       "canonical": "https://thinhthanhphat.com.vn/cao-su-giam-chan-nhieu-lop-45.html",
-      "inlinks": 1,
-      "outlinks": 75,
+      "inlinks": 2,
+      "outlinks": 76,
       "images_total": 49,
       "images_missing_alt": 4,
       "schema_types": [
@@ -2124,10 +2145,10 @@
         "C\u1ea6U CHO XE N\u00c2NG D\u1eaaN H\u00c0NG L\u00caN CONTAINER"
       ],
       "h1_count": 1,
-      "word_count": 988,
+      "word_count": 1000,
       "canonical": "https://thinhthanhphat.com.vn/cau-cho-xe-nang-dan-hang-len-container-20.html",
-      "inlinks": 3,
-      "outlinks": 74,
+      "inlinks": 2,
+      "outlinks": 75,
       "images_total": 47,
       "images_missing_alt": 0,
       "schema_types": [
@@ -2149,10 +2170,10 @@
         "C\u1ea6U CHO XE N\u00c2NG R\u00daT H\u00c0NG T\u1eea CONTAINER"
       ],
       "h1_count": 1,
-      "word_count": 1109,
+      "word_count": 1110,
       "canonical": "https://thinhthanhphat.com.vn/cau-cho-xe-nang-rut-hang-tu-container-18.html",
-      "inlinks": 1,
-      "outlinks": 81,
+      "inlinks": 2,
+      "outlinks": 82,
       "images_total": 52,
       "images_missing_alt": 2,
       "schema_types": [
@@ -2174,10 +2195,10 @@
         "C\u1ea6U CONTAINER- C\u1ea6U L\u00caN CONTAINER"
       ],
       "h1_count": 1,
-      "word_count": 1059,
+      "word_count": 1057,
       "canonical": "https://thinhthanhphat.com.vn/cau-container-cau-len-container-11.html",
-      "inlinks": 1,
-      "outlinks": 80,
+      "inlinks": 3,
+      "outlinks": 81,
       "images_total": 47,
       "images_missing_alt": 1,
       "schema_types": [
@@ -2200,10 +2221,10 @@
         "C\u1ea6U CONTAINER"
       ],
       "h1_count": 2,
-      "word_count": 1272,
+      "word_count": 1275,
       "canonical": "https://thinhthanhphat.com.vn/cau-container-ttp01-10.html",
-      "inlinks": 3,
-      "outlinks": 83,
+      "inlinks": 1,
+      "outlinks": 84,
       "images_total": 53,
       "images_missing_alt": 0,
       "schema_types": [
@@ -2225,10 +2246,10 @@
         "C\u1ea6U D\u1eaaN L\u00caN CONTAINER"
       ],
       "h1_count": 1,
-      "word_count": 1098,
+      "word_count": 1100,
       "canonical": "https://thinhthanhphat.com.vn/cau-dan-len-container-17.html",
-      "inlinks": 3,
-      "outlinks": 80,
+      "inlinks": 2,
+      "outlinks": 81,
       "images_total": 47,
       "images_missing_alt": 0,
       "schema_types": [
@@ -2250,10 +2271,10 @@
         "C\u1ea7u d\u1eabn l\u00ean container lo\u1ea1i nh\u1ecf - Mini ramp"
       ],
       "h1_count": 1,
-      "word_count": 1179,
+      "word_count": 1184,
       "canonical": "https://thinhthanhphat.com.vn/cau-dan-len-container-loai-nho-mini-ramp-63.html",
       "inlinks": 5,
-      "outlinks": 70,
+      "outlinks": 71,
       "images_total": 45,
       "images_missing_alt": 0,
       "schema_types": [
@@ -2275,10 +2296,10 @@
         "C\u1ea6U D\u1eaaN L\u00caN XE N\u00c2NG LO\u1ea0I NH\u1ece"
       ],
       "h1_count": 1,
-      "word_count": 951,
+      "word_count": 956,
       "canonical": "https://thinhthanhphat.com.vn/cau-dan-len-xe-nang-loai-nho-25.html",
       "inlinks": 4,
-      "outlinks": 67,
+      "outlinks": 68,
       "images_total": 46,
       "images_missing_alt": 0,
       "schema_types": [
@@ -2300,10 +2321,10 @@
         "C\u1ea6U \u0110\u00d3NG R\u00daT H\u00c0NG T\u1eea CONTAINER"
       ],
       "h1_count": 1,
-      "word_count": 1102,
+      "word_count": 1108,
       "canonical": "https://thinhthanhphat.com.vn/cau-dong-rut-hang-tu-container-14.html",
-      "inlinks": 2,
-      "outlinks": 80,
+      "inlinks": 1,
+      "outlinks": 81,
       "images_total": 53,
       "images_missing_alt": 1,
       "schema_types": [
@@ -2325,10 +2346,10 @@
         "C\u01a1 kh\u00ed th\u1ecbnh th\u00e0nh ph\u00e1t"
       ],
       "h1_count": 1,
-      "word_count": 699,
+      "word_count": 704,
       "canonical": "https://thinhthanhphat.com.vn/cau-ke-thung-container/",
       "inlinks": 49,
-      "outlinks": 55,
+      "outlinks": 56,
       "images_total": 35,
       "images_missing_alt": 0,
       "schema_types": [],
@@ -2349,10 +2370,10 @@
         "C\u1ea6U K\u00ca TH\u00d9NG CONTAINER TTP-01"
       ],
       "h1_count": 2,
-      "word_count": 1280,
+      "word_count": 1285,
       "canonical": "https://thinhthanhphat.com.vn/cau-ke-thung-container-ttp01-286.html",
       "inlinks": 2,
-      "outlinks": 69,
+      "outlinks": 70,
       "images_total": 42,
       "images_missing_alt": 0,
       "schema_types": [
@@ -2375,10 +2396,10 @@
         "C\u1ea6U KHO MINI RAMP - C\u1ea6U XE N\u00c2NG MINI"
       ],
       "h1_count": 2,
-      "word_count": 1349,
+      "word_count": 1354,
       "canonical": "https://thinhthanhphat.com.vn/cau-kho-mini-ramp-cau-xe-nang-mini-288.html",
       "inlinks": 3,
-      "outlinks": 68,
+      "outlinks": 69,
       "images_total": 47,
       "images_missing_alt": 0,
       "schema_types": [
@@ -2400,10 +2421,10 @@
         "C\u1ea6U L\u00caN CONTAINER"
       ],
       "h1_count": 1,
-      "word_count": 1075,
+      "word_count": 1085,
       "canonical": "https://thinhthanhphat.com.vn/cau-len-container-19.html",
-      "inlinks": 2,
-      "outlinks": 79,
+      "inlinks": 1,
+      "outlinks": 80,
       "images_total": 54,
       "images_missing_alt": 0,
       "schema_types": [
