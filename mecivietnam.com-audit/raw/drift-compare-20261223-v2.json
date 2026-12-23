@@ -1,0 +1,172 @@
+﻿{
+  "status": "ok",
+  "url": "https://mecivietnam.com/",
+  "baseline_id": 1,
+  "baseline_timestamp": "2026-12-09T09:35:36.083270+00:00",
+  "comparison_timestamp": "2026-12-23T08:45:10.241820+00:00",
+  "summary": {
+    "total_rules": 17,
+    "triggered": 4,
+    "critical": 1,
+    "warning": 2,
+    "info": 1
+  },
+  "triggered_findings": [
+    {
+      "rule": "h1_changed",
+      "severity": "CRITICAL",
+      "triggered": true,
+      "old_value": "S\u1ea2N PH\u1ea8M",
+      "new_value": "S\u1ea2N PH\u1ea8M & GI\u1ea2I PH\u00c1P NH\u00c0 X\u01af\u1edeNG MECI",
+      "message": "H1 changed significantly (similarity: 37%). Verify keyword targeting is preserved."
+    },
+    {
+      "rule": "title_changed",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "MECI Vi\u1ec7t Nam - Ch\u00fang t\u00f4i l\u00e0 \"\u00d4 Sin\" nh\u00e0 x\u01b0\u1edfng",
+      "new_value": "MECI Vi\u1ec7t Nam - Chuy\u00ean cung c\u1ea5p thi\u1ebft b\u1ecb ph\u1ee5 tr\u1ee3 nh\u00e0 x\u01b0\u1edfng",
+      "message": "Title tag text has changed. Monitor CTR in Search Console over 2 weeks."
+    },
+    {
+      "rule": "schema_modified",
+      "severity": "WARNING",
+      "triggered": true,
+      "old_value": "dfd27995e8b7...",
+      "new_value": "505efbca1585...",
+      "message": "Schema/JSON-LD content has been modified. Validate with /seo schema."
+    },
+    {
+      "rule": "content_hash_changed",
+      "severity": "INFO",
+      "triggered": true,
+      "old_value": "0a01f63732bb...",
+      "new_value": "8dc4ed7a8651...",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+    }
+  ],
+  "untriggered_findings": [
+    {
+      "rule": "schema_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "2 schema block(s)",
+      "new_value": "0 schema blocks",
+      "message": "Schema presence unchanged."
+    },
+    {
+      "rule": "canonical_changed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://mecivietnam.com/",
+      "new_value": "https://mecivietnam.com/",
+      "message": "Canonical URL unchanged."
+    },
+    {
+      "rule": "canonical_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "https://mecivietnam.com/",
+      "new_value": null,
+      "message": "Canonical tag presence unchanged."
+    },
+    {
+      "rule": "noindex_added",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "index,follow,noodp",
+      "new_value": "index,follow,noodp",
+      "message": "Robots directives unchanged regarding noindex."
+    },
+    {
+      "rule": "h1_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "S\u1ea2N PH\u1ea8M",
+      "new_value": null,
+      "message": "H1 presence unchanged."
+    },
+    {
+      "rule": "title_removed",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": "MECI Vi\u1ec7t Nam - Ch\u00fang t\u00f4i l\u00e0 \"\u00d4 Sin\" nh\u00e0 x\u01b0\u1edfng",
+      "new_value": null,
+      "message": "Title tag presence unchanged."
+    },
+    {
+      "rule": "status_code_error",
+      "severity": "CRITICAL",
+      "triggered": false,
+      "old_value": 200,
+      "new_value": 200,
+      "message": "Status code: 200 -> 200."
+    },
+    {
+      "rule": "meta_description_changed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": "MECI Vi\u1ec7t Nam cung c\u1ea5p r\u00e8m nh\u1ef1a PVC, c\u1eeda cu\u1ed1n nhanh, qu\u1ea1t c\u1eaft gi\u00f3, \u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng v\u00e0 r\u1ea5t nhi\u1ec1u gi\u1ea3i ph\u00e1p kh\u00e1c  gi\u00fap ...",
+      "new_value": "MECI Vi\u1ec7t Nam cung c\u1ea5p r\u00e8m nh\u1ef1a PVC, c\u1eeda cu\u1ed1n nhanh, qu\u1ea1t c\u1eaft gi\u00f3, \u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng v\u00e0 r\u1ea5t nhi\u1ec1u gi\u1ea3i ph\u00e1p kh\u00e1c  gi\u00fap ...",
+      "message": "Meta description unchanged."
+    },
+    {
+      "rule": "cwv_regressed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": {
+        "largest_contentful_paint": 1958,
+        "interaction_to_next_paint": 245,
+        "cumulative_layout_shift": 0.0
+      },
+      "new_value": {
+        "largest_contentful_paint": 1745,
+        "interaction_to_next_paint": 238,
+        "cumulative_layout_shift": 0.0
+      },
+      "message": "No significant CWV regressions."
+    },
+    {
+      "rule": "perf_score_dropped",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": 74,
+      "new_value": 83,
+      "message": "Performance score: 74 -> 83 (change: +9)."
+    },
+    {
+      "rule": "og_tags_removed",
+      "severity": "WARNING",
+      "triggered": false,
+      "old_value": [
+        "og:type",
+        "og:title",
+        "og:image",
+        "og:image:secure_url",
+        "og:description",
+        "og:url",
+        "og:site_name"
+      ],
+      "new_value": [],
+      "message": "OG tags presence unchanged."
+    },
+    {
+      "rule": "schema_added",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "0 schema blocks",
+      "new_value": "2 schema block(s)",
+      "message": "No new schema added."
+    },
+    {
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "triggered": false,
+      "old_value": "3 H2s",
+      "new_value": "3 H2s",
+      "message": "H2 structure unchanged."
+    }
+  ],
+  "current_status_code": 200,
+  "cwv_compared": true
+}
