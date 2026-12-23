@@ -1,43 +1,46 @@
 # Báo Cáo Kiểm Toán SEO & GEO Toàn Diện — `mecivietnam.com`
 
-**Ngày kiểm toán:** 16/12/2026 (Haravan theme **`v=2056`**)  
+**Ngày kiểm toán:** 23/12/2026 (Haravan theme **`v=2064`**)  
 **Tên miền:** `https://mecivietnam.com/`  
 **Đơn vị pháp nhân:** Công ty Cổ phần Công nghiệp MECI Sài Gòn (`MST: 0312569553` · Hotline `0979 337 070`)  
-**Điểm Sức Khỏe SEO (SEO Health Score):** **`87 / 100`** *(vững chắc mức `87,21`, tăng liên tục từ `81 → 83 → 86 → 87`)*
+**Điểm Sức Khỏe SEO (SEO Health Score):** **`89 / 100`** *(chuỗi tăng trưởng 5 kỳ liên tiếp: `81 → 83 → 86 → 87 →` **`89`** — tiến sát mốc `90+`!)*
 
 ---
 
 ## 1. Kết Luận Điều Hành (Executive Verdict)
 
-Trên phiên bản Haravan **`v=2056`**, hiệu suất thực tế của **`mecivietnam.com`** tiếp tục lập kỷ lục mới ở cả tốc độ Desktop, khả năng AI Accessibility lẫn tăng trưởng lưu lượng Organic:
+Bản cập nhật Haravan **`v=2064`** đánh dấu **tuần tăng trưởng toàn diện nhất từ trước tới nay** của `mecivietnam.com`:
 
-- **Tốc độ Desktop đạt `97 / 100` (Lab LCP `0,8s`):** Accessibility **`98`** & SEO **`100`** trên cả Mobile và Desktop; CrUX URL trang chủ tiếp tục giảm xuống **`1,87s`**.
-- **Lighthouse `13.8.0` Agentic Browsing phục hồi `2/3` (`76%`):** Cả **`agent-accessibility-tree`** (đã hết lỗi Slick Slider) lẫn **`/llms.txt`** đều **`PASS` 100%** *(chỉ có 1 dao động CLS lab nhẹ trong phiên đo mobile, trong khi CrUX CLS người dùng thật vẫn đạt **`0,00` — `98,3%` Tốt**)*.
-- **GA4 Organic lập đỉnh lần thứ 4 liên tiếp (`18/11 – 15/12/2026`):** **`634` phiên** (`22,6` phiên/ngày), lần đầu vượt mốc **`406` người dùng** và **`2.064` lượt xem trang** (tỷ lệ tương tác trang chủ **`84,4%`**).
-- **GSC (28 ngày):** Từ khóa thương mại chủ lực **`rèm nhựa pvc`** leo hạng liên tục 4 kỳ (`8,3 → 7,8 → 7,6 → 7,3`, `307` hiển thị, `6` click); **`meci`** giữ vững **`#4,1`** (`20` click); Googlebot Mobile vừa thu thập lại hôm nay **`16/12/2026 06:56 UTC`** (`PASS`).
+- **🏆 Lighthouse `13.9.0` Agentic Browsing đạt chuẩn tuyệt đối `3/3` (`100%` — `score: 1.0`, `0` lỗi):** `/llms.txt`, `agent-accessibility-tree` và `CLS` đều **`PASS`**.
+- **🏆 Đã đổi Title trang chủ:** Bỏ khẩu hiệu mơ hồ *"Ô Sin nhà xưởng"* sang **`MECI Việt Nam - Chuyên cung cấp thiết bị phụ trợ nhà xưởng`** (hết trùng lặp khẩu hiệu với `mecifactory.com`).
+- **🏆 Cả 5 chỉ số CrUX người dùng thật đồng loạt cải thiện:** URL LCP giảm xuống **`1,75s`** (Tốt), Origin LCP giảm `3,83s → 3,70s` (**vượt mốc `51,4%` Tốt**), FCP `2,86s → 2,73s`, TTFB `1,44s → 1,42s`, INP `352ms → 345ms`, CLS giữ vững **`0,00` (`98,3%` Tốt)**.
+- **🏆 GSC bùng nổ ở từ khóa thương mại (`268` click · `15.511` hiển thị · `8` Quick Wins):**
+  - **`meci`** tăng lên **`#3,4`**; **`cửa trượt trần`** vào **`#4,6`** (`94` hiển thị).
+  - **`rèm nhựa pvc`** leo hạng liên tục 5 kỳ (`8,3 → 7,8 → 7,6 → 7,3 →` **`6,9`**) với **`426` hiển thị** (`+39%` chỉ trong 1 tuần!), đưa **`/collections/rem-nhua-pvc`** vào **Top 3 trang nhiều click nhất toàn site (`15` click, `1.072` hiển thị)**.
+- **🏆 GA4 Organic lập đỉnh lần thứ 5 liên tiếp (`25/11 – 22/12/2026`):** **`679` phiên** (`24,2` phiên/ngày — tăng **`+20,2%`** so với ngày `07/12`), **`437` người dùng**, **`2.006` lượt xem trang** và tỷ lệ tương tác trang chủ đạt kỷ lục **`86,8%`**.
 
 ---
 
-## 2. Bảng Điểm Trọng Số (`87 / 100`)
+## 2. Bảng Điểm Trọng Số (`89 / 100`)
 
-| Hạng mục | Trọng số | `15/12` (`v=2037`) | `16/12` (`v=2056`) | Thay đổi | Ghi chú chính |
+| Hạng mục | Trọng số | `16/12` (`v=2056`) | `23/12` (`v=2064`) | Thay đổi | Ghi chú nổi bật |
 |---|---:|---:|---:|---:|---|
-| **Technical SEO** | 22% | 93 | **93** | `0` | 100/100 HTTP 200, `255` URL sitemap, 0 link 404, GSC Inspection `PASS` (`16/12`) |
-| **Content Quality** | 23% | 90 | **90** | `0` | 0 trang mỏng, GA4 phá đỉnh **`634` phiên / `406` users / `2.064` PV** |
-| **On-Page SEO** | 20% | 83 | **83** | `0` | SEO `100/100`, `rèm nhựa pvc` lên **`#7,3`**; còn `<h1>SẢN PHẨM</h1>` trang chủ |
-| **Schema / Structured Data** | 10% | 86 | **86** | `0` | `@graph` chuẩn pháp nhân; cần thêm `FAQPage` & `parentOrganization` trên `mecifactory.com` |
-| **Performance (CWV)** | 10% | 79 | **80** | **`+1`** | Desktop **`97/100`** (`0,8s`), URL CrUX LCP **`1,87s`**, CLS thật **`0,00`** (`98,3%` Tốt) |
-| **AI Search Readiness** | 10% | 80 | **84** | **`+4`** | `agent-accessibility-tree` & `/llms.txt` đều **`PASS`** trở lại (`2/3`, `76%`) |
-| **Images** | 5% | 89 | **89** | `0` | `99,92%` phủ `alt` (`3/3.665` thiếu), trang chủ `520,7 KB` |
-| **TỔNG ĐIỂM** | **100%** | **87** | **87 / 100** | **+0,50 điểm thực** | **Đà tăng trưởng cực kỳ vững chắc** |
+| **Technical SEO** | 22% | 93 | **93** | `0` | 100/100 HTTP 200, `256` URL sitemap, 0 link 404, GSC Inspection `PASS` (`22/12`) |
+| **Content Quality** | 23% | 90 | **91** | **`+1`** | 0 trang mỏng, GA4 **`679` phiên / `437` users**, Engagement trang chủ **`86,8%`** |
+| **On-Page SEO** | 20% | 83 | **85** | **`+2`** | Đã đổi Title trang chủ; `meci` `#3,4`, `rèm nhựa pvc` `#6,9`; còn `<h1>SẢN PHẨM</h1>` |
+| **Schema / Structured Data** | 10% | 86 | **86** | `0` | `@graph` chuẩn pháp nhân; cần thêm `FAQPage` cho 3 danh mục chủ lực |
+| **Performance (CWV)** | 10% | 80 | **81** | **`+1`** | Cả 5 chỉ số CrUX thật đồng loạt cải thiện (URL LCP `1,75s`, Origin LCP `3,70s`) |
+| **AI Search Readiness** | 10% | 84 | **90** | **`+6`** | **Lighthouse `13.9.0` Agentic đạt `3/3` (`100%`, `0` lỗi)!** |
+| **Images** | 5% | 89 | **89** | `0` | `99,92%` phủ `alt` (`3/3.658` thiếu), trang chủ `520,7 KB` |
+| **TỔNG ĐIỂM** | **100%** | **87** | **89 / 100** | **`+2`** | **Chỉ còn cách mốc `90+` đúng 1 bước sửa ngắn!** |
 
 ---
 
-## 3. 4 Hạng Mục Trọng Tâm Để Chạm Mốc `92+ / 100`
+## 3. Các Hạng Mục Còn Lại Từ File Tổng Hợp Chỉnh Sửa (Để Chạm `93+ / 100`)
 
-1. **Đổi Title & `<h1>` trang chủ** (bỏ khẩu hiệu *"Ô Sin nhà xưởng"* & `<h1>SẢN PHẨM</h1>`) + chuẩn hóa nốt `25` trang `H1 > 1` và `13` trang `H1 == 0`.
-2. **Dọn ảnh nặng trang trong** theo [IMAGES-AUDIT.md](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/IMAGES-AUDIT.md) (nén `2` banner sidebar `824 KB` + upload lại `15` ảnh hotlink `mecifactory.com`) để kéo Origin CrUX LCP từ `3,83s` xuống `< 2,5s`.
-3. **Thêm `| strip_html | escape`** cho `alt` 15 ảnh danh mục trang chủ (xóa thẻ `<strong>`) & thay `2` `alt="/"` banner mobile.
-4. **Hoàn tất tách thực thể Off-Site:** Đổi email Footer về `kinhdoanh@mecivietnam.com`, dán Schema `parentOrganization` lên `mecifactory.com` và mở Cloudflare WAF cho `PerplexityBot` / `Claude-SearchBot`.
+*(Chi tiết hướng dẫn & mã copy-paste xem tại [TONG-HOP-LOI-VA-HUONG-DAN-CHINH-SUA-MECIVIETNAM.md](file:///d:/New%20folder/claude%20SEO%20GEO/mecivietnam.com-audit/TONG-HOP-LOI-VA-HUONG-DAN-CHINH-SUA-MECIVIETNAM.md))*
 
-> **Phạm vi & giới hạn:** `crawl_site.py` quét mặc định `100 / 255` URL sitemap (`0` lỗi, `truncated: true`); Bing Webmaster Tools đã kết nối `OK` (`0` cảnh báo, `0` inbound link mẫu); chưa kết nối DataForSEO & Moz.
+1. **Đổi `<h1>SẢN PHẨM</h1>` trang chủ** và chuẩn hóa nốt `25` trang `H1 > 1` + `13` trang `H1 == 0`.
+2. **Dọn ảnh nặng trang trong** (`2` banner sidebar `824 KB` + `15` ảnh hotlink `mecifactory.com`) để kéo Origin CrUX LCP từ `3,70s` xuống `< 2,5s`.
+3. **Thêm `| strip_html | escape`** cho `alt` 15 ảnh danh mục trang chủ (vẫn còn thẻ `<strong>`) & thay `2` `alt="/"` banner mobile.
+4. **Đổi email Footer** về `kinhdoanh@mecivietnam.com`, nâng **HSTS lên 1 năm** và mở Cloudflare WAF cho `PerplexityBot`/`Claude-SearchBot`.
