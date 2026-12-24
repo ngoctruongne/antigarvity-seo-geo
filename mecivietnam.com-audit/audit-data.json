@@ -857,10 +857,43 @@
   },
   "supplementary": {
     "backlinks": {
-      "source": "Bing Webmaster Tools API",
-      "status": "Đã kết nối thành công (Verified site: mecivietnam.com, 0 cảnh báo)",
-      "sampled_inbound_link_count": 0,
-      "note": "Bing chưa ghi nhận inbound links trong mẫu quét đầu tiên (site mới xác minh 07/12/2026)."
+      "source": "Bing Webmaster Tools (Web UI + RankAndTrafficStats API)",
+      "status": "Đã xác minh (https://mecivietnam.com/ & https://mecifactory.com/)",
+      "referring_domains": 36,
+      "referring_pages": 57,
+      "anchor_texts": 22,
+      "top_source_domains": [
+        {
+          "domain": "blogspot.com",
+          "backlinks": 5
+        },
+        {
+          "domain": "mecifactory.com",
+          "backlinks": 4
+        },
+        {
+          "domain": "callcard.io",
+          "backlinks": 4
+        },
+        {
+          "domain": "vibuma.com",
+          "backlinks": 3
+        },
+        {
+          "domain": "kinhtedothi.vn",
+          "backlinks": 3
+        },
+        {
+          "domain": "delphiforums.com",
+          "backlinks": 2
+        },
+        {
+          "domain": "ownz.net",
+          "backlinks": 2
+        }
+      ],
+      "bing_search_latest": "GetRankAndTrafficStats API hoạt động (12 ngày dữ liệu; ngày mới nhất: 3 clicks / 78 impressions).",
+      "note": "Endpoint API cũ GetLinkCounts của Microsoft trả về Links: [] dù giao diện Bing Webmaster Tools đã hiển thị đủ 36 referring domains / 57 referring pages / 22 anchor texts."
     },
     "sxo": {
       "above_the_fold": "Hero uses static image banner without HTML H1, value proposition text, or CTA button.",
@@ -940,7 +973,7 @@
   },
   "limitations": [
     "crawl_site.py (--max-pages 300, --max-depth 4) đã quét trọn 199 trang đạt được trong độ sâu 4 click từ trang chủ (0 lỗi, depth_limited: true); 59 URL còn lại trong tổng 258 URL sitemap nằm sâu hơn 4 click hoặc ít liên kết nội bộ trỏ tới.",
-    "Bing Webmaster Tools API đã kết nối thành công nhưng hiện mẫu inbound link trả về 0.",
+    "Bing Webmaster Tools đã xác minh và trả dữ liệu tìm kiếm sống qua GetRankAndTrafficStats API (3 clicks / 78 impressions ngày gần nhất); riêng endpoint cũ GetLinkCounts API trả rỗng [] do giới hạn phía Microsoft, nên số liệu 36 referring domains / 57 referring pages / 22 anchor texts được đối chiếu trực tiếp từ giao diện Bing Webmaster Tools ngày 24/12/2026.",
     "Chưa kết nối DataForSEO và Moz nên Search Volume, Keyword Difficulty (KD) và Domain Authority (DA) để null tuyệt đối."
   ],
   "recheck": {
