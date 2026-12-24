@@ -1,9 +1,9 @@
 # Báo Cáo Kiểm Toán SEO & GEO Toàn Diện — `mecivietnam.com`
 
-**Ngày kiểm toán:** 23/12/2026 (Haravan theme **`v=2079`**)  
+**Ngày kiểm toán:** 24/12/2026 (Haravan theme **`v=2088`**)  
 **Tên miền:** `https://mecivietnam.com/`  
 **Đơn vị pháp nhân:** Công ty Cổ phần Công nghiệp MECI Sài Gòn (`MST: 0312569553` · Hotline `0979 337 070`)  
-**Điểm Sức Khỏe SEO (SEO Health Score):** **`90 / 100`** *(vững chắc mức `90,14`! Đã giảm trang thiếu `<h1>` từ `13 → 2`, Mobile Perf `81`, Agentic `3/3` 100%)*
+**Điểm Sức Khỏe SEO (SEO Health Score):** **`90 / 100`** *(vững chắc mức `90,24`! Mobile Perf lập đỉnh **`84`**, Desktop **`93`**, URL CrUX LCP **`1,73s`**, GSC lập đỉnh **`271` click / `15.579` hiển thị**)*
 
 ---
 
