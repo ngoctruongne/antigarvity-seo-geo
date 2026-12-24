@@ -179,7 +179,7 @@
     },
     {
       "name": "Images",
-      "score": 95,
+      "score": 88,
       "weight": 5,
       "what_works": [
         "ĐÃ SỬA XUẤT SẮC (v=2071): 56/56 ảnh trang chủ 100% có alt (0 missing alt, 0 thẻ <strong> trong alt, 0 alt='/'), slide 2–4 banner mobile đã chuyển sang loading='lazy'.",
@@ -187,56 +187,56 @@
       ],
       "findings": [
         {
-          "title": "Còn thiếu fetchpriority='high' cho ảnh Hero Slide 1, 1 lỗi dấu 'nhà xuỏng' ở alt và ảnh hotlink nặng ở trang trong",
-          "severity": "Low",
-          "description": "Trang chủ đã sạch 100% lỗi alt cơ bản, chỉ còn home_bbi2_desktop.png đang loading='lazy', alt slide 1 gõ nhầm 'nhà xuỏng', và các trang danh mục/sản phẩm vẫn còn ảnh hotlink mecifactory.com + 2 banner sidebar 824 KB.",
-          "recommendation": "Sửa dấu 'nhà xưởng', bỏ lazy + thêm fetchpriority='high' cho ảnh Hero Slide 1, và dọn ảnh nặng trang trong theo IMAGES-AUDIT.md.",
-          "effort": "Low",
+          "title": "27/27 trang sản phẩm đang hotlink 366 ảnh từ mecifactory.com + 2 banner sidebar PNG 824 KB",
+          "severity": "High",
+          "description": "Dù trang chủ đã rất sạch (56/56 ảnh có alt, 0 thẻ <strong>, 520,7 KB WebP) và độ phủ alt toàn site đạt 99,97%, toàn bộ 27/27 trang sản phẩm vẫn đang hotlink 366 ảnh từ mecifactory.com/wp-content/uploads/ (nhiều ảnh PNG 333–925 KB, server nguồn TTFB 3,39s) kèm 2 banner sidebar PNG 824 KB lặp toàn site.",
+          "recommendation": "Tải về, nén WebP < 100 KB và upload trực tiếp lên Haravan Files toàn bộ 366 ảnh hotlink mecifactory.com cùng 2 banner sidebar (main_psb.png, article_banner_thumb_img.png).",
+          "effort": "Medium",
           "surface": "Codebase/CMS",
-          "verify_check": "0 ảnh hotlink mecifactory.com và dung lượng trang sản phẩm < 1 MB."
+          "verify_check": "0 ảnh hotlink mecifactory.com trên toàn bộ 27 trang sản phẩm và CrUX Origin LCP giảm < 2,5s."
         }
       ]
     }
   ],
   "keyword_opportunities": {
     "data_source": "Google Search Console",
-    "note": "Dữ liệu thực tế 28 ngày cập nhật ngày 23/12/2026 từ GSC (sc-domain:mecivietnam.com). Volume và KD để null vì chưa kết nối DataForSEO.",
+    "note": "Dữ liệu thực tế 28 ngày đầy đủ (405 truy vấn) từ GSC (sc-domain:mecivietnam.com). Volume và KD để null vì chưa kết nối DataForSEO.",
     "items": [
       {
         "keyword": "meci",
         "intent": "Navigational / Brand",
         "target_url": "https://mecivietnam.com/",
         "clicks": 14,
-        "impressions": 166,
-        "ctr": 8.43,
+        "impressions": 177,
+        "ctr": 7.91,
         "position": 3.4,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 14 click / 166 hiển thị (CTR 8.43%, vị trí 3.4)"
+        "notes": "GSC 28 ngày (24/12): 14 click / 177 hiển thị (CTR 7.91%, vị trí 3.4)"
       },
       {
         "keyword": "rèm nhựa pvc",
         "intent": "Commercial",
         "target_url": "https://mecivietnam.com/collections/rem-nhua-pvc",
         "clicks": 9,
-        "impressions": 426,
-        "ctr": 2.11,
+        "impressions": 428,
+        "ctr": 2.1,
         "position": 6.9,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 9 click / 426 hiển thị (CTR 2.11%, vị trí 6.9)"
+        "notes": "GSC 28 ngày (24/12): 9 click / 428 hiển thị (CTR 2.1%, vị trí 6.9)"
       },
       {
         "keyword": "con thiêu thân",
         "intent": "Commercial",
         "target_url": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
         "clicks": 8,
-        "impressions": 1742,
-        "ctr": 0.46,
+        "impressions": 1712,
+        "ctr": 0.47,
         "position": 4.0,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 8 click / 1742 hiển thị (CTR 0.46%, vị trí 4.0)"
+        "notes": "GSC 28 ngày (24/12): 8 click / 1712 hiển thị (CTR 0.47%, vị trí 4.0)"
       },
       {
         "keyword": "cửa trượt trần",
@@ -245,10 +245,10 @@
         "clicks": 4,
         "impressions": 94,
         "ctr": 4.26,
-        "position": 4.6,
+        "position": 4.5,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 4 click / 94 hiển thị (CTR 4.26%, vị trí 4.6)"
+        "notes": "GSC 28 ngày (24/12): 4 click / 94 hiển thị (CTR 4.26%, vị trí 4.5)"
       },
       {
         "keyword": "công ty meci",
@@ -260,55 +260,55 @@
         "position": 4.5,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 3 click / 26 hiển thị (CTR 11.54%, vị trí 4.5)"
+        "notes": "GSC 28 ngày (24/12): 3 click / 26 hiển thị (CTR 11.54%, vị trí 4.5)"
       },
       {
         "keyword": "olam phú yên",
         "intent": "Commercial",
         "target_url": "https://mecivietnam.com/collections/rem-nhua-pvc",
         "clicks": 3,
-        "impressions": 40,
-        "ctr": 7.5,
-        "position": 9.8,
+        "impressions": 42,
+        "ctr": 7.14,
+        "position": 9.6,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 3 click / 40 hiển thị (CTR 7.5%, vị trí 9.8)"
+        "notes": "GSC 28 ngày (24/12): 3 click / 42 hiển thị (CTR 7.14%, vị trí 9.6)"
       },
       {
         "keyword": "công ty cổ phần công nghiệp m.e.c.i",
         "intent": "Commercial",
         "target_url": "https://mecivietnam.com/collections/rem-nhua-pvc",
         "clicks": 2,
-        "impressions": 39,
-        "ctr": 5.13,
+        "impressions": 38,
+        "ctr": 5.26,
         "position": 5.6,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 2 click / 39 hiển thị (CTR 5.13%, vị trí 5.6)"
+        "notes": "GSC 28 ngày (24/12): 2 click / 38 hiển thị (CTR 5.26%, vị trí 5.6)"
       },
       {
         "keyword": "olam tiến nga",
         "intent": "Commercial",
         "target_url": "https://mecivietnam.com/collections/rem-nhua-pvc",
         "clicks": 2,
-        "impressions": 60,
-        "ctr": 3.33,
-        "position": 6.5,
+        "impressions": 61,
+        "ctr": 3.28,
+        "position": 6.6,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 2 click / 60 hiển thị (CTR 3.33%, vị trí 6.5)"
+        "notes": "GSC 28 ngày (24/12): 2 click / 61 hiển thị (CTR 3.28%, vị trí 6.6)"
       },
       {
         "keyword": "rèm pvc",
         "intent": "Commercial",
         "target_url": "https://mecivietnam.com/collections/rem-nhua-pvc",
         "clicks": 2,
-        "impressions": 100,
-        "ctr": 2.0,
-        "position": 8.3,
+        "impressions": 104,
+        "ctr": 1.92,
+        "position": 8.2,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 2 click / 100 hiển thị (CTR 2.0%, vị trí 8.3)"
+        "notes": "GSC 28 ngày (24/12): 2 click / 104 hiển thị (CTR 1.92%, vị trí 8.2)"
       },
       {
         "keyword": "đèn bắt côn trùng nhà xưởng",
@@ -320,19 +320,19 @@
         "position": 3.5,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 2 click / 11 hiển thị (CTR 18.18%, vị trí 3.5)"
+        "notes": "GSC 28 ngày (24/12): 2 click / 11 hiển thị (CTR 18.18%, vị trí 3.5)"
       },
       {
         "keyword": "bộ trùm túi khí",
         "intent": "Commercial",
         "target_url": "https://mecivietnam.com/collections/rem-nhua-pvc",
         "clicks": 1,
-        "impressions": 60,
-        "ctr": 1.67,
-        "position": 2.4,
+        "impressions": 57,
+        "ctr": 1.75,
+        "position": 1.9,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 1 click / 60 hiển thị (CTR 1.67%, vị trí 2.4)"
+        "notes": "GSC 28 ngày (24/12): 1 click / 57 hiển thị (CTR 1.75%, vị trí 1.9)"
       },
       {
         "keyword": "chi nhánh công ty tnhh olam việt nam tại tiến nga",
@@ -344,19 +344,19 @@
         "position": 8.6,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 1 click / 7 hiển thị (CTR 14.29%, vị trí 8.6)"
+        "notes": "GSC 28 ngày (24/12): 1 click / 7 hiển thị (CTR 14.29%, vị trí 8.6)"
       },
       {
         "keyword": "chi nhánh công ty trách nhiệm hữu hạn olam việt nam tại khu công nghiệp biên hòa ii",
         "intent": "Commercial",
         "target_url": "https://mecivietnam.com/collections/rem-nhua-pvc",
         "clicks": 1,
-        "impressions": 13,
-        "ctr": 7.69,
-        "position": 7.3,
+        "impressions": 12,
+        "ctr": 8.33,
+        "position": 7.1,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 1 click / 13 hiển thị (CTR 7.69%, vị trí 7.3)"
+        "notes": "GSC 28 ngày (24/12): 1 click / 12 hiển thị (CTR 8.33%, vị trí 7.1)"
       },
       {
         "keyword": "con bu đèn",
@@ -368,55 +368,55 @@
         "position": 8.0,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 1 click / 14 hiển thị (CTR 7.14%, vị trí 8.0)"
+        "notes": "GSC 28 ngày (24/12): 1 click / 14 hiển thị (CTR 7.14%, vị trí 8.0)"
       },
       {
         "keyword": "con thieu than",
         "intent": "Commercial",
         "target_url": "https://mecivietnam.com/collections/rem-nhua-pvc",
         "clicks": 1,
-        "impressions": 32,
-        "ctr": 3.12,
-        "position": 1.8,
+        "impressions": 34,
+        "ctr": 2.94,
+        "position": 2.0,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 1 click / 32 hiển thị (CTR 3.12%, vị trí 1.8)"
+        "notes": "GSC 28 ngày (24/12): 1 click / 34 hiển thị (CTR 2.94%, vị trí 2.0)"
       },
       {
         "keyword": "con thiêu thân bay vào nhà la điềm gì",
         "intent": "Commercial",
         "target_url": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
         "clicks": 1,
-        "impressions": 8,
-        "ctr": 12.5,
-        "position": 7.1,
+        "impressions": 7,
+        "ctr": 14.29,
+        "position": 7.0,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 1 click / 8 hiển thị (CTR 12.5%, vị trí 7.1)"
+        "notes": "GSC 28 ngày (24/12): 1 click / 7 hiển thị (CTR 14.29%, vị trí 7.0)"
       },
       {
         "keyword": "con thiêu thân là con gì",
         "intent": "Commercial",
         "target_url": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
         "clicks": 1,
-        "impressions": 385,
-        "ctr": 0.26,
+        "impressions": 368,
+        "ctr": 0.27,
         "position": 3.0,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 1 click / 385 hiển thị (CTR 0.26%, vị trí 3.0)"
+        "notes": "GSC 28 ngày (24/12): 1 click / 368 hiển thị (CTR 0.27%, vị trí 3.0)"
       },
       {
         "keyword": "con thiêu thân là gì",
         "intent": "Informational",
         "target_url": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
         "clicks": 1,
-        "impressions": 140,
-        "ctr": 0.71,
-        "position": 3.5,
+        "impressions": 136,
+        "ctr": 0.74,
+        "position": 3.6,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 1 click / 140 hiển thị (CTR 0.71%, vị trí 3.5)"
+        "notes": "GSC 28 ngày (24/12): 1 click / 136 hiển thị (CTR 0.74%, vị trí 3.6)"
       },
       {
         "keyword": "con thiêu thân sống bao lâu",
@@ -428,19 +428,79 @@
         "position": 1.8,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 1 click / 28 hiển thị (CTR 3.57%, vị trí 1.8)"
+        "notes": "GSC 28 ngày (24/12): 1 click / 28 hiển thị (CTR 3.57%, vị trí 1.8)"
+      },
+      {
+        "keyword": "con thiêu thân sống được bao lâu",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
+        "clicks": 1,
+        "impressions": 31,
+        "ctr": 3.23,
+        "position": 1.6,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày (24/12): 1 click / 31 hiển thị (CTR 3.23%, vị trí 1.6)"
       },
       {
         "keyword": "cửa cuốn nhanh pvc",
         "intent": "Commercial",
         "target_url": "https://mecivietnam.com/collections/rem-nhua-pvc",
         "clicks": 1,
-        "impressions": 101,
-        "ctr": 0.99,
-        "position": 9.0,
+        "impressions": 104,
+        "ctr": 0.96,
+        "position": 7.8,
         "volume": null,
         "kd": null,
-        "notes": "GSC 28 ngày (23/12): 1 click / 101 hiển thị (CTR 0.99%, vị trí 9.0)"
+        "notes": "GSC 28 ngày (24/12): 1 click / 104 hiển thị (CTR 0.96%, vị trí 7.8)"
+      },
+      {
+        "keyword": "cửa cuốn pvc",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/collections/rem-nhua-pvc",
+        "clicks": 1,
+        "impressions": 21,
+        "ctr": 4.76,
+        "position": 4.0,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày (24/12): 1 click / 21 hiển thị (CTR 4.76%, vị trí 4.0)"
+      },
+      {
+        "keyword": "meci cần thơ",
+        "intent": "Navigational / Brand",
+        "target_url": "https://mecivietnam.com/",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 50.0,
+        "position": 10.0,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày (24/12): 1 click / 2 hiển thị (CTR 50.0%, vị trí 10.0)"
+      },
+      {
+        "keyword": "sàn nâng thủy lực",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/collections/rem-nhua-pvc",
+        "clicks": 1,
+        "impressions": 84,
+        "ctr": 1.19,
+        "position": 5.4,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày (24/12): 1 click / 84 hiển thị (CTR 1.19%, vị trí 5.4)"
+      },
+      {
+        "keyword": "thiêu thân là j",
+        "intent": "Commercial",
+        "target_url": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi",
+        "clicks": 1,
+        "impressions": 29,
+        "ctr": 3.45,
+        "position": 3.7,
+        "volume": null,
+        "kd": null,
+        "notes": "GSC 28 ngày (24/12): 1 click / 29 hiển thị (CTR 3.45%, vị trí 3.7)"
       }
     ]
   },
@@ -4938,6 +4998,3556 @@
         "ctr": 0,
         "position": 6.7,
         "query": "chi nhánh công ty tnhh olam việt nam tại kcn biên hòa ii"
+      },
+      {
+        "keys": [
+          "chi nhánh công ty tnhh olam việt nam tại khu công nghiệp biên hòa ii"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 7.3,
+        "query": "chi nhánh công ty tnhh olam việt nam tại khu công nghiệp biên hòa ii"
+      },
+      {
+        "keys": [
+          "chi nhánh công ty trách nhiệm hữu hạn olam việt nam tại tiến nga"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 9,
+        "query": "chi nhánh công ty trách nhiệm hữu hạn olam việt nam tại tiến nga"
+      },
+      {
+        "keys": [
+          "cho mình xem ảnh được không"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7,
+        "query": "cho mình xem ảnh được không"
+      },
+      {
+        "keys": [
+          "cho tôi hình ảnh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 13,
+        "query": "cho tôi hình ảnh"
+      },
+      {
+        "keys": [
+          "cho tôi ảnh thực tế"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7,
+        "query": "cho tôi ảnh thực tế"
+      },
+      {
+        "keys": [
+          "cho xem ảnh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4,
+        "query": "cho xem ảnh"
+      },
+      {
+        "keys": [
+          "cho xin hình ảnh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "cho xin hình ảnh"
+      },
+      {
+        "keys": [
+          "cj cầu tre long an"
+        ],
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 8.8,
+        "query": "cj cầu tre long an"
+      },
+      {
+        "keys": [
+          "cj food"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2,
+        "query": "cj food"
+      },
+      {
+        "keys": [
+          "cj food hiệp phước"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 8.7,
+        "query": "cj food hiệp phước"
+      },
+      {
+        "keys": [
+          "cj food long an"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 17,
+        "query": "cj food long an"
+      },
+      {
+        "keys": [
+          "cj long an"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10,
+        "query": "cj long an"
+      },
+      {
+        "keys": [
+          "co nhựa pvc"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 42,
+        "query": "co nhựa pvc"
+      },
+      {
+        "keys": [
+          "con chí thân"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4.7,
+        "query": "con chí thân"
+      },
+      {
+        "keys": [
+          "con diệt"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 8.6,
+        "query": "con diệt"
+      },
+      {
+        "keys": [
+          "con gì hay bay quanh bóng đèn"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5,
+        "query": "con gì hay bay quanh bóng đèn"
+      },
+      {
+        "keys": [
+          "con gì hay bay vào bóng đèn"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 9.3,
+        "query": "con gì hay bay vào bóng đèn"
+      },
+      {
+        "keys": [
+          "con gì hay bu vào bóng đèn"
+        ],
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 6.9,
+        "query": "con gì hay bu vào bóng đèn"
+      },
+      {
+        "keys": [
+          "con phù du có phải là con thiêu thân không"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10,
+        "query": "con phù du có phải là con thiêu thân không"
+      },
+      {
+        "keys": [
+          "con phù du và con thiêu thân"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 7.6,
+        "query": "con phù du và con thiêu thân"
+      },
+      {
+        "keys": [
+          "con ruồi rơi vào cốc nước"
+        ],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 6.5,
+        "query": "con ruồi rơi vào cốc nước"
+      },
+      {
+        "keys": [
+          "con thieu"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3,
+        "query": "con thieu"
+      },
+      {
+        "keys": [
+          "con thiêu thân bay vào nhà"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8,
+        "query": "con thiêu thân bay vào nhà"
+      },
+      {
+        "keys": [
+          "con thiêu thân còn gọi là con gì"
+        ],
+        "clicks": 0,
+        "impressions": 113,
+        "ctr": 0,
+        "position": 6.1,
+        "query": "con thiêu thân còn gọi là con gì"
+      },
+      {
+        "keys": [
+          "con thiêu thân có cắn không"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 1.7,
+        "query": "con thiêu thân có cắn không"
+      },
+      {
+        "keys": [
+          "con thiêu thân gây ngứa"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 3,
+        "query": "con thiêu thân gây ngứa"
+      },
+      {
+        "keys": [
+          "con thiêu thân lao vào lửa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8,
+        "query": "con thiêu thân lao vào lửa"
+      },
+      {
+        "keys": [
+          "con thiêu thân là con gì?"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 3.2,
+        "query": "con thiêu thân là con gì?"
+      },
+      {
+        "keys": [
+          "con thiêu thân là con j"
+        ],
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 2.8,
+        "query": "con thiêu thân là con j"
+      },
+      {
+        "keys": [
+          "con thiêu thân màu xanh"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.8,
+        "query": "con thiêu thân màu xanh"
+      },
+      {
+        "keys": [
+          "con thiêu thân màu đen"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 3.5,
+        "query": "con thiêu thân màu đen"
+      },
+      {
+        "keys": [
+          "con thiêu thân nghĩa là gì"
+        ],
+        "clicks": 0,
+        "impressions": 31,
+        "ctr": 0,
+        "position": 3,
+        "query": "con thiêu thân nghĩa là gì"
+      },
+      {
+        "keys": [
+          "con thiêu thân như thế nào"
+        ],
+        "clicks": 0,
+        "impressions": 40,
+        "ctr": 0,
+        "position": 2.7,
+        "query": "con thiêu thân như thế nào"
+      },
+      {
+        "keys": [
+          "con thiêu thân nhỏ"
+        ],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 1.8,
+        "query": "con thiêu thân nhỏ"
+      },
+      {
+        "keys": [
+          "con thiêu thân tiếng anh là gì"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6,
+        "query": "con thiêu thân tiếng anh là gì"
+      },
+      {
+        "keys": [
+          "con thiêu thân và con mối"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3.3,
+        "query": "con thiêu thân và con mối"
+      },
+      {
+        "keys": [
+          "con thiêu thân ăn gì"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 3,
+        "query": "con thiêu thân ăn gì"
+      },
+      {
+        "keys": [
+          "con thiêu thân ẩn dụ"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7,
+        "query": "con thiêu thân ẩn dụ"
+      },
+      {
+        "keys": [
+          "con thêu thân"
+        ],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 4.8,
+        "query": "con thêu thân"
+      },
+      {
+        "keys": [
+          "con thí thân"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 4.2,
+        "query": "con thí thân"
+      },
+      {
+        "keys": [
+          "con thần là gì"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 8.2,
+        "query": "con thần là gì"
+      },
+      {
+        "keys": [
+          "con thần là sao"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "query": "con thần là sao"
+      },
+      {
+        "keys": [
+          "con tí thân"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 4.2,
+        "query": "con tí thân"
+      },
+      {
+        "keys": [
+          "con tý thân"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 3.2,
+        "query": "con tý thân"
+      },
+      {
+        "keys": [
+          "con tý thân là con gì"
+        ],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 7.2,
+        "query": "con tý thân là con gì"
+      },
+      {
+        "keys": [
+          "con đó là gì"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2,
+        "query": "con đó là gì"
+      },
+      {
+        "keys": [
+          "container loading bay"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7,
+        "query": "container loading bay"
+      },
+      {
+        "keys": [
+          "cty olam"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5,
+        "query": "cty olam"
+      },
+      {
+        "keys": [
+          "cty olam tân cảng"
+        ],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 9.5,
+        "query": "cty olam tân cảng"
+      },
+      {
+        "keys": [
+          "cua cuon nhanh"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 25.9,
+        "query": "cua cuon nhanh"
+      },
+      {
+        "keys": [
+          "cua cuon nhanh pvc"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 4.7,
+        "query": "cua cuon nhanh pvc"
+      },
+      {
+        "keys": [
+          "cua cuon nhua pvc"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 7.2,
+        "query": "cua cuon nhua pvc"
+      },
+      {
+        "keys": [
+          "cuộn màng nhựa pvc"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 15,
+        "query": "cuộn màng nhựa pvc"
+      },
+      {
+        "keys": [
+          "cuộn nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 1.5,
+        "query": "cuộn nhựa"
+      },
+      {
+        "keys": [
+          "cuộn nhựa dẻo"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "query": "cuộn nhựa dẻo"
+      },
+      {
+        "keys": [
+          "cuộn nhựa pvc"
+        ],
+        "clicks": 0,
+        "impressions": 21,
+        "ctr": 0,
+        "position": 3.3,
+        "query": "cuộn nhựa pvc"
+      },
+      {
+        "keys": [
+          "cuộn plastic"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 3.5,
+        "query": "cuộn plastic"
+      },
+      {
+        "keys": [
+          "cuộn pvc"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5.8,
+        "query": "cuộn pvc"
+      },
+      {
+        "keys": [
+          "cuộn rèm nhựa pvc"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10,
+        "query": "cuộn rèm nhựa pvc"
+      },
+      {
+        "keys": [
+          "các loại hàng hóa phải khử trùng"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 40,
+        "query": "các loại hàng hóa phải khử trùng"
+      },
+      {
+        "keys": [
+          "các loại thiêu thân"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4,
+        "query": "các loại thiêu thân"
+      },
+      {
+        "keys": [
+          "cách chỉnh lò xo cửa cuốn"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 13,
+        "query": "cách chỉnh lò xo cửa cuốn"
+      },
+      {
+        "keys": [
+          "cách diệt con thiêu thân"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 5.1,
+        "query": "cách diệt con thiêu thân"
+      },
+      {
+        "keys": [
+          "cách diệt con thiêu thân trong nhà"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 5.6,
+        "query": "cách diệt con thiêu thân trong nhà"
+      },
+      {
+        "keys": [
+          "cách diệt thiêu thân"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 6.2,
+        "query": "cách diệt thiêu thân"
+      },
+      {
+        "keys": [
+          "cách đuổi con thiêu thân"
+        ],
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 5.3,
+        "query": "cách đuổi con thiêu thân"
+      },
+      {
+        "keys": [
+          "cách đuổi con thiêu thân ra khỏi nhà"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 6.8,
+        "query": "cách đuổi con thiêu thân ra khỏi nhà"
+      },
+      {
+        "keys": [
+          "cách đuổi thiêu thân"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 4.2,
+        "query": "cách đuổi thiêu thân"
+      },
+      {
+        "keys": [
+          "cách đuổi thiêu thân bay vào nhà"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7,
+        "query": "cách đuổi thiêu thân bay vào nhà"
+      },
+      {
+        "keys": [
+          "có hãy giúp tôi"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "có hãy giúp tôi"
+      },
+      {
+        "keys": [
+          "có độc hại gì ko"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "có độc hại gì ko"
+      },
+      {
+        "keys": [
+          "có ảnh không"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "có ảnh không"
+      },
+      {
+        "keys": [
+          "công dụng là gì"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3,
+        "query": "công dụng là gì"
+      },
+      {
+        "keys": [
+          "công nghiệp"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3,
+        "query": "công nghiệp"
+      },
+      {
+        "keys": [
+          "công ty cp công nghiệp meci sài gòn"
+        ],
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 8.4,
+        "query": "công ty cp công nghiệp meci sài gòn"
+      },
+      {
+        "keys": [
+          "công ty cổ phần công nghiệp meci sài gòn"
+        ],
+        "clicks": 0,
+        "impressions": 73,
+        "ctr": 0,
+        "position": 14.9,
+        "query": "công ty cổ phần công nghiệp meci sài gòn"
+      },
+      {
+        "keys": [
+          "công ty dksh bình dương"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 64,
+        "query": "công ty dksh bình dương"
+      },
+      {
+        "keys": [
+          "công ty olam"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 11.2,
+        "query": "công ty olam"
+      },
+      {
+        "keys": [
+          "công ty olam biên hòa"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 48.5,
+        "query": "công ty olam biên hòa"
+      },
+      {
+        "keys": [
+          "công ty olam của nước nào"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 9.5,
+        "query": "công ty olam của nước nào"
+      },
+      {
+        "keys": [
+          "công ty olam phú yên"
+        ],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 3.6,
+        "query": "công ty olam phú yên"
+      },
+      {
+        "keys": [
+          "công ty olam sản xuất gì"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 18,
+        "query": "công ty olam sản xuất gì"
+      },
+      {
+        "keys": [
+          "công ty tnhh meito việt nam"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 45,
+        "query": "công ty tnhh meito việt nam"
+      },
+      {
+        "keys": [
+          "công ty tnhh olam foods việt nam"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "query": "công ty tnhh olam foods việt nam"
+      },
+      {
+        "keys": [
+          "công ty tnhh olam việt nam"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 12.5,
+        "query": "công ty tnhh olam việt nam"
+      },
+      {
+        "keys": [
+          "công ty tnhh spartronics việt nam"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 64,
+        "query": "công ty tnhh spartronics việt nam"
+      },
+      {
+        "keys": [
+          "công ty trách nhiệm hữu hạn olam việt nam"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 22.5,
+        "query": "công ty trách nhiệm hữu hạn olam việt nam"
+      },
+      {
+        "keys": [
+          "cần làm gì để giữ nhà sạch thoáng không côn trùng?"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "cần làm gì để giữ nhà sạch thoáng không côn trùng?"
+      },
+      {
+        "keys": [
+          "cắt gió"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 6,
+        "query": "cắt gió"
+      },
+      {
+        "keys": [
+          "cừ nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 63.5,
+        "query": "cừ nhựa"
+      },
+      {
+        "keys": [
+          "cửa cuốn"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 90.5,
+        "query": "cửa cuốn"
+      },
+      {
+        "keys": [
+          "cửa cuốn bạt"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 6.8,
+        "query": "cửa cuốn bạt"
+      },
+      {
+        "keys": [
+          "cửa cuốn bạt tự động"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8.5,
+        "query": "cửa cuốn bạt tự động"
+      },
+      {
+        "keys": [
+          "cửa cuốn bị kêu"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 25,
+        "query": "cửa cuốn bị kêu"
+      },
+      {
+        "keys": [
+          "cửa cuốn dạng lưới"
+        ],
+        "clicks": 0,
+        "impressions": 70,
+        "ctr": 0,
+        "position": 12.1,
+        "query": "cửa cuốn dạng lưới"
+      },
+      {
+        "keys": [
+          "cửa cuốn lưới"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 5.9,
+        "query": "cửa cuốn lưới"
+      },
+      {
+        "keys": [
+          "cửa cuốn nan nhôm"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "query": "cửa cuốn nan nhôm"
+      },
+      {
+        "keys": [
+          "cửa cuốn nhanh"
+        ],
+        "clicks": 0,
+        "impressions": 93,
+        "ctr": 0,
+        "position": 21.4,
+        "query": "cửa cuốn nhanh"
+      },
+      {
+        "keys": [
+          "cửa cuốn nhanh coad"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 29.2,
+        "query": "cửa cuốn nhanh coad"
+      },
+      {
+        "keys": [
+          "cửa cuốn nhanh kho lạnh"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 17.3,
+        "query": "cửa cuốn nhanh kho lạnh"
+      },
+      {
+        "keys": [
+          "cửa cuốn nhà xưởng"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 13,
+        "query": "cửa cuốn nhà xưởng"
+      },
+      {
+        "keys": [
+          "cửa cuốn nhôm"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 13.3,
+        "query": "cửa cuốn nhôm"
+      },
+      {
+        "keys": [
+          "cửa cuốn nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9,
+        "query": "cửa cuốn nhựa"
+      },
+      {
+        "keys": [
+          "cửa cuốn nhựa pvc"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 7,
+        "query": "cửa cuốn nhựa pvc"
+      },
+      {
+        "keys": [
+          "cửa cuốn phòng sạch"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 51.3,
+        "query": "cửa cuốn phòng sạch"
+      },
+      {
+        "keys": [
+          "cửa cuốn pvc hàn quốc"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 41.7,
+        "query": "cửa cuốn pvc hàn quốc"
+      },
+      {
+        "keys": [
+          "cửa cuốn tốc độ cao"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 39,
+        "query": "cửa cuốn tốc độ cao"
+      },
+      {
+        "keys": [
+          "cửa cuốn đóng mở nhanh"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 13.3,
+        "query": "cửa cuốn đóng mở nhanh"
+      },
+      {
+        "keys": [
+          "cửa dock"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9,
+        "query": "cửa dock"
+      },
+      {
+        "keys": [
+          "cửa dock là gì"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6.5,
+        "query": "cửa dock là gì"
+      },
+      {
+        "keys": [
+          "cửa lưới"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 38,
+        "query": "cửa lưới"
+      },
+      {
+        "keys": [
+          "cửa lưới inox chống côn trùng"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "query": "cửa lưới inox chống côn trùng"
+      },
+      {
+        "keys": [
+          "cửa nhôm xingfa quảng đông"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 100,
+        "query": "cửa nhôm xingfa quảng đông"
+      },
+      {
+        "keys": [
+          "cửa này là cửa gì"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8,
+        "query": "cửa này là cửa gì"
+      },
+      {
+        "keys": [
+          "cửa pvc"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 71.7,
+        "query": "cửa pvc"
+      },
+      {
+        "keys": [
+          "cửa ra vào"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4,
+        "query": "cửa ra vào"
+      },
+      {
+        "keys": [
+          "cửa trượt panel"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 38,
+        "query": "cửa trượt panel"
+      },
+      {
+        "keys": [
+          "cửa trượt trần công nghiệp"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5.7,
+        "query": "cửa trượt trần công nghiệp"
+      },
+      {
+        "keys": [
+          "cửa trượt trần overhead door"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5,
+        "query": "cửa trượt trần overhead door"
+      },
+      {
+        "keys": [
+          "cửa đóng mở nhanh"
+        ],
+        "clicks": 0,
+        "impressions": 29,
+        "ctr": 0,
+        "position": 16.4,
+        "query": "cửa đóng mở nhanh"
+      },
+      {
+        "keys": [
+          "den diet con trung"
+        ],
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 23.1,
+        "query": "den diet con trung"
+      },
+      {
+        "keys": [
+          "dock"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9,
+        "query": "dock"
+      },
+      {
+        "keys": [
+          "dock hàng"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 13.8,
+        "query": "dock hàng"
+      },
+      {
+        "keys": [
+          "dock loading"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "dock loading"
+      },
+      {
+        "keys": [
+          "dock là gì"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4,
+        "query": "dock là gì"
+      },
+      {
+        "keys": [
+          "dock shelter"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 4.8,
+        "query": "dock shelter"
+      },
+      {
+        "keys": [
+          "dock shelter là gì"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 10.3,
+        "query": "dock shelter là gì"
+      },
+      {
+        "keys": [
+          "donde venden pvc"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 30,
+        "query": "donde venden pvc"
+      },
+      {
+        "keys": [
+          "fancy food"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10,
+        "query": "fancy food"
+      },
+      {
+        "keys": [
+          "fancyfood"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7.7,
+        "query": "fancyfood"
+      },
+      {
+        "keys": [
+          "giá bao nhiêu"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15,
+        "query": "giá bao nhiêu"
+      },
+      {
+        "keys": [
+          "giá cửa cuốn nhanh"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 41.7,
+        "query": "giá cửa cuốn nhanh"
+      },
+      {
+        "keys": [
+          "giá quạt cắt gió"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 7.1,
+        "query": "giá quạt cắt gió"
+      },
+      {
+        "keys": [
+          "giá vách ngăn phòng"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "query": "giá vách ngăn phòng"
+      },
+      {
+        "keys": [
+          "giới thiệu về công ty olam việt nam"
+        ],
+        "clicks": 0,
+        "impressions": 28,
+        "ctr": 0,
+        "position": 9.8,
+        "query": "giới thiệu về công ty olam việt nam"
+      },
+      {
+        "keys": [
+          "gl1s"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5,
+        "query": "gl1s"
+      },
+      {
+        "keys": [
+          "hoa lam group"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 88,
+        "query": "hoa lam group"
+      },
+      {
+        "keys": [
+          "hình ảnh"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 1,
+        "query": "hình ảnh"
+      },
+      {
+        "keys": [
+          "hình ảnh con thiêu thân"
+        ],
+        "clicks": 0,
+        "impressions": 51,
+        "ctr": 0,
+        "position": 3.0,
+        "query": "hình ảnh con thiêu thân"
+      },
+      {
+        "keys": [
+          "hình ảnh giao hàng"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 14,
+        "query": "hình ảnh giao hàng"
+      },
+      {
+        "keys": [
+          "hình ảnh phân biệt"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "hình ảnh phân biệt"
+      },
+      {
+        "keys": [
+          "kho tiến nga đồng nai"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 8.3,
+        "query": "kho tiến nga đồng nai"
+      },
+      {
+        "keys": [
+          "không phải"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7,
+        "query": "không phải"
+      },
+      {
+        "keys": [
+          "loading bat"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "loading bat"
+      },
+      {
+        "keys": [
+          "loading bay"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3,
+        "query": "loading bay"
+      },
+      {
+        "keys": [
+          "loading bay dock leveller"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9,
+        "query": "loading bay dock leveller"
+      },
+      {
+        "keys": [
+          "loading bay là gì"
+        ],
+        "clicks": 0,
+        "impressions": 75,
+        "ctr": 0,
+        "position": 2.5,
+        "query": "loading bay là gì"
+      },
+      {
+        "keys": [
+          "loading bay near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 17,
+        "query": "loading bay near me"
+      },
+      {
+        "keys": [
+          "loading bays"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5.7,
+        "query": "loading bays"
+      },
+      {
+        "keys": [
+          "loading deck"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7,
+        "query": "loading deck"
+      },
+      {
+        "keys": [
+          "loading dock"
+        ],
+        "clicks": 0,
+        "impressions": 361,
+        "ctr": 0,
+        "position": 6.4,
+        "query": "loading dock"
+      },
+      {
+        "keys": [
+          "loading dock là gì"
+        ],
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 6.1,
+        "query": "loading dock là gì"
+      },
+      {
+        "keys": [
+          "loading dock."
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "loading dock."
+      },
+      {
+        "keys": [
+          "loading entrance"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8,
+        "query": "loading entrance"
+      },
+      {
+        "keys": [
+          "loading gì"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 8.2,
+        "query": "loading gì"
+      },
+      {
+        "keys": [
+          "loading la gì"
+        ],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 9.9,
+        "query": "loading la gì"
+      },
+      {
+        "keys": [
+          "loading là gi"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2,
+        "query": "loading là gi"
+      },
+      {
+        "keys": [
+          "loading là gì"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 18,
+        "query": "loading là gì"
+      },
+      {
+        "keys": [
+          "loading/unloading bay"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "loading/unloading bay"
+      },
+      {
+        "keys": [
+          "logo meci"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 1,
+        "query": "logo meci"
+      },
+      {
+        "keys": [
+          "làm sao ngăn côn trùng trên sàn hiệu quả?"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 7.8,
+        "query": "làm sao ngăn côn trùng trên sàn hiệu quả?"
+      },
+      {
+        "keys": [
+          "lò xo cửa cuốn"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 18,
+        "query": "lò xo cửa cuốn"
+      },
+      {
+        "keys": [
+          "lắp cửa cuốn"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 115,
+        "query": "lắp cửa cuốn"
+      },
+      {
+        "keys": [
+          "lắp dựng nhà xưởng"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5,
+        "query": "lắp dựng nhà xưởng"
+      },
+      {
+        "keys": [
+          "m.e.c.i"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "m.e.c.i"
+      },
+      {
+        "keys": [
+          "man nhua pvc"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 8.1,
+        "query": "man nhua pvc"
+      },
+      {
+        "keys": [
+          "mci việt nam"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 39,
+        "query": "mci việt nam"
+      },
+      {
+        "keys": [
+          "mdrmci"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 30,
+        "query": "mdrmci"
+      },
+      {
+        "keys": [
+          "me ci"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3.3,
+        "query": "me ci"
+      },
+      {
+        "keys": [
+          "mecaviti"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12,
+        "query": "mecaviti"
+      },
+      {
+        "keys": [
+          "meci agency"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 7.8,
+        "query": "meci agency"
+      },
+      {
+        "keys": [
+          "meci sài gòn"
+        ],
+        "clicks": 0,
+        "impressions": 50,
+        "ctr": 0,
+        "position": 7.7,
+        "query": "meci sài gòn"
+      },
+      {
+        "keys": [
+          "mecí"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5,
+        "query": "mecí"
+      },
+      {
+        "keys": [
+          "meice"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "meice"
+      },
+      {
+        "keys": [
+          "meici"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5,
+        "query": "meici"
+      },
+      {
+        "keys": [
+          "mid valley loading bay dock l"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 42,
+        "query": "mid valley loading bay dock l"
+      },
+      {
+        "keys": [
+          "moci"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 44,
+        "query": "moci"
+      },
+      {
+        "keys": [
+          "màn nhựa pvc"
+        ],
+        "clicks": 0,
+        "impressions": 129,
+        "ctr": 0,
+        "position": 8.1,
+        "query": "màn nhựa pvc"
+      },
+      {
+        "keys": [
+          "mành rèm nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 27,
+        "query": "mành rèm nhựa"
+      },
+      {
+        "keys": [
+          "máy cắt gió"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 29.5,
+        "query": "máy cắt gió"
+      },
+      {
+        "keys": [
+          "máy diệt côn trùng"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7,
+        "query": "máy diệt côn trùng"
+      },
+      {
+        "keys": [
+          "mình cần hình ảnh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7,
+        "query": "mình cần hình ảnh"
+      },
+      {
+        "keys": [
+          "móng nhà xưởng"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 16.2,
+        "query": "móng nhà xưởng"
+      },
+      {
+        "keys": [
+          "móng nhà xưởng công nghiệp"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 15.8,
+        "query": "móng nhà xưởng công nghiệp"
+      },
+      {
+        "keys": [
+          "mùa thiêu thân"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 7.4,
+        "query": "mùa thiêu thân"
+      },
+      {
+        "keys": [
+          "nan cửa"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 13.6,
+        "query": "nan cửa"
+      },
+      {
+        "keys": [
+          "nan nhôm"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 9.7,
+        "query": "nan nhôm"
+      },
+      {
+        "keys": [
+          "nhà máy cj cầu tre"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11,
+        "query": "nhà máy cj cầu tre"
+      },
+      {
+        "keys": [
+          "nhà máy cj food"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 9.8,
+        "query": "nhà máy cj food"
+      },
+      {
+        "keys": [
+          "nhà máy olam"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11,
+        "query": "nhà máy olam"
+      },
+      {
+        "keys": [
+          "nhựa cuộn"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 1,
+        "query": "nhựa cuộn"
+      },
+      {
+        "keys": [
+          "nhựa pvc"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 90,
+        "query": "nhựa pvc"
+      },
+      {
+        "keys": [
+          "nhựa vách ngăn pvc"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 41,
+        "query": "nhựa vách ngăn pvc"
+      },
+      {
+        "keys": [
+          "nutrifood"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10,
+        "query": "nutrifood"
+      },
+      {
+        "keys": [
+          "nền nhà xưởng"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 13,
+        "query": "nền nhà xưởng"
+      },
+      {
+        "keys": [
+          "nền nhà xưởng công nghiệp"
+        ],
+        "clicks": 0,
+        "impressions": 20,
+        "ctr": 0,
+        "position": 20.1,
+        "query": "nền nhà xưởng công nghiệp"
+      },
+      {
+        "keys": [
+          "ojitex bình dương"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9,
+        "query": "ojitex bình dương"
+      },
+      {
+        "keys": [
+          "olam"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 30,
+        "query": "olam"
+      },
+      {
+        "keys": [
+          "olam biên hòa"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 67.3,
+        "query": "olam biên hòa"
+      },
+      {
+        "keys": [
+          "olam biên hòa 2"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 7.1,
+        "query": "olam biên hòa 2"
+      },
+      {
+        "keys": [
+          "olam group"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 18.2,
+        "query": "olam group"
+      },
+      {
+        "keys": [
+          "olam long bình"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9,
+        "query": "olam long bình"
+      },
+      {
+        "keys": [
+          "olam tiến nga kho điều"
+        ],
+        "clicks": 0,
+        "impressions": 38,
+        "ctr": 0,
+        "position": 10.9,
+        "query": "olam tiến nga kho điều"
+      },
+      {
+        "keys": [
+          "olam tân cảng"
+        ],
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 8.1,
+        "query": "olam tân cảng"
+      },
+      {
+        "keys": [
+          "olam vietnam"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 33,
+        "query": "olam vietnam"
+      },
+      {
+        "keys": [
+          "olam việt nam"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9,
+        "query": "olam việt nam"
+      },
+      {
+        "keys": [
+          "olam đồng nai"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7.3,
+        "query": "olam đồng nai"
+      },
+      {
+        "keys": [
+          "packaging dock"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2,
+        "query": "packaging dock"
+      },
+      {
+        "keys": [
+          "phân biệt"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "phân biệt"
+      },
+      {
+        "keys": [
+          "phù du con thiêu thân"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6.5,
+        "query": "phù du con thiêu thân"
+      },
+      {
+        "keys": [
+          "plain dock near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4,
+        "query": "plain dock near me"
+      },
+      {
+        "keys": [
+          "program meci craiova"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3,
+        "query": "program meci craiova"
+      },
+      {
+        "keys": [
+          "pvc me"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 37.3,
+        "query": "pvc me"
+      },
+      {
+        "keys": [
+          "quat chan gio"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 58,
+        "query": "quat chan gio"
+      },
+      {
+        "keys": [
+          "quy trình thi công nhà xưởng"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 13.8,
+        "query": "quy trình thi công nhà xưởng"
+      },
+      {
+        "keys": [
+          "quy trình xây dựng nhà xưởng"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 21,
+        "query": "quy trình xây dựng nhà xưởng"
+      },
+      {
+        "keys": [
+          "quạt chắn gió"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 56.5,
+        "query": "quạt chắn gió"
+      },
+      {
+        "keys": [
+          "quạt cắt gió"
+        ],
+        "clicks": 0,
+        "impressions": 38,
+        "ctr": 0,
+        "position": 32.7,
+        "query": "quạt cắt gió"
+      },
+      {
+        "keys": [
+          "quạt cắt gió công nghiệp"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 27,
+        "query": "quạt cắt gió công nghiệp"
+      },
+      {
+        "keys": [
+          "quạt gió bao nhiêu tiền"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 9.3,
+        "query": "quạt gió bao nhiêu tiền"
+      },
+      {
+        "keys": [
+          "quạt ngắt gió"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10,
+        "query": "quạt ngắt gió"
+      },
+      {
+        "keys": [
+          "quạt thông gió có tốn điện không"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 41,
+        "query": "quạt thông gió có tốn điện không"
+      },
+      {
+        "keys": [
+          "rem nhua"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 9.3,
+        "query": "rem nhua"
+      },
+      {
+        "keys": [
+          "rem nhua pvc"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 5.4,
+        "query": "rem nhua pvc"
+      },
+      {
+        "keys": [
+          "rem nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 74,
+        "query": "rem nhựa"
+      },
+      {
+        "keys": [
+          "rem pvc"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 7.5,
+        "query": "rem pvc"
+      },
+      {
+        "keys": [
+          "rèm chắn bụi"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 1.7,
+        "query": "rèm chắn bụi"
+      },
+      {
+        "keys": [
+          "rèm chắn côn trùng"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 3.3,
+        "query": "rèm chắn côn trùng"
+      },
+      {
+        "keys": [
+          "rèm chống bụi"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 38,
+        "query": "rèm chống bụi"
+      },
+      {
+        "keys": [
+          "rèm chống bụi mịn"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 11.5,
+        "query": "rèm chống bụi mịn"
+      },
+      {
+        "keys": [
+          "rèm chống tĩnh điện"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 48.5,
+        "query": "rèm chống tĩnh điện"
+      },
+      {
+        "keys": [
+          "rèm cuốn pvc"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7,
+        "query": "rèm cuốn pvc"
+      },
+      {
+        "keys": [
+          "rèm công nghiệp"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7.5,
+        "query": "rèm công nghiệp"
+      },
+      {
+        "keys": [
+          "rèm cửa bằng nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 12.3,
+        "query": "rèm cửa bằng nhựa"
+      },
+      {
+        "keys": [
+          "rèm cửa nam châm"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 7,
+        "query": "rèm cửa nam châm"
+      },
+      {
+        "keys": [
+          "rèm cửa nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 46,
+        "ctr": 0,
+        "position": 8.8,
+        "query": "rèm cửa nhựa"
+      },
+      {
+        "keys": [
+          "rèm cửa nhựa pvc"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 9.6,
+        "query": "rèm cửa nhựa pvc"
+      },
+      {
+        "keys": [
+          "rèm cửa pvc"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 6.9,
+        "query": "rèm cửa pvc"
+      },
+      {
+        "keys": [
+          "rèm hít nam châm"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8,
+        "query": "rèm hít nam châm"
+      },
+      {
+        "keys": [
+          "rèm kéo nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 14.7,
+        "query": "rèm kéo nhựa"
+      },
+      {
+        "keys": [
+          "rèm lùa"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 6.9,
+        "query": "rèm lùa"
+      },
+      {
+        "keys": [
+          "rèm lạnh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 51,
+        "query": "rèm lạnh"
+      },
+      {
+        "keys": [
+          "rèm nam châm"
+        ],
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 9.9,
+        "query": "rèm nam châm"
+      },
+      {
+        "keys": [
+          "rèm ngăn bụi"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1,
+        "query": "rèm ngăn bụi"
+      },
+      {
+        "keys": [
+          "rèm ngăn lạnh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 45,
+        "query": "rèm ngăn lạnh"
+      },
+      {
+        "keys": [
+          "rèm ngăn lạnh nam châm"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 41,
+        "query": "rèm ngăn lạnh nam châm"
+      },
+      {
+        "keys": [
+          "rèm nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 75,
+        "ctr": 0,
+        "position": 10.1,
+        "query": "rèm nhựa"
+      },
+      {
+        "keys": [
+          "rèm nhựa che cửa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10,
+        "query": "rèm nhựa che cửa"
+      },
+      {
+        "keys": [
+          "rèm nhựa công nghiệp"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 4.3,
+        "query": "rèm nhựa công nghiệp"
+      },
+      {
+        "keys": [
+          "rèm nhựa kéo xếp"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 9,
+        "query": "rèm nhựa kéo xếp"
+      },
+      {
+        "keys": [
+          "rèm nhựa màu"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 7.7,
+        "query": "rèm nhựa màu"
+      },
+      {
+        "keys": [
+          "rèm nhựa nam châm"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 13.3,
+        "query": "rèm nhựa nam châm"
+      },
+      {
+        "keys": [
+          "rèm nhựa ngăn lạnh điều hòa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5,
+        "query": "rèm nhựa ngăn lạnh điều hòa"
+      },
+      {
+        "keys": [
+          "rèm nhựa pvc cách nhiệt"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 8,
+        "query": "rèm nhựa pvc cách nhiệt"
+      },
+      {
+        "keys": [
+          "rèm nhựa pvc kéo xếp"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 9.6,
+        "query": "rèm nhựa pvc kéo xếp"
+      },
+      {
+        "keys": [
+          "rèm nhựa pvc nam châm từ tính"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 46,
+        "query": "rèm nhựa pvc nam châm từ tính"
+      },
+      {
+        "keys": [
+          "rèm nhựa pvc ngăn lạnh tphcm"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 45,
+        "query": "rèm nhựa pvc ngăn lạnh tphcm"
+      },
+      {
+        "keys": [
+          "rèm pvc nam châm"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 12.3,
+        "query": "rèm pvc nam châm"
+      },
+      {
+        "keys": [
+          "rèm sợi nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.2,
+        "query": "rèm sợi nhựa"
+      },
+      {
+        "keys": [
+          "solid dock near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3,
+        "query": "solid dock near me"
+      },
+      {
+        "keys": [
+          "spartronics"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 76,
+        "query": "spartronics"
+      },
+      {
+        "keys": [
+          "sàn nâng công nghiệp"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 45.5,
+        "query": "sàn nâng công nghiệp"
+      },
+      {
+        "keys": [
+          "sàn nâng hàng"
+        ],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 36.8,
+        "query": "sàn nâng hàng"
+      },
+      {
+        "keys": [
+          "sàn nâng hạ"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 39,
+        "query": "sàn nâng hạ"
+      },
+      {
+        "keys": [
+          "sàn nâng hạ thủy lực"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 20.8,
+        "query": "sàn nâng hạ thủy lực"
+      },
+      {
+        "keys": [
+          "sàn nâng thuỷ lực"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 15,
+        "query": "sàn nâng thuỷ lực"
+      },
+      {
+        "keys": [
+          "sàn nâng thủy lực dock leveler"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 50,
+        "query": "sàn nâng thủy lực dock leveler"
+      },
+      {
+        "keys": [
+          "sàn nâng thủy lực dockleveler"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 39,
+        "query": "sàn nâng thủy lực dockleveler"
+      },
+      {
+        "keys": [
+          "sàn nâng tự động"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 26,
+        "query": "sàn nâng tự động"
+      },
+      {
+        "keys": [
+          "sản xuất sofa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4,
+        "query": "sản xuất sofa"
+      },
+      {
+        "keys": [
+          "sửa chữa cửa cuốn"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 19.5,
+        "query": "sửa chữa cửa cuốn"
+      },
+      {
+        "keys": [
+          "sửa cửa cuốn"
+        ],
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 14.7,
+        "query": "sửa cửa cuốn"
+      },
+      {
+        "keys": [
+          "sửa cửa cuốn bình dương"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 57.5,
+        "query": "sửa cửa cuốn bình dương"
+      },
+      {
+        "keys": [
+          "sửa cửa cuốn nhanh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5,
+        "query": "sửa cửa cuốn nhanh"
+      },
+      {
+        "keys": [
+          "sửa cửa cuốn tây ninh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 25,
+        "query": "sửa cửa cuốn tây ninh"
+      },
+      {
+        "keys": [
+          "thi công nền nhà xưởng"
+        ],
+        "clicks": 0,
+        "impressions": 34,
+        "ctr": 0,
+        "position": 10.9,
+        "query": "thi công nền nhà xưởng"
+      },
+      {
+        "keys": [
+          "thi công sàn nhà xưởng"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 11.8,
+        "query": "thi công sàn nhà xưởng"
+      },
+      {
+        "keys": [
+          "thi công vách ngăn nhựa pvc"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7,
+        "query": "thi công vách ngăn nhựa pvc"
+      },
+      {
+        "keys": [
+          "thieu than"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3.7,
+        "query": "thieu than"
+      },
+      {
+        "keys": [
+          "thiêu là gì"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7,
+        "query": "thiêu là gì"
+      },
+      {
+        "keys": [
+          "thiêu thân"
+        ],
+        "clicks": 0,
+        "impressions": 72,
+        "ctr": 0,
+        "position": 2.5,
+        "query": "thiêu thân"
+      },
+      {
+        "keys": [
+          "thiêu thân bay vào nhà"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 3.6,
+        "query": "thiêu thân bay vào nhà"
+      },
+      {
+        "keys": [
+          "thiêu thân con"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 5.3,
+        "query": "thiêu thân con"
+      },
+      {
+        "keys": [
+          "thiêu thân côn trùng"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 2.6,
+        "query": "thiêu thân côn trùng"
+      },
+      {
+        "keys": [
+          "thiêu thân là con gì"
+        ],
+        "clicks": 0,
+        "impressions": 290,
+        "ctr": 0,
+        "position": 4.1,
+        "query": "thiêu thân là con gì"
+      },
+      {
+        "keys": [
+          "thiêu thân là gì"
+        ],
+        "clicks": 0,
+        "impressions": 115,
+        "ctr": 0,
+        "position": 5.8,
+        "query": "thiêu thân là gì"
+      },
+      {
+        "keys": [
+          "thiết bị phân phối pvc"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 40,
+        "query": "thiết bị phân phối pvc"
+      },
+      {
+        "keys": [
+          "thiết kế móng nhà xưởng"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 18.5,
+        "query": "thiết kế móng nhà xưởng"
+      },
+      {
+        "keys": [
+          "thiết kế nền nhà xưởng"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 17,
+        "query": "thiết kế nền nhà xưởng"
+      },
+      {
+        "keys": [
+          "thành lập năm mấy"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "query": "thành lập năm mấy"
+      },
+      {
+        "keys": [
+          "thân con gì"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 7.5,
+        "query": "thân con gì"
+      },
+      {
+        "keys": [
+          "thêm nữa đi"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2,
+        "query": "thêm nữa đi"
+      },
+      {
+        "keys": [
+          "thêu thân"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "thêu thân"
+      },
+      {
+        "keys": [
+          "tia lửa hàn"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 5,
+        "query": "tia lửa hàn"
+      },
+      {
+        "keys": [
+          "tiêu chuẩn thiết kế nền nhà xưởng"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 15.5,
+        "query": "tiêu chuẩn thiết kế nền nhà xưởng"
+      },
+      {
+        "keys": [
+          "tiếng việt"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3,
+        "query": "tiếng việt"
+      },
+      {
+        "keys": [
+          "tiếp tục"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3,
+        "query": "tiếp tục"
+      },
+      {
+        "keys": [
+          "tác hại"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2,
+        "query": "tác hại"
+      },
+      {
+        "keys": [
+          "tí thân"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 5.7,
+        "query": "tí thân"
+      },
+      {
+        "keys": [
+          "tại sao gọi là con thiêu thân"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 4.1,
+        "query": "tại sao gọi là con thiêu thân"
+      },
+      {
+        "keys": [
+          "tấm ngăn vách tường"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 39,
+        "query": "tấm ngăn vách tường"
+      },
+      {
+        "keys": [
+          "tấm nhựa làm vách ngăn phòng ngủ"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 71,
+        "query": "tấm nhựa làm vách ngăn phòng ngủ"
+      },
+      {
+        "keys": [
+          "tấm nhựa pvc trong suốt làm vách ngăn"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8,
+        "query": "tấm nhựa pvc trong suốt làm vách ngăn"
+      },
+      {
+        "keys": [
+          "tấm nhựa trong suốt làm vách ngăn"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 52.6,
+        "query": "tấm nhựa trong suốt làm vách ngăn"
+      },
+      {
+        "keys": [
+          "tấm rèm nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7,
+        "query": "tấm rèm nhựa"
+      },
+      {
+        "keys": [
+          "tấm vách ngăn bằng nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 48,
+        "query": "tấm vách ngăn bằng nhựa"
+      },
+      {
+        "keys": [
+          "tấm vách ngăn chịu nước ngoài trời"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 81.4,
+        "query": "tấm vách ngăn chịu nước ngoài trời"
+      },
+      {
+        "keys": [
+          "tấm vách ngăn phòng"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 56.7,
+        "query": "tấm vách ngăn phòng"
+      },
+      {
+        "keys": [
+          "tấm vách ngăn tường"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10,
+        "query": "tấm vách ngăn tường"
+      },
+      {
+        "keys": [
+          "upright dock locker"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 61,
+        "query": "upright dock locker"
+      },
+      {
+        "keys": [
+          "vách"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 46.9,
+        "query": "vách"
+      },
+      {
+        "keys": [
+          "vách ngăn bằng nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "vách ngăn bằng nhựa"
+      },
+      {
+        "keys": [
+          "vách ngăn chống nước"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 78.2,
+        "query": "vách ngăn chống nước"
+      },
+      {
+        "keys": [
+          "vách ngăn nhà"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 39,
+        "query": "vách ngăn nhà"
+      },
+      {
+        "keys": [
+          "vách ngăn nhà vệ sinh bằng nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 81,
+        "query": "vách ngăn nhà vệ sinh bằng nhựa"
+      },
+      {
+        "keys": [
+          "vách ngăn nhôm"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 89.5,
+        "query": "vách ngăn nhôm"
+      },
+      {
+        "keys": [
+          "vách ngăn nhôm kinh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 97,
+        "query": "vách ngăn nhôm kinh"
+      },
+      {
+        "keys": [
+          "vách ngăn nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 43.4,
+        "query": "vách ngăn nhựa"
+      },
+      {
+        "keys": [
+          "vách ngăn nhựa composite"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 73,
+        "query": "vách ngăn nhựa composite"
+      },
+      {
+        "keys": [
+          "vách ngăn nhựa pvc"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 20.7,
+        "query": "vách ngăn nhựa pvc"
+      },
+      {
+        "keys": [
+          "vách ngăn nhựa pvc trong suốt"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 29,
+        "query": "vách ngăn nhựa pvc trong suốt"
+      },
+      {
+        "keys": [
+          "vách ngăn nhựa xếp"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 47,
+        "query": "vách ngăn nhựa xếp"
+      },
+      {
+        "keys": [
+          "vách ngăn phòng"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 29,
+        "query": "vách ngăn phòng"
+      },
+      {
+        "keys": [
+          "vách ngăn phòng bằng nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 47,
+        "query": "vách ngăn phòng bằng nhựa"
+      },
+      {
+        "keys": [
+          "vách ngăn phòng chống nước"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 72.1,
+        "query": "vách ngăn phòng chống nước"
+      },
+      {
+        "keys": [
+          "vách ngăn phòng giá rẻ"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7.3,
+        "query": "vách ngăn phòng giá rẻ"
+      },
+      {
+        "keys": [
+          "vách ngăn phòng khách bằng nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 67.5,
+        "query": "vách ngăn phòng khách bằng nhựa"
+      },
+      {
+        "keys": [
+          "vách ngăn phòng ngủ kín bằng nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 67,
+        "query": "vách ngăn phòng ngủ kín bằng nhựa"
+      },
+      {
+        "keys": [
+          "vách ngăn phòng tắm bằng nhựa polycarbonate"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 52,
+        "query": "vách ngăn phòng tắm bằng nhựa polycarbonate"
+      },
+      {
+        "keys": [
+          "vách nhựa"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 52,
+        "query": "vách nhựa"
+      },
+      {
+        "keys": [
+          "vách nhựa ngăn phòng"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 49,
+        "query": "vách nhựa ngăn phòng"
+      },
+      {
+        "keys": [
+          "vách nhựa ngăn phòng khách"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 22,
+        "query": "vách nhựa ngăn phòng khách"
+      },
+      {
+        "keys": [
+          "vách nhựa pvc"
+        ],
+        "clicks": 0,
+        "impressions": 29,
+        "ctr": 0,
+        "position": 29.7,
+        "query": "vách nhựa pvc"
+      },
+      {
+        "keys": [
+          "vách pvc"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 18.8,
+        "query": "vách pvc"
+      },
+      {
+        "keys": [
+          "vòng đời"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4,
+        "query": "vòng đời"
+      },
+      {
+        "keys": [
+          "vòng đời của con thiêu thân"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 2,
+        "query": "vòng đời của con thiêu thân"
+      },
+      {
+        "keys": [
+          "xay dung nha xuong"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11,
+        "query": "xay dung nha xuong"
+      },
+      {
+        "keys": [
+          "xem ảnh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2,
+        "query": "xem ảnh"
+      },
+      {
+        "keys": [
+          "xi lanh dock leveler hành trình 350mm"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 12,
+        "query": "xi lanh dock leveler hành trình 350mm"
+      },
+      {
+        "keys": [
+          "xây dựng nhà xưởng"
+        ],
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 23.2,
+        "query": "xây dựng nhà xưởng"
+      },
+      {
+        "keys": [
+          "xây dựng nhà xưởng công nghiệp"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 15.3,
+        "query": "xây dựng nhà xưởng công nghiệp"
+      },
+      {
+        "keys": [
+          "xây dựng nhà xưởng nhà máy"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 16,
+        "query": "xây dựng nhà xưởng nhà máy"
+      },
+      {
+        "keys": [
+          "xây nhà xưởng"
+        ],
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 21,
+        "query": "xây nhà xưởng"
+      },
+      {
+        "keys": [
+          "đèn"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "query": "đèn"
+      },
+      {
+        "keys": [
+          "đèn bẫy côn trùng"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 23.3,
+        "query": "đèn bẫy côn trùng"
+      },
+      {
+        "keys": [
+          "đèn bắt côn trùng"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 14,
+        "query": "đèn bắt côn trùng"
+      },
+      {
+        "keys": [
+          "đèn bắt côn trùng công nghiệp"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 12.3,
+        "query": "đèn bắt côn trùng công nghiệp"
+      },
+      {
+        "keys": [
+          "đèn bắt côn trùng ngoài trời"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 30,
+        "query": "đèn bắt côn trùng ngoài trời"
+      },
+      {
+        "keys": [
+          "đèn bắt muỗi công nghiệp"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 19,
+        "query": "đèn bắt muỗi công nghiệp"
+      },
+      {
+        "keys": [
+          "đèn chống côn trùng"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10,
+        "query": "đèn chống côn trùng"
+      },
+      {
+        "keys": [
+          "đèn côn trùng"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 19.5,
+        "query": "đèn côn trùng"
+      },
+      {
+        "keys": [
+          "đèn diệt côn trùng keo dính"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 3.4,
+        "query": "đèn diệt côn trùng keo dính"
+      },
+      {
+        "keys": [
+          "đổ bê tông nền nhà xưởng"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 18.3,
+        "query": "đổ bê tông nền nhà xưởng"
+      },
+      {
+        "keys": [
+          "ảnh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "query": "ảnh"
+      },
+      {
+        "keys": [
+          "具体的な商品を見せて"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3,
+        "query": "具体的な商品を見せて"
       }
     ],
     "totals": {
@@ -4967,6 +8577,56 @@
         "impressions": 428,
         "clicks": 9,
         "ctr": 2.1,
+        "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+      },
+      {
+        "keys": [
+          "loading dock"
+        ],
+        "position": 6.4,
+        "impressions": 361,
+        "clicks": 0,
+        "ctr": 0,
+        "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+      },
+      {
+        "keys": [
+          "thiêu thân là con gì"
+        ],
+        "position": 4.1,
+        "impressions": 290,
+        "clicks": 0,
+        "ctr": 0,
+        "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+      },
+      {
+        "keys": [
+          "màn nhựa pvc"
+        ],
+        "position": 8.1,
+        "impressions": 129,
+        "clicks": 0,
+        "ctr": 0,
+        "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+      },
+      {
+        "keys": [
+          "thiêu thân là gì"
+        ],
+        "position": 5.8,
+        "impressions": 115,
+        "clicks": 0,
+        "ctr": 0,
+        "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+      },
+      {
+        "keys": [
+          "con thiêu thân còn gọi là con gì"
+        ],
+        "position": 6.1,
+        "impressions": 113,
+        "clicks": 0,
+        "ctr": 0,
         "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
       },
       {
@@ -5021,7 +8681,7 @@
       }
     ],
     "warnings": [],
-    "row_count": 50,
+    "row_count": 405,
     "error": null,
     "date_range": {
       "start": "2026-11-24",
@@ -5527,6 +9187,1566 @@
         "ctr": 2.0,
         "position": 6.3,
         "page": "https://mecivietnam.com/blogs/tu-van/huong-dan-thi-cong-cua-truot-tran-dung-chuan-tranh-ton-chi-phi-sua-chua"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/iso-22000-va-kiem-soat-con-trung-trong-nha-may-thuc-pham"
+        ],
+        "clicks": 1,
+        "impressions": 40,
+        "ctr": 2.5,
+        "position": 4.4,
+        "page": "https://mecivietnam.com/blogs/tu-van/iso-22000-va-kiem-soat-con-trung-trong-nha-may-thuc-pham"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/kich-thuoc-quat-cat-gio-pho-bien-va-cach-lua-chon-phu-hop"
+        ],
+        "clicks": 1,
+        "impressions": 80,
+        "ctr": 1.25,
+        "position": 4,
+        "page": "https://mecivietnam.com/blogs/tu-van/kich-thuoc-quat-cat-gio-pho-bien-va-cach-lua-chon-phu-hop"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet"
+        ],
+        "clicks": 1,
+        "impressions": 89,
+        "ctr": 1.12,
+        "position": 6.6,
+        "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-chan-con-trung"
+        ],
+        "clicks": 1,
+        "impressions": 27,
+        "ctr": 3.7,
+        "position": 3.3,
+        "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-chan-con-trung"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong"
+        ],
+        "clicks": 1,
+        "impressions": 62,
+        "ctr": 1.61,
+        "position": 5.9,
+        "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/quy-tac-kiem-soat-bui-cong-nghiep"
+        ],
+        "clicks": 1,
+        "impressions": 30,
+        "ctr": 3.33,
+        "position": 9.3,
+        "page": "https://mecivietnam.com/blogs/tu-van/quy-tac-kiem-soat-bui-cong-nghiep"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/quy-trinh-5-buoc-dat-hang-rem-nhua-nam-cham-tai-meci-viet-nam"
+        ],
+        "clicks": 1,
+        "impressions": 9,
+        "ctr": 11.11,
+        "position": 6.8,
+        "page": "https://mecivietnam.com/blogs/tu-van/quy-trinh-5-buoc-dat-hang-rem-nhua-nam-cham-tai-meci-viet-nam"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/rem-nhua-tu-tinh-cong-dung-va-ung-dung"
+        ],
+        "clicks": 1,
+        "impressions": 37,
+        "ctr": 2.7,
+        "position": 6.3,
+        "page": "https://mecivietnam.com/blogs/tu-van/rem-nhua-tu-tinh-cong-dung-va-ung-dung"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tuyen-dung"
+        ],
+        "clicks": 1,
+        "impressions": 38,
+        "ctr": 2.63,
+        "position": 6.8,
+        "page": "https://mecivietnam.com/blogs/tuyen-dung"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/collections/dem-che-dock-shelter"
+        ],
+        "clicks": 1,
+        "impressions": 61,
+        "ctr": 1.64,
+        "position": 5.1,
+        "page": "https://mecivietnam.com/collections/dem-che-dock-shelter"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/collections/he-nhua-pvc"
+        ],
+        "clicks": 1,
+        "impressions": 37,
+        "ctr": 2.7,
+        "position": 15.1,
+        "page": "https://mecivietnam.com/collections/he-nhua-pvc"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/pages/about-us"
+        ],
+        "clicks": 1,
+        "impressions": 59,
+        "ctr": 1.69,
+        "position": 6.7,
+        "page": "https://mecivietnam.com/pages/about-us"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/pages/trang-ve-chung-toi"
+        ],
+        "clicks": 1,
+        "impressions": 79,
+        "ctr": 1.27,
+        "position": 13.0,
+        "page": "https://mecivietnam.com/pages/trang-ve-chung-toi"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/cua-cuon-nhanh-tieu-chuan-meci"
+        ],
+        "clicks": 1,
+        "impressions": 97,
+        "ctr": 1.03,
+        "position": 16.4,
+        "page": "https://mecivietnam.com/products/cua-cuon-nhanh-tieu-chuan-meci"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi"
+        ],
+        "clicks": 1,
+        "impressions": 43,
+        "ctr": 2.33,
+        "position": 12.3,
+        "page": "https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/rem-nhua-co-dinh"
+        ],
+        "clicks": 1,
+        "impressions": 21,
+        "ctr": 4.76,
+        "position": 3.6,
+        "page": "https://mecivietnam.com/products/rem-nhua-co-dinh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/rem-nhua-he-lua"
+        ],
+        "clicks": 1,
+        "impressions": 55,
+        "ctr": 1.82,
+        "position": 5.2,
+        "page": "https://mecivietnam.com/products/rem-nhua-he-lua"
+      },
+      {
+        "keys": [
+          "http://mecivietnam.com/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 1.3,
+        "page": "http://mecivietnam.com/"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/blog-new/dich-vu"
+        ],
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 13.3,
+        "page": "https://mecivietnam.com/blogs/blog-new/dich-vu"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac/du-an-continental"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 5.7,
+        "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-continental"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac/du-an-fancy-food"
+        ],
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 7.2,
+        "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-fancy-food"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac/du-an-lap-dat-cua-cuon-luoi-tai-nha-may-ojitex"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 16,
+        "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-lap-dat-cua-cuon-luoi-tai-nha-may-ojitex"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac/du-an-lap-dat-phong-dem-tai-nha-may-nutrinest"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10,
+        "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-lap-dat-phong-dem-tai-nha-may-nutrinest"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai#1__nha_may_olam_bien_hoa_ii__dong_nai_"
+        ],
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 7.7,
+        "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai#1__nha_may_olam_bien_hoa_ii__dong_nai_"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai#2_1__lap_dat_cua_cuon_nhanh_pvc"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 7.9,
+        "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai#2_1__lap_dat_cua_cuon_nhanh_pvc"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai#2__cac_du_an_thi_cong_tai_nha_may_olam_bien_hoa_ii__dong_nai_"
+        ],
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 7.7,
+        "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai#2__cac_du_an_thi_cong_tai_nha_may_olam_bien_hoa_ii__dong_nai_"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai#1__nha_may_olam_tien_nga__dong_nai_"
+        ],
+        "clicks": 0,
+        "impressions": 138,
+        "ctr": 0,
+        "position": 9.5,
+        "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai#1__nha_may_olam_tien_nga__dong_nai_"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai#2_1__lap_dat_cua_cuon_motor__cua_cuon_nhanh_va_vach_ngan"
+        ],
+        "clicks": 0,
+        "impressions": 85,
+        "ctr": 0,
+        "position": 10.1,
+        "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai#2_1__lap_dat_cua_cuon_motor__cua_cuon_nhanh_va_vach_ngan"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai#2__cac_du_an_thi_cong_tai_nha_may_olam_tien_nga"
+        ],
+        "clicks": 0,
+        "impressions": 138,
+        "ctr": 0,
+        "position": 9.5,
+        "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai#2__cac_du_an_thi_cong_tai_nha_may_olam_tien_nga"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac/du-an-rem-nhua-pvc-tai-nha-may-stfood-marketing"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7,
+        "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-rem-nhua-pvc-tai-nha-may-stfood-marketing"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac/du-an-vach-luoi-ngan-con-trung-meci-tai-nutrinest"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4,
+        "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-vach-luoi-ngan-con-trung-meci-tai-nutrinest"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac?view=datablognew&page=1"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5,
+        "page": "https://mecivietnam.com/blogs/du-an-khac?view=datablognew&page=1"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-khac?view=datablognew&page=3"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7,
+        "page": "https://mecivietnam.com/blogs/du-an-khac?view=datablognew&page=3"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/du-an-tieu-bieu"
+        ],
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 23,
+        "page": "https://mecivietnam.com/blogs/du-an-tieu-bieu"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/duoc-pham-thiet-bi-y-te/du-an-nanogen"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 7.9,
+        "page": "https://mecivietnam.com/blogs/duoc-pham-thiet-bi-y-te/du-an-nanogen"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/landingpage"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 5.5,
+        "page": "https://mecivietnam.com/blogs/landingpage"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/linh-kien-dien-tu"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 7.5,
+        "page": "https://mecivietnam.com/blogs/linh-kien-dien-tu"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-spartronics"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 17.7,
+        "page": "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-spartronics"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/logistics/du-an-dksh"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 11.9,
+        "page": "https://mecivietnam.com/blogs/logistics/du-an-dksh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/luong-thuc-thuc-pham"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "page": "https://mecivietnam.com/blogs/luong-thuc-thuc-pham"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-nutrifood"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 9.5,
+        "page": "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-nutrifood"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/nhua-va-bao-bi/du-an-nha-may-thuan-loi"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 6.8,
+        "page": "https://mecivietnam.com/blogs/nhua-va-bao-bi/du-an-nha-may-thuan-loi"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/nhua-va-bao-bi/du-an-ojitex"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 9.1,
+        "page": "https://mecivietnam.com/blogs/nhua-va-bao-bi/du-an-ojitex"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/su-kien"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 29.8,
+        "page": "https://mecivietnam.com/blogs/su-kien"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tin-tuc"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 19.2,
+        "page": "https://mecivietnam.com/blogs/tin-tuc"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#1_1__phan_loai_va_vong_doi_cua_thieu_than"
+        ],
+        "clicks": 0,
+        "impressions": 2397,
+        "ctr": 0,
+        "position": 5.7,
+        "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#1_1__phan_loai_va_vong_doi_cua_thieu_than"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#1_2__tai_sao_thieu_than_co_hien_tuong__lao_vao_lua__"
+        ],
+        "clicks": 0,
+        "impressions": 2415,
+        "ctr": 0,
+        "position": 5.7,
+        "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#1_2__tai_sao_thieu_than_co_hien_tuong__lao_vao_lua__"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#2__con_thieu_than_bay_vao_nha_co_tac_hai_gi_"
+        ],
+        "clicks": 0,
+        "impressions": 2603,
+        "ctr": 0,
+        "position": 5.8,
+        "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#2__con_thieu_than_bay_vao_nha_co_tac_hai_gi_"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#3_1__bay_nuoc_tan_dung_hien_tuong_tinh_huong_sang"
+        ],
+        "clicks": 0,
+        "impressions": 2387,
+        "ctr": 0,
+        "position": 5.7,
+        "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#3_1__bay_nuoc_tan_dung_hien_tuong_tinh_huong_sang"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#3_2__thay_doi_buoc_song_anh_sang_thiet_bi_chieu_sang"
+        ],
+        "clicks": 0,
+        "impressions": 2387,
+        "ctr": 0,
+        "position": 5.7,
+        "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#3_2__thay_doi_buoc_song_anh_sang_thiet_bi_chieu_sang"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#3__cac_cach_diet_con_thieu_than_va_phong_tranh_triet_de"
+        ],
+        "clicks": 0,
+        "impressions": 2778,
+        "ctr": 0,
+        "position": 5.6,
+        "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#3__cac_cach_diet_con_thieu_than_va_phong_tranh_triet_de"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tin-tuc/hoc-duoc-gi-tu-su-co-mot-con-ruoi-xuat-hien-trong-chai-nuoc"
+        ],
+        "clicks": 0,
+        "impressions": 81,
+        "ctr": 0,
+        "position": 6.7,
+        "page": "https://mecivietnam.com/blogs/tin-tuc/hoc-duoc-gi-tu-su-co-mot-con-ruoi-xuat-hien-trong-chai-nuoc"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/truyen-thong"
+        ],
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 7.8,
+        "page": "https://mecivietnam.com/blogs/truyen-thong"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van"
+        ],
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 18.3,
+        "page": "https://mecivietnam.com/blogs/tu-van"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/3-ly-do-nen-lap-dat-cua-truot-tran-cong-nghiep"
+        ],
+        "clicks": 0,
+        "impressions": 21,
+        "ctr": 0,
+        "position": 6.4,
+        "page": "https://mecivietnam.com/blogs/tu-van/3-ly-do-nen-lap-dat-cua-truot-tran-cong-nghiep"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/3-sai-lam-pho-bien-khien-nha-xuong-diet-con-trung-khong-hieu-qua"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3,
+        "page": "https://mecivietnam.com/blogs/tu-van/3-sai-lam-pho-bien-khien-nha-xuong-diet-con-trung-khong-hieu-qua"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/7-cach-chong-con-trung-vao-nha-hieu-qua"
+        ],
+        "clicks": 0,
+        "impressions": 33,
+        "ctr": 0,
+        "position": 6.3,
+        "page": "https://mecivietnam.com/blogs/tu-van/7-cach-chong-con-trung-vao-nha-hieu-qua"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bang-gia-sua-cua-cuon-nhanh-theo-tung-hang-muc-pho-bien"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 6.4,
+        "page": "https://mecivietnam.com/blogs/tu-van/bang-gia-sua-cua-cuon-nhanh-theo-tung-hang-muc-pho-bien"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat#1__thong_so_den_diet_con_trung_cua_meci_viet_nam"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10,
+        "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat#1__thong_so_den_diet_con_trung_cua_meci_viet_nam"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat#3__mua_den_diet_con_trung_meci_o_dau_"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10,
+        "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat#3__mua_den_diet_con_trung_meci_o_dau_"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#1__thong_so_ky_thuat_cua_quat_cat_gio_meci"
+        ],
+        "clicks": 0,
+        "impressions": 67,
+        "ctr": 0,
+        "position": 6.6,
+        "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#1__thong_so_ky_thuat_cua_quat_cat_gio_meci"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#2__bao_gia_quat_cat_gio_meci"
+        ],
+        "clicks": 0,
+        "impressions": 79,
+        "ctr": 0,
+        "position": 6.6,
+        "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#2__bao_gia_quat_cat_gio_meci"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#3__meci_viet_nam_cung_cap_quat_cat_gio_chat_luong_gia_tot"
+        ],
+        "clicks": 0,
+        "impressions": 66,
+        "ctr": 0,
+        "position": 7.1,
+        "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#3__meci_viet_nam_cung_cap_quat_cat_gio_chat_luong_gia_tot"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#4__cau_hoi_thuong_gap"
+        ],
+        "clicks": 0,
+        "impressions": 79,
+        "ctr": 0,
+        "position": 6.6,
+        "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#4__cau_hoi_thuong_gap"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bao-gia-rem-nhua-nam-cham-meci"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 6,
+        "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-rem-nhua-nam-cham-meci"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bao-lau-thi-nen-bao-duong-bao-tri-cua-cuon-nhanh-pvc"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "page": "https://mecivietnam.com/blogs/tu-van/bao-lau-thi-nen-bao-duong-bao-tri-cua-cuon-nhanh-pvc"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#1_1__bo_trum_tui_khi_la_gi_"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "page": "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#1_1__bo_trum_tui_khi_la_gi_"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#1__bo_trum_tui_khi_{dock_shelter__la_gi_"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7,
+        "page": "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#1__bo_trum_tui_khi_{dock_shelter__la_gi_"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#2__cau_tao_cua_bo_trum_tui_khi"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "page": "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#2__cau_tao_cua_bo_trum_tui_khi"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#3__vi_sao_he_thong_loading_dock_lai_can_co_bo_trum_tui_khi_"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8,
+        "page": "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#3__vi_sao_he_thong_loading_dock_lai_can_co_bo_trum_tui_khi_"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/cac-loi-thuong-gap-o-cua-cuon-nhanh"
+        ],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 5.7,
+        "page": "https://mecivietnam.com/blogs/tu-van/cac-loi-thuong-gap-o-cua-cuon-nhanh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/cach-chon-cua-cuon-cong-nghiep-phu-hop"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5,
+        "page": "https://mecivietnam.com/blogs/tu-van/cach-chon-cua-cuon-cong-nghiep-phu-hop"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/cach-han-che-tieng-on-cua-quat-cat-gio-hieu-qua"
+        ],
+        "clicks": 0,
+        "impressions": 31,
+        "ctr": 0,
+        "position": 7.9,
+        "page": "https://mecivietnam.com/blogs/tu-van/cach-han-che-tieng-on-cua-quat-cat-gio-hieu-qua"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/cau-tao-rem-nhua-nam-cham-meci"
+        ],
+        "clicks": 0,
+        "impressions": 64,
+        "ctr": 0,
+        "position": 7.0,
+        "page": "https://mecivietnam.com/blogs/tu-van/cau-tao-rem-nhua-nam-cham-meci"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/checklist-bao-tri-cua-cuon-nhanh-trong-nha-xuong-san-xuat"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 3.9,
+        "page": "https://mecivietnam.com/blogs/tu-van/checklist-bao-tri-cua-cuon-nhanh-trong-nha-xuong-san-xuat"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/co-nen-ghep-nhieu-quat-cat-gio-cho-cua-xuong-rong"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 7.6,
+        "page": "https://mecivietnam.com/blogs/tu-van/co-nen-ghep-nhieu-quat-cat-gio-cho-cua-xuong-rong"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/cua-cuon-nha-xuong-va-cua-cuon-gia-dung"
+        ],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 6.7,
+        "page": "https://mecivietnam.com/blogs/tu-van/cua-cuon-nha-xuong-va-cua-cuon-gia-dung"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/cua-cuon-nhanh-pvc-va-nan-nhom-cac-loi-thuong-gap-khac-nhau-the-nao"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 4.5,
+        "page": "https://mecivietnam.com/blogs/tu-van/cua-cuon-nhanh-pvc-va-nan-nhom-cac-loi-thuong-gap-khac-nhau-the-nao"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/cua-truot-tran-keo-tay-la-gi-nen-dung-keo-tay-hay-tu-dong"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10,
+        "page": "https://mecivietnam.com/blogs/tu-van/cua-truot-tran-keo-tay-la-gi-nen-dung-keo-tay-hay-tu-dong"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/dia-diem-cung-cap-cua-cuon-nhanh-pvc-uy-tin-chat-luong"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "page": "https://mecivietnam.com/blogs/tu-van/dia-diem-cung-cap-cua-cuon-nhanh-pvc-uy-tin-chat-luong"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/don-vi-thiet-ke-va-thi-cong-loading-dock-uy-tin"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 7.8,
+        "page": "https://mecivietnam.com/blogs/tu-van/don-vi-thiet-ke-va-thi-cong-loading-dock-uy-tin"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/hieu-dung-ve-do-day-rem-nhua-day-hon-chua-chac-tot-hon"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3,
+        "page": "https://mecivietnam.com/blogs/tu-van/hieu-dung-ve-do-day-rem-nhua-day-hon-chua-chac-tot-hon"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/khi-nao-nen-dung-van-hanh-cua-cuon-nhanh-de-tranh-hong-lan-rong"
+        ],
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 5.9,
+        "page": "https://mecivietnam.com/blogs/tu-van/khi-nao-nen-dung-van-hanh-cua-cuon-nhanh-de-tranh-hong-lan-rong"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/khi-nao-nen-sua-khi-nao-nen-thay-moi-cua-cuon-nhanh"
+        ],
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 5.2,
+        "page": "https://mecivietnam.com/blogs/tu-van/khi-nao-nen-sua-khi-nao-nen-thay-moi-cua-cuon-nhanh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/khu-vuc-xuat-nhap-hang-kho-kiem-soat-con-trung"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 3,
+        "page": "https://mecivietnam.com/blogs/tu-van/khu-vuc-xuat-nhap-hang-kho-kiem-soat-con-trung"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/loi-cua-cuon-nhanh-khong-dong-kin-va-cach-khac-phuc"
+        ],
+        "clicks": 0,
+        "impressions": 25,
+        "ctr": 0,
+        "position": 4.5,
+        "page": "https://mecivietnam.com/blogs/tu-van/loi-cua-cuon-nhanh-khong-dong-kin-va-cach-khac-phuc"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/luu-y-khi-chon-cua-truot-tran-phu-hop"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 3.2,
+        "page": "https://mecivietnam.com/blogs/tu-van/luu-y-khi-chon-cua-truot-tran-phu-hop"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/luu-y-su-dung-quat-cat-gio"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 5.9,
+        "page": "https://mecivietnam.com/blogs/tu-van/luu-y-su-dung-quat-cat-gio"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/meci-huong-dan-cach-chon-rem-nhua-pvc-dung-chuan"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 4.3,
+        "page": "https://mecivietnam.com/blogs/tu-van/meci-huong-dan-cach-chon-rem-nhua-pvc-dung-chuan"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/meci-thi-cong-loading-bay"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 4.9,
+        "page": "https://mecivietnam.com/blogs/tu-van/meci-thi-cong-loading-bay"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/meo-bao-tri-cua-cuon-nhanh-nha-xuong"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4,
+        "page": "https://mecivietnam.com/blogs/tu-van/meo-bao-tri-cua-cuon-nhanh-nha-xuong"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/nang-cap-cua-cuon-nhanh-nha-xuong-de-toi-uu-van-hanh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10,
+        "page": "https://mecivietnam.com/blogs/tu-van/nang-cap-cua-cuon-nhanh-nha-xuong-de-toi-uu-van-hanh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/nen-lap-rem-nhua-pvc-he-co-dinh-hay-he-keo-xep-cho-cua-kho"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 3.7,
+        "page": "https://mecivietnam.com/blogs/tu-van/nen-lap-rem-nhua-pvc-he-co-dinh-hay-he-keo-xep-cho-cua-kho"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/nen-tu-lam-rem-nhua-pvc-cong-nghiep-hay-thue-tron-goi"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 6,
+        "page": "https://mecivietnam.com/blogs/tu-van/nen-tu-lam-rem-nhua-pvc-cong-nghiep-hay-thue-tron-goi"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1_1__khu_vuc_cua_ra_vao"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.5,
+        "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1_1__khu_vuc_cua_ra_vao"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1_2__khu_vuc_co_su_dung_dieu_hoa"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.5,
+        "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1_2__khu_vuc_co_su_dung_dieu_hoa"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1_3__khu_vuc_co_tan_suat_di_chuyen_cao"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.5,
+        "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1_3__khu_vuc_co_tan_suat_di_chuyen_cao"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1__vi_tri_lap_dat_quat_cat_gio"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.5,
+        "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1__vi_tri_lap_dat_quat_cat_gio"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#2_1_cau_tao"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.5,
+        "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#2_1_cau_tao"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#2_2_nguyen_ly_quat_cat_gio"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.5,
+        "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#2_2_nguyen_ly_quat_cat_gio"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#2__nguyen_ly_quat_cat_gio_hoat_dong_nhu_the_nao_"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.5,
+        "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#2__nguyen_ly_quat_cat_gio_hoat_dong_nhu_the_nao_"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/nha-xuong-dien-tich-lon-can-bao-nhieu-den-diet-con-trung"
+        ],
+        "clicks": 0,
+        "impressions": 34,
+        "ctr": 0,
+        "position": 4.4,
+        "page": "https://mecivietnam.com/blogs/tu-van/nha-xuong-dien-tich-lon-can-bao-nhieu-den-diet-con-trung"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/phan-biet-rem-nhua-pvc-theo-thiet-ke-va-ung-dung"
+        ],
+        "clicks": 0,
+        "impressions": 65,
+        "ctr": 0,
+        "position": 7.1,
+        "page": "https://mecivietnam.com/blogs/tu-van/phan-biet-rem-nhua-pvc-theo-thiet-ke-va-ung-dung"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-chay-yeu-khong-ra-gio-nguyen-nhan-va-cach-ve-sinh"
+        ],
+        "clicks": 0,
+        "impressions": 69,
+        "ctr": 0,
+        "position": 7.1,
+        "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-chay-yeu-khong-ra-gio-nguyen-nhan-va-cach-ve-sinh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#1__nguyen_ly_hoat_dong_cua_quat_chan_gio"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 3,
+        "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#1__nguyen_ly_hoat_dong_cua_quat_chan_gio"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#2__quat_cat_gio_co_ton_dien_khong_"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 3,
+        "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#2__quat_cat_gio_co_ton_dien_khong_"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#3__vay_co_cach_nao_tiet_kiem_dien_khi_su_dung_quat_cat_gio_khong_"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 3,
+        "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#3__vay_co_cach_nao_tiet_kiem_dien_khi_su_dung_quat_cat_gio_khong_"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#4__meci_viet_nam_chuyen_cung_cap_va_lap_dat_quat_cat_gio_uy_tin"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 3,
+        "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#4__meci_viet_nam_chuyen_cung_cap_va_lap_dat_quat_cat_gio_uy_tin"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#5__cau_hoi_thuong_gap"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 3,
+        "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#5__cau_hoi_thuong_gap"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/quy-trinh-lap-dat-cua-cuon-nhanh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9,
+        "page": "https://mecivietnam.com/blogs/tu-van/quy-trinh-lap-dat-cua-cuon-nhanh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-co-giup-tiet-kiem-hoa-don-dien-lanh"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 4.2,
+        "page": "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-co-giup-tiet-kiem-hoa-don-dien-lanh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/sai-lam-khien-cua-cuon-nhanh-nhanh-hong"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3,
+        "page": "https://mecivietnam.com/blogs/tu-van/sai-lam-khien-cua-cuon-nhanh-nhanh-hong"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/san-nang-thuy-luc-co-the-chiu-tai-bao-nhieu-nen-chon-loai-nao"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 6.9,
+        "page": "https://mecivietnam.com/blogs/tu-van/san-nang-thuy-luc-co-the-chiu-tai-bao-nhieu-nen-chon-loai-nao"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/so-sanh-giai-phap-diet-con-trung-truyen-thong-va-hien-dai"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 5.5,
+        "page": "https://mecivietnam.com/blogs/tu-van/so-sanh-giai-phap-diet-con-trung-truyen-thong-va-hien-dai"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/sua-cam-bien-an-toan-cua-cuon-nhanh-trong-nha-xuong-nhung-loi-khong-nen-bo-qua"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6.7,
+        "page": "https://mecivietnam.com/blogs/tu-van/sua-cam-bien-an-toan-cua-cuon-nhanh-trong-nha-xuong-nhung-loi-khong-nen-bo-qua"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/sua-chua-cua-cuon-nhanh-va-dau-hieu-hu-hong-va-chi-phi-thuc-te"
+        ],
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 15.1,
+        "page": "https://mecivietnam.com/blogs/tu-van/sua-chua-cua-cuon-nhanh-va-dau-hieu-hu-hong-va-chi-phi-thuc-te"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi"
+        ],
+        "clicks": 0,
+        "impressions": 74,
+        "ctr": 0,
+        "position": 7.8,
+        "page": "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#1__tam_quan_trong_cua_viec_sua_chua_dung_cach_cac_thanh_phan_cua_cuon_nhanh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "page": "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#1__tam_quan_trong_cua_viec_sua_chua_dung_cach_cac_thanh_phan_cua_cuon_nhanh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#4__huong_dan_kiem_tra_va_xu_ly_so_bo_cac_loi_ray__truc__lo_xo_cua_cuon_nhanh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "page": "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#4__huong_dan_kiem_tra_va_xu_ly_so_bo_cac_loi_ray__truc__lo_xo_cua_cuon_nhanh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#5__meci_cung_cap_giai_phap_sua_chua_va_bao_tri_cua_cuon_nhanh_toan_dien"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "page": "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#5__meci_cung_cap_giai_phap_sua_chua_va_bao_tri_cua_cuon_nhanh_toan_dien"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#6__cau_hoi_thuong_gap__faq_"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "page": "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#6__cau_hoi_thuong_gap__faq_"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/tai-sao-chi-dung-den-diet-con-trung-van-chua-du"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 2,
+        "page": "https://mecivietnam.com/blogs/tu-van/tai-sao-chi-dung-den-diet-con-trung-van-chua-du"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/tai-sao-den-diet-con-trung-khong-diet-muoi"
+        ],
+        "clicks": 0,
+        "impressions": 34,
+        "ctr": 0,
+        "position": 5.4,
+        "page": "https://mecivietnam.com/blogs/tu-van/tai-sao-den-diet-con-trung-khong-diet-muoi"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/tai-sao-quat-cat-gio-bi-on-hon-binh-thuong"
+        ],
+        "clicks": 0,
+        "impressions": 49,
+        "ctr": 0,
+        "position": 5.5,
+        "page": "https://mecivietnam.com/blogs/tu-van/tai-sao-quat-cat-gio-bi-on-hon-binh-thuong"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/thay-tam-bat-nhua-pvc-cua-cuon-nhanh"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 7.3,
+        "page": "https://mecivietnam.com/blogs/tu-van/thay-tam-bat-nhua-pvc-cua-cuon-nhanh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/tieu-chi-chon-don-vi-sua-chua-cua-cuon-nhanh-uy-tin-cho-doanh-nghiep"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 9,
+        "page": "https://mecivietnam.com/blogs/tu-van/tieu-chi-chon-don-vi-sua-chua-cua-cuon-nhanh-uy-tin-cho-doanh-nghiep"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/tieu-chuan-kiem-soat-con-trung-trong-nha-may-xuat-khau-my-nhat"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6,
+        "page": "https://mecivietnam.com/blogs/tu-van/tieu-chuan-kiem-soat-con-trung-trong-nha-may-xuat-khau-my-nhat"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/top-5-cach-diet-con-trung-hieu-qua-cho-nha-xuong"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 5.8,
+        "page": "https://mecivietnam.com/blogs/tu-van/top-5-cach-diet-con-trung-hieu-qua-cho-nha-xuong"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/top-5-loi-thiet-ke-loading-dock-gay-anh-huong-cho-nha-xuong"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8.5,
+        "page": "https://mecivietnam.com/blogs/tu-van/top-5-loi-thiet-ke-loading-dock-gay-anh-huong-cho-nha-xuong"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/ung-dung-cua-cuon-truot-tran"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 5.7,
+        "page": "https://mecivietnam.com/blogs/tu-van/ung-dung-cua-cuon-truot-tran"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/ve-sinh-quat-cat-gio-bao-nhieu-tien-bang-gia-tham-khao-2026-tai-meci"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 2.7,
+        "page": "https://mecivietnam.com/blogs/tu-van/ve-sinh-quat-cat-gio-bao-nhieu-tien-bang-gia-tham-khao-2026-tai-meci"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/vi-sao-can-bao-tri-dinh-ky-cua-cuon-nhanh-trong-moi-truong-nha-xuong"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7.5,
+        "page": "https://mecivietnam.com/blogs/tu-van/vi-sao-can-bao-tri-dinh-ky-cua-cuon-nhanh-trong-moi-truong-nha-xuong"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/vi-sao-ket-hop-cua-cuon-nhanh-pvc-va-quat-cat-gio-dat-hieu-qua-hon-khi"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 22.5,
+        "page": "https://mecivietnam.com/blogs/tu-van/vi-sao-ket-hop-cua-cuon-nhanh-pvc-va-quat-cat-gio-dat-hieu-qua-hon-khi"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tu-van/vi-sao-loading-dock-phai-dam-bao-do-doc-va-do-bang-tuyet-doi"
+        ],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 11.8,
+        "page": "https://mecivietnam.com/blogs/tu-van/vi-sao-loading-dock-phai-dam-bao-do-doc-va-do-bang-tuyet-doi"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-leader-content"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 6.2,
+        "page": "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-leader-content"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-nhan-vien-kinh-doanh-khao-sat-cong-trinh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9,
+        "page": "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-nhan-vien-kinh-doanh-khao-sat-cong-trinh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-sale-admin"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8,
+        "page": "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-sale-admin"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/collections/all"
+        ],
+        "clicks": 0,
+        "impressions": 50,
+        "ctr": 0,
+        "position": 8.3,
+        "page": "https://mecivietnam.com/collections/all"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/collections/cua-cong-nghiep-meci-viet-nam"
+        ],
+        "clicks": 0,
+        "impressions": 44,
+        "ctr": 0,
+        "position": 10.5,
+        "page": "https://mecivietnam.com/collections/cua-cong-nghiep-meci-viet-nam"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/collections/san-pham-ngan-lanh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7,
+        "page": "https://mecivietnam.com/collections/san-pham-ngan-lanh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/collections/thiet-bi-loading-dock"
+        ],
+        "clicks": 0,
+        "impressions": 472,
+        "ctr": 0,
+        "position": 6.9,
+        "page": "https://mecivietnam.com/collections/thiet-bi-loading-dock"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/pages/lien-he?utm_source=google&utm_medium=site-link&gad_source=2&gad_campaignid=24080659599&gclid=CjwKCAiAlKrYBhBuEiwA4o3xozau07WFQiPzHFdIRIv9E8Sun4_FlyWm505DKgen8JIj5cIsAqz3ghoC3uwQAvD_BwE"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "page": "https://mecivietnam.com/pages/lien-he?utm_source=google&utm_medium=site-link&gad_source=2&gad_campaignid=24080659599&gclid=CjwKCAiAlKrYBhBuEiwA4o3xozau07WFQiPzHFdIRIv9E8Sun4_FlyWm505DKgen8JIj5cIsAqz3ghoC3uwQAvD_BwE"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/pages/llms-txt"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 2.3,
+        "page": "https://mecivietnam.com/pages/llms-txt"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/pages/ve-chung-toi"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 4.9,
+        "page": "https://mecivietnam.com/pages/ve-chung-toi"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/cua-cuon-dang-luoi"
+        ],
+        "clicks": 0,
+        "impressions": 94,
+        "ctr": 0,
+        "position": 10.5,
+        "page": "https://mecivietnam.com/products/cua-cuon-dang-luoi"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/cua-cuon-nhanh-dang-xep"
+        ],
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 5.1,
+        "page": "https://mecivietnam.com/products/cua-cuon-nhanh-dang-xep"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/cua-cuon-nhanh-kho-lanh"
+        ],
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 9.9,
+        "page": "https://mecivietnam.com/products/cua-cuon-nhanh-kho-lanh"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/cua-cuon-nhanh-nan-nhom"
+        ],
+        "clicks": 0,
+        "impressions": 44,
+        "ctr": 0,
+        "position": 8.2,
+        "page": "https://mecivietnam.com/products/cua-cuon-nhanh-nan-nhom"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/dem-bat-che-dockseal"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 6.9,
+        "page": "https://mecivietnam.com/products/dem-bat-che-dockseal"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/den-diet-con-trung-bang-dien"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 4.8,
+        "page": "https://mecivietnam.com/products/den-diet-con-trung-bang-dien"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/dock-bat-che"
+        ],
+        "clicks": 0,
+        "impressions": 36,
+        "ctr": 0,
+        "position": 7.3,
+        "page": "https://mecivietnam.com/products/dock-bat-che"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/he-keo-dat"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1,
+        "page": "https://mecivietnam.com/products/he-keo-dat"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/rem-nhua-chong-tinh-dien"
+        ],
+        "clicks": 0,
+        "impressions": 35,
+        "ctr": 0,
+        "position": 7.7,
+        "page": "https://mecivietnam.com/products/rem-nhua-chong-tinh-dien"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/rem-nhua-pvc-ngan-bui"
+        ],
+        "clicks": 0,
+        "impressions": 63,
+        "ctr": 0,
+        "position": 9.1,
+        "page": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-bui"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/rem-nhua-pvc-ngan-con-trung"
+        ],
+        "clicks": 0,
+        "impressions": 52,
+        "ctr": 0,
+        "position": 8.0,
+        "page": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-con-trung"
+      },
+      {
+        "keys": [
+          "https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh"
+        ],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 14.8,
+        "page": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh"
       }
     ],
     "sitemaps": [

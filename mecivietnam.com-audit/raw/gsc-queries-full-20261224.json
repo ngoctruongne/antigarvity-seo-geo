@@ -1,0 +1,4192 @@
+﻿{
+  "property": "sc-domain:mecivietnam.com",
+  "rows": [
+    {
+      "keys": [
+        "meci"
+      ],
+      "clicks": 14,
+      "impressions": 177,
+      "ctr": 7.91,
+      "position": 3.4,
+      "query": "meci"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a pvc"
+      ],
+      "clicks": 9,
+      "impressions": 428,
+      "ctr": 2.1,
+      "position": 6.9,
+      "query": "r\u00e8m nh\u1ef1a pvc"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n"
+      ],
+      "clicks": 8,
+      "impressions": 1712,
+      "ctr": 0.47,
+      "position": 4.0,
+      "query": "con thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "c\u1eeda tr\u01b0\u1ee3t tr\u1ea7n"
+      ],
+      "clicks": 4,
+      "impressions": 94,
+      "ctr": 4.26,
+      "position": 4.5,
+      "query": "c\u1eeda tr\u01b0\u1ee3t tr\u1ea7n"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty meci"
+      ],
+      "clicks": 3,
+      "impressions": 26,
+      "ctr": 11.54,
+      "position": 4.5,
+      "query": "c\u00f4ng ty meci"
+    },
+    {
+      "keys": [
+        "olam ph\u00fa y\u00ean"
+      ],
+      "clicks": 3,
+      "impressions": 42,
+      "ctr": 7.14,
+      "position": 9.6,
+      "query": "olam ph\u00fa y\u00ean"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty c\u1ed5 ph\u1ea7n c\u00f4ng nghi\u1ec7p m.e.c.i"
+      ],
+      "clicks": 2,
+      "impressions": 38,
+      "ctr": 5.26,
+      "position": 5.6,
+      "query": "c\u00f4ng ty c\u1ed5 ph\u1ea7n c\u00f4ng nghi\u1ec7p m.e.c.i"
+    },
+    {
+      "keys": [
+        "olam ti\u1ebfn nga"
+      ],
+      "clicks": 2,
+      "impressions": 61,
+      "ctr": 3.28,
+      "position": 6.6,
+      "query": "olam ti\u1ebfn nga"
+    },
+    {
+      "keys": [
+        "r\u00e8m pvc"
+      ],
+      "clicks": 2,
+      "impressions": 104,
+      "ctr": 1.92,
+      "position": 8.2,
+      "query": "r\u00e8m pvc"
+    },
+    {
+      "keys": [
+        "\u0111\u00e8n b\u1eaft c\u00f4n tr\u00f9ng nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 2,
+      "impressions": 11,
+      "ctr": 18.18,
+      "position": 3.5,
+      "query": "\u0111\u00e8n b\u1eaft c\u00f4n tr\u00f9ng nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "b\u1ed9 tr\u00f9m t\u00fai kh\u00ed"
+      ],
+      "clicks": 1,
+      "impressions": 57,
+      "ctr": 1.75,
+      "position": 1.9,
+      "query": "b\u1ed9 tr\u00f9m t\u00fai kh\u00ed"
+    },
+    {
+      "keys": [
+        "chi nh\u00e1nh c\u00f4ng ty tnhh olam vi\u1ec7t nam t\u1ea1i ti\u1ebfn nga"
+      ],
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 14.29,
+      "position": 8.6,
+      "query": "chi nh\u00e1nh c\u00f4ng ty tnhh olam vi\u1ec7t nam t\u1ea1i ti\u1ebfn nga"
+    },
+    {
+      "keys": [
+        "chi nh\u00e1nh c\u00f4ng ty tr\u00e1ch nhi\u1ec7m h\u1eefu h\u1ea1n olam vi\u1ec7t nam t\u1ea1i khu c\u00f4ng nghi\u1ec7p bi\u00ean h\u00f2a ii"
+      ],
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 8.33,
+      "position": 7.1,
+      "query": "chi nh\u00e1nh c\u00f4ng ty tr\u00e1ch nhi\u1ec7m h\u1eefu h\u1ea1n olam vi\u1ec7t nam t\u1ea1i khu c\u00f4ng nghi\u1ec7p bi\u00ean h\u00f2a ii"
+    },
+    {
+      "keys": [
+        "con bu \u0111\u00e8n"
+      ],
+      "clicks": 1,
+      "impressions": 14,
+      "ctr": 7.14,
+      "position": 8,
+      "query": "con bu \u0111\u00e8n"
+    },
+    {
+      "keys": [
+        "con thieu than"
+      ],
+      "clicks": 1,
+      "impressions": 34,
+      "ctr": 2.94,
+      "position": 2.0,
+      "query": "con thieu than"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n bay v\u00e0o nh\u00e0 la \u0111i\u1ec1m g\u00ec"
+      ],
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 14.29,
+      "position": 7,
+      "query": "con thi\u00eau th\u00e2n bay v\u00e0o nh\u00e0 la \u0111i\u1ec1m g\u00ec"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n l\u00e0 con g\u00ec"
+      ],
+      "clicks": 1,
+      "impressions": 368,
+      "ctr": 0.27,
+      "position": 3.0,
+      "query": "con thi\u00eau th\u00e2n l\u00e0 con g\u00ec"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n l\u00e0 g\u00ec"
+      ],
+      "clicks": 1,
+      "impressions": 136,
+      "ctr": 0.74,
+      "position": 3.6,
+      "query": "con thi\u00eau th\u00e2n l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n s\u1ed1ng bao l\u00e2u"
+      ],
+      "clicks": 1,
+      "impressions": 28,
+      "ctr": 3.57,
+      "position": 1.8,
+      "query": "con thi\u00eau th\u00e2n s\u1ed1ng bao l\u00e2u"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n s\u1ed1ng \u0111\u01b0\u1ee3c bao l\u00e2u"
+      ],
+      "clicks": 1,
+      "impressions": 31,
+      "ctr": 3.23,
+      "position": 1.6,
+      "query": "con thi\u00eau th\u00e2n s\u1ed1ng \u0111\u01b0\u1ee3c bao l\u00e2u"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n nhanh pvc"
+      ],
+      "clicks": 1,
+      "impressions": 104,
+      "ctr": 0.96,
+      "position": 7.8,
+      "query": "c\u1eeda cu\u1ed1n nhanh pvc"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n pvc"
+      ],
+      "clicks": 1,
+      "impressions": 21,
+      "ctr": 4.76,
+      "position": 4.0,
+      "query": "c\u1eeda cu\u1ed1n pvc"
+    },
+    {
+      "keys": [
+        "meci c\u1ea7n th\u01a1"
+      ],
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 50.0,
+      "position": 10,
+      "query": "meci c\u1ea7n th\u01a1"
+    },
+    {
+      "keys": [
+        "s\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c"
+      ],
+      "clicks": 1,
+      "impressions": 84,
+      "ctr": 1.19,
+      "position": 5.4,
+      "query": "s\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c"
+    },
+    {
+      "keys": [
+        "thi\u00eau th\u00e2n l\u00e0 j"
+      ],
+      "clicks": 1,
+      "impressions": 29,
+      "ctr": 3.45,
+      "position": 3.7,
+      "query": "thi\u00eau th\u00e2n l\u00e0 j"
+    },
+    {
+      "keys": [
+        "thi\u00eau th\u00e2n s\u1ed1ng \u0111\u01b0\u1ee3c bao l\u00e2u"
+      ],
+      "clicks": 1,
+      "impressions": 27,
+      "ctr": 3.7,
+      "position": 1.3,
+      "query": "thi\u00eau th\u00e2n s\u1ed1ng \u0111\u01b0\u1ee3c bao l\u00e2u"
+    },
+    {
+      "keys": [
+        "v\u00f2ng \u0111\u1eddi con thi\u00eau th\u00e2n"
+      ],
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 25.0,
+      "position": 1.8,
+      "query": "v\u00f2ng \u0111\u1eddi con thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "v\u00f2ng \u0111\u1eddi c\u1ee7a thi\u00eau th\u00e2n"
+      ],
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 50.0,
+      "position": 2,
+      "query": "v\u00f2ng \u0111\u1eddi c\u1ee7a thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "\u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 1,
+      "impressions": 60,
+      "ctr": 1.67,
+      "position": 13.2,
+      "query": "\u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "\u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng c\u00f4ng nghi\u1ec7p"
+      ],
+      "clicks": 1,
+      "impressions": 20,
+      "ctr": 5.0,
+      "position": 6.7,
+      "query": "\u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng c\u00f4ng nghi\u1ec7p"
+    },
+    {
+      "keys": [
+        "02838125848"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 34,
+      "query": "02838125848"
+    },
+    {
+      "keys": [
+        "0312569553"
+      ],
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 8.5,
+      "query": "0312569553"
+    },
+    {
+      "keys": [
+        "216 ho\u00e0ng ng\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 64,
+      "query": "216 ho\u00e0ng ng\u00e2n"
+    },
+    {
+      "keys": [
+        "2m"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "2m"
+    },
+    {
+      "keys": [
+        "a loading dock"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "a loading dock"
+    },
+    {
+      "keys": [
+        "acson air curtain catalogue"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 80,
+      "query": "acson air curtain catalogue"
+    },
+    {
+      "keys": [
+        "bay load"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "bay load"
+    },
+    {
+      "keys": [
+        "b\u00e1o gi\u00e1 c\u1eeda cu\u1ed1n nhanh"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 50.7,
+      "query": "b\u00e1o gi\u00e1 c\u1eeda cu\u1ed1n nhanh"
+    },
+    {
+      "keys": [
+        "b\u00e1o gi\u00e1 c\u1eeda cu\u1ed1n nhanh pvc"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 26.2,
+      "query": "b\u00e1o gi\u00e1 c\u1eeda cu\u1ed1n nhanh pvc"
+    },
+    {
+      "keys": [
+        "b\u00f3ng \u0111\u00e8n b\u1eaft c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "query": "b\u00f3ng \u0111\u00e8n b\u1eaft c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "b\u00f3ng \u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 10.4,
+      "query": "b\u00f3ng \u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "b\u1ea1t che"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 85,
+      "query": "b\u1ea1t che"
+    },
+    {
+      "keys": [
+        "b\u1ea1t cu\u1ed1n"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 72,
+      "query": "b\u1ea1t cu\u1ed1n"
+    },
+    {
+      "keys": [
+        "b\u1ea1t pvc"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 80.3,
+      "query": "b\u1ea1t pvc"
+    },
+    {
+      "keys": [
+        "b\u1ea3n v\u1ebd c\u1eeda tr\u01b0\u1ee3t nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 29,
+      "query": "b\u1ea3n v\u1ebd c\u1eeda tr\u01b0\u1ee3t nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "b\u1eaft c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 9,
+      "query": "b\u1eaft c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "b\u1ecd thi\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 3.5,
+      "query": "b\u1ecd thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "cagey dock near me"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "query": "cagey dock near me"
+    },
+    {
+      "keys": [
+        "cemcit aip"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 93,
+      "query": "cemcit aip"
+    },
+    {
+      "keys": [
+        "chi nh\u00e1nh c\u00f4ng ty tnhh olam vi\u1ec7t nam t\u1ea1i kcn bi\u00ean h\u00f2a ii"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 6.7,
+      "query": "chi nh\u00e1nh c\u00f4ng ty tnhh olam vi\u1ec7t nam t\u1ea1i kcn bi\u00ean h\u00f2a ii"
+    },
+    {
+      "keys": [
+        "chi nh\u00e1nh c\u00f4ng ty tnhh olam vi\u1ec7t nam t\u1ea1i khu c\u00f4ng nghi\u1ec7p bi\u00ean h\u00f2a ii"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 7.3,
+      "query": "chi nh\u00e1nh c\u00f4ng ty tnhh olam vi\u1ec7t nam t\u1ea1i khu c\u00f4ng nghi\u1ec7p bi\u00ean h\u00f2a ii"
+    },
+    {
+      "keys": [
+        "chi nh\u00e1nh c\u00f4ng ty tr\u00e1ch nhi\u1ec7m h\u1eefu h\u1ea1n olam vi\u1ec7t nam t\u1ea1i ti\u1ebfn nga"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 9,
+      "query": "chi nh\u00e1nh c\u00f4ng ty tr\u00e1ch nhi\u1ec7m h\u1eefu h\u1ea1n olam vi\u1ec7t nam t\u1ea1i ti\u1ebfn nga"
+    },
+    {
+      "keys": [
+        "cho m\u00ecnh xem \u1ea3nh \u0111\u01b0\u1ee3c kh\u00f4ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "query": "cho m\u00ecnh xem \u1ea3nh \u0111\u01b0\u1ee3c kh\u00f4ng"
+    },
+    {
+      "keys": [
+        "cho t\u00f4i h\u00ecnh \u1ea3nh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 13,
+      "query": "cho t\u00f4i h\u00ecnh \u1ea3nh"
+    },
+    {
+      "keys": [
+        "cho t\u00f4i \u1ea3nh th\u1ef1c t\u1ebf"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "query": "cho t\u00f4i \u1ea3nh th\u1ef1c t\u1ebf"
+    },
+    {
+      "keys": [
+        "cho xem \u1ea3nh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4,
+      "query": "cho xem \u1ea3nh"
+    },
+    {
+      "keys": [
+        "cho xin h\u00ecnh \u1ea3nh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "cho xin h\u00ecnh \u1ea3nh"
+    },
+    {
+      "keys": [
+        "cj c\u1ea7u tre long an"
+      ],
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 8.8,
+      "query": "cj c\u1ea7u tre long an"
+    },
+    {
+      "keys": [
+        "cj food"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2,
+      "query": "cj food"
+    },
+    {
+      "keys": [
+        "cj food hi\u1ec7p ph\u01b0\u1edbc"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 8.7,
+      "query": "cj food hi\u1ec7p ph\u01b0\u1edbc"
+    },
+    {
+      "keys": [
+        "cj food long an"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 17,
+      "query": "cj food long an"
+    },
+    {
+      "keys": [
+        "cj long an"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "query": "cj long an"
+    },
+    {
+      "keys": [
+        "co nh\u1ef1a pvc"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 42,
+      "query": "co nh\u1ef1a pvc"
+    },
+    {
+      "keys": [
+        "con ch\u00ed th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 4.7,
+      "query": "con ch\u00ed th\u00e2n"
+    },
+    {
+      "keys": [
+        "con di\u1ec7t"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 8.6,
+      "query": "con di\u1ec7t"
+    },
+    {
+      "keys": [
+        "con g\u00ec hay bay quanh b\u00f3ng \u0111\u00e8n"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
+      "query": "con g\u00ec hay bay quanh b\u00f3ng \u0111\u00e8n"
+    },
+    {
+      "keys": [
+        "con g\u00ec hay bay v\u00e0o b\u00f3ng \u0111\u00e8n"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 9.3,
+      "query": "con g\u00ec hay bay v\u00e0o b\u00f3ng \u0111\u00e8n"
+    },
+    {
+      "keys": [
+        "con g\u00ec hay bu v\u00e0o b\u00f3ng \u0111\u00e8n"
+      ],
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 6.9,
+      "query": "con g\u00ec hay bu v\u00e0o b\u00f3ng \u0111\u00e8n"
+    },
+    {
+      "keys": [
+        "con ph\u00f9 du c\u00f3 ph\u1ea3i l\u00e0 con thi\u00eau th\u00e2n kh\u00f4ng"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10,
+      "query": "con ph\u00f9 du c\u00f3 ph\u1ea3i l\u00e0 con thi\u00eau th\u00e2n kh\u00f4ng"
+    },
+    {
+      "keys": [
+        "con ph\u00f9 du v\u00e0 con thi\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 7.6,
+      "query": "con ph\u00f9 du v\u00e0 con thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "con ru\u1ed3i r\u01a1i v\u00e0o c\u1ed1c n\u01b0\u1edbc"
+      ],
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 6.5,
+      "query": "con ru\u1ed3i r\u01a1i v\u00e0o c\u1ed1c n\u01b0\u1edbc"
+    },
+    {
+      "keys": [
+        "con thieu"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
+      "query": "con thieu"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n bay v\u00e0o nh\u00e0"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 8,
+      "query": "con thi\u00eau th\u00e2n bay v\u00e0o nh\u00e0"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n c\u00f2n g\u1ecdi l\u00e0 con g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 113,
+      "ctr": 0,
+      "position": 6.1,
+      "query": "con thi\u00eau th\u00e2n c\u00f2n g\u1ecdi l\u00e0 con g\u00ec"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n c\u00f3 c\u1eafn kh\u00f4ng"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 1.7,
+      "query": "con thi\u00eau th\u00e2n c\u00f3 c\u1eafn kh\u00f4ng"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n g\u00e2y ng\u1ee9a"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 3,
+      "query": "con thi\u00eau th\u00e2n g\u00e2y ng\u1ee9a"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n lao v\u00e0o l\u1eeda"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "query": "con thi\u00eau th\u00e2n lao v\u00e0o l\u1eeda"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n l\u00e0 con g\u00ec?"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 3.2,
+      "query": "con thi\u00eau th\u00e2n l\u00e0 con g\u00ec?"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n l\u00e0 con j"
+      ],
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 2.8,
+      "query": "con thi\u00eau th\u00e2n l\u00e0 con j"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n m\u00e0u xanh"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 8.8,
+      "query": "con thi\u00eau th\u00e2n m\u00e0u xanh"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n m\u00e0u \u0111en"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 3.5,
+      "query": "con thi\u00eau th\u00e2n m\u00e0u \u0111en"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n ngh\u0129a l\u00e0 g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 3,
+      "query": "con thi\u00eau th\u00e2n ngh\u0129a l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n nh\u01b0 th\u1ebf n\u00e0o"
+      ],
+      "clicks": 0,
+      "impressions": 40,
+      "ctr": 0,
+      "position": 2.7,
+      "query": "con thi\u00eau th\u00e2n nh\u01b0 th\u1ebf n\u00e0o"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n nh\u1ecf"
+      ],
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 1.8,
+      "query": "con thi\u00eau th\u00e2n nh\u1ecf"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n ti\u1ebfng anh l\u00e0 g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 6,
+      "query": "con thi\u00eau th\u00e2n ti\u1ebfng anh l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n v\u00e0 con m\u1ed1i"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 3.3,
+      "query": "con thi\u00eau th\u00e2n v\u00e0 con m\u1ed1i"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n \u0103n g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 3,
+      "query": "con thi\u00eau th\u00e2n \u0103n g\u00ec"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n \u1ea9n d\u1ee5"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "query": "con thi\u00eau th\u00e2n \u1ea9n d\u1ee5"
+    },
+    {
+      "keys": [
+        "con th\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 4.8,
+      "query": "con th\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "con th\u00ed th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 4.2,
+      "query": "con th\u00ed th\u00e2n"
+    },
+    {
+      "keys": [
+        "con th\u1ea7n l\u00e0 g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 8.2,
+      "query": "con th\u1ea7n l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "con th\u1ea7n l\u00e0 sao"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "query": "con th\u1ea7n l\u00e0 sao"
+    },
+    {
+      "keys": [
+        "con t\u00ed th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 4.2,
+      "query": "con t\u00ed th\u00e2n"
+    },
+    {
+      "keys": [
+        "con t\u00fd th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 3.2,
+      "query": "con t\u00fd th\u00e2n"
+    },
+    {
+      "keys": [
+        "con t\u00fd th\u00e2n l\u00e0 con g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 7.2,
+      "query": "con t\u00fd th\u00e2n l\u00e0 con g\u00ec"
+    },
+    {
+      "keys": [
+        "con \u0111\u00f3 l\u00e0 g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2,
+      "query": "con \u0111\u00f3 l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "container loading bay"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "query": "container loading bay"
+    },
+    {
+      "keys": [
+        "cty olam"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5.5,
+      "query": "cty olam"
+    },
+    {
+      "keys": [
+        "cty olam t\u00e2n c\u1ea3ng"
+      ],
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 9.5,
+      "query": "cty olam t\u00e2n c\u1ea3ng"
+    },
+    {
+      "keys": [
+        "cua cuon nhanh"
+      ],
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 25.9,
+      "query": "cua cuon nhanh"
+    },
+    {
+      "keys": [
+        "cua cuon nhanh pvc"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 4.7,
+      "query": "cua cuon nhanh pvc"
+    },
+    {
+      "keys": [
+        "cua cuon nhua pvc"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 7.2,
+      "query": "cua cuon nhua pvc"
+    },
+    {
+      "keys": [
+        "cu\u1ed9n m\u00e0ng nh\u1ef1a pvc"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 15,
+      "query": "cu\u1ed9n m\u00e0ng nh\u1ef1a pvc"
+    },
+    {
+      "keys": [
+        "cu\u1ed9n nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 1.5,
+      "query": "cu\u1ed9n nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "cu\u1ed9n nh\u1ef1a d\u1ebbo"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "query": "cu\u1ed9n nh\u1ef1a d\u1ebbo"
+    },
+    {
+      "keys": [
+        "cu\u1ed9n nh\u1ef1a pvc"
+      ],
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 3.3,
+      "query": "cu\u1ed9n nh\u1ef1a pvc"
+    },
+    {
+      "keys": [
+        "cu\u1ed9n plastic"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3.5,
+      "query": "cu\u1ed9n plastic"
+    },
+    {
+      "keys": [
+        "cu\u1ed9n pvc"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 5.8,
+      "query": "cu\u1ed9n pvc"
+    },
+    {
+      "keys": [
+        "cu\u1ed9n r\u00e8m nh\u1ef1a pvc"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10,
+      "query": "cu\u1ed9n r\u00e8m nh\u1ef1a pvc"
+    },
+    {
+      "keys": [
+        "c\u00e1c lo\u1ea1i h\u00e0ng h\u00f3a ph\u1ea3i kh\u1eed tr\u00f9ng"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 40,
+      "query": "c\u00e1c lo\u1ea1i h\u00e0ng h\u00f3a ph\u1ea3i kh\u1eed tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "c\u00e1c lo\u1ea1i thi\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4,
+      "query": "c\u00e1c lo\u1ea1i thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "c\u00e1ch ch\u1ec9nh l\u00f2 xo c\u1eeda cu\u1ed1n"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 13,
+      "query": "c\u00e1ch ch\u1ec9nh l\u00f2 xo c\u1eeda cu\u1ed1n"
+    },
+    {
+      "keys": [
+        "c\u00e1ch di\u1ec7t con thi\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 5.1,
+      "query": "c\u00e1ch di\u1ec7t con thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "c\u00e1ch di\u1ec7t con thi\u00eau th\u00e2n trong nh\u00e0"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 5.6,
+      "query": "c\u00e1ch di\u1ec7t con thi\u00eau th\u00e2n trong nh\u00e0"
+    },
+    {
+      "keys": [
+        "c\u00e1ch di\u1ec7t thi\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 6.2,
+      "query": "c\u00e1ch di\u1ec7t thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "c\u00e1ch \u0111u\u1ed5i con thi\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 5.3,
+      "query": "c\u00e1ch \u0111u\u1ed5i con thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "c\u00e1ch \u0111u\u1ed5i con thi\u00eau th\u00e2n ra kh\u1ecfi nh\u00e0"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 6.8,
+      "query": "c\u00e1ch \u0111u\u1ed5i con thi\u00eau th\u00e2n ra kh\u1ecfi nh\u00e0"
+    },
+    {
+      "keys": [
+        "c\u00e1ch \u0111u\u1ed5i thi\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 4.2,
+      "query": "c\u00e1ch \u0111u\u1ed5i thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "c\u00e1ch \u0111u\u1ed5i thi\u00eau th\u00e2n bay v\u00e0o nh\u00e0"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "query": "c\u00e1ch \u0111u\u1ed5i thi\u00eau th\u00e2n bay v\u00e0o nh\u00e0"
+    },
+    {
+      "keys": [
+        "c\u00f3 h\u00e3y gi\u00fap t\u00f4i"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "c\u00f3 h\u00e3y gi\u00fap t\u00f4i"
+    },
+    {
+      "keys": [
+        "c\u00f3 \u0111\u1ed9c h\u1ea1i g\u00ec ko"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "c\u00f3 \u0111\u1ed9c h\u1ea1i g\u00ec ko"
+    },
+    {
+      "keys": [
+        "c\u00f3 \u1ea3nh kh\u00f4ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "c\u00f3 \u1ea3nh kh\u00f4ng"
+    },
+    {
+      "keys": [
+        "c\u00f4ng d\u1ee5ng l\u00e0 g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
+      "query": "c\u00f4ng d\u1ee5ng l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "c\u00f4ng nghi\u1ec7p"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
+      "query": "c\u00f4ng nghi\u1ec7p"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty cp c\u00f4ng nghi\u1ec7p meci s\u00e0i g\u00f2n"
+      ],
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 8.4,
+      "query": "c\u00f4ng ty cp c\u00f4ng nghi\u1ec7p meci s\u00e0i g\u00f2n"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty c\u1ed5 ph\u1ea7n c\u00f4ng nghi\u1ec7p meci s\u00e0i g\u00f2n"
+      ],
+      "clicks": 0,
+      "impressions": 73,
+      "ctr": 0,
+      "position": 14.9,
+      "query": "c\u00f4ng ty c\u1ed5 ph\u1ea7n c\u00f4ng nghi\u1ec7p meci s\u00e0i g\u00f2n"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty dksh b\u00ecnh d\u01b0\u01a1ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 64,
+      "query": "c\u00f4ng ty dksh b\u00ecnh d\u01b0\u01a1ng"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty olam"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 11.2,
+      "query": "c\u00f4ng ty olam"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty olam bi\u00ean h\u00f2a"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 48.5,
+      "query": "c\u00f4ng ty olam bi\u00ean h\u00f2a"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty olam c\u1ee7a n\u01b0\u1edbc n\u00e0o"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 9.5,
+      "query": "c\u00f4ng ty olam c\u1ee7a n\u01b0\u1edbc n\u00e0o"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty olam ph\u00fa y\u00ean"
+      ],
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 3.6,
+      "query": "c\u00f4ng ty olam ph\u00fa y\u00ean"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty olam s\u1ea3n xu\u1ea5t g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 18,
+      "query": "c\u00f4ng ty olam s\u1ea3n xu\u1ea5t g\u00ec"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty tnhh meito vi\u1ec7t nam"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 45,
+      "query": "c\u00f4ng ty tnhh meito vi\u1ec7t nam"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty tnhh olam foods vi\u1ec7t nam"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "query": "c\u00f4ng ty tnhh olam foods vi\u1ec7t nam"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty tnhh olam vi\u1ec7t nam"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 12.5,
+      "query": "c\u00f4ng ty tnhh olam vi\u1ec7t nam"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty tnhh spartronics vi\u1ec7t nam"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 64,
+      "query": "c\u00f4ng ty tnhh spartronics vi\u1ec7t nam"
+    },
+    {
+      "keys": [
+        "c\u00f4ng ty tr\u00e1ch nhi\u1ec7m h\u1eefu h\u1ea1n olam vi\u1ec7t nam"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 22.5,
+      "query": "c\u00f4ng ty tr\u00e1ch nhi\u1ec7m h\u1eefu h\u1ea1n olam vi\u1ec7t nam"
+    },
+    {
+      "keys": [
+        "c\u1ea7n l\u00e0m g\u00ec \u0111\u1ec3 gi\u1eef nh\u00e0 s\u1ea1ch tho\u00e1ng kh\u00f4ng c\u00f4n tr\u00f9ng?"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "c\u1ea7n l\u00e0m g\u00ec \u0111\u1ec3 gi\u1eef nh\u00e0 s\u1ea1ch tho\u00e1ng kh\u00f4ng c\u00f4n tr\u00f9ng?"
+    },
+    {
+      "keys": [
+        "c\u1eaft gi\u00f3"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 6,
+      "query": "c\u1eaft gi\u00f3"
+    },
+    {
+      "keys": [
+        "c\u1eeb nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 63.5,
+      "query": "c\u1eeb nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n"
+      ],
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 90.5,
+      "query": "c\u1eeda cu\u1ed1n"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n b\u1ea1t"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 6.8,
+      "query": "c\u1eeda cu\u1ed1n b\u1ea1t"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n b\u1ea1t t\u1ef1 \u0111\u1ed9ng"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8.5,
+      "query": "c\u1eeda cu\u1ed1n b\u1ea1t t\u1ef1 \u0111\u1ed9ng"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n b\u1ecb k\u00eau"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 25,
+      "query": "c\u1eeda cu\u1ed1n b\u1ecb k\u00eau"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n d\u1ea1ng l\u01b0\u1edbi"
+      ],
+      "clicks": 0,
+      "impressions": 70,
+      "ctr": 0,
+      "position": 12.1,
+      "query": "c\u1eeda cu\u1ed1n d\u1ea1ng l\u01b0\u1edbi"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n l\u01b0\u1edbi"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 5.9,
+      "query": "c\u1eeda cu\u1ed1n l\u01b0\u1edbi"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n nan nh\u00f4m"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "query": "c\u1eeda cu\u1ed1n nan nh\u00f4m"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n nhanh"
+      ],
+      "clicks": 0,
+      "impressions": 93,
+      "ctr": 0,
+      "position": 21.4,
+      "query": "c\u1eeda cu\u1ed1n nhanh"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n nhanh coad"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 29.2,
+      "query": "c\u1eeda cu\u1ed1n nhanh coad"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n nhanh kho l\u1ea1nh"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 17.3,
+      "query": "c\u1eeda cu\u1ed1n nhanh kho l\u1ea1nh"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 13,
+      "query": "c\u1eeda cu\u1ed1n nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n nh\u00f4m"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 13.3,
+      "query": "c\u1eeda cu\u1ed1n nh\u00f4m"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "query": "c\u1eeda cu\u1ed1n nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n nh\u1ef1a pvc"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 7,
+      "query": "c\u1eeda cu\u1ed1n nh\u1ef1a pvc"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n ph\u00f2ng s\u1ea1ch"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 51.3,
+      "query": "c\u1eeda cu\u1ed1n ph\u00f2ng s\u1ea1ch"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n pvc h\u00e0n qu\u1ed1c"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 41.7,
+      "query": "c\u1eeda cu\u1ed1n pvc h\u00e0n qu\u1ed1c"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n t\u1ed1c \u0111\u1ed9 cao"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 39,
+      "query": "c\u1eeda cu\u1ed1n t\u1ed1c \u0111\u1ed9 cao"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n \u0111\u00f3ng m\u1edf nhanh"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 13.3,
+      "query": "c\u1eeda cu\u1ed1n \u0111\u00f3ng m\u1edf nhanh"
+    },
+    {
+      "keys": [
+        "c\u1eeda dock"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "query": "c\u1eeda dock"
+    },
+    {
+      "keys": [
+        "c\u1eeda dock l\u00e0 g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6.5,
+      "query": "c\u1eeda dock l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "c\u1eeda l\u01b0\u1edbi"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 38,
+      "query": "c\u1eeda l\u01b0\u1edbi"
+    },
+    {
+      "keys": [
+        "c\u1eeda l\u01b0\u1edbi inox ch\u1ed1ng c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "query": "c\u1eeda l\u01b0\u1edbi inox ch\u1ed1ng c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "c\u1eeda nh\u00f4m xingfa qu\u1ea3ng \u0111\u00f4ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 100,
+      "query": "c\u1eeda nh\u00f4m xingfa qu\u1ea3ng \u0111\u00f4ng"
+    },
+    {
+      "keys": [
+        "c\u1eeda n\u00e0y l\u00e0 c\u1eeda g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "query": "c\u1eeda n\u00e0y l\u00e0 c\u1eeda g\u00ec"
+    },
+    {
+      "keys": [
+        "c\u1eeda pvc"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 71.7,
+      "query": "c\u1eeda pvc"
+    },
+    {
+      "keys": [
+        "c\u1eeda ra v\u00e0o"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4,
+      "query": "c\u1eeda ra v\u00e0o"
+    },
+    {
+      "keys": [
+        "c\u1eeda tr\u01b0\u1ee3t panel"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 38,
+      "query": "c\u1eeda tr\u01b0\u1ee3t panel"
+    },
+    {
+      "keys": [
+        "c\u1eeda tr\u01b0\u1ee3t tr\u1ea7n c\u00f4ng nghi\u1ec7p"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 5.7,
+      "query": "c\u1eeda tr\u01b0\u1ee3t tr\u1ea7n c\u00f4ng nghi\u1ec7p"
+    },
+    {
+      "keys": [
+        "c\u1eeda tr\u01b0\u1ee3t tr\u1ea7n overhead door"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 5,
+      "query": "c\u1eeda tr\u01b0\u1ee3t tr\u1ea7n overhead door"
+    },
+    {
+      "keys": [
+        "c\u1eeda \u0111\u00f3ng m\u1edf nhanh"
+      ],
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 16.4,
+      "query": "c\u1eeda \u0111\u00f3ng m\u1edf nhanh"
+    },
+    {
+      "keys": [
+        "den diet con trung"
+      ],
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 23.1,
+      "query": "den diet con trung"
+    },
+    {
+      "keys": [
+        "dock"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "query": "dock"
+    },
+    {
+      "keys": [
+        "dock h\u00e0ng"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 13.8,
+      "query": "dock h\u00e0ng"
+    },
+    {
+      "keys": [
+        "dock loading"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "dock loading"
+    },
+    {
+      "keys": [
+        "dock l\u00e0 g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4,
+      "query": "dock l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "dock shelter"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 4.8,
+      "query": "dock shelter"
+    },
+    {
+      "keys": [
+        "dock shelter l\u00e0 g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 10.3,
+      "query": "dock shelter l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "donde venden pvc"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 30,
+      "query": "donde venden pvc"
+    },
+    {
+      "keys": [
+        "fancy food"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "query": "fancy food"
+    },
+    {
+      "keys": [
+        "fancyfood"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 7.7,
+      "query": "fancyfood"
+    },
+    {
+      "keys": [
+        "gi\u00e1 bao nhi\u00eau"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 15,
+      "query": "gi\u00e1 bao nhi\u00eau"
+    },
+    {
+      "keys": [
+        "gi\u00e1 c\u1eeda cu\u1ed1n nhanh"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 41.7,
+      "query": "gi\u00e1 c\u1eeda cu\u1ed1n nhanh"
+    },
+    {
+      "keys": [
+        "gi\u00e1 qu\u1ea1t c\u1eaft gi\u00f3"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 7.1,
+      "query": "gi\u00e1 qu\u1ea1t c\u1eaft gi\u00f3"
+    },
+    {
+      "keys": [
+        "gi\u00e1 v\u00e1ch ng\u0103n ph\u00f2ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "query": "gi\u00e1 v\u00e1ch ng\u0103n ph\u00f2ng"
+    },
+    {
+      "keys": [
+        "gi\u1edbi thi\u1ec7u v\u1ec1 c\u00f4ng ty olam vi\u1ec7t nam"
+      ],
+      "clicks": 0,
+      "impressions": 28,
+      "ctr": 0,
+      "position": 9.8,
+      "query": "gi\u1edbi thi\u1ec7u v\u1ec1 c\u00f4ng ty olam vi\u1ec7t nam"
+    },
+    {
+      "keys": [
+        "gl1s"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
+      "query": "gl1s"
+    },
+    {
+      "keys": [
+        "hoa lam group"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 88,
+      "query": "hoa lam group"
+    },
+    {
+      "keys": [
+        "h\u00ecnh \u1ea3nh"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 1,
+      "query": "h\u00ecnh \u1ea3nh"
+    },
+    {
+      "keys": [
+        "h\u00ecnh \u1ea3nh con thi\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 51,
+      "ctr": 0,
+      "position": 3.0,
+      "query": "h\u00ecnh \u1ea3nh con thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "h\u00ecnh \u1ea3nh giao h\u00e0ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 14,
+      "query": "h\u00ecnh \u1ea3nh giao h\u00e0ng"
+    },
+    {
+      "keys": [
+        "h\u00ecnh \u1ea3nh ph\u00e2n bi\u1ec7t"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "h\u00ecnh \u1ea3nh ph\u00e2n bi\u1ec7t"
+    },
+    {
+      "keys": [
+        "kho ti\u1ebfn nga \u0111\u1ed3ng nai"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 8.3,
+      "query": "kho ti\u1ebfn nga \u0111\u1ed3ng nai"
+    },
+    {
+      "keys": [
+        "kh\u00f4ng ph\u1ea3i"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7,
+      "query": "kh\u00f4ng ph\u1ea3i"
+    },
+    {
+      "keys": [
+        "loading bat"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "loading bat"
+    },
+    {
+      "keys": [
+        "loading bay"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 3,
+      "query": "loading bay"
+    },
+    {
+      "keys": [
+        "loading bay dock leveller"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "query": "loading bay dock leveller"
+    },
+    {
+      "keys": [
+        "loading bay l\u00e0 g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 75,
+      "ctr": 0,
+      "position": 2.5,
+      "query": "loading bay l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "loading bay near me"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 17,
+      "query": "loading bay near me"
+    },
+    {
+      "keys": [
+        "loading bays"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 5.7,
+      "query": "loading bays"
+    },
+    {
+      "keys": [
+        "loading deck"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7,
+      "query": "loading deck"
+    },
+    {
+      "keys": [
+        "loading dock"
+      ],
+      "clicks": 0,
+      "impressions": 361,
+      "ctr": 0,
+      "position": 6.4,
+      "query": "loading dock"
+    },
+    {
+      "keys": [
+        "loading dock l\u00e0 g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 6.1,
+      "query": "loading dock l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "loading dock."
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "loading dock."
+    },
+    {
+      "keys": [
+        "loading entrance"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "query": "loading entrance"
+    },
+    {
+      "keys": [
+        "loading g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 8.2,
+      "query": "loading g\u00ec"
+    },
+    {
+      "keys": [
+        "loading la g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 9.9,
+      "query": "loading la g\u00ec"
+    },
+    {
+      "keys": [
+        "loading l\u00e0 gi"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2,
+      "query": "loading l\u00e0 gi"
+    },
+    {
+      "keys": [
+        "loading l\u00e0 g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 18,
+      "query": "loading l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "loading/unloading bay"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "loading/unloading bay"
+    },
+    {
+      "keys": [
+        "logo meci"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 1,
+      "query": "logo meci"
+    },
+    {
+      "keys": [
+        "l\u00e0m sao ng\u0103n c\u00f4n tr\u00f9ng tr\u00ean s\u00e0n hi\u1ec7u qu\u1ea3?"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 7.8,
+      "query": "l\u00e0m sao ng\u0103n c\u00f4n tr\u00f9ng tr\u00ean s\u00e0n hi\u1ec7u qu\u1ea3?"
+    },
+    {
+      "keys": [
+        "l\u00f2 xo c\u1eeda cu\u1ed1n"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 18,
+      "query": "l\u00f2 xo c\u1eeda cu\u1ed1n"
+    },
+    {
+      "keys": [
+        "l\u1eafp c\u1eeda cu\u1ed1n"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 115,
+      "query": "l\u1eafp c\u1eeda cu\u1ed1n"
+    },
+    {
+      "keys": [
+        "l\u1eafp d\u1ef1ng nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5.5,
+      "query": "l\u1eafp d\u1ef1ng nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "m.e.c.i"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "m.e.c.i"
+    },
+    {
+      "keys": [
+        "man nhua pvc"
+      ],
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 8.1,
+      "query": "man nhua pvc"
+    },
+    {
+      "keys": [
+        "mci vi\u1ec7t nam"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 39,
+      "query": "mci vi\u1ec7t nam"
+    },
+    {
+      "keys": [
+        "mdrmci"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 30,
+      "query": "mdrmci"
+    },
+    {
+      "keys": [
+        "me ci"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 3.3,
+      "query": "me ci"
+    },
+    {
+      "keys": [
+        "mecaviti"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12,
+      "query": "mecaviti"
+    },
+    {
+      "keys": [
+        "meci agency"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 7.8,
+      "query": "meci agency"
+    },
+    {
+      "keys": [
+        "meci s\u00e0i g\u00f2n"
+      ],
+      "clicks": 0,
+      "impressions": 50,
+      "ctr": 0,
+      "position": 7.7,
+      "query": "meci s\u00e0i g\u00f2n"
+    },
+    {
+      "keys": [
+        "mec\u00ed"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
+      "query": "mec\u00ed"
+    },
+    {
+      "keys": [
+        "meice"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "meice"
+    },
+    {
+      "keys": [
+        "meici"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
+      "query": "meici"
+    },
+    {
+      "keys": [
+        "mid valley loading bay dock l"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 42,
+      "query": "mid valley loading bay dock l"
+    },
+    {
+      "keys": [
+        "moci"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 44,
+      "query": "moci"
+    },
+    {
+      "keys": [
+        "m\u00e0n nh\u1ef1a pvc"
+      ],
+      "clicks": 0,
+      "impressions": 129,
+      "ctr": 0,
+      "position": 8.1,
+      "query": "m\u00e0n nh\u1ef1a pvc"
+    },
+    {
+      "keys": [
+        "m\u00e0nh r\u00e8m nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 27,
+      "query": "m\u00e0nh r\u00e8m nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "m\u00e1y c\u1eaft gi\u00f3"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 29.5,
+      "query": "m\u00e1y c\u1eaft gi\u00f3"
+    },
+    {
+      "keys": [
+        "m\u00e1y di\u1ec7t c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7,
+      "query": "m\u00e1y di\u1ec7t c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "m\u00ecnh c\u1ea7n h\u00ecnh \u1ea3nh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "query": "m\u00ecnh c\u1ea7n h\u00ecnh \u1ea3nh"
+    },
+    {
+      "keys": [
+        "m\u00f3ng nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 16.2,
+      "query": "m\u00f3ng nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "m\u00f3ng nh\u00e0 x\u01b0\u1edfng c\u00f4ng nghi\u1ec7p"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 15.8,
+      "query": "m\u00f3ng nh\u00e0 x\u01b0\u1edfng c\u00f4ng nghi\u1ec7p"
+    },
+    {
+      "keys": [
+        "m\u00f9a thi\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 7.4,
+      "query": "m\u00f9a thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "nan c\u1eeda"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 13.6,
+      "query": "nan c\u1eeda"
+    },
+    {
+      "keys": [
+        "nan nh\u00f4m"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 9.7,
+      "query": "nan nh\u00f4m"
+    },
+    {
+      "keys": [
+        "nh\u00e0 m\u00e1y cj c\u1ea7u tre"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11,
+      "query": "nh\u00e0 m\u00e1y cj c\u1ea7u tre"
+    },
+    {
+      "keys": [
+        "nh\u00e0 m\u00e1y cj food"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 9.8,
+      "query": "nh\u00e0 m\u00e1y cj food"
+    },
+    {
+      "keys": [
+        "nh\u00e0 m\u00e1y olam"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11,
+      "query": "nh\u00e0 m\u00e1y olam"
+    },
+    {
+      "keys": [
+        "nh\u1ef1a cu\u1ed9n"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 1,
+      "query": "nh\u1ef1a cu\u1ed9n"
+    },
+    {
+      "keys": [
+        "nh\u1ef1a pvc"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 90,
+      "query": "nh\u1ef1a pvc"
+    },
+    {
+      "keys": [
+        "nh\u1ef1a v\u00e1ch ng\u0103n pvc"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 41,
+      "query": "nh\u1ef1a v\u00e1ch ng\u0103n pvc"
+    },
+    {
+      "keys": [
+        "nutrifood"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10,
+      "query": "nutrifood"
+    },
+    {
+      "keys": [
+        "n\u1ec1n nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 13,
+      "query": "n\u1ec1n nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "n\u1ec1n nh\u00e0 x\u01b0\u1edfng c\u00f4ng nghi\u1ec7p"
+      ],
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 20.1,
+      "query": "n\u1ec1n nh\u00e0 x\u01b0\u1edfng c\u00f4ng nghi\u1ec7p"
+    },
+    {
+      "keys": [
+        "ojitex b\u00ecnh d\u01b0\u01a1ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "query": "ojitex b\u00ecnh d\u01b0\u01a1ng"
+    },
+    {
+      "keys": [
+        "olam"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 30,
+      "query": "olam"
+    },
+    {
+      "keys": [
+        "olam bi\u00ean h\u00f2a"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 67.3,
+      "query": "olam bi\u00ean h\u00f2a"
+    },
+    {
+      "keys": [
+        "olam bi\u00ean h\u00f2a 2"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 7.1,
+      "query": "olam bi\u00ean h\u00f2a 2"
+    },
+    {
+      "keys": [
+        "olam group"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 18.2,
+      "query": "olam group"
+    },
+    {
+      "keys": [
+        "olam long b\u00ecnh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "query": "olam long b\u00ecnh"
+    },
+    {
+      "keys": [
+        "olam ti\u1ebfn nga kho \u0111i\u1ec1u"
+      ],
+      "clicks": 0,
+      "impressions": 38,
+      "ctr": 0,
+      "position": 10.9,
+      "query": "olam ti\u1ebfn nga kho \u0111i\u1ec1u"
+    },
+    {
+      "keys": [
+        "olam t\u00e2n c\u1ea3ng"
+      ],
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 8.1,
+      "query": "olam t\u00e2n c\u1ea3ng"
+    },
+    {
+      "keys": [
+        "olam vietnam"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 33,
+      "query": "olam vietnam"
+    },
+    {
+      "keys": [
+        "olam vi\u1ec7t nam"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "query": "olam vi\u1ec7t nam"
+    },
+    {
+      "keys": [
+        "olam \u0111\u1ed3ng nai"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 7.3,
+      "query": "olam \u0111\u1ed3ng nai"
+    },
+    {
+      "keys": [
+        "packaging dock"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2,
+      "query": "packaging dock"
+    },
+    {
+      "keys": [
+        "ph\u00e2n bi\u1ec7t"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "ph\u00e2n bi\u1ec7t"
+    },
+    {
+      "keys": [
+        "ph\u00f9 du con thi\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6.5,
+      "query": "ph\u00f9 du con thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "plain dock near me"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4,
+      "query": "plain dock near me"
+    },
+    {
+      "keys": [
+        "program meci craiova"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
+      "query": "program meci craiova"
+    },
+    {
+      "keys": [
+        "pvc me"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 37.3,
+      "query": "pvc me"
+    },
+    {
+      "keys": [
+        "quat chan gio"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 58,
+      "query": "quat chan gio"
+    },
+    {
+      "keys": [
+        "quy tr\u00ecnh thi c\u00f4ng nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 13.8,
+      "query": "quy tr\u00ecnh thi c\u00f4ng nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "quy tr\u00ecnh x\u00e2y d\u1ef1ng nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 21,
+      "query": "quy tr\u00ecnh x\u00e2y d\u1ef1ng nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "qu\u1ea1t ch\u1eafn gi\u00f3"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 56.5,
+      "query": "qu\u1ea1t ch\u1eafn gi\u00f3"
+    },
+    {
+      "keys": [
+        "qu\u1ea1t c\u1eaft gi\u00f3"
+      ],
+      "clicks": 0,
+      "impressions": 38,
+      "ctr": 0,
+      "position": 32.7,
+      "query": "qu\u1ea1t c\u1eaft gi\u00f3"
+    },
+    {
+      "keys": [
+        "qu\u1ea1t c\u1eaft gi\u00f3 c\u00f4ng nghi\u1ec7p"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 27,
+      "query": "qu\u1ea1t c\u1eaft gi\u00f3 c\u00f4ng nghi\u1ec7p"
+    },
+    {
+      "keys": [
+        "qu\u1ea1t gi\u00f3 bao nhi\u00eau ti\u1ec1n"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 9.3,
+      "query": "qu\u1ea1t gi\u00f3 bao nhi\u00eau ti\u1ec1n"
+    },
+    {
+      "keys": [
+        "qu\u1ea1t ng\u1eaft gi\u00f3"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "query": "qu\u1ea1t ng\u1eaft gi\u00f3"
+    },
+    {
+      "keys": [
+        "qu\u1ea1t th\u00f4ng gi\u00f3 c\u00f3 t\u1ed1n \u0111i\u1ec7n kh\u00f4ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 41,
+      "query": "qu\u1ea1t th\u00f4ng gi\u00f3 c\u00f3 t\u1ed1n \u0111i\u1ec7n kh\u00f4ng"
+    },
+    {
+      "keys": [
+        "rem nhua"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 9.3,
+      "query": "rem nhua"
+    },
+    {
+      "keys": [
+        "rem nhua pvc"
+      ],
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 5.4,
+      "query": "rem nhua pvc"
+    },
+    {
+      "keys": [
+        "rem nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 74,
+      "query": "rem nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "rem pvc"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 7.5,
+      "query": "rem pvc"
+    },
+    {
+      "keys": [
+        "r\u00e8m ch\u1eafn b\u1ee5i"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 1.7,
+      "query": "r\u00e8m ch\u1eafn b\u1ee5i"
+    },
+    {
+      "keys": [
+        "r\u00e8m ch\u1eafn c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 3.3,
+      "query": "r\u00e8m ch\u1eafn c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "r\u00e8m ch\u1ed1ng b\u1ee5i"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 38,
+      "query": "r\u00e8m ch\u1ed1ng b\u1ee5i"
+    },
+    {
+      "keys": [
+        "r\u00e8m ch\u1ed1ng b\u1ee5i m\u1ecbn"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 11.5,
+      "query": "r\u00e8m ch\u1ed1ng b\u1ee5i m\u1ecbn"
+    },
+    {
+      "keys": [
+        "r\u00e8m ch\u1ed1ng t\u0129nh \u0111i\u1ec7n"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 48.5,
+      "query": "r\u00e8m ch\u1ed1ng t\u0129nh \u0111i\u1ec7n"
+    },
+    {
+      "keys": [
+        "r\u00e8m cu\u1ed1n pvc"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "query": "r\u00e8m cu\u1ed1n pvc"
+    },
+    {
+      "keys": [
+        "r\u00e8m c\u00f4ng nghi\u1ec7p"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7.5,
+      "query": "r\u00e8m c\u00f4ng nghi\u1ec7p"
+    },
+    {
+      "keys": [
+        "r\u00e8m c\u1eeda b\u1eb1ng nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 12.3,
+      "query": "r\u00e8m c\u1eeda b\u1eb1ng nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "r\u00e8m c\u1eeda nam ch\u00e2m"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 7,
+      "query": "r\u00e8m c\u1eeda nam ch\u00e2m"
+    },
+    {
+      "keys": [
+        "r\u00e8m c\u1eeda nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 46,
+      "ctr": 0,
+      "position": 8.8,
+      "query": "r\u00e8m c\u1eeda nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "r\u00e8m c\u1eeda nh\u1ef1a pvc"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 9.6,
+      "query": "r\u00e8m c\u1eeda nh\u1ef1a pvc"
+    },
+    {
+      "keys": [
+        "r\u00e8m c\u1eeda pvc"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 6.9,
+      "query": "r\u00e8m c\u1eeda pvc"
+    },
+    {
+      "keys": [
+        "r\u00e8m h\u00edt nam ch\u00e2m"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "query": "r\u00e8m h\u00edt nam ch\u00e2m"
+    },
+    {
+      "keys": [
+        "r\u00e8m k\u00e9o nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 14.7,
+      "query": "r\u00e8m k\u00e9o nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "r\u00e8m l\u00f9a"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 6.9,
+      "query": "r\u00e8m l\u00f9a"
+    },
+    {
+      "keys": [
+        "r\u00e8m l\u1ea1nh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 51,
+      "query": "r\u00e8m l\u1ea1nh"
+    },
+    {
+      "keys": [
+        "r\u00e8m nam ch\u00e2m"
+      ],
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 9.9,
+      "query": "r\u00e8m nam ch\u00e2m"
+    },
+    {
+      "keys": [
+        "r\u00e8m ng\u0103n b\u1ee5i"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 1,
+      "query": "r\u00e8m ng\u0103n b\u1ee5i"
+    },
+    {
+      "keys": [
+        "r\u00e8m ng\u0103n l\u1ea1nh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 45,
+      "query": "r\u00e8m ng\u0103n l\u1ea1nh"
+    },
+    {
+      "keys": [
+        "r\u00e8m ng\u0103n l\u1ea1nh nam ch\u00e2m"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 41,
+      "query": "r\u00e8m ng\u0103n l\u1ea1nh nam ch\u00e2m"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 75,
+      "ctr": 0,
+      "position": 10.1,
+      "query": "r\u00e8m nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a che c\u1eeda"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "query": "r\u00e8m nh\u1ef1a che c\u1eeda"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a c\u00f4ng nghi\u1ec7p"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 4.3,
+      "query": "r\u00e8m nh\u1ef1a c\u00f4ng nghi\u1ec7p"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a k\u00e9o x\u1ebfp"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 9,
+      "query": "r\u00e8m nh\u1ef1a k\u00e9o x\u1ebfp"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a m\u00e0u"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 7.7,
+      "query": "r\u00e8m nh\u1ef1a m\u00e0u"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a nam ch\u00e2m"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 13.3,
+      "query": "r\u00e8m nh\u1ef1a nam ch\u00e2m"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a ng\u0103n l\u1ea1nh \u0111i\u1ec1u h\u00f2a"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
+      "query": "r\u00e8m nh\u1ef1a ng\u0103n l\u1ea1nh \u0111i\u1ec1u h\u00f2a"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a pvc c\u00e1ch nhi\u1ec7t"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 8,
+      "query": "r\u00e8m nh\u1ef1a pvc c\u00e1ch nhi\u1ec7t"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a pvc k\u00e9o x\u1ebfp"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 9.6,
+      "query": "r\u00e8m nh\u1ef1a pvc k\u00e9o x\u1ebfp"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a pvc nam ch\u00e2m t\u1eeb t\u00ednh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 46,
+      "query": "r\u00e8m nh\u1ef1a pvc nam ch\u00e2m t\u1eeb t\u00ednh"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a pvc ng\u0103n l\u1ea1nh tphcm"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 45,
+      "query": "r\u00e8m nh\u1ef1a pvc ng\u0103n l\u1ea1nh tphcm"
+    },
+    {
+      "keys": [
+        "r\u00e8m pvc nam ch\u00e2m"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 12.3,
+      "query": "r\u00e8m pvc nam ch\u00e2m"
+    },
+    {
+      "keys": [
+        "r\u00e8m s\u1ee3i nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 8.2,
+      "query": "r\u00e8m s\u1ee3i nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "solid dock near me"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
+      "query": "solid dock near me"
+    },
+    {
+      "keys": [
+        "spartronics"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 76,
+      "query": "spartronics"
+    },
+    {
+      "keys": [
+        "s\u00e0n n\u00e2ng c\u00f4ng nghi\u1ec7p"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 45.5,
+      "query": "s\u00e0n n\u00e2ng c\u00f4ng nghi\u1ec7p"
+    },
+    {
+      "keys": [
+        "s\u00e0n n\u00e2ng h\u00e0ng"
+      ],
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 36.8,
+      "query": "s\u00e0n n\u00e2ng h\u00e0ng"
+    },
+    {
+      "keys": [
+        "s\u00e0n n\u00e2ng h\u1ea1"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 39,
+      "query": "s\u00e0n n\u00e2ng h\u1ea1"
+    },
+    {
+      "keys": [
+        "s\u00e0n n\u00e2ng h\u1ea1 th\u1ee7y l\u1ef1c"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 20.8,
+      "query": "s\u00e0n n\u00e2ng h\u1ea1 th\u1ee7y l\u1ef1c"
+    },
+    {
+      "keys": [
+        "s\u00e0n n\u00e2ng thu\u1ef7 l\u1ef1c"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 15,
+      "query": "s\u00e0n n\u00e2ng thu\u1ef7 l\u1ef1c"
+    },
+    {
+      "keys": [
+        "s\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c dock leveler"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 50,
+      "query": "s\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c dock leveler"
+    },
+    {
+      "keys": [
+        "s\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c dockleveler"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 39,
+      "query": "s\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c dockleveler"
+    },
+    {
+      "keys": [
+        "s\u00e0n n\u00e2ng t\u1ef1 \u0111\u1ed9ng"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 26,
+      "query": "s\u00e0n n\u00e2ng t\u1ef1 \u0111\u1ed9ng"
+    },
+    {
+      "keys": [
+        "s\u1ea3n xu\u1ea5t sofa"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4,
+      "query": "s\u1ea3n xu\u1ea5t sofa"
+    },
+    {
+      "keys": [
+        "s\u1eeda ch\u1eefa c\u1eeda cu\u1ed1n"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 19.5,
+      "query": "s\u1eeda ch\u1eefa c\u1eeda cu\u1ed1n"
+    },
+    {
+      "keys": [
+        "s\u1eeda c\u1eeda cu\u1ed1n"
+      ],
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 14.7,
+      "query": "s\u1eeda c\u1eeda cu\u1ed1n"
+    },
+    {
+      "keys": [
+        "s\u1eeda c\u1eeda cu\u1ed1n b\u00ecnh d\u01b0\u01a1ng"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 57.5,
+      "query": "s\u1eeda c\u1eeda cu\u1ed1n b\u00ecnh d\u01b0\u01a1ng"
+    },
+    {
+      "keys": [
+        "s\u1eeda c\u1eeda cu\u1ed1n nhanh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
+      "query": "s\u1eeda c\u1eeda cu\u1ed1n nhanh"
+    },
+    {
+      "keys": [
+        "s\u1eeda c\u1eeda cu\u1ed1n t\u00e2y ninh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 25,
+      "query": "s\u1eeda c\u1eeda cu\u1ed1n t\u00e2y ninh"
+    },
+    {
+      "keys": [
+        "thi c\u00f4ng n\u1ec1n nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": 0,
+      "position": 10.9,
+      "query": "thi c\u00f4ng n\u1ec1n nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "thi c\u00f4ng s\u00e0n nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 11.8,
+      "query": "thi c\u00f4ng s\u00e0n nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "thi c\u00f4ng v\u00e1ch ng\u0103n nh\u1ef1a pvc"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "query": "thi c\u00f4ng v\u00e1ch ng\u0103n nh\u1ef1a pvc"
+    },
+    {
+      "keys": [
+        "thieu than"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 3.7,
+      "query": "thieu than"
+    },
+    {
+      "keys": [
+        "thi\u00eau l\u00e0 g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "query": "thi\u00eau l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "thi\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 72,
+      "ctr": 0,
+      "position": 2.5,
+      "query": "thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "thi\u00eau th\u00e2n bay v\u00e0o nh\u00e0"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 3.6,
+      "query": "thi\u00eau th\u00e2n bay v\u00e0o nh\u00e0"
+    },
+    {
+      "keys": [
+        "thi\u00eau th\u00e2n con"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 5.3,
+      "query": "thi\u00eau th\u00e2n con"
+    },
+    {
+      "keys": [
+        "thi\u00eau th\u00e2n c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 2.6,
+      "query": "thi\u00eau th\u00e2n c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "thi\u00eau th\u00e2n l\u00e0 con g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 290,
+      "ctr": 0,
+      "position": 4.1,
+      "query": "thi\u00eau th\u00e2n l\u00e0 con g\u00ec"
+    },
+    {
+      "keys": [
+        "thi\u00eau th\u00e2n l\u00e0 g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 115,
+      "ctr": 0,
+      "position": 5.8,
+      "query": "thi\u00eau th\u00e2n l\u00e0 g\u00ec"
+    },
+    {
+      "keys": [
+        "thi\u1ebft b\u1ecb ph\u00e2n ph\u1ed1i pvc"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 40,
+      "query": "thi\u1ebft b\u1ecb ph\u00e2n ph\u1ed1i pvc"
+    },
+    {
+      "keys": [
+        "thi\u1ebft k\u1ebf m\u00f3ng nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 18.5,
+      "query": "thi\u1ebft k\u1ebf m\u00f3ng nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "thi\u1ebft k\u1ebf n\u1ec1n nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 17,
+      "query": "thi\u1ebft k\u1ebf n\u1ec1n nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "th\u00e0nh l\u1eadp n\u0103m m\u1ea5y"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "query": "th\u00e0nh l\u1eadp n\u0103m m\u1ea5y"
+    },
+    {
+      "keys": [
+        "th\u00e2n con g\u00ec"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 7.5,
+      "query": "th\u00e2n con g\u00ec"
+    },
+    {
+      "keys": [
+        "th\u00eam n\u1eefa \u0111i"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2,
+      "query": "th\u00eam n\u1eefa \u0111i"
+    },
+    {
+      "keys": [
+        "th\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "th\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "tia l\u1eeda h\u00e0n"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 5,
+      "query": "tia l\u1eeda h\u00e0n"
+    },
+    {
+      "keys": [
+        "ti\u00eau chu\u1ea9n thi\u1ebft k\u1ebf n\u1ec1n nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 15.5,
+      "query": "ti\u00eau chu\u1ea9n thi\u1ebft k\u1ebf n\u1ec1n nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "ti\u1ebfng vi\u1ec7t"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
+      "query": "ti\u1ebfng vi\u1ec7t"
+    },
+    {
+      "keys": [
+        "ti\u1ebfp t\u1ee5c"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
+      "query": "ti\u1ebfp t\u1ee5c"
+    },
+    {
+      "keys": [
+        "t\u00e1c h\u1ea1i"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2,
+      "query": "t\u00e1c h\u1ea1i"
+    },
+    {
+      "keys": [
+        "t\u00ed th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 5.7,
+      "query": "t\u00ed th\u00e2n"
+    },
+    {
+      "keys": [
+        "t\u1ea1i sao g\u1ecdi l\u00e0 con thi\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 4.1,
+      "query": "t\u1ea1i sao g\u1ecdi l\u00e0 con thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "t\u1ea5m ng\u0103n v\u00e1ch t\u01b0\u1eddng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 39,
+      "query": "t\u1ea5m ng\u0103n v\u00e1ch t\u01b0\u1eddng"
+    },
+    {
+      "keys": [
+        "t\u1ea5m nh\u1ef1a l\u00e0m v\u00e1ch ng\u0103n ph\u00f2ng ng\u1ee7"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 71,
+      "query": "t\u1ea5m nh\u1ef1a l\u00e0m v\u00e1ch ng\u0103n ph\u00f2ng ng\u1ee7"
+    },
+    {
+      "keys": [
+        "t\u1ea5m nh\u1ef1a pvc trong su\u1ed1t l\u00e0m v\u00e1ch ng\u0103n"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "query": "t\u1ea5m nh\u1ef1a pvc trong su\u1ed1t l\u00e0m v\u00e1ch ng\u0103n"
+    },
+    {
+      "keys": [
+        "t\u1ea5m nh\u1ef1a trong su\u1ed1t l\u00e0m v\u00e1ch ng\u0103n"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 52.6,
+      "query": "t\u1ea5m nh\u1ef1a trong su\u1ed1t l\u00e0m v\u00e1ch ng\u0103n"
+    },
+    {
+      "keys": [
+        "t\u1ea5m r\u00e8m nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7,
+      "query": "t\u1ea5m r\u00e8m nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "t\u1ea5m v\u00e1ch ng\u0103n b\u1eb1ng nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 48,
+      "query": "t\u1ea5m v\u00e1ch ng\u0103n b\u1eb1ng nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "t\u1ea5m v\u00e1ch ng\u0103n ch\u1ecbu n\u01b0\u1edbc ngo\u00e0i tr\u1eddi"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 81.4,
+      "query": "t\u1ea5m v\u00e1ch ng\u0103n ch\u1ecbu n\u01b0\u1edbc ngo\u00e0i tr\u1eddi"
+    },
+    {
+      "keys": [
+        "t\u1ea5m v\u00e1ch ng\u0103n ph\u00f2ng"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 56.7,
+      "query": "t\u1ea5m v\u00e1ch ng\u0103n ph\u00f2ng"
+    },
+    {
+      "keys": [
+        "t\u1ea5m v\u00e1ch ng\u0103n t\u01b0\u1eddng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "query": "t\u1ea5m v\u00e1ch ng\u0103n t\u01b0\u1eddng"
+    },
+    {
+      "keys": [
+        "upright dock locker"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 61,
+      "query": "upright dock locker"
+    },
+    {
+      "keys": [
+        "v\u00e1ch"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 46.9,
+      "query": "v\u00e1ch"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n b\u1eb1ng nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "v\u00e1ch ng\u0103n b\u1eb1ng nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n ch\u1ed1ng n\u01b0\u1edbc"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 78.2,
+      "query": "v\u00e1ch ng\u0103n ch\u1ed1ng n\u01b0\u1edbc"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n nh\u00e0"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 39,
+      "query": "v\u00e1ch ng\u0103n nh\u00e0"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n nh\u00e0 v\u1ec7 sinh b\u1eb1ng nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 81,
+      "query": "v\u00e1ch ng\u0103n nh\u00e0 v\u1ec7 sinh b\u1eb1ng nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n nh\u00f4m"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 89.5,
+      "query": "v\u00e1ch ng\u0103n nh\u00f4m"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n nh\u00f4m kinh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 97,
+      "query": "v\u00e1ch ng\u0103n nh\u00f4m kinh"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 43.4,
+      "query": "v\u00e1ch ng\u0103n nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n nh\u1ef1a composite"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 73,
+      "query": "v\u00e1ch ng\u0103n nh\u1ef1a composite"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n nh\u1ef1a pvc"
+      ],
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 20.7,
+      "query": "v\u00e1ch ng\u0103n nh\u1ef1a pvc"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n nh\u1ef1a pvc trong su\u1ed1t"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 29,
+      "query": "v\u00e1ch ng\u0103n nh\u1ef1a pvc trong su\u1ed1t"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n nh\u1ef1a x\u1ebfp"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 47,
+      "query": "v\u00e1ch ng\u0103n nh\u1ef1a x\u1ebfp"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n ph\u00f2ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 29,
+      "query": "v\u00e1ch ng\u0103n ph\u00f2ng"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n ph\u00f2ng b\u1eb1ng nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 47,
+      "query": "v\u00e1ch ng\u0103n ph\u00f2ng b\u1eb1ng nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n ph\u00f2ng ch\u1ed1ng n\u01b0\u1edbc"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 72.1,
+      "query": "v\u00e1ch ng\u0103n ph\u00f2ng ch\u1ed1ng n\u01b0\u1edbc"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n ph\u00f2ng gi\u00e1 r\u1ebb"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 7.3,
+      "query": "v\u00e1ch ng\u0103n ph\u00f2ng gi\u00e1 r\u1ebb"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n ph\u00f2ng kh\u00e1ch b\u1eb1ng nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 67.5,
+      "query": "v\u00e1ch ng\u0103n ph\u00f2ng kh\u00e1ch b\u1eb1ng nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n ph\u00f2ng ng\u1ee7 k\u00edn b\u1eb1ng nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 67,
+      "query": "v\u00e1ch ng\u0103n ph\u00f2ng ng\u1ee7 k\u00edn b\u1eb1ng nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "v\u00e1ch ng\u0103n ph\u00f2ng t\u1eafm b\u1eb1ng nh\u1ef1a polycarbonate"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 52,
+      "query": "v\u00e1ch ng\u0103n ph\u00f2ng t\u1eafm b\u1eb1ng nh\u1ef1a polycarbonate"
+    },
+    {
+      "keys": [
+        "v\u00e1ch nh\u1ef1a"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 52,
+      "query": "v\u00e1ch nh\u1ef1a"
+    },
+    {
+      "keys": [
+        "v\u00e1ch nh\u1ef1a ng\u0103n ph\u00f2ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 49,
+      "query": "v\u00e1ch nh\u1ef1a ng\u0103n ph\u00f2ng"
+    },
+    {
+      "keys": [
+        "v\u00e1ch nh\u1ef1a ng\u0103n ph\u00f2ng kh\u00e1ch"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 22,
+      "query": "v\u00e1ch nh\u1ef1a ng\u0103n ph\u00f2ng kh\u00e1ch"
+    },
+    {
+      "keys": [
+        "v\u00e1ch nh\u1ef1a pvc"
+      ],
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 29.7,
+      "query": "v\u00e1ch nh\u1ef1a pvc"
+    },
+    {
+      "keys": [
+        "v\u00e1ch pvc"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 18.8,
+      "query": "v\u00e1ch pvc"
+    },
+    {
+      "keys": [
+        "v\u00f2ng \u0111\u1eddi"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4,
+      "query": "v\u00f2ng \u0111\u1eddi"
+    },
+    {
+      "keys": [
+        "v\u00f2ng \u0111\u1eddi c\u1ee7a con thi\u00eau th\u00e2n"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 2,
+      "query": "v\u00f2ng \u0111\u1eddi c\u1ee7a con thi\u00eau th\u00e2n"
+    },
+    {
+      "keys": [
+        "xay dung nha xuong"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11,
+      "query": "xay dung nha xuong"
+    },
+    {
+      "keys": [
+        "xem \u1ea3nh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2,
+      "query": "xem \u1ea3nh"
+    },
+    {
+      "keys": [
+        "xi lanh dock leveler h\u00e0nh tr\u00ecnh 350mm"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 12,
+      "query": "xi lanh dock leveler h\u00e0nh tr\u00ecnh 350mm"
+    },
+    {
+      "keys": [
+        "x\u00e2y d\u1ef1ng nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 23.2,
+      "query": "x\u00e2y d\u1ef1ng nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "x\u00e2y d\u1ef1ng nh\u00e0 x\u01b0\u1edfng c\u00f4ng nghi\u1ec7p"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 15.3,
+      "query": "x\u00e2y d\u1ef1ng nh\u00e0 x\u01b0\u1edfng c\u00f4ng nghi\u1ec7p"
+    },
+    {
+      "keys": [
+        "x\u00e2y d\u1ef1ng nh\u00e0 x\u01b0\u1edfng nh\u00e0 m\u00e1y"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 16,
+      "query": "x\u00e2y d\u1ef1ng nh\u00e0 x\u01b0\u1edfng nh\u00e0 m\u00e1y"
+    },
+    {
+      "keys": [
+        "x\u00e2y nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 21,
+      "query": "x\u00e2y nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "\u0111\u00e8n"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "query": "\u0111\u00e8n"
+    },
+    {
+      "keys": [
+        "\u0111\u00e8n b\u1eaby c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 23.3,
+      "query": "\u0111\u00e8n b\u1eaby c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "\u0111\u00e8n b\u1eaft c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 14,
+      "query": "\u0111\u00e8n b\u1eaft c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "\u0111\u00e8n b\u1eaft c\u00f4n tr\u00f9ng c\u00f4ng nghi\u1ec7p"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 12.3,
+      "query": "\u0111\u00e8n b\u1eaft c\u00f4n tr\u00f9ng c\u00f4ng nghi\u1ec7p"
+    },
+    {
+      "keys": [
+        "\u0111\u00e8n b\u1eaft c\u00f4n tr\u00f9ng ngo\u00e0i tr\u1eddi"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 30,
+      "query": "\u0111\u00e8n b\u1eaft c\u00f4n tr\u00f9ng ngo\u00e0i tr\u1eddi"
+    },
+    {
+      "keys": [
+        "\u0111\u00e8n b\u1eaft mu\u1ed7i c\u00f4ng nghi\u1ec7p"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 19,
+      "query": "\u0111\u00e8n b\u1eaft mu\u1ed7i c\u00f4ng nghi\u1ec7p"
+    },
+    {
+      "keys": [
+        "\u0111\u00e8n ch\u1ed1ng c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "query": "\u0111\u00e8n ch\u1ed1ng c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "\u0111\u00e8n c\u00f4n tr\u00f9ng"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 19.5,
+      "query": "\u0111\u00e8n c\u00f4n tr\u00f9ng"
+    },
+    {
+      "keys": [
+        "\u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng keo d\u00ednh"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 3.4,
+      "query": "\u0111\u00e8n di\u1ec7t c\u00f4n tr\u00f9ng keo d\u00ednh"
+    },
+    {
+      "keys": [
+        "\u0111\u1ed5 b\u00ea t\u00f4ng n\u1ec1n nh\u00e0 x\u01b0\u1edfng"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 18.3,
+      "query": "\u0111\u1ed5 b\u00ea t\u00f4ng n\u1ec1n nh\u00e0 x\u01b0\u1edfng"
+    },
+    {
+      "keys": [
+        "\u1ea3nh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "query": "\u1ea3nh"
+    },
+    {
+      "keys": [
+        "\u5177\u4f53\u7684\u306a\u5546\u54c1\u3092\u898b\u305b\u3066"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
+      "query": "\u5177\u4f53\u7684\u306a\u5546\u54c1\u3092\u898b\u305b\u3066"
+    }
+  ],
+  "totals": {
+    "clicks": 271,
+    "impressions": 15579,
+    "ctr": 1.74,
+    "position": 7.1
+  },
+  "totals_source": "dimensionless_aggregate",
+  "totals_complete": true,
+  "quick_wins": [
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n"
+      ],
+      "position": 4.0,
+      "impressions": 1712,
+      "clicks": 8,
+      "ctr": 0.47,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    },
+    {
+      "keys": [
+        "r\u00e8m nh\u1ef1a pvc"
+      ],
+      "position": 6.9,
+      "impressions": 428,
+      "clicks": 9,
+      "ctr": 2.1,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    },
+    {
+      "keys": [
+        "loading dock"
+      ],
+      "position": 6.4,
+      "impressions": 361,
+      "clicks": 0,
+      "ctr": 0,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    },
+    {
+      "keys": [
+        "thi\u00eau th\u00e2n l\u00e0 con g\u00ec"
+      ],
+      "position": 4.1,
+      "impressions": 290,
+      "clicks": 0,
+      "ctr": 0,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    },
+    {
+      "keys": [
+        "m\u00e0n nh\u1ef1a pvc"
+      ],
+      "position": 8.1,
+      "impressions": 129,
+      "clicks": 0,
+      "ctr": 0,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    },
+    {
+      "keys": [
+        "thi\u00eau th\u00e2n l\u00e0 g\u00ec"
+      ],
+      "position": 5.8,
+      "impressions": 115,
+      "clicks": 0,
+      "ctr": 0,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    },
+    {
+      "keys": [
+        "con thi\u00eau th\u00e2n c\u00f2n g\u1ecdi l\u00e0 con g\u00ec"
+      ],
+      "position": 6.1,
+      "impressions": 113,
+      "clicks": 0,
+      "ctr": 0,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    },
+    {
+      "keys": [
+        "r\u00e8m pvc"
+      ],
+      "position": 8.2,
+      "impressions": 104,
+      "clicks": 2,
+      "ctr": 1.92,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    },
+    {
+      "keys": [
+        "c\u1eeda cu\u1ed1n nhanh pvc"
+      ],
+      "position": 7.8,
+      "impressions": 104,
+      "clicks": 1,
+      "ctr": 0.96,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    },
+    {
+      "keys": [
+        "c\u1eeda tr\u01b0\u1ee3t tr\u1ea7n"
+      ],
+      "position": 4.5,
+      "impressions": 94,
+      "clicks": 4,
+      "ctr": 4.26,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    },
+    {
+      "keys": [
+        "s\u00e0n n\u00e2ng th\u1ee7y l\u1ef1c"
+      ],
+      "position": 5.4,
+      "impressions": 84,
+      "clicks": 1,
+      "ctr": 1.19,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    },
+    {
+      "keys": [
+        "olam ti\u1ebfn nga"
+      ],
+      "position": 6.6,
+      "impressions": 61,
+      "clicks": 2,
+      "ctr": 3.28,
+      "opportunity": "Position 4-10 with high impressions -- small ranking improvement yields significant traffic gain"
+    }
+  ],
+  "warnings": [],
+  "row_count": 405,
+  "error": null,
+  "date_range": {
+    "start": "2026-11-24",
+    "end": "2026-12-21"
+  }
+}

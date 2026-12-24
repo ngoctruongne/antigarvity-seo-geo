@@ -1,0 +1,2081 @@
+﻿{
+  "property": "sc-domain:mecivietnam.com",
+  "rows": [
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi"
+      ],
+      "clicks": 46,
+      "impressions": 5843,
+      "ctr": 0.79,
+      "position": 4.4,
+      "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/"
+      ],
+      "clicks": 40,
+      "impressions": 928,
+      "ctr": 4.31,
+      "position": 10.1,
+      "page": "https://mecivietnam.com/"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/collections/rem-nhua-pvc"
+      ],
+      "clicks": 15,
+      "impressions": 1096,
+      "ctr": 1.37,
+      "position": 7.3,
+      "page": "https://mecivietnam.com/collections/rem-nhua-pvc"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/collections/den-diet-con-trung"
+      ],
+      "clicks": 14,
+      "impressions": 359,
+      "ctr": 3.9,
+      "position": 9.5,
+      "page": "https://mecivietnam.com/collections/den-diet-con-trung"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/quat-cat-gio"
+      ],
+      "clicks": 11,
+      "impressions": 137,
+      "ctr": 8.03,
+      "position": 12.5,
+      "page": "https://mecivietnam.com/products/quat-cat-gio"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/rem-nhua-ngan-tia-lua-han"
+      ],
+      "clicks": 9,
+      "impressions": 127,
+      "ctr": 7.09,
+      "position": 4.2,
+      "page": "https://mecivietnam.com/products/rem-nhua-ngan-tia-lua-han"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-phu-yen"
+      ],
+      "clicks": 7,
+      "impressions": 158,
+      "ctr": 4.43,
+      "position": 5.7,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-phu-yen"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/cua-cuon-nhanh-chay-cham-keu-to-nguyen-nhan-va-cach-xu-ly"
+      ],
+      "clicks": 7,
+      "impressions": 143,
+      "ctr": 4.9,
+      "position": 6.7,
+      "page": "https://mecivietnam.com/blogs/tu-van/cua-cuon-nhanh-chay-cham-keu-to-nguyen-nhan-va-cach-xu-ly"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/pages/lien-he"
+      ],
+      "clicks": 6,
+      "impressions": 110,
+      "ctr": 5.45,
+      "position": 7.8,
+      "page": "https://mecivietnam.com/pages/lien-he"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/bo-trum-tui-khi"
+      ],
+      "clicks": 6,
+      "impressions": 118,
+      "ctr": 5.08,
+      "position": 2.6,
+      "page": "https://mecivietnam.com/products/bo-trum-tui-khi"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/cua-truot-tran-panel"
+      ],
+      "clicks": 6,
+      "impressions": 215,
+      "ctr": 2.79,
+      "position": 5.8,
+      "page": "https://mecivietnam.com/products/cua-truot-tran-panel"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/den-diet-con-trung-bang-keo-dinh"
+      ],
+      "clicks": 6,
+      "impressions": 125,
+      "ctr": 4.8,
+      "position": 4.0,
+      "page": "https://mecivietnam.com/products/den-diet-con-trung-bang-keo-dinh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai"
+      ],
+      "clicks": 5,
+      "impressions": 441,
+      "ctr": 1.13,
+      "position": 7.8,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong"
+      ],
+      "clicks": 5,
+      "impressions": 218,
+      "ctr": 2.29,
+      "position": 6.6,
+      "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai"
+      ],
+      "clicks": 4,
+      "impressions": 204,
+      "ctr": 1.96,
+      "position": 8.6,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/quy-trinh-lap-dat-vach-ngan-nhua-pvc-chuan-ky-thuat-trong-nha-xuong"
+      ],
+      "clicks": 4,
+      "impressions": 60,
+      "ctr": 6.67,
+      "position": 4.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/quy-trinh-lap-dat-vach-ngan-nhua-pvc-chuan-ky-thuat-trong-nha-xuong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van?view=datablognew&page=5"
+      ],
+      "clicks": 4,
+      "impressions": 4,
+      "ctr": 100,
+      "position": 4,
+      "page": "https://mecivietnam.com/blogs/tu-van?view=datablognew&page=5"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/cuon-nhua-pvc"
+      ],
+      "clicks": 4,
+      "impressions": 139,
+      "ctr": 2.88,
+      "position": 6.5,
+      "page": "https://mecivietnam.com/products/cuon-nhua-pvc"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/5-loai-con-trung-gay-hai-trong-nha-may-thuc-pham"
+      ],
+      "clicks": 3,
+      "impressions": 100,
+      "ctr": 3.0,
+      "position": 7.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/5-loai-con-trung-gay-hai-trong-nha-may-thuc-pham"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/he-thong-kiem-soat-con-trung-nha-may"
+      ],
+      "clicks": 3,
+      "impressions": 121,
+      "ctr": 2.48,
+      "position": 6.2,
+      "page": "https://mecivietnam.com/blogs/tu-van/he-thong-kiem-soat-con-trung-nha-may"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/ket-hop-rem-nhua-pvc-va-quat-cat-gio-giai-phap-ngan-lanh-2-lop"
+      ],
+      "clicks": 3,
+      "impressions": 28,
+      "ctr": 10.71,
+      "position": 3.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/ket-hop-rem-nhua-pvc-va-quat-cat-gio-giai-phap-ngan-lanh-2-lop"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/loading-bay-la-gi-vi-sao-nha-may-hien-dai-khong-the-thieu"
+      ],
+      "clicks": 3,
+      "impressions": 430,
+      "ctr": 0.7,
+      "position": 6.9,
+      "page": "https://mecivietnam.com/blogs/tu-van/loading-bay-la-gi-vi-sao-nha-may-hien-dai-khong-the-thieu"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/collections/cua-cuon-nhanh-pvc"
+      ],
+      "clicks": 3,
+      "impressions": 418,
+      "ctr": 0.72,
+      "position": 11.8,
+      "page": "https://mecivietnam.com/collections/cua-cuon-nhanh-pvc"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/pages/giai-phap-nha-xuong"
+      ],
+      "clicks": 3,
+      "impressions": 14,
+      "ctr": 21.43,
+      "position": 11,
+      "page": "https://mecivietnam.com/pages/giai-phap-nha-xuong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/rem-nhua-he-xep-xoay"
+      ],
+      "clicks": 3,
+      "impressions": 37,
+      "ctr": 8.11,
+      "position": 4.1,
+      "page": "https://mecivietnam.com/products/rem-nhua-he-xep-xoay"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/vach-ngan-nhua-pvc"
+      ],
+      "clicks": 3,
+      "impressions": 191,
+      "ctr": 1.57,
+      "position": 35.5,
+      "page": "https://mecivietnam.com/products/vach-ngan-nhua-pvc"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-olam-group"
+      ],
+      "clicks": 2,
+      "impressions": 258,
+      "ctr": 0.78,
+      "position": 14.3,
+      "page": "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-olam-group"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tin-tuc/5-buoc-xay-dung-nha-xuong-dat-chuan"
+      ],
+      "clicks": 2,
+      "impressions": 271,
+      "ctr": 0.74,
+      "position": 13.4,
+      "page": "https://mecivietnam.com/blogs/tin-tuc/5-buoc-xay-dung-nha-xuong-dat-chuan"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat"
+      ],
+      "clicks": 2,
+      "impressions": 23,
+      "ctr": 8.7,
+      "position": 6.1,
+      "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/cac-loai-rem-nhua-pvc-tron-gan-mau"
+      ],
+      "clicks": 2,
+      "impressions": 140,
+      "ctr": 1.43,
+      "position": 7.2,
+      "page": "https://mecivietnam.com/blogs/tu-van/cac-loai-rem-nhua-pvc-tron-gan-mau"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/den-diet-con-trung-dung-keo-co-that-su-an-toan-cho-thuc-pham"
+      ],
+      "clicks": 2,
+      "impressions": 46,
+      "ctr": 4.35,
+      "position": 7.1,
+      "page": "https://mecivietnam.com/blogs/tu-van/den-diet-con-trung-dung-keo-co-that-su-an-toan-cho-thuc-pham"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-hoat-dong-24-24-duoc-khong"
+      ],
+      "clicks": 2,
+      "impressions": 56,
+      "ctr": 3.57,
+      "position": 7.4,
+      "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-hoat-dong-24-24-duoc-khong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-la-gi-cong-dung-phan-loai-va-cach-chon-cho-nha-xuong"
+      ],
+      "clicks": 2,
+      "impressions": 83,
+      "ctr": 2.41,
+      "position": 7.1,
+      "page": "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-la-gi-cong-dung-phan-loai-va-cach-chon-cho-nha-xuong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/rem-nhua-he-keo-dat"
+      ],
+      "clicks": 2,
+      "impressions": 16,
+      "ctr": 12.5,
+      "position": 3.8,
+      "page": "https://mecivietnam.com/products/rem-nhua-he-keo-dat"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/rem-nhua-nam-cham"
+      ],
+      "clicks": 2,
+      "impressions": 78,
+      "ctr": 2.56,
+      "position": 9.5,
+      "page": "https://mecivietnam.com/products/rem-nhua-nam-cham"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/san-nang-thuy-luc"
+      ],
+      "clicks": 2,
+      "impressions": 151,
+      "ctr": 1.32,
+      "position": 13.1,
+      "page": "https://mecivietnam.com/products/san-nang-thuy-luc"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/blog-new/thank-you"
+      ],
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 50.0,
+      "position": 1,
+      "page": "https://mecivietnam.com/blogs/blog-new/thank-you"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-cj-cau-tre-long-an"
+      ],
+      "clicks": 1,
+      "impressions": 26,
+      "ctr": 3.85,
+      "position": 8.1,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-cj-cau-tre-long-an"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-cj-foods-long-an"
+      ],
+      "clicks": 1,
+      "impressions": 39,
+      "ctr": 2.56,
+      "position": 10.5,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-cj-foods-long-an"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-cj-food"
+      ],
+      "clicks": 1,
+      "impressions": 23,
+      "ctr": 4.35,
+      "position": 13.3,
+      "page": "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-cj-food"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#1__con_thieu_than_la_gi__dac_diem_sinh_hoc_va_tap_tinh"
+      ],
+      "clicks": 1,
+      "impressions": 2900,
+      "ctr": 0.03,
+      "position": 5.7,
+      "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#1__con_thieu_than_la_gi__dac_diem_sinh_hoc_va_tap_tinh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/5-giai-phap-ngan-that-thoat-hoi-lanh-cho-nha-xuong"
+      ],
+      "clicks": 1,
+      "impressions": 16,
+      "ctr": 6.25,
+      "position": 5.8,
+      "page": "https://mecivietnam.com/blogs/tu-van/5-giai-phap-ngan-that-thoat-hoi-lanh-cho-nha-xuong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bao-gia-cua-truot-tran-panel-moi-nhat"
+      ],
+      "clicks": 1,
+      "impressions": 14,
+      "ctr": 7.14,
+      "position": 9.6,
+      "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-cua-truot-tran-panel-moi-nhat"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi"
+      ],
+      "clicks": 1,
+      "impressions": 72,
+      "ctr": 1.39,
+      "position": 6.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/cua-truot-tran-giai-phap-toi-uu-cho-khong-gian-hep"
+      ],
+      "clicks": 1,
+      "impressions": 32,
+      "ctr": 3.12,
+      "position": 10.9,
+      "page": "https://mecivietnam.com/blogs/tu-van/cua-truot-tran-giai-phap-toi-uu-cho-khong-gian-hep"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/den-diet-con-trung-co-the-xu-ly-toan-bo-con-trung-trong-nha-may-khong"
+      ],
+      "clicks": 1,
+      "impressions": 112,
+      "ctr": 0.89,
+      "position": 8.0,
+      "page": "https://mecivietnam.com/blogs/tu-van/den-diet-con-trung-co-the-xu-ly-toan-bo-con-trung-trong-nha-may-khong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/doi-trong-trong-rem-nhua-nam-cham-la-gi-vai-tro-va-tieu-chuan-ky-thuat"
+      ],
+      "clicks": 1,
+      "impressions": 90,
+      "ctr": 1.11,
+      "position": 7.2,
+      "page": "https://mecivietnam.com/blogs/tu-van/doi-trong-trong-rem-nhua-nam-cham-la-gi-vai-tro-va-tieu-chuan-ky-thuat"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/giai-phap-bao-ve-moi-truong-nha-xuong-cong-nghiep-2026"
+      ],
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 25.0,
+      "position": 6,
+      "page": "https://mecivietnam.com/blogs/tu-van/giai-phap-bao-ve-moi-truong-nha-xuong-cong-nghiep-2026"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/giai-phap-ngan-that-thoat-hoi-lanh-cho-nha-xuong-1"
+      ],
+      "clicks": 1,
+      "impressions": 6,
+      "ctr": 16.67,
+      "position": 5.2,
+      "page": "https://mecivietnam.com/blogs/tu-van/giai-phap-ngan-that-thoat-hoi-lanh-cho-nha-xuong-1"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/huong-dan-thi-cong-cua-truot-tran-dung-chuan-tranh-ton-chi-phi-sua-chua"
+      ],
+      "clicks": 1,
+      "impressions": 50,
+      "ctr": 2.0,
+      "position": 6.3,
+      "page": "https://mecivietnam.com/blogs/tu-van/huong-dan-thi-cong-cua-truot-tran-dung-chuan-tranh-ton-chi-phi-sua-chua"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/iso-22000-va-kiem-soat-con-trung-trong-nha-may-thuc-pham"
+      ],
+      "clicks": 1,
+      "impressions": 40,
+      "ctr": 2.5,
+      "position": 4.4,
+      "page": "https://mecivietnam.com/blogs/tu-van/iso-22000-va-kiem-soat-con-trung-trong-nha-may-thuc-pham"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/kich-thuoc-quat-cat-gio-pho-bien-va-cach-lua-chon-phu-hop"
+      ],
+      "clicks": 1,
+      "impressions": 80,
+      "ctr": 1.25,
+      "position": 4,
+      "page": "https://mecivietnam.com/blogs/tu-van/kich-thuoc-quat-cat-gio-pho-bien-va-cach-lua-chon-phu-hop"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet"
+      ],
+      "clicks": 1,
+      "impressions": 89,
+      "ctr": 1.12,
+      "position": 6.6,
+      "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-chan-con-trung"
+      ],
+      "clicks": 1,
+      "impressions": 27,
+      "ctr": 3.7,
+      "position": 3.3,
+      "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-chan-con-trung"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong"
+      ],
+      "clicks": 1,
+      "impressions": 62,
+      "ctr": 1.61,
+      "position": 5.9,
+      "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/quy-tac-kiem-soat-bui-cong-nghiep"
+      ],
+      "clicks": 1,
+      "impressions": 30,
+      "ctr": 3.33,
+      "position": 9.3,
+      "page": "https://mecivietnam.com/blogs/tu-van/quy-tac-kiem-soat-bui-cong-nghiep"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/quy-trinh-5-buoc-dat-hang-rem-nhua-nam-cham-tai-meci-viet-nam"
+      ],
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": 11.11,
+      "position": 6.8,
+      "page": "https://mecivietnam.com/blogs/tu-van/quy-trinh-5-buoc-dat-hang-rem-nhua-nam-cham-tai-meci-viet-nam"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/rem-nhua-tu-tinh-cong-dung-va-ung-dung"
+      ],
+      "clicks": 1,
+      "impressions": 37,
+      "ctr": 2.7,
+      "position": 6.3,
+      "page": "https://mecivietnam.com/blogs/tu-van/rem-nhua-tu-tinh-cong-dung-va-ung-dung"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tuyen-dung"
+      ],
+      "clicks": 1,
+      "impressions": 38,
+      "ctr": 2.63,
+      "position": 6.8,
+      "page": "https://mecivietnam.com/blogs/tuyen-dung"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/collections/dem-che-dock-shelter"
+      ],
+      "clicks": 1,
+      "impressions": 61,
+      "ctr": 1.64,
+      "position": 5.1,
+      "page": "https://mecivietnam.com/collections/dem-che-dock-shelter"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/collections/he-nhua-pvc"
+      ],
+      "clicks": 1,
+      "impressions": 37,
+      "ctr": 2.7,
+      "position": 15.1,
+      "page": "https://mecivietnam.com/collections/he-nhua-pvc"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/pages/about-us"
+      ],
+      "clicks": 1,
+      "impressions": 59,
+      "ctr": 1.69,
+      "position": 6.7,
+      "page": "https://mecivietnam.com/pages/about-us"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/pages/trang-ve-chung-toi"
+      ],
+      "clicks": 1,
+      "impressions": 79,
+      "ctr": 1.27,
+      "position": 13.0,
+      "page": "https://mecivietnam.com/pages/trang-ve-chung-toi"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/cua-cuon-nhanh-tieu-chuan-meci"
+      ],
+      "clicks": 1,
+      "impressions": 97,
+      "ctr": 1.03,
+      "position": 16.4,
+      "page": "https://mecivietnam.com/products/cua-cuon-nhanh-tieu-chuan-meci"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi"
+      ],
+      "clicks": 1,
+      "impressions": 43,
+      "ctr": 2.33,
+      "position": 12.3,
+      "page": "https://mecivietnam.com/products/cua-cuon-nhanh-tu-phuc-hoi"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/rem-nhua-co-dinh"
+      ],
+      "clicks": 1,
+      "impressions": 21,
+      "ctr": 4.76,
+      "position": 3.6,
+      "page": "https://mecivietnam.com/products/rem-nhua-co-dinh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/rem-nhua-he-lua"
+      ],
+      "clicks": 1,
+      "impressions": 55,
+      "ctr": 1.82,
+      "position": 5.2,
+      "page": "https://mecivietnam.com/products/rem-nhua-he-lua"
+    },
+    {
+      "keys": [
+        "http://mecivietnam.com/"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 1.3,
+      "page": "http://mecivietnam.com/"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/blog-new/dich-vu"
+      ],
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 13.3,
+      "page": "https://mecivietnam.com/blogs/blog-new/dich-vu"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-continental"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 5.7,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-continental"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-fancy-food"
+      ],
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 7.2,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-fancy-food"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-lap-dat-cua-cuon-luoi-tai-nha-may-ojitex"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 16,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-lap-dat-cua-cuon-luoi-tai-nha-may-ojitex"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-lap-dat-phong-dem-tai-nha-may-nutrinest"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-lap-dat-phong-dem-tai-nha-may-nutrinest"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai#1__nha_may_olam_bien_hoa_ii__dong_nai_"
+      ],
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 7.7,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai#1__nha_may_olam_bien_hoa_ii__dong_nai_"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai#2_1__lap_dat_cua_cuon_nhanh_pvc"
+      ],
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 7.9,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai#2_1__lap_dat_cua_cuon_nhanh_pvc"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai#2__cac_du_an_thi_cong_tai_nha_may_olam_bien_hoa_ii__dong_nai_"
+      ],
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 7.7,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-bien-hoa-ii-dong-nai#2__cac_du_an_thi_cong_tai_nha_may_olam_bien_hoa_ii__dong_nai_"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai#1__nha_may_olam_tien_nga__dong_nai_"
+      ],
+      "clicks": 0,
+      "impressions": 138,
+      "ctr": 0,
+      "position": 9.5,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai#1__nha_may_olam_tien_nga__dong_nai_"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai#2_1__lap_dat_cua_cuon_motor__cua_cuon_nhanh_va_vach_ngan"
+      ],
+      "clicks": 0,
+      "impressions": 85,
+      "ctr": 0,
+      "position": 10.1,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai#2_1__lap_dat_cua_cuon_motor__cua_cuon_nhanh_va_vach_ngan"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai#2__cac_du_an_thi_cong_tai_nha_may_olam_tien_nga"
+      ],
+      "clicks": 0,
+      "impressions": 138,
+      "ctr": 0,
+      "position": 9.5,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-olam-tien-nga-dong-nai#2__cac_du_an_thi_cong_tai_nha_may_olam_tien_nga"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-rem-nhua-pvc-tai-nha-may-stfood-marketing"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-rem-nhua-pvc-tai-nha-may-stfood-marketing"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac/du-an-vach-luoi-ngan-con-trung-meci-tai-nutrinest"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4,
+      "page": "https://mecivietnam.com/blogs/du-an-khac/du-an-vach-luoi-ngan-con-trung-meci-tai-nutrinest"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac?view=datablognew&page=1"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5,
+      "page": "https://mecivietnam.com/blogs/du-an-khac?view=datablognew&page=1"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-khac?view=datablognew&page=3"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7,
+      "page": "https://mecivietnam.com/blogs/du-an-khac?view=datablognew&page=3"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/du-an-tieu-bieu"
+      ],
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 23,
+      "page": "https://mecivietnam.com/blogs/du-an-tieu-bieu"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/duoc-pham-thiet-bi-y-te/du-an-nanogen"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 7.9,
+      "page": "https://mecivietnam.com/blogs/duoc-pham-thiet-bi-y-te/du-an-nanogen"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/landingpage"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 5.5,
+      "page": "https://mecivietnam.com/blogs/landingpage"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/linh-kien-dien-tu"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 7.5,
+      "page": "https://mecivietnam.com/blogs/linh-kien-dien-tu"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-spartronics"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 17.7,
+      "page": "https://mecivietnam.com/blogs/linh-kien-dien-tu/du-an-spartronics"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/logistics/du-an-dksh"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 11.9,
+      "page": "https://mecivietnam.com/blogs/logistics/du-an-dksh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/luong-thuc-thuc-pham"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "page": "https://mecivietnam.com/blogs/luong-thuc-thuc-pham"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-nutrifood"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9.5,
+      "page": "https://mecivietnam.com/blogs/luong-thuc-thuc-pham/du-an-nutrifood"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/nhua-va-bao-bi/du-an-nha-may-thuan-loi"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 6.8,
+      "page": "https://mecivietnam.com/blogs/nhua-va-bao-bi/du-an-nha-may-thuan-loi"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/nhua-va-bao-bi/du-an-ojitex"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 9.1,
+      "page": "https://mecivietnam.com/blogs/nhua-va-bao-bi/du-an-ojitex"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/su-kien"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 29.8,
+      "page": "https://mecivietnam.com/blogs/su-kien"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tin-tuc"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 19.2,
+      "page": "https://mecivietnam.com/blogs/tin-tuc"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#1_1__phan_loai_va_vong_doi_cua_thieu_than"
+      ],
+      "clicks": 0,
+      "impressions": 2397,
+      "ctr": 0,
+      "position": 5.7,
+      "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#1_1__phan_loai_va_vong_doi_cua_thieu_than"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#1_2__tai_sao_thieu_than_co_hien_tuong__lao_vao_lua__"
+      ],
+      "clicks": 0,
+      "impressions": 2415,
+      "ctr": 0,
+      "position": 5.7,
+      "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#1_2__tai_sao_thieu_than_co_hien_tuong__lao_vao_lua__"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#2__con_thieu_than_bay_vao_nha_co_tac_hai_gi_"
+      ],
+      "clicks": 0,
+      "impressions": 2603,
+      "ctr": 0,
+      "position": 5.8,
+      "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#2__con_thieu_than_bay_vao_nha_co_tac_hai_gi_"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#3_1__bay_nuoc_tan_dung_hien_tuong_tinh_huong_sang"
+      ],
+      "clicks": 0,
+      "impressions": 2387,
+      "ctr": 0,
+      "position": 5.7,
+      "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#3_1__bay_nuoc_tan_dung_hien_tuong_tinh_huong_sang"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#3_2__thay_doi_buoc_song_anh_sang_thiet_bi_chieu_sang"
+      ],
+      "clicks": 0,
+      "impressions": 2387,
+      "ctr": 0,
+      "position": 5.7,
+      "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#3_2__thay_doi_buoc_song_anh_sang_thiet_bi_chieu_sang"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#3__cac_cach_diet_con_thieu_than_va_phong_tranh_triet_de"
+      ],
+      "clicks": 0,
+      "impressions": 2778,
+      "ctr": 0,
+      "position": 5.6,
+      "page": "https://mecivietnam.com/blogs/tin-tuc/con-thieu-than-la-gi#3__cac_cach_diet_con_thieu_than_va_phong_tranh_triet_de"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tin-tuc/hoc-duoc-gi-tu-su-co-mot-con-ruoi-xuat-hien-trong-chai-nuoc"
+      ],
+      "clicks": 0,
+      "impressions": 81,
+      "ctr": 0,
+      "position": 6.7,
+      "page": "https://mecivietnam.com/blogs/tin-tuc/hoc-duoc-gi-tu-su-co-mot-con-ruoi-xuat-hien-trong-chai-nuoc"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/truyen-thong"
+      ],
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 7.8,
+      "page": "https://mecivietnam.com/blogs/truyen-thong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van"
+      ],
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 18.3,
+      "page": "https://mecivietnam.com/blogs/tu-van"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/3-ly-do-nen-lap-dat-cua-truot-tran-cong-nghiep"
+      ],
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 6.4,
+      "page": "https://mecivietnam.com/blogs/tu-van/3-ly-do-nen-lap-dat-cua-truot-tran-cong-nghiep"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/3-sai-lam-pho-bien-khien-nha-xuong-diet-con-trung-khong-hieu-qua"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
+      "page": "https://mecivietnam.com/blogs/tu-van/3-sai-lam-pho-bien-khien-nha-xuong-diet-con-trung-khong-hieu-qua"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/7-cach-chong-con-trung-vao-nha-hieu-qua"
+      ],
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 6.3,
+      "page": "https://mecivietnam.com/blogs/tu-van/7-cach-chong-con-trung-vao-nha-hieu-qua"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bang-gia-sua-cua-cuon-nhanh-theo-tung-hang-muc-pho-bien"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 6.4,
+      "page": "https://mecivietnam.com/blogs/tu-van/bang-gia-sua-cua-cuon-nhanh-theo-tung-hang-muc-pho-bien"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat#1__thong_so_den_diet_con_trung_cua_meci_viet_nam"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat#1__thong_so_den_diet_con_trung_cua_meci_viet_nam"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat#3__mua_den_diet_con_trung_meci_o_dau_"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-den-diet-con-trung-cong-nghiep-meci-moi-nhat#3__mua_den_diet_con_trung_meci_o_dau_"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#1__thong_so_ky_thuat_cua_quat_cat_gio_meci"
+      ],
+      "clicks": 0,
+      "impressions": 67,
+      "ctr": 0,
+      "position": 6.6,
+      "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#1__thong_so_ky_thuat_cua_quat_cat_gio_meci"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#2__bao_gia_quat_cat_gio_meci"
+      ],
+      "clicks": 0,
+      "impressions": 79,
+      "ctr": 0,
+      "position": 6.6,
+      "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#2__bao_gia_quat_cat_gio_meci"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#3__meci_viet_nam_cung_cap_quat_cat_gio_chat_luong_gia_tot"
+      ],
+      "clicks": 0,
+      "impressions": 66,
+      "ctr": 0,
+      "position": 7.1,
+      "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#3__meci_viet_nam_cung_cap_quat_cat_gio_chat_luong_gia_tot"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#4__cau_hoi_thuong_gap"
+      ],
+      "clicks": 0,
+      "impressions": 79,
+      "ctr": 0,
+      "position": 6.6,
+      "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-quat-cat-gio-meci-gia-tot-nhat-thi-truong#4__cau_hoi_thuong_gap"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bao-gia-rem-nhua-nam-cham-meci"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 6,
+      "page": "https://mecivietnam.com/blogs/tu-van/bao-gia-rem-nhua-nam-cham-meci"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bao-lau-thi-nen-bao-duong-bao-tri-cua-cuon-nhanh-pvc"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "page": "https://mecivietnam.com/blogs/tu-van/bao-lau-thi-nen-bao-duong-bao-tri-cua-cuon-nhanh-pvc"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#1_1__bo_trum_tui_khi_la_gi_"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "page": "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#1_1__bo_trum_tui_khi_la_gi_"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#1__bo_trum_tui_khi_{dock_shelter__la_gi_"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7,
+      "page": "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#1__bo_trum_tui_khi_{dock_shelter__la_gi_"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#2__cau_tao_cua_bo_trum_tui_khi"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "page": "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#2__cau_tao_cua_bo_trum_tui_khi"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#3__vi_sao_he_thong_loading_dock_lai_can_co_bo_trum_tui_khi_"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "page": "https://mecivietnam.com/blogs/tu-van/bo-trum-tui-khi-la-gi#3__vi_sao_he_thong_loading_dock_lai_can_co_bo_trum_tui_khi_"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/cac-loi-thuong-gap-o-cua-cuon-nhanh"
+      ],
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 5.7,
+      "page": "https://mecivietnam.com/blogs/tu-van/cac-loi-thuong-gap-o-cua-cuon-nhanh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/cach-chon-cua-cuon-cong-nghiep-phu-hop"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
+      "page": "https://mecivietnam.com/blogs/tu-van/cach-chon-cua-cuon-cong-nghiep-phu-hop"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/cach-han-che-tieng-on-cua-quat-cat-gio-hieu-qua"
+      ],
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 7.9,
+      "page": "https://mecivietnam.com/blogs/tu-van/cach-han-che-tieng-on-cua-quat-cat-gio-hieu-qua"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/cau-tao-rem-nhua-nam-cham-meci"
+      ],
+      "clicks": 0,
+      "impressions": 64,
+      "ctr": 0,
+      "position": 7.0,
+      "page": "https://mecivietnam.com/blogs/tu-van/cau-tao-rem-nhua-nam-cham-meci"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/checklist-bao-tri-cua-cuon-nhanh-trong-nha-xuong-san-xuat"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 3.9,
+      "page": "https://mecivietnam.com/blogs/tu-van/checklist-bao-tri-cua-cuon-nhanh-trong-nha-xuong-san-xuat"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/co-nen-ghep-nhieu-quat-cat-gio-cho-cua-xuong-rong"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 7.6,
+      "page": "https://mecivietnam.com/blogs/tu-van/co-nen-ghep-nhieu-quat-cat-gio-cho-cua-xuong-rong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/cua-cuon-nha-xuong-va-cua-cuon-gia-dung"
+      ],
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 6.7,
+      "page": "https://mecivietnam.com/blogs/tu-van/cua-cuon-nha-xuong-va-cua-cuon-gia-dung"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/cua-cuon-nhanh-pvc-va-nan-nhom-cac-loi-thuong-gap-khac-nhau-the-nao"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 4.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/cua-cuon-nhanh-pvc-va-nan-nhom-cac-loi-thuong-gap-khac-nhau-the-nao"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/cua-truot-tran-keo-tay-la-gi-nen-dung-keo-tay-hay-tu-dong"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "page": "https://mecivietnam.com/blogs/tu-van/cua-truot-tran-keo-tay-la-gi-nen-dung-keo-tay-hay-tu-dong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/dia-diem-cung-cap-cua-cuon-nhanh-pvc-uy-tin-chat-luong"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "page": "https://mecivietnam.com/blogs/tu-van/dia-diem-cung-cap-cua-cuon-nhanh-pvc-uy-tin-chat-luong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/don-vi-thiet-ke-va-thi-cong-loading-dock-uy-tin"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 7.8,
+      "page": "https://mecivietnam.com/blogs/tu-van/don-vi-thiet-ke-va-thi-cong-loading-dock-uy-tin"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/hieu-dung-ve-do-day-rem-nhua-day-hon-chua-chac-tot-hon"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 3,
+      "page": "https://mecivietnam.com/blogs/tu-van/hieu-dung-ve-do-day-rem-nhua-day-hon-chua-chac-tot-hon"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/khi-nao-nen-dung-van-hanh-cua-cuon-nhanh-de-tranh-hong-lan-rong"
+      ],
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 5.9,
+      "page": "https://mecivietnam.com/blogs/tu-van/khi-nao-nen-dung-van-hanh-cua-cuon-nhanh-de-tranh-hong-lan-rong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/khi-nao-nen-sua-khi-nao-nen-thay-moi-cua-cuon-nhanh"
+      ],
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 5.2,
+      "page": "https://mecivietnam.com/blogs/tu-van/khi-nao-nen-sua-khi-nao-nen-thay-moi-cua-cuon-nhanh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/khu-vuc-xuat-nhap-hang-kho-kiem-soat-con-trung"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 3,
+      "page": "https://mecivietnam.com/blogs/tu-van/khu-vuc-xuat-nhap-hang-kho-kiem-soat-con-trung"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/loi-cua-cuon-nhanh-khong-dong-kin-va-cach-khac-phuc"
+      ],
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 4.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/loi-cua-cuon-nhanh-khong-dong-kin-va-cach-khac-phuc"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/luu-y-khi-chon-cua-truot-tran-phu-hop"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 3.2,
+      "page": "https://mecivietnam.com/blogs/tu-van/luu-y-khi-chon-cua-truot-tran-phu-hop"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/luu-y-su-dung-quat-cat-gio"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 5.9,
+      "page": "https://mecivietnam.com/blogs/tu-van/luu-y-su-dung-quat-cat-gio"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/meci-huong-dan-cach-chon-rem-nhua-pvc-dung-chuan"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 4.3,
+      "page": "https://mecivietnam.com/blogs/tu-van/meci-huong-dan-cach-chon-rem-nhua-pvc-dung-chuan"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/meci-thi-cong-loading-bay"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 4.9,
+      "page": "https://mecivietnam.com/blogs/tu-van/meci-thi-cong-loading-bay"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/meo-bao-tri-cua-cuon-nhanh-nha-xuong"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4,
+      "page": "https://mecivietnam.com/blogs/tu-van/meo-bao-tri-cua-cuon-nhanh-nha-xuong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/nang-cap-cua-cuon-nhanh-nha-xuong-de-toi-uu-van-hanh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "page": "https://mecivietnam.com/blogs/tu-van/nang-cap-cua-cuon-nhanh-nha-xuong-de-toi-uu-van-hanh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/nen-lap-rem-nhua-pvc-he-co-dinh-hay-he-keo-xep-cho-cua-kho"
+      ],
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 3.7,
+      "page": "https://mecivietnam.com/blogs/tu-van/nen-lap-rem-nhua-pvc-he-co-dinh-hay-he-keo-xep-cho-cua-kho"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/nen-tu-lam-rem-nhua-pvc-cong-nghiep-hay-thue-tron-goi"
+      ],
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 6,
+      "page": "https://mecivietnam.com/blogs/tu-van/nen-tu-lam-rem-nhua-pvc-cong-nghiep-hay-thue-tron-goi"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1_1__khu_vuc_cua_ra_vao"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 8.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1_1__khu_vuc_cua_ra_vao"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1_2__khu_vuc_co_su_dung_dieu_hoa"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 8.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1_2__khu_vuc_co_su_dung_dieu_hoa"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1_3__khu_vuc_co_tan_suat_di_chuyen_cao"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 8.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1_3__khu_vuc_co_tan_suat_di_chuyen_cao"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1__vi_tri_lap_dat_quat_cat_gio"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 8.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#1__vi_tri_lap_dat_quat_cat_gio"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#2_1_cau_tao"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 8.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#2_1_cau_tao"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#2_2_nguyen_ly_quat_cat_gio"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 8.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#2_2_nguyen_ly_quat_cat_gio"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#2__nguyen_ly_quat_cat_gio_hoat_dong_nhu_the_nao_"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 8.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/nguyen-ly-quat-cat-gio-nhung-dieu-ban-chua-biet#2__nguyen_ly_quat_cat_gio_hoat_dong_nhu_the_nao_"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/nha-xuong-dien-tich-lon-can-bao-nhieu-den-diet-con-trung"
+      ],
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": 0,
+      "position": 4.4,
+      "page": "https://mecivietnam.com/blogs/tu-van/nha-xuong-dien-tich-lon-can-bao-nhieu-den-diet-con-trung"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/phan-biet-rem-nhua-pvc-theo-thiet-ke-va-ung-dung"
+      ],
+      "clicks": 0,
+      "impressions": 65,
+      "ctr": 0,
+      "position": 7.1,
+      "page": "https://mecivietnam.com/blogs/tu-van/phan-biet-rem-nhua-pvc-theo-thiet-ke-va-ung-dung"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-chay-yeu-khong-ra-gio-nguyen-nhan-va-cach-ve-sinh"
+      ],
+      "clicks": 0,
+      "impressions": 69,
+      "ctr": 0,
+      "position": 7.1,
+      "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-chay-yeu-khong-ra-gio-nguyen-nhan-va-cach-ve-sinh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#1__nguyen_ly_hoat_dong_cua_quat_chan_gio"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 3,
+      "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#1__nguyen_ly_hoat_dong_cua_quat_chan_gio"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#2__quat_cat_gio_co_ton_dien_khong_"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 3,
+      "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#2__quat_cat_gio_co_ton_dien_khong_"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#3__vay_co_cach_nao_tiet_kiem_dien_khi_su_dung_quat_cat_gio_khong_"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 3,
+      "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#3__vay_co_cach_nao_tiet_kiem_dien_khi_su_dung_quat_cat_gio_khong_"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#4__meci_viet_nam_chuyen_cung_cap_va_lap_dat_quat_cat_gio_uy_tin"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 3,
+      "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#4__meci_viet_nam_chuyen_cung_cap_va_lap_dat_quat_cat_gio_uy_tin"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#5__cau_hoi_thuong_gap"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 3,
+      "page": "https://mecivietnam.com/blogs/tu-van/quat-cat-gio-co-ton-dien-khong#5__cau_hoi_thuong_gap"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/quy-trinh-lap-dat-cua-cuon-nhanh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "page": "https://mecivietnam.com/blogs/tu-van/quy-trinh-lap-dat-cua-cuon-nhanh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-co-giup-tiet-kiem-hoa-don-dien-lanh"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 4.2,
+      "page": "https://mecivietnam.com/blogs/tu-van/rem-nhua-pvc-co-giup-tiet-kiem-hoa-don-dien-lanh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/sai-lam-khien-cua-cuon-nhanh-nhanh-hong"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 3,
+      "page": "https://mecivietnam.com/blogs/tu-van/sai-lam-khien-cua-cuon-nhanh-nhanh-hong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/san-nang-thuy-luc-co-the-chiu-tai-bao-nhieu-nen-chon-loai-nao"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 6.9,
+      "page": "https://mecivietnam.com/blogs/tu-van/san-nang-thuy-luc-co-the-chiu-tai-bao-nhieu-nen-chon-loai-nao"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/so-sanh-giai-phap-diet-con-trung-truyen-thong-va-hien-dai"
+      ],
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 5.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/so-sanh-giai-phap-diet-con-trung-truyen-thong-va-hien-dai"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/sua-cam-bien-an-toan-cua-cuon-nhanh-trong-nha-xuong-nhung-loi-khong-nen-bo-qua"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 6.7,
+      "page": "https://mecivietnam.com/blogs/tu-van/sua-cam-bien-an-toan-cua-cuon-nhanh-trong-nha-xuong-nhung-loi-khong-nen-bo-qua"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/sua-chua-cua-cuon-nhanh-va-dau-hieu-hu-hong-va-chi-phi-thuc-te"
+      ],
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 15.1,
+      "page": "https://mecivietnam.com/blogs/tu-van/sua-chua-cua-cuon-nhanh-va-dau-hieu-hu-hong-va-chi-phi-thuc-te"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi"
+      ],
+      "clicks": 0,
+      "impressions": 74,
+      "ctr": 0,
+      "position": 7.8,
+      "page": "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#1__tam_quan_trong_cua_viec_sua_chua_dung_cach_cac_thanh_phan_cua_cuon_nhanh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "page": "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#1__tam_quan_trong_cua_viec_sua_chua_dung_cach_cac_thanh_phan_cua_cuon_nhanh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#4__huong_dan_kiem_tra_va_xu_ly_so_bo_cac_loi_ray__truc__lo_xo_cua_cuon_nhanh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "page": "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#4__huong_dan_kiem_tra_va_xu_ly_so_bo_cac_loi_ray__truc__lo_xo_cua_cuon_nhanh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#5__meci_cung_cap_giai_phap_sua_chua_va_bao_tri_cua_cuon_nhanh_toan_dien"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "page": "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#5__meci_cung_cap_giai_phap_sua_chua_va_bao_tri_cua_cuon_nhanh_toan_dien"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#6__cau_hoi_thuong_gap__faq_"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "page": "https://mecivietnam.com/blogs/tu-van/sua-ray-truc-lo-xo-cua-cuon-nhanh-dung-cach-de-tranh-tai-loi#6__cau_hoi_thuong_gap__faq_"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/tai-sao-chi-dung-den-diet-con-trung-van-chua-du"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 2,
+      "page": "https://mecivietnam.com/blogs/tu-van/tai-sao-chi-dung-den-diet-con-trung-van-chua-du"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/tai-sao-den-diet-con-trung-khong-diet-muoi"
+      ],
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": 0,
+      "position": 5.4,
+      "page": "https://mecivietnam.com/blogs/tu-van/tai-sao-den-diet-con-trung-khong-diet-muoi"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/tai-sao-quat-cat-gio-bi-on-hon-binh-thuong"
+      ],
+      "clicks": 0,
+      "impressions": 49,
+      "ctr": 0,
+      "position": 5.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/tai-sao-quat-cat-gio-bi-on-hon-binh-thuong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/thay-tam-bat-nhua-pvc-cua-cuon-nhanh"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 7.3,
+      "page": "https://mecivietnam.com/blogs/tu-van/thay-tam-bat-nhua-pvc-cua-cuon-nhanh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/tieu-chi-chon-don-vi-sua-chua-cua-cuon-nhanh-uy-tin-cho-doanh-nghiep"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 9,
+      "page": "https://mecivietnam.com/blogs/tu-van/tieu-chi-chon-don-vi-sua-chua-cua-cuon-nhanh-uy-tin-cho-doanh-nghiep"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/tieu-chuan-kiem-soat-con-trung-trong-nha-may-xuat-khau-my-nhat"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "page": "https://mecivietnam.com/blogs/tu-van/tieu-chuan-kiem-soat-con-trung-trong-nha-may-xuat-khau-my-nhat"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/top-5-cach-diet-con-trung-hieu-qua-cho-nha-xuong"
+      ],
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 5.8,
+      "page": "https://mecivietnam.com/blogs/tu-van/top-5-cach-diet-con-trung-hieu-qua-cho-nha-xuong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/top-5-loi-thiet-ke-loading-dock-gay-anh-huong-cho-nha-xuong"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/top-5-loi-thiet-ke-loading-dock-gay-anh-huong-cho-nha-xuong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/ung-dung-cua-cuon-truot-tran"
+      ],
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 5.7,
+      "page": "https://mecivietnam.com/blogs/tu-van/ung-dung-cua-cuon-truot-tran"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/ve-sinh-quat-cat-gio-bao-nhieu-tien-bang-gia-tham-khao-2026-tai-meci"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 2.7,
+      "page": "https://mecivietnam.com/blogs/tu-van/ve-sinh-quat-cat-gio-bao-nhieu-tien-bang-gia-tham-khao-2026-tai-meci"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/vi-sao-can-bao-tri-dinh-ky-cua-cuon-nhanh-trong-moi-truong-nha-xuong"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/vi-sao-can-bao-tri-dinh-ky-cua-cuon-nhanh-trong-moi-truong-nha-xuong"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/vi-sao-ket-hop-cua-cuon-nhanh-pvc-va-quat-cat-gio-dat-hieu-qua-hon-khi"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 22.5,
+      "page": "https://mecivietnam.com/blogs/tu-van/vi-sao-ket-hop-cua-cuon-nhanh-pvc-va-quat-cat-gio-dat-hieu-qua-hon-khi"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tu-van/vi-sao-loading-dock-phai-dam-bao-do-doc-va-do-bang-tuyet-doi"
+      ],
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 11.8,
+      "page": "https://mecivietnam.com/blogs/tu-van/vi-sao-loading-dock-phai-dam-bao-do-doc-va-do-bang-tuyet-doi"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-leader-content"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 6.2,
+      "page": "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-leader-content"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-nhan-vien-kinh-doanh-khao-sat-cong-trinh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "page": "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-nhan-vien-kinh-doanh-khao-sat-cong-trinh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-sale-admin"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "page": "https://mecivietnam.com/blogs/tuyen-dung/tuyen-dung-sale-admin"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/collections/all"
+      ],
+      "clicks": 0,
+      "impressions": 50,
+      "ctr": 0,
+      "position": 8.3,
+      "page": "https://mecivietnam.com/collections/all"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/collections/cua-cong-nghiep-meci-viet-nam"
+      ],
+      "clicks": 0,
+      "impressions": 44,
+      "ctr": 0,
+      "position": 10.5,
+      "page": "https://mecivietnam.com/collections/cua-cong-nghiep-meci-viet-nam"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/collections/san-pham-ngan-lanh"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "page": "https://mecivietnam.com/collections/san-pham-ngan-lanh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/collections/thiet-bi-loading-dock"
+      ],
+      "clicks": 0,
+      "impressions": 472,
+      "ctr": 0,
+      "position": 6.9,
+      "page": "https://mecivietnam.com/collections/thiet-bi-loading-dock"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/pages/lien-he?utm_source=google&utm_medium=site-link&gad_source=2&gad_campaignid=24080659599&gclid=CjwKCAiAlKrYBhBuEiwA4o3xozau07WFQiPzHFdIRIv9E8Sun4_FlyWm505DKgen8JIj5cIsAqz3ghoC3uwQAvD_BwE"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "page": "https://mecivietnam.com/pages/lien-he?utm_source=google&utm_medium=site-link&gad_source=2&gad_campaignid=24080659599&gclid=CjwKCAiAlKrYBhBuEiwA4o3xozau07WFQiPzHFdIRIv9E8Sun4_FlyWm505DKgen8JIj5cIsAqz3ghoC3uwQAvD_BwE"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/pages/llms-txt"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 2.3,
+      "page": "https://mecivietnam.com/pages/llms-txt"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/pages/ve-chung-toi"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 4.9,
+      "page": "https://mecivietnam.com/pages/ve-chung-toi"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/cua-cuon-dang-luoi"
+      ],
+      "clicks": 0,
+      "impressions": 94,
+      "ctr": 0,
+      "position": 10.5,
+      "page": "https://mecivietnam.com/products/cua-cuon-dang-luoi"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/cua-cuon-nhanh-dang-xep"
+      ],
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 5.1,
+      "page": "https://mecivietnam.com/products/cua-cuon-nhanh-dang-xep"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/cua-cuon-nhanh-kho-lanh"
+      ],
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 9.9,
+      "page": "https://mecivietnam.com/products/cua-cuon-nhanh-kho-lanh"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/cua-cuon-nhanh-nan-nhom"
+      ],
+      "clicks": 0,
+      "impressions": 44,
+      "ctr": 0,
+      "position": 8.2,
+      "page": "https://mecivietnam.com/products/cua-cuon-nhanh-nan-nhom"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/dem-bat-che-dockseal"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 6.9,
+      "page": "https://mecivietnam.com/products/dem-bat-che-dockseal"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/den-diet-con-trung-bang-dien"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 4.8,
+      "page": "https://mecivietnam.com/products/den-diet-con-trung-bang-dien"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/dock-bat-che"
+      ],
+      "clicks": 0,
+      "impressions": 36,
+      "ctr": 0,
+      "position": 7.3,
+      "page": "https://mecivietnam.com/products/dock-bat-che"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/he-keo-dat"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "page": "https://mecivietnam.com/products/he-keo-dat"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/rem-nhua-chong-tinh-dien"
+      ],
+      "clicks": 0,
+      "impressions": 35,
+      "ctr": 0,
+      "position": 7.7,
+      "page": "https://mecivietnam.com/products/rem-nhua-chong-tinh-dien"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/rem-nhua-pvc-ngan-bui"
+      ],
+      "clicks": 0,
+      "impressions": 63,
+      "ctr": 0,
+      "position": 9.1,
+      "page": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-bui"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/rem-nhua-pvc-ngan-con-trung"
+      ],
+      "clicks": 0,
+      "impressions": 52,
+      "ctr": 0,
+      "position": 8.0,
+      "page": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-con-trung"
+    },
+    {
+      "keys": [
+        "https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh"
+      ],
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 14.8,
+      "page": "https://mecivietnam.com/products/rem-nhua-pvc-ngan-lanh"
+    }
+  ],
+  "totals": {
+    "clicks": 271,
+    "impressions": 15579,
+    "ctr": 1.74,
+    "position": 7.1
+  },
+  "totals_source": "dimensionless_aggregate",
+  "totals_complete": true,
+  "quick_wins": [],
+  "warnings": [],
+  "row_count": 206,
+  "error": null,
+  "date_range": {
+    "start": "2026-11-24",
+    "end": "2026-12-21"
+  }
+}
