@@ -32,7 +32,7 @@ Mỗi khi chạy `/seo audit <url>` (cho website chính hoặc đối thủ), b�
    - **Hình ảnh & Hotlink:** `parse_html.py <homepage.html> --url <url> --probe-images --json` (đo đúng `served_format` & `served_bytes`) + kiểm tra ảnh nặng (`> 200 KB`) và ảnh hotlink chéo domain (ví dụ ảnh trên `mecivietnam.com` trỏ sang `mecifactory.com`) ở các trang sản phẩm/danh mục chủ lực.
    - **Hạ tầng & Bảo mật:** `transport_check.py` (TLS, HSTS, CSP), `sitemap_discovery.py`.
    - **Hiệu năng & AI Agentic:** `pagespeed_check.py`, `crux_history.py` (25 tuần), `lighthouse_agentic.py`.
-   - **Dữ liệu nội bộ (nếu có quyền):** `ga4_report.py` (organic + top-pages), `bing_webmaster.py`.
+   - **Dữ liệu nội bộ (nếu có quyền):** `ga4_report.py` (organic + top-pages), `bing_webmaster.py traffic <url> --json` (kéo lượt click/hiển thị/từ khóa Bing sống) và tự động đọc `{domain}-audit/raw/bing-backlinks.csv` qua `bing_webmaster.py import-csv` nếu người dùng đã tải file CSV từ nút `Download all` trên Bing Webmaster Tools (không cần đăng ký Moz).
 4. **Thang Chấm Điểm Nghiêm Ngặt & Định Lượng Bắt Buộc (Strict Rubric — Chống lệch điểm giữa các máy/phiên):**
    Mọi hạng mục bắt đầu từ `100`, trừ điểm cố định theo lỗi quan sát thực tế và tuân thủ **Trần cứng (Hard Cap)** sau để mọi phiên AI chấm ra điểm đồng nhất (`±1`) và không bao giờ bị "ảo điểm":
    - **Technical SEO (22%):** Link nội bộ 404 (`-3`/link, tối đa `-15`); redirect chain (`-3`/chuỗi); thiếu HSTS `>= 1 năm` hoặc `includeSubDomains` (`-4`); CSP thiếu `script-src`/`object-src`/`base-uri` (`-4`); WAF chặn bot AI hợp lệ (`-3`); crawl một phần chưa đủ 100% sitemap (`-2`); lỗi timeout server `> 10%` trang (`-20`, **Hard Cap `65`**).

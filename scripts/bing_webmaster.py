@@ -12,10 +12,14 @@ Usage:
 """
 
 import argparse
+import csv
 import json
 import os
+import re
 import sys
 import time
+from collections import Counter
+from datetime import datetime, timezone
 from typing import Optional
 from urllib.parse import urlparse
 
@@ -507,18 +511,217 @@ def compare_links(site_url: str, competitor_url: str, api_key: str) -> dict:
     }
 
 
+def _parse_bing_date(raw_val: str) -> str:
+    """Convert Bing /Date(1797811200000)/ or /Date(1797811200000-0700)/ to YYYY-MM-DD."""
+    m = re.search(r"(\d{10,13})", str(raw_val or ""))
+    if not m:
+        return str(raw_val or "")
+    ts = int(m.group(1))
+    if ts > 10**11:
+        ts = ts / 1000.0
+    return datetime.fromtimestamp(ts, tz=timezone.utc).strftime("%Y-%m-%d")
+
+
+def get_traffic_stats(site_url: str, api_key: str) -> dict:
+    """Fetch live Bing Search clicks, impressions, daily trend, and top queries."""
+    normalized = _normalize_site_url(site_url)
+    stats_resp = _bing_request("GetRankAndTrafficStats", api_key, {"siteUrl": normalized})
+    if stats_resp.get("status") != "success":
+        return stats_resp
+
+    raw_payload = stats_resp.get("data")
+    if isinstance(raw_payload, dict) and "d" in raw_payload:
+        raw_days = raw_payload.get("d") or []
+    elif isinstance(raw_payload, list):
+        raw_days = raw_payload
+    else:
+        raw_days = []
+
+    daily = []
+    total_clicks = 0
+    total_impr = 0
+    for row in raw_days:
+        if not isinstance(row, dict):
+            continue
+        clicks = int(row.get("Clicks") or 0)
+        impr = int(row.get("Impressions") or 0)
+        total_clicks += clicks
+        total_impr += impr
+        daily.append({
+            "date": _parse_bing_date(row.get("Date", "")),
+            "clicks": clicks,
+            "impressions": impr,
+        })
+    daily.sort(key=lambda x: x["date"])
+
+    # Also fetch top Bing search queries (best-effort)
+    queries = []
+    q_resp = _bing_request("GetQueryStats", api_key, {"siteUrl": normalized})
+    q_payload = q_resp.get("data") if q_resp.get("status") == "success" else None
+    if isinstance(q_payload, dict) and "d" in q_payload:
+        raw_queries = q_payload.get("d") or []
+    elif isinstance(q_payload, list):
+        raw_queries = q_payload
+    else:
+        raw_queries = []
+
+    if isinstance(raw_queries, list):
+        by_q: dict = {}
+        for row in raw_queries:
+            if not isinstance(row, dict):
+                continue
+            q = str(row.get("Query") or "").strip()
+            if not q:
+                continue
+            cur = by_q.setdefault(q, {"query": q, "clicks": 0, "impressions": 0, "pos_sum": 0.0, "n": 0})
+            cur["clicks"] += int(row.get("Clicks") or 0)
+            cur["impressions"] += int(row.get("Impressions") or 0)
+            pos = row.get("AvgImpressionPosition")
+            if isinstance(pos, (int, float)) and pos > 0:
+                cur["pos_sum"] += float(pos)
+                cur["n"] += 1
+        for item in by_q.values():
+            avg_pos = round(item["pos_sum"] / item["n"], 1) if item["n"] else None
+            ctr = round((item["clicks"] / item["impressions"] * 100), 2) if item["impressions"] else 0.0
+            queries.append({
+                "query": item["query"],
+                "clicks": item["clicks"],
+                "impressions": item["impressions"],
+                "ctr": ctr,
+                "avg_position": avg_pos,
+            })
+        queries.sort(key=lambda x: (-x["clicks"], -x["impressions"]))
+
+    return {
+        "status": "success",
+        "data": {
+            "site_url": site_url,
+            "days_count": len(daily),
+            "date_range": {
+                "start": daily[0]["date"] if daily else None,
+                "end": daily[-1]["date"] if daily else None,
+            },
+            "totals": {
+                "clicks": total_clicks,
+                "impressions": total_impr,
+                "ctr": round((total_clicks / total_impr * 100), 2) if total_impr else 0.0,
+            },
+            "daily": daily[-30:],
+            "top_queries": queries[:50],
+        },
+        "error": None,
+        "metadata": {
+            "source": "bing_webmaster",
+            "endpoint": "GetRankAndTrafficStats+GetQueryStats",
+            "timestamp": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        },
+    }
+
+
+def import_backlinks_csv(csv_path: str) -> dict:
+    """Parse a Bing Webmaster Tools exported Backlinks CSV ('Download all')."""
+    if not os.path.exists(csv_path):
+        return {
+            "status": "error",
+            "data": None,
+            "error": f"CSV file not found: {csv_path}",
+            "metadata": {"source": "bing_webmaster_csv"},
+        }
+
+    text = None
+    for enc in ("utf-8-sig", "utf-16", "utf-8", "cp1252"):
+        try:
+            with open(csv_path, "r", encoding=enc) as fh:
+                text = fh.read()
+            if text:
+                break
+        except (UnicodeDecodeError, OSError):
+            continue
+    if text is None:
+        return {
+            "status": "error",
+            "data": None,
+            "error": f"Could not decode CSV file: {csv_path}",
+            "metadata": {"source": "bing_webmaster_csv"},
+        }
+
+    reader = csv.DictReader(text.splitlines())
+    if not reader.fieldnames:
+        return {
+            "status": "error",
+            "data": None,
+            "error": "CSV file has no header row",
+            "metadata": {"source": "bing_webmaster_csv"},
+        }
+
+    domain_counts: Counter = Counter()
+    source_pages = set()
+    anchors = set()
+    sample_links = []
+    rows_read = 0
+
+    for row in reader:
+        rows_read += 1
+        norm = {str(k or "").strip().lower(): str(v or "").strip() for k, v in row.items()}
+        src_dom = norm.get("source domain") or norm.get("domain") or norm.get("referring domain") or ""
+        src_url = norm.get("source url") or norm.get("source page") or norm.get("referring page") or ""
+        tgt_url = norm.get("target url") or norm.get("target page") or ""
+        anchor = norm.get("anchor text") or norm.get("anchor") or ""
+        cnt_raw = norm.get("backlink count") or norm.get("links") or norm.get("count") or ""
+
+        if not src_dom and src_url:
+            src_dom = urlparse(src_url).netloc or src_url
+        if src_dom:
+            clean_dom = src_dom.replace("https://", "").replace("http://", "").strip("/")
+            try:
+                cnt = int(cnt_raw.replace(",", "")) if cnt_raw else 1
+            except ValueError:
+                cnt = 1
+            domain_counts[clean_dom] += cnt
+        if src_url:
+            source_pages.add(src_url)
+        if anchor:
+            anchors.add(anchor)
+        if len(sample_links) < 50:
+            sample_links.append({
+                "source_domain": src_dom,
+                "source_url": src_url,
+                "target_url": tgt_url,
+                "anchor_text": anchor,
+            })
+
+    top_domains = [{"domain": dom, "backlinks": cnt} for dom, cnt in domain_counts.most_common(30)]
+    return {
+        "status": "success",
+        "data": {
+            "csv_path": os.path.abspath(csv_path),
+            "rows_read": rows_read,
+            "referring_domains": len(domain_counts),
+            "referring_pages": len(source_pages) if source_pages else sum(domain_counts.values()),
+            "anchor_texts": len(anchors),
+            "top_source_domains": top_domains,
+            "sample_links": sample_links[:25],
+        },
+        "error": None,
+        "metadata": {
+            "source": "bing_webmaster_csv",
+            "timestamp": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        },
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(
         description="Bing Webmaster Tools API client for registered properties"
     )
     parser.add_argument(
         "command",
-        choices=["links", "counts", "compare"],
-        help="API command: links (inbound), counts (totals), compare (vs competitor)",
+        choices=["links", "counts", "compare", "traffic", "import-csv"],
+        help="API command: links, counts, compare, traffic (live Bing clicks/queries), import-csv (Bing Backlinks CSV)",
     )
     parser.add_argument(
         "url",
-        help="Target site URL",
+        help="Target site URL (or CSV file path for 'import-csv')",
     )
     parser.add_argument(
         "competitor_url",
@@ -539,6 +742,21 @@ def main():
     )
 
     args = parser.parse_args()
+
+    # Local CSV import does not require URL validation or API key
+    if args.command == "import-csv":
+        result = import_backlinks_csv(args.url)
+        if args.json:
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+        else:
+            if result["status"] == "success" and result["data"]:
+                d = result["data"]
+                print(f"Bing Backlinks CSV: {d['referring_domains']} domains | {d['referring_pages']} pages | {d['anchor_texts']} anchors")
+                for item in d["top_source_domains"][:10]:
+                    print(f"  {item['domain']:40s} {item['backlinks']}")
+            else:
+                print(f"Error: {result.get('error')}", file=sys.stderr)
+        return 1 if result.get("status") == "error" else 0
 
     # Validate URLs
     target = args.url if "://" in args.url else f"https://{args.url}"
@@ -609,16 +827,28 @@ def main():
         result = get_link_counts(target, api_key)
     elif args.command == "compare":
         result = compare_links(target, args.competitor_url, api_key)
+    elif args.command == "traffic":
+        result = get_traffic_stats(target, api_key)
     else:
         result = {"status": "error", "data": None, "error": f"Unknown command: {args.command}"}
 
     # Output
     if args.json:
-        print(json.dumps(result, indent=2))
+        print(json.dumps(result, ensure_ascii=False, indent=2))
     else:
         if result["status"] in {"success", "partial"} and result["data"]:
             data = result["data"]
-            if args.command == "links":
+            if args.command == "traffic":
+                tot = data.get("totals", {})
+                dr = data.get("date_range", {})
+                print(f"Bing Search Traffic for: {data.get('site_url', target)} ({dr.get('start')} -> {dr.get('end')})")
+                print(f"  Total Clicks:      {tot.get('clicks', 0)}")
+                print(f"  Total Impressions: {tot.get('impressions', 0)} (CTR: {tot.get('ctr', 0)}%)")
+                if data.get("top_queries"):
+                    print("  Top Bing Queries:")
+                    for q in data["top_queries"][:10]:
+                        print(f"    {q['query']:40s} clicks={q['clicks']} impr={q['impressions']} pos={q['avg_position']}")
+            elif args.command == "links":
                 print(f"Bing Inbound Links for: {data.get('site_url', target)} ({data.get('total_returned', 0)} returned)")
                 for link in data.get("links", [])[:20]:
                     anchor = link.get("anchor_text", "")[:40]

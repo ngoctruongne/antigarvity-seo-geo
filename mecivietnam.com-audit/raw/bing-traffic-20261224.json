@@ -1,0 +1,352 @@
+{
+  "status": "success",
+  "data": {
+    "site_url": "https://mecivietnam.com/",
+    "days_count": 12,
+    "date_range": {
+      "start": "2026-12-10",
+      "end": "2026-12-21"
+    },
+    "totals": {
+      "clicks": 9,
+      "impressions": 481,
+      "ctr": 1.87
+    },
+    "daily": [
+      {
+        "date": "2026-12-10",
+        "clicks": 0,
+        "impressions": 0
+      },
+      {
+        "date": "2026-12-11",
+        "clicks": 0,
+        "impressions": 33
+      },
+      {
+        "date": "2026-12-12",
+        "clicks": 0,
+        "impressions": 10
+      },
+      {
+        "date": "2026-12-13",
+        "clicks": 1,
+        "impressions": 33
+      },
+      {
+        "date": "2026-12-14",
+        "clicks": 0,
+        "impressions": 55
+      },
+      {
+        "date": "2026-12-15",
+        "clicks": 2,
+        "impressions": 59
+      },
+      {
+        "date": "2026-12-16",
+        "clicks": 0,
+        "impressions": 59
+      },
+      {
+        "date": "2026-12-17",
+        "clicks": 0,
+        "impressions": 35
+      },
+      {
+        "date": "2026-12-18",
+        "clicks": 2,
+        "impressions": 42
+      },
+      {
+        "date": "2026-12-19",
+        "clicks": 0,
+        "impressions": 34
+      },
+      {
+        "date": "2026-12-20",
+        "clicks": 1,
+        "impressions": 43
+      },
+      {
+        "date": "2026-12-21",
+        "clicks": 3,
+        "impressions": 78
+      }
+    ],
+    "top_queries": [
+      {
+        "query": "meci",
+        "clicks": 1,
+        "impressions": 10,
+        "ctr": 10.0,
+        "avg_position": 4.0
+      },
+      {
+        "query": "cửa cuốn dạng lưới",
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 100.0,
+        "avg_position": 1.0
+      },
+      {
+        "query": "catalog rèm ngăn bụi pvc",
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 100.0,
+        "avg_position": 6.0
+      },
+      {
+        "query": "công ty cổ phần công nghiệp meci sài gòn",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0.0,
+        "avg_position": 10.0
+      },
+      {
+        "query": "con thiêu thân",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0.0,
+        "avg_position": 5.0
+      },
+      {
+        "query": "rem nhua pvc",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0.0,
+        "avg_position": 7.0
+      },
+      {
+        "query": "cửa cuốn nhanh meci",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0.0,
+        "avg_position": 4.0
+      },
+      {
+        "query": "màn nhựa plastic để ngăn phòng lạnh",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0.0,
+        "avg_position": 5.0
+      },
+      {
+        "query": "meci thi",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0.0,
+        "avg_position": 6.0
+      },
+      {
+        "query": "bộ trùm túi khí",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0.0,
+        "avg_position": 4.0
+      },
+      {
+        "query": "giá mua đèn đuổi côn trùng công nghiep điện máy chợ lớn",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0.0,
+        "avg_position": 7.0
+      },
+      {
+        "query": "quạt cắt gió",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0.0,
+        "avg_position": 9.0
+      },
+      {
+        "query": "thiêu thân côn trùng",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0.0,
+        "avg_position": 3.0
+      },
+      {
+        "query": "cửa cuốn nhanh bằng bạc pvc",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 9.0
+      },
+      {
+        "query": "rèm nhựa pvc dạng thẻ",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 7.0
+      },
+      {
+        "query": "nhựa pvc viết rõ ra là gì",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 4.0
+      },
+      {
+        "query": "cửa cuốn không lên xuống được thì bị gì",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 2.0
+      },
+      {
+        "query": "supply bay là j trong máy tính",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 3.0
+      },
+      {
+        "query": "rèm nhựa chống hóa chất",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 5.0
+      },
+      {
+        "query": "lua rem",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 2.0
+      },
+      {
+        "query": "rem f pvc",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 5.0
+      },
+      {
+        "query": "cửa cuốn lưới",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 1.0
+      },
+      {
+        "query": "dải nhựa pvc",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 4.0
+      },
+      {
+        "query": "gió cắt",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 5.0
+      },
+      {
+        "query": "quy trình lắp ráp cửa mặt dựng",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 7.0
+      },
+      {
+        "query": "bạt chéo",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 5.0
+      },
+      {
+        "query": "rèm nhựa pvc mềm trơn ngăn tia lửa hàn",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 3.0
+      },
+      {
+        "query": "meci vietnam joint stock company",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 4.0
+      },
+      {
+        "query": "cửa cuốn tự phục hồi",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 1.0
+      },
+      {
+        "query": "tam ren nhua ngan",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 6.0
+      },
+      {
+        "query": "cửa cuốn kim loại trong nhà",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 3.0
+      },
+      {
+        "query": "vách nhữa",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 2.0
+      },
+      {
+        "query": "vietnam factory loading dock design truck dock leveler dock shelter industrial logistics site planning official",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 8.0
+      },
+      {
+        "query": "tải trọng tĩnh khác tải trọng động của sàn nâng thủy lực thế nào",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 4.0
+      },
+      {
+        "query": "meci dental tuyen dung",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 2.0
+      },
+      {
+        "query": "rèm nhựa",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 6.0
+      },
+      {
+        "query": "cửa cuốn không lên không xuống được thì bị gì",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 1.0
+      },
+      {
+        "query": "con thieu than la con gi",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 2.0
+      }
+    ]
+  },
+  "error": null,
+  "metadata": {
+    "source": "bing_webmaster",
+    "endpoint": "GetRankAndTrafficStats+GetQueryStats",
+    "timestamp": "2026-12-24T08:37:00Z"
+  }
+}
