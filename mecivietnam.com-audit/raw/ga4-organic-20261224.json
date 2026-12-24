@@ -1,4 +1,4 @@
-﻿{
+{
   "property": "519346565",
   "report": "organic_traffic",
   "date_range": {
@@ -668,10 +668,10 @@
     }
   ],
   "quota_tokens_used": {
-    "daily_consumed": 2,
-    "daily_remaining": 199996,
-    "hourly_consumed": 2,
-    "hourly_remaining": 39998
+    "daily_consumed": 1,
+    "daily_remaining": 199999,
+    "hourly_consumed": 1,
+    "hourly_remaining": 39999
   },
   "error": null
 }
