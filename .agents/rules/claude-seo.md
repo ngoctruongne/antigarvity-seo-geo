@@ -28,7 +28,7 @@ Mỗi khi chạy `/seo audit <url>` (cho website chính hoặc đối thủ), b�
      - `gsc_inspect.py <url> --domain <domain> --json`
    - **Bắt buộc giữ nguyên cấu trúc khóa gốc của `gsc_query.py`** khi đưa vào `audit-data.json["gsc"]`: gồm `totals` (`clicks`, `impressions`, `ctr`, `position`), `totals_complete`, `row_count`, `rows`, `quick_wins`, `pages`, `sitemaps`. Tuyệt đối không tự đổi tên thành `top_queries` hay `avg_ctr_pct` (gây lỗi hiển thị `0 unique search queries` và `Average CTR 0%` ở Mục 4.1).
 3. **Thu thập đủ 5 lớp dữ liệu thực tế:**
-   - **Crawl & On-Page:** `render_page.py`, `crawl_site.py --max-pages 100`, `page_checks.py`, `content_quality.py`, `drift_compare.py` (nếu đã có baseline).
+   - **Crawl & On-Page:** `render_page.py`, `crawl_site.py --max-pages 300` (quét tối đa 300 trang để bao phủ 100% các site `<= 300` URL như `mecivietnam.com` mà vẫn đảm bảo tốc độ), `page_checks.py`, `content_quality.py`, `drift_compare.py` (nếu đã có baseline).
    - **Hình ảnh & Hotlink:** `parse_html.py <homepage.html> --url <url> --probe-images --json` (đo đúng `served_format` & `served_bytes`) + kiểm tra ảnh nặng (`> 200 KB`) và ảnh hotlink chéo domain (ví dụ ảnh trên `mecivietnam.com` trỏ sang `mecifactory.com`) ở các trang sản phẩm/danh mục chủ lực.
    - **Hạ tầng & Bảo mật:** `transport_check.py` (TLS, HSTS, CSP), `sitemap_discovery.py`.
    - **Hiệu năng & AI Agentic:** `pagespeed_check.py`, `crux_history.py` (25 tuần), `lighthouse_agentic.py`.

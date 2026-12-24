@@ -1,9 +1,9 @@
 # Báo Cáo Kiểm Toán SEO & GEO Toàn Diện — `mecivietnam.com`
 
-**Ngày kiểm toán:** 24/12/2026 (Haravan theme **`v=2088`**)  
+**Ngày kiểm toán:** 24/12/2026 (Haravan theme **`v=2088`** · Quét sâu **`199 / 258` URL** với `--max-pages 300`)  
 **Tên miền:** `https://mecivietnam.com/`  
 **Đơn vị pháp nhân:** Công ty Cổ phần Công nghiệp MECI Sài Gòn (`MST: 0312569553` · Hotline `0979 337 070`)  
-**Điểm Sức Khỏe SEO (Thang Chấm Nghiêm Ngặt — Strict Rubric):** **`79 / 100`** *(`79,05` — áp dụng Trần cứng định lượng: Images `63`, CWV `67`, AI `74`, On-Page `79`, Schema `80`, Content `82`, Technical `87`)*
+**Điểm Sức Khỏe SEO (Thang Chấm Nghiêm Ngặt — Strict Rubric):** **`78 / 100`** *(`77,76` — áp dụng Trần cứng định lượng: Images `63`, CWV `67`, AI `74`, On-Page `76`, Content `79`, Schema `80`, Technical `87`)*
 
 ---
 

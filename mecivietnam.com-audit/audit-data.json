@@ -3,8 +3,8 @@
     "domain": "mecivietnam.com",
     "url": "https://mecivietnam.com/",
     "audit_date": "2026-12-24",
-    "pages_crawled": 100,
-    "html_pages": 100,
+    "pages_crawled": 199,
+    "html_pages": 199,
     "sitemap_urls": 258,
     "data_sources": [
       "render_page",
@@ -29,14 +29,14 @@
     ]
   },
   "summary": {
-    "health_score": 79,
+    "health_score": 78,
     "business_type": "Thương mại điện tử & Giải pháp công nghiệp B2B (Haravan v=2088)",
     "top_findings": [
-      "ĐIỂM CHUẨN HÓA NGHIÊM NGẶT (79/100 — Haravan v=2088): Áp dụng thang trừ điểm định lượng & Trần cứng (Hard Cap) để loại bỏ chênh lệch giữa các phiên quét. Website mạnh về nền tảng kỹ thuật (87/100) và tăng trưởng traffic thật (GA4 676 phiên, GSC 271 click / 15.579 hiển thị / 405 truy vấn), nhưng còn 4 nhóm lỗi cứng kéo điểm xuống 79/100.",
-      "TRẦN CỨNG IMAGES (63/100 — Hard Cap 70): Toàn bộ 27/27 trang sản phẩm đang hotlink 366 ảnh từ mecifactory.com (server nguồn TTFB 3,39s) + 2 banner sidebar PNG 824 KB lặp toàn site, dù trang chủ đã rất sạch (56/56 ảnh có alt, 0 <strong>).",
-      "TRẦN CỨNG PERFORMANCE / CRUX (67/100 — Hard Cap 75): Dù Lighthouse đạt Mobile 84 / Desktop 93 và URL LCP 1,73s, dữ liệu người dùng thật CrUX Origin toàn site vẫn ở LCP 3,70s (51,4% Tốt), INP 345ms (55,9% Tốt) và TTFB 1,42s (40,7% Tốt).",
-      "TRẦN CỨNG ON-PAGE (79/100 — Hard Cap 82): Vẫn còn 2 trang H1 == 0 (/blogs/du-an-tieu-bieu, /pages/ve-chung-toi) và 24 trang H1 > 1 (/pages/giai-phap-nha-xuong lặp 40 H1); Lighthouse SEO 92/100 và Title trang chủ chưa gắn địa danh miền Nam.",
-      "AI SEARCH & OFF-SITE (74/100): /llms.txt và agent-accessibility-tree đều PASS, nhưng Cloudflare WAF vẫn chặn PerplexityBot (403) / Claude-SearchBot (429), Agentic chưa khóa cứng 3/3 liên tục (2/3 do lab CLS) và Off-Site vẫn còn phân tán thực thể."
+      "ĐIỂM CHUẨN HÓA NGHIÊM NGẶT TOÀN SITE (78/100 — Quét 199/258 URL với --max-pages 300): 199/199 trang trả HTTP 200 (0 link 404, 0 trang mỏng <300 từ, 99,98% phủ alt — chỉ còn 1/5.765 ảnh thiếu alt), nhưng quét sâu lộ ra 93/199 trang lặp H1 > 1 và 5 nhóm trùng Title/Meta Description ở độ sâu 3–4.",
+      "TRẦN CỨNG IMAGES (63/100 — Hard Cap 70): Toàn bộ 27/27 trang sản phẩm đang hotlink 366 ảnh từ mecifactory.com (server nguồn TTFB 3,39s) + 2 banner sidebar PNG 824 KB lặp toàn site.",
+      "TRẦN CỨNG PERFORMANCE / CRUX (67/100 — Hard Cap 75): CrUX Origin toàn site vẫn ở LCP 3,70s (51,4% Tốt), INP 345ms (55,9% Tốt) và TTFB 1,42s (40,7% Tốt), dù Lighthouse Lab đạt Mobile 84 / Desktop 93 và URL LCP 1,73s.",
+      "TRẦN CỨNG ON-PAGE (76/100 — Hard Cap 82): 93/199 trang (46,7%) có H1 > 1, 2 trang H1 == 0 và 5 nhóm trùng Title/Meta Description.",
+      "AI SEARCH & OFF-SITE (74/100): /llms.txt và agent-accessibility-tree đều PASS, nhưng Cloudflare WAF vẫn chặn PerplexityBot (403) / Claude-SearchBot (429) và Off-Site cần đồng bộ tiếp."
     ],
     "quick_wins": [
       "Xóa tabindex='0' trên các slide ẩn aria-hidden='true' của Slick Slider (.home-bigbanner-items) và bật Cache Rule trên Cloudflare cho /pages/llms-txt để khóa cứng Lighthouse Agentic 3/3 ổn định 100%.",
@@ -70,7 +70,7 @@
     },
     {
       "name": "Content Quality",
-      "score": 82,
+      "score": 79,
       "weight": 23,
       "what_works": [
         "Đã xử lý triệt để trang nội dung mỏng (thin_pages_under_300w: 0); 0 trùng lặp Meta Description trên 100 trang quét.",
@@ -90,7 +90,7 @@
     },
     {
       "name": "On-Page SEO",
-      "score": 79,
+      "score": 76,
       "weight": 20,
       "what_works": [
         "ĐÃ SỬA XUẤT SẮC (v=2079): Số trang thiếu <h1> giảm từ 13 → 2 (100% bài dự án đã có <h1>); Title & <h1> trang chủ chuẩn từ khóa ('SẢN PHẨM & GIẢI PHÁP NHÀ XƯỞNG MECI').",
@@ -98,13 +98,13 @@
       ],
       "findings": [
         {
-          "title": "Còn 2 trang thiếu <h1> (/blogs/du-an-tieu-bieu, /pages/ve-chung-toi) và 25 trang lặp >1 <h1>",
-          "severity": "Medium",
-          "description": "Đã giảm 85% số trang thiếu H1 (13→2), chỉ còn /blogs/du-an-tieu-bieu và /pages/ve-chung-toi (h1_count == 0) cùng 25 trang có H1 > 1 (nổi bật /pages/giai-phap-nha-xuong có 40 thẻ H1).",
-          "recommendation": "Gắn 1 thẻ <h1> cho 2 trang cuối và hạ thẻ <h1> phụ trên /pages/giai-phap-nha-xuong cùng 24 bài blog/danh mục xuống <h2>/<h3>.",
-          "effort": "Low",
+          "title": "Quét sâu 199 trang phát hiện 93/199 trang (46,7%) lặp >1 <h1>, 2 trang thiếu <h1> & 5 nhóm trùng Title",
+          "severity": "High",
+          "description": "Khi nâng giới hạn quét lên --max-pages 300 (quét được 199/258 URL trong độ sâu depth=4), phát hiện 93 trang có H1 > 1 (nổi bật /pages/giai-phap-nha-xuong 40 H1, /blogs/du-an-khac/meci-sua-cua-cuon-nhanh-pvc-tai-mega-market-dong-nai 7 H1), 2 trang H1 == 0 (/blogs/du-an-tieu-bieu, /pages/ve-chung-toi) và 5 nhóm trùng Title (đa số ở trang phân trang/sâu).",
+          "recommendation": "Gỡ thẻ <h1> trùng trong trình soạn thảo bài blog/dự án (template đã có sẵn <h1>), gắn <h1> cho 2 trang cuối và thêm số trang vào Title các trang phân trang.",
+          "effort": "Medium",
           "surface": "Codebase/CMS",
-          "verify_check": "crawl_site.py xác nhận 100% trang HTML có h1_count == 1."
+          "verify_check": "crawl_site.py --max-pages 300 báo 100% trang có h1_count == 1 và duplicate_titles == []."
         }
       ]
     },
@@ -939,9 +939,9 @@
     ]
   },
   "limitations": [
-    "Phạm vi quét crawl_site.py dừng ở giới hạn mặc định 100/237 URL sitemap (truncated: true, 0 lỗi) — số liệu toàn site là cận dưới.",
-    "Bing Webmaster Tools API đã kết nối thành công nhưng site mới xác minh trong ngày 07/12/2026 nên dữ liệu backlink lịch sử đang chờ Bing đồng bộ (24–48 giờ).",
-    "Chưa kết nối DataForSEO và Moz nên không có chỉ số Search Volume, Keyword Difficulty (KD) và Domain Authority (DA) bên thứ ba."
+    "crawl_site.py (--max-pages 300, --max-depth 4) đã quét trọn 199 trang đạt được trong độ sâu 4 click từ trang chủ (0 lỗi, depth_limited: true); 59 URL còn lại trong tổng 258 URL sitemap nằm sâu hơn 4 click hoặc ít liên kết nội bộ trỏ tới.",
+    "Bing Webmaster Tools API đã kết nối thành công nhưng hiện mẫu inbound link trả về 0.",
+    "Chưa kết nối DataForSEO và Moz nên Search Volume, Keyword Difficulty (KD) và Domain Authority (DA) để null tuyệt đối."
   ],
   "recheck": {
     "target_date": "2027-01-22",
