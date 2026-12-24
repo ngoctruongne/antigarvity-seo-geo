@@ -53,7 +53,7 @@
         "title": "T\u1ea5t c\u1ea3 s\u1ea3n ph\u1ea9m \u2013 MECI Vi\u1ec7t Nam",
         "urls": [
           "https://mecivietnam.com/collections/all",
-          "https://mecivietnam.com/collections/all?gad_campaignid=24056255462&gad_source=2&page=1"
+          "https://mecivietnam.com/collections/all?page=1"
         ]
       }
     ],
@@ -76,7 +76,7 @@
         "meta_description": "T\u1ea5t c\u1ea3 s\u1ea3n ph\u1ea9m",
         "urls": [
           "https://mecivietnam.com/collections/all",
-          "https://mecivietnam.com/collections/all?gad_campaignid=24056255462&gad_source=2&page=1"
+          "https://mecivietnam.com/collections/all?page=1"
         ]
       },
       {
@@ -125,9 +125,9 @@
         "h1": "S\u1ea3n ph\u1ea9m",
         "urls": [
           "https://mecivietnam.com/collections/all",
-          "https://mecivietnam.com/collections/all?gad_campaignid=24056255462&gad_source=2&page=1",
-          "https://mecivietnam.com/collections/all?gad_campaignid=24056255462&gad_source=2&page=2",
-          "https://mecivietnam.com/collections/all?gad_campaignid=24056255462&gad_source=2&page=3"
+          "https://mecivietnam.com/collections/all?page=1",
+          "https://mecivietnam.com/collections/all?page=2",
+          "https://mecivietnam.com/collections/all?page=3"
         ]
       },
       {
@@ -4816,8 +4816,8 @@
       "ai_directives_count": 0
     },
     {
-      "url": "https://mecivietnam.com/collections/all?gad_campaignid=24056255462&gad_source=2&page=1",
-      "final_url": "https://mecivietnam.com/collections/all?gad_campaignid=24056255462&gad_source=2&page=1",
+      "url": "https://mecivietnam.com/collections/all?page=1",
+      "final_url": "https://mecivietnam.com/collections/all?page=1",
       "status": 200,
       "depth": 3,
       "redirect_hops": 0,
@@ -4844,8 +4844,8 @@
       "ai_directives_count": 0
     },
     {
-      "url": "https://mecivietnam.com/collections/all?gad_campaignid=24056255462&gad_source=2&page=2",
-      "final_url": "https://mecivietnam.com/collections/all?gad_campaignid=24056255462&gad_source=2&page=2",
+      "url": "https://mecivietnam.com/collections/all?page=2",
+      "final_url": "https://mecivietnam.com/collections/all?page=2",
       "status": 200,
       "depth": 2,
       "redirect_hops": 0,
@@ -4872,8 +4872,8 @@
       "ai_directives_count": 0
     },
     {
-      "url": "https://mecivietnam.com/collections/all?gad_campaignid=24056255462&gad_source=2&page=3",
-      "final_url": "https://mecivietnam.com/collections/all?gad_campaignid=24056255462&gad_source=2&page=3",
+      "url": "https://mecivietnam.com/collections/all?page=3",
+      "final_url": "https://mecivietnam.com/collections/all?page=3",
       "status": 200,
       "depth": 2,
       "redirect_hops": 0,

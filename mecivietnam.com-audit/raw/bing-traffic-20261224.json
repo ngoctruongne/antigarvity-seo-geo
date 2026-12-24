@@ -97,13 +97,6 @@
         "avg_position": 6.0
       },
       {
-        "query": "công ty cổ phần công nghiệp meci sài gòn",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0.0,
-        "avg_position": 10.0
-      },
-      {
         "query": "con thiêu thân",
         "clicks": 0,
         "impressions": 5,
@@ -111,7 +104,28 @@
         "avg_position": 5.0
       },
       {
-        "query": "rem nhua pvc",
+        "query": "công ty cổ phần công nghiệp meci sài gòn",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0.0,
+        "avg_position": 10.0
+      },
+      {
+        "query": "bộ trùm túi khí",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0.0,
+        "avg_position": 4.0
+      },
+      {
+        "query": "thiêu thân côn trùng",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0.0,
+        "avg_position": 3.0
+      },
+      {
+        "query": "giá mua đèn đuổi côn trùng công nghiep điện máy chợ lớn",
         "clicks": 0,
         "impressions": 2,
         "ctr": 0.0,
@@ -132,27 +146,6 @@
         "avg_position": 5.0
       },
       {
-        "query": "meci thi",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0.0,
-        "avg_position": 6.0
-      },
-      {
-        "query": "bộ trùm túi khí",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0.0,
-        "avg_position": 4.0
-      },
-      {
-        "query": "giá mua đèn đuổi côn trùng công nghiep điện máy chợ lớn",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0.0,
-        "avg_position": 7.0
-      },
-      {
         "query": "quạt cắt gió",
         "clicks": 0,
         "impressions": 2,
@@ -160,11 +153,46 @@
         "avg_position": 9.0
       },
       {
-        "query": "thiêu thân côn trùng",
+        "query": "rem nhua pvc",
         "clicks": 0,
         "impressions": 2,
         "ctr": 0.0,
-        "avg_position": 3.0
+        "avg_position": 7.0
+      },
+      {
+        "query": "meci thi",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0.0,
+        "avg_position": 6.0
+      },
+      {
+        "query": "meci dental tuyen dung",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 2.0
+      },
+      {
+        "query": "nhựa pvc viết rõ ra là gì",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 4.0
+      },
+      {
+        "query": "rèm nhựa",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 6.0
+      },
+      {
+        "query": "tam ren nhua ngan",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 6.0
       },
       {
         "query": "cửa cuốn nhanh bằng bạc pvc",
@@ -181,46 +209,32 @@
         "avg_position": 7.0
       },
       {
-        "query": "nhựa pvc viết rõ ra là gì",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "avg_position": 4.0
-      },
-      {
-        "query": "cửa cuốn không lên xuống được thì bị gì",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "avg_position": 2.0
-      },
-      {
-        "query": "supply bay là j trong máy tính",
+        "query": "rèm nhựa pvc mềm trơn ngăn tia lửa hàn",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0.0,
         "avg_position": 3.0
       },
       {
-        "query": "rèm nhựa chống hóa chất",
+        "query": "cửa cuốn không lên không xuống được thì bị gì",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 1.0
+      },
+      {
+        "query": "bạt chéo",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0.0,
         "avg_position": 5.0
       },
       {
-        "query": "lua rem",
+        "query": "con thieu than la con gi",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0.0,
         "avg_position": 2.0
-      },
-      {
-        "query": "rem f pvc",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "avg_position": 5.0
       },
       {
         "query": "cửa cuốn lưới",
@@ -237,28 +251,7 @@
         "avg_position": 4.0
       },
       {
-        "query": "gió cắt",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "avg_position": 5.0
-      },
-      {
-        "query": "quy trình lắp ráp cửa mặt dựng",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "avg_position": 7.0
-      },
-      {
-        "query": "bạt chéo",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "avg_position": 5.0
-      },
-      {
-        "query": "rèm nhựa pvc mềm trơn ngăn tia lửa hàn",
+        "query": "cửa cuốn kim loại trong nhà",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0.0,
@@ -279,25 +272,11 @@
         "avg_position": 1.0
       },
       {
-        "query": "tam ren nhua ngan",
+        "query": "rèm nhựa chống hóa chất",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0.0,
-        "avg_position": 6.0
-      },
-      {
-        "query": "cửa cuốn kim loại trong nhà",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "avg_position": 3.0
-      },
-      {
-        "query": "vách nhữa",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "avg_position": 2.0
+        "avg_position": 5.0
       },
       {
         "query": "vietnam factory loading dock design truck dock leveler dock shelter industrial logistics site planning official",
@@ -307,6 +286,27 @@
         "avg_position": 8.0
       },
       {
+        "query": "vách nhữa",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 2.0
+      },
+      {
+        "query": "lua rem",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 2.0
+      },
+      {
+        "query": "rem f pvc",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "avg_position": 5.0
+      },
+      {
         "query": "tải trọng tĩnh khác tải trọng động của sàn nâng thủy lực thế nào",
         "clicks": 0,
         "impressions": 1,
@@ -314,32 +314,32 @@
         "avg_position": 4.0
       },
       {
-        "query": "meci dental tuyen dung",
+        "query": "cửa cuốn không lên xuống được thì bị gì",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0.0,
         "avg_position": 2.0
       },
       {
-        "query": "rèm nhựa",
+        "query": "supply bay là j trong máy tính",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0.0,
-        "avg_position": 6.0
+        "avg_position": 3.0
       },
       {
-        "query": "cửa cuốn không lên không xuống được thì bị gì",
+        "query": "quy trình lắp ráp cửa mặt dựng",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0.0,
-        "avg_position": 1.0
+        "avg_position": 7.0
       },
       {
-        "query": "con thieu than la con gi",
+        "query": "gió cắt",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0.0,
-        "avg_position": 2.0
+        "avg_position": 5.0
       }
     ]
   },
@@ -347,6 +347,6 @@
   "metadata": {
     "source": "bing_webmaster",
     "endpoint": "GetRankAndTrafficStats+GetQueryStats",
-    "timestamp": "2026-12-24T08:37:00Z"
+    "timestamp": "2026-12-24T08:48:04Z"
   }
 }
