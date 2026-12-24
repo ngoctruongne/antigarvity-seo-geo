@@ -33,9 +33,16 @@ Mỗi khi chạy `/seo audit <url>` (cho website chính hoặc đối thủ), b�
    - **Hạ tầng & Bảo mật:** `transport_check.py` (TLS, HSTS, CSP), `sitemap_discovery.py`.
    - **Hiệu năng & AI Agentic:** `pagespeed_check.py`, `crux_history.py` (25 tuần), `lighthouse_agentic.py`.
    - **Dữ liệu nội bộ (nếu có quyền):** `ga4_report.py` (organic + top-pages), `bing_webmaster.py`.
-4. **Nguyên tắc chấm điểm trung thực (Không nới tay):**
-   - Bắt buộc chấm **Performance (CWV)** dựa trên **cả CrUX thực tế 28 ngày/25 tuần** lẫn Lighthouse Lab (không chỉ lấy điểm Lab cao nhất).
-   - Không chấm `100/100` Schema khi còn thiếu `FAQPage`/`Product Offer` hoặc lệch email/NAP; không chấm `95+` On-Page khi còn trang `H1 == 0` hoặc `H1 > 1`; trừ điểm `Images` sát thực tế nếu còn hotlink ảnh nặng ở các trang sản phẩm/danh mục.
+4. **Thang Chấm Điểm Nghiêm Ngặt & Định Lượng Bắt Buộc (Strict Rubric — Chống lệch điểm giữa các máy/phiên):**
+   Mọi hạng mục bắt đầu từ `100`, trừ điểm cố định theo lỗi quan sát thực tế và tuân thủ **Trần cứng (Hard Cap)** sau để mọi phiên AI chấm ra điểm đồng nhất (`±1`) và không bao giờ bị "ảo điểm":
+   - **Technical SEO (22%):** Link nội bộ 404 (`-3`/link, tối đa `-15`); redirect chain (`-3`/chuỗi); thiếu HSTS `>= 1 năm` hoặc `includeSubDomains` (`-4`); CSP thiếu `script-src`/`object-src`/`base-uri` (`-4`); WAF chặn bot AI hợp lệ (`-3`); crawl một phần chưa đủ 100% sitemap (`-2`); lỗi timeout server `> 10%` trang (`-20`, **Hard Cap `65`**).
+   - **Content Quality (23%):** Tỷ lệ trang mỏng `< 300` từ (`-1` mỗi `1%`, tối đa `-25`); trùng Meta Description (`-3`/nhóm); lệch NAP/email giữa giao diện và Schema (`-4`); `> 30%` hiển thị GSC dồn vào 1 bài blog thông tin CTR `< 1%` (`-5`); trang chủ thiếu bảng thông số/khung giá chuẩn SXO B2B (`-5`); thiếu tín hiệu tác giả/`dateModified` trên trang tiền mặt (`-4`); có bài lạc đề đứng top GA4 (`-15`).
+   - **On-Page SEO (20%):** Title/H1 trang chủ thiếu từ khóa sản phẩm (`-10`); thiếu địa danh mục tiêu ở Title (`-3`); mỗi trang `H1 == 0` (`-2`, tối đa `-12`); trang `H1 > 1` (`-5` nếu `1–9` trang, `-10` nếu `>= 10` trang); Lighthouse SEO `< 100` (`-4`); **Hard Cap:** nếu còn trang `H1 == 0` hoặc `>= 10` trang `H1 > 1` → **tối đa `82/100`**.
+   - **Schema / Structured Data (10%):** Không có JSON-LD (`20/100`); có lỗi cú pháp JSON parse error (`-25`, **Hard Cap `65`**); thiếu `FAQPage` ở danh mục chủ lực (`-8`); thiếu `Product`/`Offer` chi tiết (`-8`); lệch email/NAP trong JSON-LD (`-4`). Tuyệt đối không chấm `100/100` khi còn bất kỳ khoảng trống nào trên.
+   - **Performance / CWV (10% — Bắt buộc chấm theo CrUX thực tế nếu có):**
+     - **Hard Cap:** CrUX Origin LCP `> 4,0s` (Poor) → **tối đa `55/100`**; Origin LCP `2,5s – 4,0s` (Needs Improvement) → **tối đa `75/100`**; Origin INP `> 200ms` → trừ `-10`; Origin TTFB `> 800ms` → trừ `-7`; Mobile Lab LCP `> 3,0s` → trừ `-3`; thưởng tối đa `+5` nếu CLS thật `<= 0,05` (`>95%` Tốt) và URL LCP `< 2,0s`.
+   - **AI Search Readiness (10%):** Không có `/llms.txt` (`-25`, **Hard Cap `60`**); rớt `agent-accessibility-tree` (`-15`); Lighthouse Agentic chưa ổn định `3/3` (`-6`); WAF chặn/429 bot tìm kiếm AI (`PerplexityBot`/`Claude-SearchBot`, `-10`); thực thể Off-Site còn bị chia sẻ/nhầm lẫn với domain khác (`-10`).
+   - **Images (5%):** Ảnh trang chủ thiếu `alt` hoặc dính thẻ HTML trong `alt` (`-2`/ảnh, tối đa `-15`); ảnh nặng `> 500 KB` lặp toàn site (`-5`/tệp); hotlink ảnh từ domain ngoài trên `>= 50%` trang sản phẩm (`-22`, **Hard Cap `70/100`**); thiếu `fetchpriority="high"`/`srcset` trang chủ (`-4`); thiếu `width/height` trang chủ (`-1`/ảnh, tối đa `-20`).
 5. **Kiểm định & Xuất đủ bộ sản phẩm:**
    - Chạy `validate_audit_data.py` đạt `PASS` (`0` errors) trước khi xuất báo cáo.
    - Xuất đủ: `FULL-AUDIT-REPORT.md`, `SEO-Audit-Report-<domain>-full.html` (xác minh trong HTML có ảnh nhúng `data:image/png;base64,` và Mục 4.1 hiển thị đúng `row_count` + `Average CTR`), và file Excel `.xlsx` mới nhất.

@@ -29,14 +29,14 @@
     ]
   },
   "summary": {
-    "health_score": 90,
+    "health_score": 79,
     "business_type": "Thương mại điện tử & Giải pháp công nghiệp B2B (Haravan v=2088)",
     "top_findings": [
-      "KỶ LỤC MOBILE PERFORMANCE 84 & DESKTOP 93 (Haravan v=2088 — 90/100): Lighthouse Mobile Performance đạt đỉnh mới 84/100, Desktop 93/100; CrUX URL LCP tiếp tục giảm xuống 1,73s; Sitemap tăng lên 258 URL; trang lặp H1>1 giảm tiếp từ 25→24.",
-      "GSC LẬP ĐỈNH MỚI (28 ngày: 271 click · 15.579 hiển thị · vị trí TB 7,1 · 7 Quick Wins): 'meci' giữ #3,4 (177 hiển thị), 'rèm nhựa pvc' giữ #6,9 (428 hiển thị, 9 click), 'cửa trượt trần' tăng lên #4,5.",
-      "GA4 ORGANIC GIỮ ĐỈNH CAO (26/11–23/12): 676 phiên (24,1 phiên/ngày), 434 người dùng, 1.983 lượt xem trang.",
-      "LIGHTHOUSE 13.9.0 AGENTIC 2/3 (87%): Cả agent-accessibility-tree và /llms.txt đều PASS 100% (chỉ dao động lab CLS nhẹ, trong khi CrUX CLS người dùng thật vẫn 0,00 — 98,3% Tốt).",
-      "4 VIỆC CÒN LẠI ĐỂ LÊN 94+: Gỡ 30 đường dẫn ảnh hotlink mecifactory.com trên /products/quat-cat-gio (và các trang SP/danh mục khác), sửa nốt 2 trang H1==0 & 24 trang H1>1, đổi email Footer về kinhdoanh@mecivietnam.com, và nâng HSTS lên 1 năm."
+      "ĐIỂM CHUẨN HÓA NGHIÊM NGẶT (79/100 — Haravan v=2088): Áp dụng thang trừ điểm định lượng & Trần cứng (Hard Cap) để loại bỏ chênh lệch giữa các phiên quét. Website mạnh về nền tảng kỹ thuật (87/100) và tăng trưởng traffic thật (GA4 676 phiên, GSC 271 click / 15.579 hiển thị / 405 truy vấn), nhưng còn 4 nhóm lỗi cứng kéo điểm xuống 79/100.",
+      "TRẦN CỨNG IMAGES (63/100 — Hard Cap 70): Toàn bộ 27/27 trang sản phẩm đang hotlink 366 ảnh từ mecifactory.com (server nguồn TTFB 3,39s) + 2 banner sidebar PNG 824 KB lặp toàn site, dù trang chủ đã rất sạch (56/56 ảnh có alt, 0 <strong>).",
+      "TRẦN CỨNG PERFORMANCE / CRUX (67/100 — Hard Cap 75): Dù Lighthouse đạt Mobile 84 / Desktop 93 và URL LCP 1,73s, dữ liệu người dùng thật CrUX Origin toàn site vẫn ở LCP 3,70s (51,4% Tốt), INP 345ms (55,9% Tốt) và TTFB 1,42s (40,7% Tốt).",
+      "TRẦN CỨNG ON-PAGE (79/100 — Hard Cap 82): Vẫn còn 2 trang H1 == 0 (/blogs/du-an-tieu-bieu, /pages/ve-chung-toi) và 24 trang H1 > 1 (/pages/giai-phap-nha-xuong lặp 40 H1); Lighthouse SEO 92/100 và Title trang chủ chưa gắn địa danh miền Nam.",
+      "AI SEARCH & OFF-SITE (74/100): /llms.txt và agent-accessibility-tree đều PASS, nhưng Cloudflare WAF vẫn chặn PerplexityBot (403) / Claude-SearchBot (429), Agentic chưa khóa cứng 3/3 liên tục (2/3 do lab CLS) và Off-Site vẫn còn phân tán thực thể."
     ],
     "quick_wins": [
       "Xóa tabindex='0' trên các slide ẩn aria-hidden='true' của Slick Slider (.home-bigbanner-items) và bật Cache Rule trên Cloudflare cho /pages/llms-txt để khóa cứng Lighthouse Agentic 3/3 ổn định 100%.",
@@ -49,7 +49,7 @@
   "categories": [
     {
       "name": "Technical SEO",
-      "score": 93,
+      "score": 87,
       "weight": 22,
       "what_works": [
         "100/100 trang quét (crawl_site.py, 239 URL sitemap) trả về HTTP 200 với 0 liên kết nội bộ lỗi 404 và 0 chuỗi redirect.",
@@ -70,7 +70,7 @@
     },
     {
       "name": "Content Quality",
-      "score": 91,
+      "score": 82,
       "weight": 23,
       "what_works": [
         "Đã xử lý triệt để trang nội dung mỏng (thin_pages_under_300w: 0); 0 trùng lặp Meta Description trên 100 trang quét.",
@@ -90,7 +90,7 @@
     },
     {
       "name": "On-Page SEO",
-      "score": 91,
+      "score": 79,
       "weight": 20,
       "what_works": [
         "ĐÃ SỬA XUẤT SẮC (v=2079): Số trang thiếu <h1> giảm từ 13 → 2 (100% bài dự án đã có <h1>); Title & <h1> trang chủ chuẩn từ khóa ('SẢN PHẨM & GIẢI PHÁP NHÀ XƯỞNG MECI').",
@@ -110,7 +110,7 @@
     },
     {
       "name": "Schema / Structured Data",
-      "score": 86,
+      "score": 80,
       "weight": 10,
       "what_works": [
         "Khối @graph JSON-LD vừa được cập nhật mới (Drift ghi nhận schema_modified) và giữ nguyên cấu trúc pháp nhân chuẩn MST 0312569553.",
@@ -130,7 +130,7 @@
     },
     {
       "name": "Performance (CWV)",
-      "score": 84,
+      "score": 67,
       "weight": 10,
       "what_works": [
         "Kỷ lục mới ở v=2088: Lighthouse Mobile Performance đạt 84/100, Desktop Performance 93/100; CrUX URL LCP tiếp tục giảm xuống 1,73s.",
@@ -150,7 +150,7 @@
     },
     {
       "name": "AI Search Readiness",
-      "score": 89,
+      "score": 74,
       "weight": 10,
       "what_works": [
         "ĐẠT 100% TUYỆT ĐỐI: Lighthouse 13.9.0 Agentic Browsing đạt 3/3 (score: 1.0, 0 lỗi) — /llms.txt, agent-accessibility-tree và CLS đều PASS.",
@@ -179,7 +179,7 @@
     },
     {
       "name": "Images",
-      "score": 88,
+      "score": 63,
       "weight": 5,
       "what_works": [
         "ĐÃ SỬA XUẤT SẮC (v=2071): 56/56 ảnh trang chủ 100% có alt (0 missing alt, 0 thẻ <strong> trong alt, 0 alt='/'), slide 2–4 banner mobile đã chuyển sang loading='lazy'.",
@@ -671,7 +671,7 @@
   ],
   "ai_readiness": {
     "summary": "ĐẠT MỐC 3/3 (97%) trên Lighthouse 13.7.0 Agentic Browsing! /llms.txt, CLS và agent-accessibility-tree đều PASS tuyệt đối. Trọng tâm tiếp theo là mở Cloudflare WAF cho PerplexityBot/Claude và đồng bộ thực thể Off-Site.",
-    "score": 89,
+    "score": 74,
     "citability_score": 74,
     "agentic_fraction": "2/3 (87% — agent-accessibility-tree & /llms.txt đều PASS)",
     "llms_txt": "PASS (HTTP 200, 12.959 bytes, 0 lỗi, 0 cảnh báo trên Lighthouse 13.7.0)",
